@@ -22,7 +22,7 @@
 [![Latest release](https://img.shields.io/github/v/release/extratunnel/bench?include_prereleases&label=release&color=ff5a1f)](https://github.com/extratunnel/bench/releases)
 [![Data: CC BY 4.0 and Apache-2.0](https://img.shields.io/badge/data-CC%20BY%204.0%20%C2%B7%20Apache--2.0-0c0c0d.svg)](bench/data/LICENSES.md)
 
-[Results](bench/RESULTS.md) · [Run the check](#build-from-source) · [Score your tool](#score-your-own-tool) · [How it works](#how-it-works) · [Contributing](CONTRIBUTING.md)
+[Results](bench/RESULTS.md) · [Run the check](#build-from-source) · [Reproduce](#reproduce) · [Score your tool](#score-your-own-tool) · [How it works](#how-it-works) · [Contributing](CONTRIBUTING.md)
 
 </div>
 
@@ -77,16 +77,47 @@ python3 bench/report.py    # rebuilds bench/RESULTS.md
 
 `check.py` checks that every data file parses, ids are unique and every labelled span lies inside its text, then reruns the regex baseline on the held-out sample and confirms it scores exactly what `results/summary.json` records.
 
-**Rerun a tool.** `bash bench/setup_competitors.sh presidio` (or `spacy`, `scrubadub`, `llm_guard`) installs one tool into `bench/.venv`, runs it on the held-out split, rescores and removes it again. The ExtraTunnel runners read the engines from sibling checkouts:
+<!-- readme:h:reproduce -->
+## Reproduce
+
+Every number in [bench/RESULTS.md](bench/RESULTS.md) comes from files in this repository, and CI checks that they still rebuild.
+
+**1. The scores, from the stored predictions (no installs, no network).** `bench/results/preds/<tool>/` holds what each tool masked on each held-out file (offsets and labels, no text) and a `meta.json` with its version and settings.
+
+```sh
+python3 bench/score.py && python3 bench/report.py
+git diff --stat bench/results/summary.json bench/RESULTS.md     # empty: the recorded results reproduce
+```
+
+**2. A tool's predictions, by running it again.** Open-source tools install into `bench/.venv` and are removed afterwards:
+
+```sh
+bash bench/setup_competitors.sh presidio     # or spacy, scrubadub, llm_guard
+python3 bench/run_tool.py --tool regex_baseline
+```
+
+The ExtraTunnel runners read the engines from sibling checkouts:
 
 ```sh
 git clone https://github.com/extratunnel/desktop.git ../desktop && ln -s ../desktop/app app
 git clone https://github.com/extratunnel/cloud.git ../cloud && ln -s ../cloud cloud
 python3 bench/run_tool.py --tool extratunnel_cloud           # Node 22.18 or later
 python3 bench/run_tool.py --tool extratunnel_strict          # the desktop engine; see its README for the name models
+python3 bench/score.py && python3 bench/report.py
 ```
 
-`bash bench/run_december.sh` reruns everything added in December 2026 (about 1.5 GB of tools and models).
+`bash bench/run_december.sh` reruns everything added in December 2026 (about 1.5 GB of tools and models). Timings depend on the machine; the recorded ones are from an Apple M2 with 16 GB.
+
+**3. Amazon Comprehend.** It is a paid API, so it was run outside this repository and scored from its output. The predictions are stored in `bench/results/preds/external_amazon_comprehend_pii/` (one file per held-out set) and `bench/results/preds/amazon_comprehend_heldout_sample.jsonl` (the sample in one file), and step 1 rescores them. To produce them again with your own AWS account (about $0.40 at the time):
+
+- Call `DetectPiiEntities` in `us-east-1` with `LanguageCode` `en` on the 715 documents of `bench/data/heldout_sample.jsonl`. The recorded run joined the documents into 7 requests of up to 60 KB, separated by blank lines, and mapped the offsets back to each document; sending one document per request is simpler and can differ slightly at document edges.
+- Write one line per document, `{"id": "<id>", "spans": [{"start": <BeginOffset>, "end": <EndOffset>, "label": "<Type>", "score": <Score>}]}`, including documents with no entities.
+- Score it:
+
+```sh
+python3 bench/score_external.py --tool "Amazon Comprehend PII" --pred comprehend.jsonl \
+  --kind "commercial API" --version "DetectPiiEntities, us-east-1, <date>"
+```
 
 ### Score your own tool
 

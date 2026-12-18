@@ -46,4 +46,5 @@ Downloaded when a tool is rerun, not included
   Microsoft Presidio (MIT), spaCy and its English models (MIT), scrubadub (Apache-2.0), LLM Guard (MIT),
   GLiNER PII models from knowledgator (Apache-2.0), dslim/bert-base-NER-uncased (MIT) and
   gravitee-io/bert-small-pii-detection (Apache-2.0), onnxruntime (MIT), tokenizers (Apache-2.0), numpy (BSD).
-  No model weights are kept in this repository.
+  No model weights are kept in this repository; each is downloaded from its own Hugging Face repository, whose
+  licence applies.

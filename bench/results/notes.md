@@ -81,7 +81,7 @@ python3 bench/score.py && python3 bench/report.py           # summary.json and t
 | `gretelai/synthetic_pii_finance_multilingual` | Apache-2.0 | evaluation data (2,500 test rows and 1,200 train rows sampled) |
 | `nvidia/Nemotron-PII` | CC BY 4.0 | evaluation data (1,500 test rows and 800 train rows sampled) |
 | `ai4privacy/open-pii-masking-500k-ai4privacy` | CC BY 4.0 (the repository also carries Llama community licence texts for the generating models) | evaluation data (4,000 validation rows and 2,500 train rows sampled) |
-| `dslim/bert-base-NER-uncased`, ONNX conversion `Xenova/bert-base-NER-uncased` | MIT for the model; the conversion repository states no licence of its own | the accurate name model. Before shipping, export the ONNX file from the MIT weights yourselves or get the converter's terms in writing |
+| `dslim/bert-base-NER-uncased`, ONNX conversion `Xenova/bert-base-NER-uncased` | MIT for the model; the conversion repository states no licence of its own | the accurate name model. Not shipped: the app downloads it at run time from the conversion repository, whose terms apply |
 | `gravitee-io/bert-small-pii-detection` | Apache-2.0 | the fast name model |
 | `knowledgator/gliner-pii-edge-v1.0`, `gliner-pii-small-v1.0` | Apache-2.0 | candidates and a comparison tool; not shipped |
 | `ai4privacy/llama-ai4privacy-english-anonymiser-openpii` | MIT | candidate; not shipped |
