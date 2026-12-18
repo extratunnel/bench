@@ -1,0 +1,54 @@
+{
+ "name": "ExtraTunnel smart, name model off",
+ "version": "engine in app/ (working tree, Nov 2026)",
+ "kind": "privacy tunnel (this project)",
+ "install_ok": true,
+ "notes": "Ablation: rules and pattern detectors only.",
+ "setup_seconds": 0.5,
+ "runs": {
+  "adversarial_heldout": {
+   "docs": 1525,
+   "chars": 143110,
+   "errors": 0,
+   "ms_per_1k_chars": 1.85,
+   "ms_per_doc": 0.2
+  },
+  "gretel_finance_heldout": {
+   "docs": 1000,
+   "chars": 1450262,
+   "errors": 0,
+   "ms_per_1k_chars": 1.5,
+   "ms_per_doc": 2.2
+  },
+  "nemotron_pii_heldout": {
+   "docs": 1000,
+   "chars": 895689,
+   "errors": 0,
+   "ms_per_1k_chars": 1.52,
+   "ms_per_doc": 1.4
+  },
+  "ai4privacy_500k_heldout": {
+   "docs": 939,
+   "chars": 107094,
+   "errors": 0,
+   "ms_per_1k_chars": 1.78,
+   "ms_per_doc": 0.2
+  },
+  "gretel_finance_multilingual_heldout": {
+   "docs": 720,
+   "chars": 865896,
+   "errors": 0,
+   "ms_per_1k_chars": 1.57,
+   "ms_per_doc": 1.9
+  },
+  "ai4privacy_500k_multilingual_heldout": {
+   "docs": 700,
+   "chars": 82529,
+   "errors": 0,
+   "ms_per_1k_chars": 1.94,
+   "ms_per_doc": 0.2
+  }
+ },
+ "peak_rss_mb": 77,
+ "install_mb": 2.9
+}

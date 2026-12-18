@@ -1,0 +1,6 @@
+# caches, virtualenvs and downloaded data never go into git
+.cache/
+.venv/
+data/raw/
+*.onnx
+__pycache__/

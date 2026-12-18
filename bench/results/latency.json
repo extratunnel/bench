@@ -1,0 +1,265 @@
+{
+ "machine": {
+  "platform": "darwin",
+  "cpus": 8,
+  "load_average_at_start": [
+   9.7,
+   10.1,
+   10.7
+  ],
+  "load_average_at_end": [
+   7.5,
+   9.5,
+   10.5
+  ]
+ },
+ "cases": {
+  "prompt_2000_words|strict|off": {
+   "best_ms": 24,
+   "median_ms": 24,
+   "runs": 5,
+   "detector": "off",
+   "detector_ms": 0,
+   "handles": 444,
+   "checker_ms": 1,
+   "chars": 14256,
+   "words": 2000
+  },
+  "prompt_2000_words|strict|fast": {
+   "best_ms": 44,
+   "median_ms": 45,
+   "runs": 5,
+   "detector": "fast",
+   "detector_ms": 18,
+   "handles": 446,
+   "checker_ms": 1,
+   "chars": 14256,
+   "words": 2000
+  },
+  "prompt_2000_words|strict|accurate": {
+   "best_ms": 141,
+   "median_ms": 199,
+   "runs": 2,
+   "detector": "accurate",
+   "detector_ms": 110,
+   "handles": 452,
+   "checker_ms": 2,
+   "chars": 14256,
+   "words": 2000
+  },
+  "prompt_2000_words|strict|auto": {
+   "best_ms": 52,
+   "median_ms": 53,
+   "runs": 5,
+   "detector": "fast",
+   "detector_ms": 21,
+   "handles": 446,
+   "checker_ms": 2,
+   "chars": 14256,
+   "words": 2000
+  },
+  "prompt_2000_words|smart|off": {
+   "best_ms": 27,
+   "median_ms": 29,
+   "runs": 5,
+   "detector": "off",
+   "detector_ms": 0,
+   "handles": 109,
+   "checker_ms": 4,
+   "chars": 14256,
+   "words": 2000
+  },
+  "prompt_2000_words|smart|fast": {
+   "best_ms": 132,
+   "median_ms": 146,
+   "runs": 5,
+   "detector": "fast",
+   "detector_ms": 115,
+   "handles": 135,
+   "checker_ms": 5,
+   "chars": 14256,
+   "words": 2000
+  },
+  "prompt_2000_words|smart|accurate": {
+   "best_ms": 678,
+   "median_ms": 695,
+   "runs": 2,
+   "detector": "accurate",
+   "detector_ms": 676,
+   "handles": 171,
+   "checker_ms": 5,
+   "chars": 14256,
+   "words": 2000
+  },
+  "prompt_2000_words|smart|auto": {
+   "best_ms": 159,
+   "median_ms": 162,
+   "runs": 5,
+   "detector": "fast",
+   "detector_ms": 135,
+   "handles": 135,
+   "checker_ms": 6,
+   "chars": 14256,
+   "words": 2000
+  },
+  "agent_100kb|smart|off": {
+   "best_ms": 187,
+   "median_ms": 198,
+   "runs": 3,
+   "detector": "off",
+   "detector_ms": 0,
+   "handles": 1029,
+   "checker_ms": 24,
+   "chars": 100000,
+   "words": 11450
+  },
+  "agent_100kb|smart|fast": {
+   "best_ms": 372,
+   "median_ms": 378,
+   "runs": 3,
+   "detector": "fast",
+   "detector_ms": 152,
+   "handles": 1095,
+   "checker_ms": 30,
+   "chars": 100000,
+   "words": 11450
+  },
+  "agent_100kb|smart|accurate": {
+   "best_ms": 1205,
+   "median_ms": 1205,
+   "runs": 1,
+   "detector": "accurate",
+   "detector_ms": 977,
+   "handles": 1100,
+   "checker_ms": 36,
+   "chars": 100000,
+   "words": 11450
+  },
+  "agent_100kb|smart|auto": {
+   "best_ms": 387,
+   "median_ms": 391,
+   "runs": 3,
+   "detector": "fast",
+   "detector_ms": 155,
+   "handles": 1095,
+   "checker_ms": 31,
+   "chars": 100000,
+   "words": 11450
+  },
+  "agent_100kb|strict|off": {
+   "best_ms": 195,
+   "median_ms": 203,
+   "runs": 3,
+   "detector": "off",
+   "detector_ms": 0,
+   "handles": 2251,
+   "checker_ms": 9,
+   "chars": 100000,
+   "words": 11450
+  },
+  "agent_100kb|strict|fast": {
+   "best_ms": 283,
+   "median_ms": 296,
+   "runs": 3,
+   "detector": "fast",
+   "detector_ms": 85,
+   "handles": 2253,
+   "checker_ms": 11,
+   "chars": 100000,
+   "words": 11450
+  },
+  "agent_100kb|strict|accurate": {
+   "best_ms": 764,
+   "median_ms": 764,
+   "runs": 1,
+   "detector": "accurate",
+   "detector_ms": 518,
+   "handles": 2252,
+   "checker_ms": 13,
+   "chars": 100000,
+   "words": 11450
+  },
+  "agent_100kb|strict|auto": {
+   "best_ms": 333,
+   "median_ms": 348,
+   "runs": 3,
+   "detector": "fast",
+   "detector_ms": 105,
+   "handles": 2253,
+   "checker_ms": 12,
+   "chars": 100000,
+   "words": 11450
+  },
+  "agent_400kb|smart|off": {
+   "best_ms": 742,
+   "median_ms": 783,
+   "runs": 2,
+   "detector": "off",
+   "detector_ms": 0,
+   "handles": 4326,
+   "checker_ms": 94,
+   "chars": 400000,
+   "words": 46469
+  },
+  "agent_400kb|smart|fast": {
+   "best_ms": 1541,
+   "median_ms": 1596,
+   "runs": 2,
+   "detector": "fast",
+   "detector_ms": 781,
+   "handles": 4621,
+   "checker_ms": 130,
+   "chars": 400000,
+   "words": 46469
+  },
+  "agent_400kb|smart|auto": {
+   "best_ms": 1611,
+   "median_ms": 1627,
+   "runs": 2,
+   "detector": "fast",
+   "detector_ms": 768,
+   "handles": 4621,
+   "checker_ms": 127,
+   "chars": 400000,
+   "words": 46469
+  },
+  "agent_400kb|strict|off": {
+   "best_ms": 774,
+   "median_ms": 795,
+   "runs": 2,
+   "detector": "off",
+   "detector_ms": 0,
+   "handles": 9428,
+   "checker_ms": 34,
+   "chars": 400000,
+   "words": 46469
+  },
+  "agent_400kb|strict|fast": {
+   "best_ms": 1069,
+   "median_ms": 1100,
+   "runs": 2,
+   "detector": "fast",
+   "detector_ms": 281,
+   "handles": 9434,
+   "checker_ms": 43,
+   "chars": 400000,
+   "words": 46469
+  },
+  "agent_400kb|strict|auto": {
+   "best_ms": 1128,
+   "median_ms": 1128,
+   "runs": 2,
+   "detector": "fast",
+   "detector_ms": 268,
+   "handles": 9434,
+   "checker_ms": 42,
+   "chars": 400000,
+   "words": 46469
+  }
+ },
+ "memory": {
+  "off": 70,
+  "fast": 165,
+  "accurate": 258
+ }
+}

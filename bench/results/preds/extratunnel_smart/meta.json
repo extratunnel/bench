@@ -1,0 +1,89 @@
+{
+ "name": "ExtraTunnel smart",
+ "version": "engine in app/ (working tree, Nov 2026)",
+ "kind": "privacy tunnel (this project)",
+ "install_ok": true,
+ "notes": "Mode for code and agent traffic: detectors, name lists and the name model; unknown tokens pass.",
+ "setup_seconds": 0.7,
+ "runs": {
+  "adversarial_dev": {
+   "docs": 1526,
+   "chars": 147078,
+   "errors": 0,
+   "ms_per_1k_chars": 69.1,
+   "ms_per_doc": 6.7
+  },
+  "gretel_finance_dev": {
+   "docs": 300,
+   "chars": 412648,
+   "errors": 0,
+   "ms_per_1k_chars": 17.46,
+   "ms_per_doc": 24.0
+  },
+  "nemotron_pii_dev": {
+   "docs": 300,
+   "chars": 277495,
+   "errors": 0,
+   "ms_per_1k_chars": 22.93,
+   "ms_per_doc": 21.2
+  },
+  "ai4privacy_500k_dev": {
+   "docs": 300,
+   "chars": 36307,
+   "errors": 0,
+   "ms_per_1k_chars": 49.43,
+   "ms_per_doc": 6.0
+  },
+  "adversarial_heldout": {
+   "docs": 1525,
+   "chars": 143110,
+   "errors": 0,
+   "ms_per_1k_chars": 97.33,
+   "ms_per_doc": 9.1
+  },
+  "gretel_finance_heldout": {
+   "docs": 1000,
+   "chars": 1450262,
+   "errors": 0,
+   "ms_per_1k_chars": 26.51,
+   "ms_per_doc": 38.4
+  },
+  "nemotron_pii_heldout": {
+   "docs": 1000,
+   "chars": 895689,
+   "errors": 0,
+   "ms_per_1k_chars": 79.47,
+   "ms_per_doc": 71.2
+  },
+  "ai4privacy_500k_heldout": {
+   "docs": 939,
+   "chars": 107094,
+   "errors": 0,
+   "ms_per_1k_chars": 257.06,
+   "ms_per_doc": 29.3
+  },
+  "gretel_finance_multilingual_heldout": {
+   "docs": 720,
+   "chars": 865896,
+   "errors": 0,
+   "ms_per_1k_chars": 62.1,
+   "ms_per_doc": 74.7
+  },
+  "ai4privacy_500k_multilingual_heldout": {
+   "docs": 700,
+   "chars": 82529,
+   "errors": 0,
+   "ms_per_1k_chars": 235.08,
+   "ms_per_doc": 27.7
+  },
+  "industry_heldout": {
+   "docs": 360,
+   "chars": 71998,
+   "errors": 0,
+   "ms_per_1k_chars": 3.03,
+   "ms_per_doc": 0.6
+  }
+ },
+ "peak_rss_mb": 59,
+ "install_mb": 143.2
+}

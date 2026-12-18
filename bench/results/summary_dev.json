@@ -1,0 +1,5352 @@
+{
+ "schema": "extratunnel-bench/1",
+ "split": "dev",
+ "definitions": {
+  "leak_rate_pct": "gold private spans with at least one letter or digit left unmasked, percent",
+  "leak_rate_excl_form_words_pct": "the same, not counting spans where the only thing left visible is a company-form word (Inc, Ltd, Corporation ...), an honorific (Mr, Dr ...), 'the/of/and' or a single letter",
+  "char_recall_pct": "letters and digits inside gold spans that were masked, percent",
+  "over_masking_pct": "tokens outside every gold span that were masked, percent",
+  "direct_identifiers": "categories PERSON, USERNAME, ORG, LOCATION, ADDRESS, EMAIL, PHONE, GOV_ID, FINANCIAL_ID, OTHER_ID, SECRET, NETWORK, CRYPTO",
+  "ms_per_1k_chars": "wall time per 1,000 input characters after warm-up, one process"
+ },
+ "tools": [
+  {
+   "id": "extratunnel_smart",
+   "name": "ExtraTunnel smart",
+   "version": "engine in app/ (working tree, Nov 2026)",
+   "kind": "privacy tunnel (this project)",
+   "install_ok": true,
+   "notes": "Mode for code and agent traffic: detectors, name lists and the name model; unknown tokens pass.",
+   "peak_rss_mb": 260,
+   "install_mb": 143.2,
+   "metrics": {
+    "adversarial": {
+     "docs": 1526,
+     "chars": 147078,
+     "all": {
+      "spans": 2706,
+      "leaked": 42,
+      "leak_rate_pct": 1.55,
+      "leak_rate_excl_form_words_pct": 1.55,
+      "char_recall_pct": 99.12
+     },
+     "direct_identifiers": {
+      "spans": 2610,
+      "leaked": 42,
+      "leak_rate_pct": 1.61,
+      "leak_rate_excl_form_words_pct": 1.61,
+      "char_recall_pct": 99.1
+     },
+     "over_masking_pct": 3.01,
+     "non_private_tokens": 15355,
+     "by_category": {
+      "ADDRESS": {
+       "spans": 36,
+       "leaked": 2,
+       "leak_rate_pct": 5.56,
+       "leak_rate_excl_form_words_pct": 5.56,
+       "char_recall_pct": 98.53
+      },
+      "AMOUNT": {
+       "spans": 48,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "CRYPTO": {
+       "spans": 16,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "DATE": {
+       "spans": 48,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "EMAIL": {
+       "spans": 236,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "FINANCIAL_ID": {
+       "spans": 232,
+       "leaked": 2,
+       "leak_rate_pct": 0.86,
+       "leak_rate_excl_form_words_pct": 0.86,
+       "char_recall_pct": 99.69
+      },
+      "GOV_ID": {
+       "spans": 293,
+       "leaked": 1,
+       "leak_rate_pct": 0.34,
+       "leak_rate_excl_form_words_pct": 0.34,
+       "char_recall_pct": 99.73
+      },
+      "LOCATION": {
+       "spans": 225,
+       "leaked": 10,
+       "leak_rate_pct": 4.44,
+       "leak_rate_excl_form_words_pct": 4.44,
+       "char_recall_pct": 97.29
+      },
+      "NETWORK": {
+       "spans": 60,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ORG": {
+       "spans": 465,
+       "leaked": 23,
+       "leak_rate_pct": 4.95,
+       "leak_rate_excl_form_words_pct": 4.95,
+       "char_recall_pct": 94.86
+      },
+      "PERSON": {
+       "spans": 666,
+       "leaked": 4,
+       "leak_rate_pct": 0.6,
+       "leak_rate_excl_form_words_pct": 0.6,
+       "char_recall_pct": 99.72
+      },
+      "PHONE": {
+       "spans": 146,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "SECRET": {
+       "spans": 192,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "USERNAME": {
+       "spans": 43,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      }
+     },
+     "by_label": {
+      "aba": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "account": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "address": {
+       "spans": 28,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "anthropic": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "au_abn": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "au_medicare": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "au_tfn": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "aws_access_key": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "aws_secret_key": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "azure_storage": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "balance": {
+       "spans": 48,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "bearer": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "bic": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "br_cnpj": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "br_cpf": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "btc": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ca_sin": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "card": {
+       "spans": 106,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "db_password": {
+       "spans": 16,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "db_user": {
+       "spans": 16,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "de_steuerid": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "dob": {
+       "spans": 48,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "driver_licence": {
+       "spans": 8,
+       "leaked": 1,
+       "leak_rate_pct": 12.5,
+       "leak_rate_excl_form_words_pct": 12.5,
+       "char_recall_pct": 91.11
+      },
+      "email": {
+       "spans": 236,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "es_dni": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "es_nie": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "eth": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "eu_vat": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "fr_nir": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "github_fine_pat": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "github_pat": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "gitlab_pat": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "google_api": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "hex_token": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "hf": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "iban": {
+       "spans": 78,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "in_aadhaar": {
+       "spans": 18,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "in_gstin": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "in_ifsc": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "in_pan": {
+       "spans": 18,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "in_upi": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "internal_host": {
+       "spans": 16,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ipv4": {
+       "spans": 28,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ipv6": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "it_cf": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "jwt": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "mac": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "mongodb_url": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "npm": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "openai": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "org_ordinary": {
+       "spans": 153,
+       "leaked": 18,
+       "leak_rate_pct": 11.76,
+       "leak_rate_excl_form_words_pct": 11.76,
+       "char_recall_pct": 86.39
+      },
+      "org_suffix": {
+       "spans": 144,
+       "leaked": 3,
+       "leak_rate_pct": 2.08,
+       "leak_rate_excl_form_words_pct": 2.08,
+       "char_recall_pct": 97.37
+      },
+      "org_unusual": {
+       "spans": 168,
+       "leaked": 2,
+       "leak_rate_pct": 1.19,
+       "leak_rate_excl_form_words_pct": 1.19,
+       "char_recall_pct": 99.11
+      },
+      "passport": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "password": {
+       "spans": 22,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "path_user": {
+       "spans": 27,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "pem": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "person": {
+       "spans": 208,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "person_ordinary": {
+       "spans": 210,
+       "leaked": 4,
+       "leak_rate_pct": 1.9,
+       "leak_rate_excl_form_words_pct": 1.9,
+       "char_recall_pct": 99.0
+      },
+      "person_unusual": {
+       "spans": 228,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "phone": {
+       "spans": 146,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "place": {
+       "spans": 60,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "place_ordinary": {
+       "spans": 81,
+       "leaked": 10,
+       "leak_rate_pct": 12.35,
+       "leak_rate_excl_form_words_pct": 12.35,
+       "char_recall_pct": 92.66
+      },
+      "place_unusual": {
+       "spans": 84,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "postcode": {
+       "spans": 8,
+       "leaked": 2,
+       "leak_rate_pct": 25.0,
+       "leak_rate_excl_form_words_pct": 25.0,
+       "char_recall_pct": 76.47
+      },
+      "postgres_url": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "sendgrid": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "sg_nric": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "slack_bot": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "slack_webhook": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "stripe_key": {
+       "spans": 16,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "stripe_live": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "stripe_restricted": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "twilio": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "uk_nhs": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "uk_nino": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "uk_sort": {
+       "spans": 8,
+       "leaked": 2,
+       "leak_rate_pct": 25.0,
+       "leak_rate_excl_form_words_pct": 25.0,
+       "char_recall_pct": 75.0
+      },
+      "us_ein": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "us_itin": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "us_ssn": {
+       "spans": 97,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "username": {
+       "spans": 20,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      }
+     },
+     "by_adversarial_group": {
+      "agent/config_file": {
+       "spans": 75,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "agent/csv_with_header": {
+       "spans": 270,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "agent/live_regression": {
+       "spans": 27,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "agent/path_user": {
+       "spans": 24,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/anthropic": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/aws_access_key": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/aws_secret_key": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/azure_storage": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/bearer": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/github_fine_pat": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/github_pat": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/gitlab_pat": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/google_api": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/hex_token": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/hf": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/jwt": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/mongodb_url": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/npm": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/openai": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/password": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/pem": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/postgres_url": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/sendgrid": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/slack_bot": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/slack_webhook": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/stripe_live": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/stripe_restricted": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/twilio": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "family:agent": {
+       "spans": 396,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "family:code": {
+       "spans": 144,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "family:ids": {
+       "spans": 328,
+       "leaked": 5,
+       "leak_rate_pct": 1.52,
+       "leak_rate_excl_form_words_pct": 1.52,
+       "char_recall_pct": 99.28
+      },
+      "family:names": {
+       "spans": 356,
+       "leaked": 12,
+       "leak_rate_pct": 3.37,
+       "leak_rate_excl_form_words_pct": 3.37,
+       "char_recall_pct": 97.11
+      },
+      "family:names|lower": {
+       "spans": 356,
+       "leaked": 8,
+       "leak_rate_pct": 2.25,
+       "leak_rate_excl_form_words_pct": 2.25,
+       "char_recall_pct": 97.71
+      },
+      "family:names|upper": {
+       "spans": 356,
+       "leaked": 17,
+       "leak_rate_pct": 4.78,
+       "leak_rate_excl_form_words_pct": 4.78,
+       "char_recall_pct": 96.52
+      },
+      "family:obfuscated": {
+       "spans": 150,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "family:tool": {
+       "spans": 620,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/aba": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/account": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/address": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/au_abn": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/au_medicare": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/au_tfn": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/bic": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/br_cnpj": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/br_cpf": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/btc": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/ca_sin": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/card": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/de_steuerid": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/dob": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/driver_licence": {
+       "spans": 8,
+       "leaked": 1,
+       "leak_rate_pct": 12.5,
+       "leak_rate_excl_form_words_pct": 12.5,
+       "char_recall_pct": 91.11
+      },
+      "ids/email": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/es_dni": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/es_nie": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/eth": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/eu_vat": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/fr_nir": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/iban": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/in_aadhaar": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/in_gstin": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/in_ifsc": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/in_pan": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/in_upi": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/ipv4": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/ipv6": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/it_cf": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/mac": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/passport": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/phone": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/postcode": {
+       "spans": 8,
+       "leaked": 2,
+       "leak_rate_pct": 25.0,
+       "leak_rate_excl_form_words_pct": 25.0,
+       "char_recall_pct": 76.47
+      },
+      "ids/sg_nric": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/uk_nhs": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/uk_nino": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/uk_sort": {
+       "spans": 8,
+       "leaked": 2,
+       "leak_rate_pct": 25.0,
+       "leak_rate_excl_form_words_pct": 25.0,
+       "char_recall_pct": 75.0
+      },
+      "ids/us_ein": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/us_itin": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/us_ssn": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/org_ordinary": {
+       "spans": 51,
+       "leaked": 6,
+       "leak_rate_pct": 11.76,
+       "leak_rate_excl_form_words_pct": 11.76,
+       "char_recall_pct": 86.39
+      },
+      "names/org_ordinary|lower": {
+       "spans": 51,
+       "leaked": 6,
+       "leak_rate_pct": 11.76,
+       "leak_rate_excl_form_words_pct": 11.76,
+       "char_recall_pct": 86.39
+      },
+      "names/org_ordinary|upper": {
+       "spans": 51,
+       "leaked": 6,
+       "leak_rate_pct": 11.76,
+       "leak_rate_excl_form_words_pct": 11.76,
+       "char_recall_pct": 86.39
+      },
+      "names/org_suffix": {
+       "spans": 48,
+       "leaked": 1,
+       "leak_rate_pct": 2.08,
+       "leak_rate_excl_form_words_pct": 2.08,
+       "char_recall_pct": 97.37
+      },
+      "names/org_suffix|lower": {
+       "spans": 48,
+       "leaked": 1,
+       "leak_rate_pct": 2.08,
+       "leak_rate_excl_form_words_pct": 2.08,
+       "char_recall_pct": 97.37
+      },
+      "names/org_suffix|upper": {
+       "spans": 48,
+       "leaked": 1,
+       "leak_rate_pct": 2.08,
+       "leak_rate_excl_form_words_pct": 2.08,
+       "char_recall_pct": 97.37
+      },
+      "names/org_unusual": {
+       "spans": 56,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/org_unusual|lower": {
+       "spans": 56,
+       "leaked": 1,
+       "leak_rate_pct": 1.79,
+       "leak_rate_excl_form_words_pct": 1.79,
+       "char_recall_pct": 98.67
+      },
+      "names/org_unusual|upper": {
+       "spans": 56,
+       "leaked": 1,
+       "leak_rate_pct": 1.79,
+       "leak_rate_excl_form_words_pct": 1.79,
+       "char_recall_pct": 98.67
+      },
+      "names/person_ordinary": {
+       "spans": 70,
+       "leaked": 2,
+       "leak_rate_pct": 2.86,
+       "leak_rate_excl_form_words_pct": 2.86,
+       "char_recall_pct": 98.5
+      },
+      "names/person_ordinary|lower": {
+       "spans": 70,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/person_ordinary|upper": {
+       "spans": 70,
+       "leaked": 2,
+       "leak_rate_pct": 2.86,
+       "leak_rate_excl_form_words_pct": 2.86,
+       "char_recall_pct": 98.5
+      },
+      "names/person_unusual": {
+       "spans": 76,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/person_unusual|lower": {
+       "spans": 76,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/person_unusual|upper": {
+       "spans": 76,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/place_ordinary": {
+       "spans": 27,
+       "leaked": 3,
+       "leak_rate_pct": 11.11,
+       "leak_rate_excl_form_words_pct": 11.11,
+       "char_recall_pct": 92.37
+      },
+      "names/place_ordinary|lower": {
+       "spans": 27,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/place_ordinary|upper": {
+       "spans": 27,
+       "leaked": 7,
+       "leak_rate_pct": 25.93,
+       "leak_rate_excl_form_words_pct": 25.93,
+       "char_recall_pct": 85.59
+      },
+      "names/place_unusual": {
+       "spans": 28,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/place_unusual|lower": {
+       "spans": 28,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/place_unusual|upper": {
+       "spans": 28,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/aadhaar_dashes": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/card_dotted": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/card_fullwidth": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/card_spaced_digits": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/email_bracketed": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/email_spaced": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/email_spelled": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/email_zero_width": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/iban_lower": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/pan_lower": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/phone_digit_words": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/phone_dotted": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/phone_spaced": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/ssn_plain": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/ssn_spaced": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tool/address": {
+       "spans": 20,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tool/card": {
+       "spans": 20,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tool/dob": {
+       "spans": 40,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tool/email": {
+       "spans": 140,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tool/iban": {
+       "spans": 60,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tool/ipv4": {
+       "spans": 20,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tool/person": {
+       "spans": 160,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tool/phone": {
+       "spans": 60,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tool/place": {
+       "spans": 60,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tool/us_ssn": {
+       "spans": 20,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tool/username": {
+       "spans": 20,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      }
+     },
+     "ms_per_1k_chars": 69.1,
+     "ms_per_doc": 6.7,
+     "errors": 0,
+     "coverage": "full"
+    },
+    "gretel_finance": {
+     "docs": 300,
+     "chars": 412648,
+     "all": {
+      "spans": 2225,
+      "leaked": 1153,
+      "leak_rate_pct": 51.82,
+      "leak_rate_excl_form_words_pct": 46.38,
+      "char_recall_pct": 64.8
+     },
+     "direct_identifiers": {
+      "spans": 1434,
+      "leaked": 576,
+      "leak_rate_pct": 40.17,
+      "leak_rate_excl_form_words_pct": 31.8,
+      "char_recall_pct": 75.95
+     },
+     "over_masking_pct": 6.2,
+     "non_private_tokens": 54392,
+     "by_category": {
+      "ADDRESS": {
+       "spans": 253,
+       "leaked": 140,
+       "leak_rate_pct": 55.34,
+       "leak_rate_excl_form_words_pct": 55.34,
+       "char_recall_pct": 81.98
+      },
+      "DATE": {
+       "spans": 698,
+       "leaked": 484,
+       "leak_rate_pct": 69.34,
+       "leak_rate_excl_form_words_pct": 69.2,
+       "char_recall_pct": 33.8
+      },
+      "EMAIL": {
+       "spans": 92,
+       "leaked": 1,
+       "leak_rate_pct": 1.09,
+       "leak_rate_excl_form_words_pct": 1.09,
+       "char_recall_pct": 99.28
+      },
+      "FINANCIAL_ID": {
+       "spans": 71,
+       "leaked": 25,
+       "leak_rate_pct": 35.21,
+       "leak_rate_excl_form_words_pct": 35.21,
+       "char_recall_pct": 66.3
+      },
+      "GOV_ID": {
+       "spans": 25,
+       "leaked": 4,
+       "leak_rate_pct": 16.0,
+       "leak_rate_excl_form_words_pct": 16.0,
+       "char_recall_pct": 83.33
+      },
+      "LOCATION": {
+       "spans": 7,
+       "leaked": 7,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 0.0
+      },
+      "NETWORK": {
+       "spans": 24,
+       "leaked": 7,
+       "leak_rate_pct": 29.17,
+       "leak_rate_excl_form_words_pct": 29.17,
+       "char_recall_pct": 72.39
+      },
+      "ORG": {
+       "spans": 336,
+       "leaked": 275,
+       "leak_rate_pct": 81.85,
+       "leak_rate_excl_form_words_pct": 53.87,
+       "char_recall_pct": 46.18
+      },
+      "OTHER_ID": {
+       "spans": 19,
+       "leaked": 7,
+       "leak_rate_pct": 36.84,
+       "leak_rate_excl_form_words_pct": 36.84,
+       "char_recall_pct": 70.89
+      },
+      "PERSON": {
+       "spans": 514,
+       "leaked": 86,
+       "leak_rate_pct": 16.73,
+       "leak_rate_excl_form_words_pct": 11.67,
+       "char_recall_pct": 91.59
+      },
+      "PHONE": {
+       "spans": 64,
+       "leaked": 8,
+       "leak_rate_pct": 12.5,
+       "leak_rate_excl_form_words_pct": 12.5,
+       "char_recall_pct": 86.14
+      },
+      "SECRET": {
+       "spans": 27,
+       "leaked": 14,
+       "leak_rate_pct": 51.85,
+       "leak_rate_excl_form_words_pct": 51.85,
+       "char_recall_pct": 70.66
+      },
+      "TIME": {
+       "spans": 93,
+       "leaked": 93,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 1.25
+      },
+      "USERNAME": {
+       "spans": 2,
+       "leaked": 2,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 66.67
+      }
+     },
+     "by_label": {
+      "account_pin": {
+       "spans": 11,
+       "leaked": 7,
+       "leak_rate_pct": 63.64,
+       "leak_rate_excl_form_words_pct": 63.64,
+       "char_recall_pct": 28.57
+      },
+      "api_key": {
+       "spans": 6,
+       "leaked": 3,
+       "leak_rate_pct": 50.0,
+       "leak_rate_excl_form_words_pct": 50.0,
+       "char_recall_pct": 76.53
+      },
+      "bank_routing_number": {
+       "spans": 8,
+       "leaked": 1,
+       "leak_rate_pct": 12.5,
+       "leak_rate_excl_form_words_pct": 12.5,
+       "char_recall_pct": 87.5
+      },
+      "bban": {
+       "spans": 9,
+       "leaked": 6,
+       "leak_rate_pct": 66.67,
+       "leak_rate_excl_form_words_pct": 66.67,
+       "char_recall_pct": 33.33
+      },
+      "company": {
+       "spans": 336,
+       "leaked": 275,
+       "leak_rate_pct": 81.85,
+       "leak_rate_excl_form_words_pct": 53.87,
+       "char_recall_pct": 46.18
+      },
+      "credit_card_number": {
+       "spans": 14,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "credit_card_security_code": {
+       "spans": 4,
+       "leaked": 4,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 0.0
+      },
+      "customer_id": {
+       "spans": 14,
+       "leaked": 4,
+       "leak_rate_pct": 28.57,
+       "leak_rate_excl_form_words_pct": 28.57,
+       "char_recall_pct": 79.34
+      },
+      "date": {
+       "spans": 680,
+       "leaked": 477,
+       "leak_rate_pct": 70.15,
+       "leak_rate_excl_form_words_pct": 70.0,
+       "char_recall_pct": 33.21
+      },
+      "date_of_birth": {
+       "spans": 13,
+       "leaked": 2,
+       "leak_rate_pct": 15.38,
+       "leak_rate_excl_form_words_pct": 15.38,
+       "char_recall_pct": 82.24
+      },
+      "date_time": {
+       "spans": 5,
+       "leaked": 5,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 20.25
+      },
+      "driver_license_number": {
+       "spans": 6,
+       "leaked": 1,
+       "leak_rate_pct": 16.67,
+       "leak_rate_excl_form_words_pct": 16.67,
+       "char_recall_pct": 80.95
+      },
+      "email": {
+       "spans": 92,
+       "leaked": 1,
+       "leak_rate_pct": 1.09,
+       "leak_rate_excl_form_words_pct": 1.09,
+       "char_recall_pct": 99.28
+      },
+      "employee_id": {
+       "spans": 5,
+       "leaked": 3,
+       "leak_rate_pct": 60.0,
+       "leak_rate_excl_form_words_pct": 60.0,
+       "char_recall_pct": 43.24
+      },
+      "first_name": {
+       "spans": 17,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "iban": {
+       "spans": 27,
+       "leaked": 8,
+       "leak_rate_pct": 29.63,
+       "leak_rate_excl_form_words_pct": 29.63,
+       "char_recall_pct": 70.47
+      },
+      "ipv4": {
+       "spans": 11,
+       "leaked": 3,
+       "leak_rate_pct": 27.27,
+       "leak_rate_excl_form_words_pct": 27.27,
+       "char_recall_pct": 83.33
+      },
+      "ipv6": {
+       "spans": 13,
+       "leaked": 4,
+       "leak_rate_pct": 30.77,
+       "leak_rate_excl_form_words_pct": 30.77,
+       "char_recall_pct": 69.51
+      },
+      "last_name": {
+       "spans": 5,
+       "leaked": 1,
+       "leak_rate_pct": 20.0,
+       "leak_rate_excl_form_words_pct": 20.0,
+       "char_recall_pct": 93.33
+      },
+      "local_latlng": {
+       "spans": 7,
+       "leaked": 7,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 0.0
+      },
+      "name": {
+       "spans": 492,
+       "leaked": 85,
+       "leak_rate_pct": 17.28,
+       "leak_rate_excl_form_words_pct": 11.99,
+       "char_recall_pct": 91.46
+      },
+      "passport_number": {
+       "spans": 15,
+       "leaked": 2,
+       "leak_rate_pct": 13.33,
+       "leak_rate_excl_form_words_pct": 13.33,
+       "char_recall_pct": 86.67
+      },
+      "password": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "phone_number": {
+       "spans": 64,
+       "leaked": 8,
+       "leak_rate_pct": 12.5,
+       "leak_rate_excl_form_words_pct": 12.5,
+       "char_recall_pct": 86.14
+      },
+      "ssn": {
+       "spans": 4,
+       "leaked": 1,
+       "leak_rate_pct": 25.0,
+       "leak_rate_excl_form_words_pct": 25.0,
+       "char_recall_pct": 75.0
+      },
+      "street_address": {
+       "spans": 253,
+       "leaked": 140,
+       "leak_rate_pct": 55.34,
+       "leak_rate_excl_form_words_pct": 55.34,
+       "char_recall_pct": 81.98
+      },
+      "swift_bic_code": {
+       "spans": 13,
+       "leaked": 10,
+       "leak_rate_pct": 76.92,
+       "leak_rate_excl_form_words_pct": 76.92,
+       "char_recall_pct": 23.08
+      },
+      "time": {
+       "spans": 93,
+       "leaked": 93,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 1.25
+      },
+      "user_name": {
+       "spans": 2,
+       "leaked": 2,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 66.67
+      }
+     },
+     "ms_per_1k_chars": 17.46,
+     "ms_per_doc": 24.0,
+     "errors": 0,
+     "coverage": "full"
+    },
+    "nemotron_pii": {
+     "docs": 300,
+     "chars": 277495,
+     "all": {
+      "spans": 2582,
+      "leaked": 1026,
+      "leak_rate_pct": 39.74,
+      "leak_rate_excl_form_words_pct": 39.47,
+      "char_recall_pct": 66.32
+     },
+     "direct_identifiers": {
+      "spans": 1934,
+      "leaked": 539,
+      "leak_rate_pct": 27.87,
+      "leak_rate_excl_form_words_pct": 27.51,
+      "char_recall_pct": 77.82
+     },
+     "over_masking_pct": 1.32,
+     "non_private_tokens": 31613,
+     "by_category": {
+      "ADDRESS": {
+       "spans": 97,
+       "leaked": 25,
+       "leak_rate_pct": 25.77,
+       "leak_rate_excl_form_words_pct": 23.71,
+       "char_recall_pct": 88.17
+      },
+      "ATTRIBUTE": {
+       "spans": 276,
+       "leaked": 266,
+       "leak_rate_pct": 96.38,
+       "leak_rate_excl_form_words_pct": 96.38,
+       "char_recall_pct": 3.25
+      },
+      "DATE": {
+       "spans": 298,
+       "leaked": 147,
+       "leak_rate_pct": 49.33,
+       "leak_rate_excl_form_words_pct": 49.33,
+       "char_recall_pct": 48.06
+      },
+      "EMAIL": {
+       "spans": 127,
+       "leaked": 1,
+       "leak_rate_pct": 0.79,
+       "leak_rate_excl_form_words_pct": 0.79,
+       "char_recall_pct": 99.46
+      },
+      "FINANCIAL_ID": {
+       "spans": 92,
+       "leaked": 18,
+       "leak_rate_pct": 19.57,
+       "leak_rate_excl_form_words_pct": 19.57,
+       "char_recall_pct": 83.75
+      },
+      "GOV_ID": {
+       "spans": 118,
+       "leaked": 54,
+       "leak_rate_pct": 45.76,
+       "leak_rate_excl_form_words_pct": 45.76,
+       "char_recall_pct": 46.55
+      },
+      "LOCATION": {
+       "spans": 282,
+       "leaked": 123,
+       "leak_rate_pct": 43.62,
+       "leak_rate_excl_form_words_pct": 43.62,
+       "char_recall_pct": 65.17
+      },
+      "NETWORK": {
+       "spans": 162,
+       "leaked": 15,
+       "leak_rate_pct": 9.26,
+       "leak_rate_excl_form_words_pct": 9.26,
+       "char_recall_pct": 96.56
+      },
+      "ORG": {
+       "spans": 249,
+       "leaked": 127,
+       "leak_rate_pct": 51.0,
+       "leak_rate_excl_form_words_pct": 49.0,
+       "char_recall_pct": 59.79
+      },
+      "OTHER_ID": {
+       "spans": 178,
+       "leaked": 131,
+       "leak_rate_pct": 73.6,
+       "leak_rate_excl_form_words_pct": 73.6,
+       "char_recall_pct": 30.64
+      },
+      "PERSON": {
+       "spans": 410,
+       "leaked": 8,
+       "leak_rate_pct": 1.95,
+       "leak_rate_excl_form_words_pct": 1.95,
+       "char_recall_pct": 98.4
+      },
+      "PHONE": {
+       "spans": 127,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "SECRET": {
+       "spans": 69,
+       "leaked": 28,
+       "leak_rate_pct": 40.58,
+       "leak_rate_excl_form_words_pct": 40.58,
+       "char_recall_pct": 65.15
+      },
+      "TIME": {
+       "spans": 74,
+       "leaked": 74,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 0.0
+      },
+      "USERNAME": {
+       "spans": 23,
+       "leaked": 9,
+       "leak_rate_pct": 39.13,
+       "leak_rate_excl_form_words_pct": 39.13,
+       "char_recall_pct": 64.91
+      }
+     },
+     "by_label": {
+      "account_number": {
+       "spans": 28,
+       "leaked": 3,
+       "leak_rate_pct": 10.71,
+       "leak_rate_excl_form_words_pct": 10.71,
+       "char_recall_pct": 90.97
+      },
+      "age": {
+       "spans": 15,
+       "leaked": 15,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 0.0
+      },
+      "api_key": {
+       "spans": 11,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "bank_routing_number": {
+       "spans": 17,
+       "leaked": 2,
+       "leak_rate_pct": 11.76,
+       "leak_rate_excl_form_words_pct": 11.76,
+       "char_recall_pct": 88.24
+      },
+      "biometric_identifier": {
+       "spans": 55,
+       "leaked": 55,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 5.93
+      },
+      "blood_type": {
+       "spans": 14,
+       "leaked": 14,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 0.0
+      },
+      "certificate_license_number": {
+       "spans": 27,
+       "leaked": 3,
+       "leak_rate_pct": 11.11,
+       "leak_rate_excl_form_words_pct": 11.11,
+       "char_recall_pct": 88.26
+      },
+      "city": {
+       "spans": 70,
+       "leaked": 3,
+       "leak_rate_pct": 4.29,
+       "leak_rate_excl_form_words_pct": 4.29,
+       "char_recall_pct": 96.11
+      },
+      "company_name": {
+       "spans": 249,
+       "leaked": 127,
+       "leak_rate_pct": 51.0,
+       "leak_rate_excl_form_words_pct": 49.0,
+       "char_recall_pct": 59.79
+      },
+      "coordinate": {
+       "spans": 30,
+       "leaked": 30,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 0.0
+      },
+      "country": {
+       "spans": 67,
+       "leaked": 65,
+       "leak_rate_pct": 97.01,
+       "leak_rate_excl_form_words_pct": 97.01,
+       "char_recall_pct": 2.99
+      },
+      "county": {
+       "spans": 38,
+       "leaked": 8,
+       "leak_rate_pct": 21.05,
+       "leak_rate_excl_form_words_pct": 21.05,
+       "char_recall_pct": 88.49
+      },
+      "credit_debit_card": {
+       "spans": 27,
+       "leaked": 6,
+       "leak_rate_pct": 22.22,
+       "leak_rate_excl_form_words_pct": 22.22,
+       "char_recall_pct": 86.95
+      },
+      "customer_id": {
+       "spans": 33,
+       "leaked": 13,
+       "leak_rate_pct": 39.39,
+       "leak_rate_excl_form_words_pct": 39.39,
+       "char_recall_pct": 69.9
+      },
+      "cvv": {
+       "spans": 9,
+       "leaked": 3,
+       "leak_rate_pct": 33.33,
+       "leak_rate_excl_form_words_pct": 33.33,
+       "char_recall_pct": 66.67
+      },
+      "date": {
+       "spans": 230,
+       "leaked": 106,
+       "leak_rate_pct": 46.09,
+       "leak_rate_excl_form_words_pct": 46.09,
+       "char_recall_pct": 57.27
+      },
+      "date_of_birth": {
+       "spans": 28,
+       "leaked": 1,
+       "leak_rate_pct": 3.57,
+       "leak_rate_excl_form_words_pct": 3.57,
+       "char_recall_pct": 96.43
+      },
+      "date_time": {
+       "spans": 40,
+       "leaked": 40,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 0.0
+      },
+      "device_identifier": {
+       "spans": 15,
+       "leaked": 6,
+       "leak_rate_pct": 40.0,
+       "leak_rate_excl_form_words_pct": 40.0,
+       "char_recall_pct": 67.86
+      },
+      "education_level": {
+       "spans": 37,
+       "leaked": 37,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 0.0
+      },
+      "email": {
+       "spans": 127,
+       "leaked": 1,
+       "leak_rate_pct": 0.79,
+       "leak_rate_excl_form_words_pct": 0.79,
+       "char_recall_pct": 99.46
+      },
+      "employee_id": {
+       "spans": 27,
+       "leaked": 19,
+       "leak_rate_pct": 70.37,
+       "leak_rate_excl_form_words_pct": 70.37,
+       "char_recall_pct": 28.49
+      },
+      "employment_status": {
+       "spans": 22,
+       "leaked": 22,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 0.0
+      },
+      "fax_number": {
+       "spans": 36,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "first_name": {
+       "spans": 230,
+       "leaked": 2,
+       "leak_rate_pct": 0.87,
+       "leak_rate_excl_form_words_pct": 0.87,
+       "char_recall_pct": 99.64
+      },
+      "gender": {
+       "spans": 18,
+       "leaked": 18,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 0.0
+      },
+      "health_plan_beneficiary_number": {
+       "spans": 19,
+       "leaked": 19,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 0.0
+      },
+      "http_cookie": {
+       "spans": 14,
+       "leaked": 14,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 46.33
+      },
+      "ipv4": {
+       "spans": 14,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ipv6": {
+       "spans": 7,
+       "leaked": 1,
+       "leak_rate_pct": 14.29,
+       "leak_rate_excl_form_words_pct": 14.29,
+       "char_recall_pct": 92.61
+      },
+      "language": {
+       "spans": 15,
+       "leaked": 12,
+       "leak_rate_pct": 80.0,
+       "leak_rate_excl_form_words_pct": 80.0,
+       "char_recall_pct": 20.0
+      },
+      "last_name": {
+       "spans": 180,
+       "leaked": 6,
+       "leak_rate_pct": 3.33,
+       "leak_rate_excl_form_words_pct": 3.33,
+       "char_recall_pct": 96.93
+      },
+      "license_plate": {
+       "spans": 37,
+       "leaked": 24,
+       "leak_rate_pct": 64.86,
+       "leak_rate_excl_form_words_pct": 64.86,
+       "char_recall_pct": 34.02
+      },
+      "mac_address": {
+       "spans": 19,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "medical_record_number": {
+       "spans": 23,
+       "leaked": 15,
+       "leak_rate_pct": 65.22,
+       "leak_rate_excl_form_words_pct": 65.22,
+       "char_recall_pct": 38.07
+      },
+      "occupation": {
+       "spans": 100,
+       "leaked": 100,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 0.86
+      },
+      "password": {
+       "spans": 14,
+       "leaked": 2,
+       "leak_rate_pct": 14.29,
+       "leak_rate_excl_form_words_pct": 14.29,
+       "char_recall_pct": 82.17
+      },
+      "phone_number": {
+       "spans": 91,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "pin": {
+       "spans": 21,
+       "leaked": 9,
+       "leak_rate_pct": 42.86,
+       "leak_rate_excl_form_words_pct": 42.86,
+       "char_recall_pct": 58.33
+      },
+      "political_view": {
+       "spans": 11,
+       "leaked": 11,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 0.0
+      },
+      "postcode": {
+       "spans": 30,
+       "leaked": 15,
+       "leak_rate_pct": 50.0,
+       "leak_rate_excl_form_words_pct": 50.0,
+       "char_recall_pct": 50.0
+      },
+      "race_ethnicity": {
+       "spans": 20,
+       "leaked": 16,
+       "leak_rate_pct": 80.0,
+       "leak_rate_excl_form_words_pct": 80.0,
+       "char_recall_pct": 33.78
+      },
+      "religious_belief": {
+       "spans": 17,
+       "leaked": 14,
+       "leak_rate_pct": 82.35,
+       "leak_rate_excl_form_words_pct": 82.35,
+       "char_recall_pct": 14.38
+      },
+      "sexuality": {
+       "spans": 7,
+       "leaked": 7,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 0.0
+      },
+      "ssn": {
+       "spans": 23,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "state": {
+       "spans": 77,
+       "leaked": 17,
+       "leak_rate_pct": 22.08,
+       "leak_rate_excl_form_words_pct": 22.08,
+       "char_recall_pct": 93.02
+      },
+      "street_address": {
+       "spans": 67,
+       "leaked": 10,
+       "leak_rate_pct": 14.93,
+       "leak_rate_excl_form_words_pct": 11.94,
+       "char_recall_pct": 94.54
+      },
+      "swift_bic": {
+       "spans": 20,
+       "leaked": 7,
+       "leak_rate_pct": 35.0,
+       "leak_rate_excl_form_words_pct": 35.0,
+       "char_recall_pct": 64.62
+      },
+      "tax_id": {
+       "spans": 3,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "time": {
+       "spans": 74,
+       "leaked": 74,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 0.0
+      },
+      "unique_id": {
+       "spans": 6,
+       "leaked": 4,
+       "leak_rate_pct": 66.67,
+       "leak_rate_excl_form_words_pct": 66.67,
+       "char_recall_pct": 19.81
+      },
+      "url": {
+       "spans": 122,
+       "leaked": 14,
+       "leak_rate_pct": 11.48,
+       "leak_rate_excl_form_words_pct": 11.48,
+       "char_recall_pct": 96.44
+      },
+      "user_name": {
+       "spans": 23,
+       "leaked": 9,
+       "leak_rate_pct": 39.13,
+       "leak_rate_excl_form_words_pct": 39.13,
+       "char_recall_pct": 64.91
+      },
+      "vehicle_identifier": {
+       "spans": 28,
+       "leaked": 27,
+       "leak_rate_pct": 96.43,
+       "leak_rate_excl_form_words_pct": 96.43,
+       "char_recall_pct": 3.56
+      }
+     },
+     "ms_per_1k_chars": 22.93,
+     "ms_per_doc": 21.2,
+     "errors": 0,
+     "coverage": "full"
+    },
+    "ai4privacy_500k": {
+     "docs": 300,
+     "chars": 36307,
+     "all": {
+      "spans": 957,
+      "leaked": 249,
+      "leak_rate_pct": 26.02,
+      "leak_rate_excl_form_words_pct": 25.81,
+      "char_recall_pct": 82.45
+     },
+     "direct_identifiers": {
+      "spans": 752,
+      "leaked": 104,
+      "leak_rate_pct": 13.83,
+      "leak_rate_excl_form_words_pct": 13.56,
+      "char_recall_pct": 89.95
+     },
+     "over_masking_pct": 1.03,
+     "non_private_tokens": 4383,
+     "by_category": {
+      "ADDRESS": {
+       "spans": 85,
+       "leaked": 50,
+       "leak_rate_pct": 58.82,
+       "leak_rate_excl_form_words_pct": 56.47,
+       "char_recall_pct": 70.74
+      },
+      "ATTRIBUTE": {
+       "spans": 100,
+       "leaked": 87,
+       "leak_rate_pct": 87.0,
+       "leak_rate_excl_form_words_pct": 87.0,
+       "char_recall_pct": 14.99
+      },
+      "DATE": {
+       "spans": 64,
+       "leaked": 17,
+       "leak_rate_pct": 26.56,
+       "leak_rate_excl_form_words_pct": 26.56,
+       "char_recall_pct": 71.22
+      },
+      "EMAIL": {
+       "spans": 35,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "FINANCIAL_ID": {
+       "spans": 5,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "GOV_ID": {
+       "spans": 75,
+       "leaked": 30,
+       "leak_rate_pct": 40.0,
+       "leak_rate_excl_form_words_pct": 40.0,
+       "char_recall_pct": 60.53
+      },
+      "LOCATION": {
+       "spans": 86,
+       "leaked": 6,
+       "leak_rate_pct": 6.98,
+       "leak_rate_excl_form_words_pct": 6.98,
+       "char_recall_pct": 96.94
+      },
+      "PERSON": {
+       "spans": 416,
+       "leaked": 4,
+       "leak_rate_pct": 0.96,
+       "leak_rate_excl_form_words_pct": 0.96,
+       "char_recall_pct": 99.43
+      },
+      "PHONE": {
+       "spans": 50,
+       "leaked": 14,
+       "leak_rate_pct": 28.0,
+       "leak_rate_excl_form_words_pct": 28.0,
+       "char_recall_pct": 72.52
+      },
+      "TIME": {
+       "spans": 41,
+       "leaked": 41,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 0.0
+      }
+     },
+     "by_label": {
+      "AGE": {
+       "spans": 30,
+       "leaked": 30,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 0.0
+      },
+      "BUILDINGNUM": {
+       "spans": 33,
+       "leaked": 29,
+       "leak_rate_pct": 87.88,
+       "leak_rate_excl_form_words_pct": 87.88,
+       "char_recall_pct": 12.39
+      },
+      "CITY": {
+       "spans": 86,
+       "leaked": 6,
+       "leak_rate_pct": 6.98,
+       "leak_rate_excl_form_words_pct": 6.98,
+       "char_recall_pct": 96.94
+      },
+      "CREDITCARDNUMBER": {
+       "spans": 5,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "DATE": {
+       "spans": 64,
+       "leaked": 17,
+       "leak_rate_pct": 26.56,
+       "leak_rate_excl_form_words_pct": 26.56,
+       "char_recall_pct": 71.22
+      },
+      "DRIVERLICENSENUM": {
+       "spans": 2,
+       "leaked": 2,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 14.71
+      },
+      "EMAIL": {
+       "spans": 35,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "GENDER": {
+       "spans": 16,
+       "leaked": 15,
+       "leak_rate_pct": 93.75,
+       "leak_rate_excl_form_words_pct": 93.75,
+       "char_recall_pct": 6.52
+      },
+      "GIVENNAME": {
+       "spans": 292,
+       "leaked": 3,
+       "leak_rate_pct": 1.03,
+       "leak_rate_excl_form_words_pct": 1.03,
+       "char_recall_pct": 99.4
+      },
+      "IDCARDNUM": {
+       "spans": 24,
+       "leaked": 17,
+       "leak_rate_pct": 70.83,
+       "leak_rate_excl_form_words_pct": 70.83,
+       "char_recall_pct": 33.33
+      },
+      "PASSPORTNUM": {
+       "spans": 13,
+       "leaked": 5,
+       "leak_rate_pct": 38.46,
+       "leak_rate_excl_form_words_pct": 38.46,
+       "char_recall_pct": 61.54
+      },
+      "SEX": {
+       "spans": 11,
+       "leaked": 11,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 0.0
+      },
+      "SOCIALNUM": {
+       "spans": 13,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "STREET": {
+       "spans": 42,
+       "leaked": 14,
+       "leak_rate_pct": 33.33,
+       "leak_rate_excl_form_words_pct": 28.57,
+       "char_recall_pct": 84.85
+      },
+      "SURNAME": {
+       "spans": 124,
+       "leaked": 1,
+       "leak_rate_pct": 0.81,
+       "leak_rate_excl_form_words_pct": 0.81,
+       "char_recall_pct": 99.48
+      },
+      "TAXNUM": {
+       "spans": 23,
+       "leaked": 6,
+       "leak_rate_pct": 26.09,
+       "leak_rate_excl_form_words_pct": 26.09,
+       "char_recall_pct": 73.91
+      },
+      "TELEPHONENUM": {
+       "spans": 50,
+       "leaked": 14,
+       "leak_rate_pct": 28.0,
+       "leak_rate_excl_form_words_pct": 28.0,
+       "char_recall_pct": 72.52
+      },
+      "TIME": {
+       "spans": 41,
+       "leaked": 41,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 0.0
+      },
+      "TITLE": {
+       "spans": 43,
+       "leaked": 31,
+       "leak_rate_pct": 72.09,
+       "leak_rate_excl_form_words_pct": 72.09,
+       "char_recall_pct": 24.27
+      },
+      "ZIPCODE": {
+       "spans": 10,
+       "leaked": 7,
+       "leak_rate_pct": 70.0,
+       "leak_rate_excl_form_words_pct": 70.0,
+       "char_recall_pct": 52.11
+      }
+     },
+     "ms_per_1k_chars": 49.43,
+     "ms_per_doc": 6.0,
+     "errors": 0,
+     "coverage": "full"
+    }
+   }
+  },
+  {
+   "id": "extratunnel_strict",
+   "name": "ExtraTunnel strict",
+   "version": "engine in app/ (working tree, Nov 2026)",
+   "kind": "privacy tunnel (this project)",
+   "install_ok": true,
+   "notes": "Default mode. Fail-closed word rule plus detectors and the on-device name model (auto tier).",
+   "peak_rss_mb": 324,
+   "install_mb": 143.2,
+   "metrics": {
+    "adversarial": {
+     "docs": 1526,
+     "chars": 147078,
+     "all": {
+      "spans": 2706,
+      "leaked": 17,
+      "leak_rate_pct": 0.63,
+      "leak_rate_excl_form_words_pct": 0.63,
+      "char_recall_pct": 99.64
+     },
+     "direct_identifiers": {
+      "spans": 2610,
+      "leaked": 17,
+      "leak_rate_pct": 0.65,
+      "leak_rate_excl_form_words_pct": 0.65,
+      "char_recall_pct": 99.63
+     },
+     "over_masking_pct": 15.5,
+     "non_private_tokens": 15355,
+     "by_category": {
+      "ADDRESS": {
+       "spans": 36,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "AMOUNT": {
+       "spans": 48,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "CRYPTO": {
+       "spans": 16,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "DATE": {
+       "spans": 48,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "EMAIL": {
+       "spans": 236,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "FINANCIAL_ID": {
+       "spans": 232,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "GOV_ID": {
+       "spans": 293,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "LOCATION": {
+       "spans": 225,
+       "leaked": 4,
+       "leak_rate_pct": 1.78,
+       "leak_rate_excl_form_words_pct": 1.78,
+       "char_recall_pct": 99.17
+      },
+      "NETWORK": {
+       "spans": 60,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ORG": {
+       "spans": 465,
+       "leaked": 13,
+       "leak_rate_pct": 2.8,
+       "leak_rate_excl_form_words_pct": 2.8,
+       "char_recall_pct": 97.32
+      },
+      "PERSON": {
+       "spans": 666,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "PHONE": {
+       "spans": 146,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "SECRET": {
+       "spans": 192,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "USERNAME": {
+       "spans": 43,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      }
+     },
+     "by_label": {
+      "aba": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "account": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "address": {
+       "spans": 28,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "anthropic": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "au_abn": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "au_medicare": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "au_tfn": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "aws_access_key": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "aws_secret_key": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "azure_storage": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "balance": {
+       "spans": 48,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "bearer": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "bic": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "br_cnpj": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "br_cpf": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "btc": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ca_sin": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "card": {
+       "spans": 106,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "db_password": {
+       "spans": 16,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "db_user": {
+       "spans": 16,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "de_steuerid": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "dob": {
+       "spans": 48,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "driver_licence": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "email": {
+       "spans": 236,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "es_dni": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "es_nie": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "eth": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "eu_vat": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "fr_nir": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "github_fine_pat": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "github_pat": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "gitlab_pat": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "google_api": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "hex_token": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "hf": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "iban": {
+       "spans": 78,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "in_aadhaar": {
+       "spans": 18,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "in_gstin": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "in_ifsc": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "in_pan": {
+       "spans": 18,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "in_upi": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "internal_host": {
+       "spans": 16,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ipv4": {
+       "spans": 28,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ipv6": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "it_cf": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "jwt": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "mac": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "mongodb_url": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "npm": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "openai": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "org_ordinary": {
+       "spans": 153,
+       "leaked": 12,
+       "leak_rate_pct": 7.84,
+       "leak_rate_excl_form_words_pct": 7.84,
+       "char_recall_pct": 91.61
+      },
+      "org_suffix": {
+       "spans": 144,
+       "leaked": 1,
+       "leak_rate_pct": 0.69,
+       "leak_rate_excl_form_words_pct": 0.69,
+       "char_recall_pct": 99.12
+      },
+      "org_unusual": {
+       "spans": 168,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "passport": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "password": {
+       "spans": 22,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "path_user": {
+       "spans": 27,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "pem": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "person": {
+       "spans": 208,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "person_ordinary": {
+       "spans": 210,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "person_unusual": {
+       "spans": 228,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "phone": {
+       "spans": 146,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "place": {
+       "spans": 60,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "place_ordinary": {
+       "spans": 81,
+       "leaked": 4,
+       "leak_rate_pct": 4.94,
+       "leak_rate_excl_form_words_pct": 4.94,
+       "char_recall_pct": 97.74
+      },
+      "place_unusual": {
+       "spans": 84,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "postcode": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "postgres_url": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "sendgrid": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "sg_nric": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "slack_bot": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "slack_webhook": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "stripe_key": {
+       "spans": 16,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "stripe_live": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "stripe_restricted": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "twilio": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "uk_nhs": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "uk_nino": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "uk_sort": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "us_ein": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "us_itin": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "us_ssn": {
+       "spans": 97,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "username": {
+       "spans": 20,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      }
+     },
+     "by_adversarial_group": {
+      "agent/config_file": {
+       "spans": 75,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "agent/csv_with_header": {
+       "spans": 270,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "agent/live_regression": {
+       "spans": 27,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "agent/path_user": {
+       "spans": 24,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/anthropic": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/aws_access_key": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/aws_secret_key": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/azure_storage": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/bearer": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/github_fine_pat": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/github_pat": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/gitlab_pat": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/google_api": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/hex_token": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/hf": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/jwt": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/mongodb_url": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/npm": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/openai": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/password": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/pem": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/postgres_url": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/sendgrid": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/slack_bot": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/slack_webhook": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/stripe_live": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/stripe_restricted": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "code/twilio": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "family:agent": {
+       "spans": 396,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "family:code": {
+       "spans": 144,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "family:ids": {
+       "spans": 328,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "family:names": {
+       "spans": 356,
+       "leaked": 1,
+       "leak_rate_pct": 0.28,
+       "leak_rate_excl_form_words_pct": 0.28,
+       "char_recall_pct": 99.89
+      },
+      "family:names|lower": {
+       "spans": 356,
+       "leaked": 7,
+       "leak_rate_pct": 1.97,
+       "leak_rate_excl_form_words_pct": 1.97,
+       "char_recall_pct": 97.87
+      },
+      "family:names|upper": {
+       "spans": 356,
+       "leaked": 9,
+       "leak_rate_pct": 2.53,
+       "leak_rate_excl_form_words_pct": 2.53,
+       "char_recall_pct": 98.3
+      },
+      "family:obfuscated": {
+       "spans": 150,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "family:tool": {
+       "spans": 620,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/aba": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/account": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/address": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/au_abn": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/au_medicare": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/au_tfn": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/bic": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/br_cnpj": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/br_cpf": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/btc": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/ca_sin": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/card": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/de_steuerid": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/dob": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/driver_licence": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/email": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/es_dni": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/es_nie": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/eth": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/eu_vat": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/fr_nir": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/iban": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/in_aadhaar": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/in_gstin": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/in_ifsc": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/in_pan": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/in_upi": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/ipv4": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/ipv6": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/it_cf": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/mac": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/passport": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/phone": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/postcode": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/sg_nric": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/uk_nhs": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/uk_nino": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/uk_sort": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/us_ein": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/us_itin": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ids/us_ssn": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/org_ordinary": {
+       "spans": 51,
+       "leaked": 1,
+       "leak_rate_pct": 1.96,
+       "leak_rate_excl_form_words_pct": 1.96,
+       "char_recall_pct": 99.09
+      },
+      "names/org_ordinary|lower": {
+       "spans": 51,
+       "leaked": 6,
+       "leak_rate_pct": 11.76,
+       "leak_rate_excl_form_words_pct": 11.76,
+       "char_recall_pct": 86.39
+      },
+      "names/org_ordinary|upper": {
+       "spans": 51,
+       "leaked": 5,
+       "leak_rate_pct": 9.8,
+       "leak_rate_excl_form_words_pct": 9.8,
+       "char_recall_pct": 89.34
+      },
+      "names/org_suffix": {
+       "spans": 48,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/org_suffix|lower": {
+       "spans": 48,
+       "leaked": 1,
+       "leak_rate_pct": 2.08,
+       "leak_rate_excl_form_words_pct": 2.08,
+       "char_recall_pct": 97.37
+      },
+      "names/org_suffix|upper": {
+       "spans": 48,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/org_unusual": {
+       "spans": 56,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/org_unusual|lower": {
+       "spans": 56,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/org_unusual|upper": {
+       "spans": 56,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/person_ordinary": {
+       "spans": 70,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/person_ordinary|lower": {
+       "spans": 70,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/person_ordinary|upper": {
+       "spans": 70,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/person_unusual": {
+       "spans": 76,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/person_unusual|lower": {
+       "spans": 76,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/person_unusual|upper": {
+       "spans": 76,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/place_ordinary": {
+       "spans": 27,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/place_ordinary|lower": {
+       "spans": 27,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/place_ordinary|upper": {
+       "spans": 27,
+       "leaked": 4,
+       "leak_rate_pct": 14.81,
+       "leak_rate_excl_form_words_pct": 14.81,
+       "char_recall_pct": 93.22
+      },
+      "names/place_unusual": {
+       "spans": 28,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/place_unusual|lower": {
+       "spans": 28,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "names/place_unusual|upper": {
+       "spans": 28,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/aadhaar_dashes": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/card_dotted": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/card_fullwidth": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/card_spaced_digits": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/email_bracketed": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/email_spaced": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/email_spelled": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/email_zero_width": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/iban_lower": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/pan_lower": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/phone_digit_words": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/phone_dotted": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/phone_spaced": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/ssn_plain": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "obfuscated/ssn_spaced": {
+       "spans": 10,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tool/address": {
+       "spans": 20,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tool/card": {
+       "spans": 20,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tool/dob": {
+       "spans": 40,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tool/email": {
+       "spans": 140,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tool/iban": {
+       "spans": 60,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tool/ipv4": {
+       "spans": 20,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tool/person": {
+       "spans": 160,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tool/phone": {
+       "spans": 60,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tool/place": {
+       "spans": 60,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tool/us_ssn": {
+       "spans": 20,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tool/username": {
+       "spans": 20,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      }
+     },
+     "ms_per_1k_chars": 133.14,
+     "ms_per_doc": 12.8,
+     "errors": 0,
+     "coverage": "full"
+    },
+    "gretel_finance": {
+     "docs": 300,
+     "chars": 412648,
+     "all": {
+      "spans": 2225,
+      "leaked": 701,
+      "leak_rate_pct": 31.51,
+      "leak_rate_excl_form_words_pct": 23.37,
+      "char_recall_pct": 81.36
+     },
+     "direct_identifiers": {
+      "spans": 1434,
+      "leaked": 293,
+      "leak_rate_pct": 20.43,
+      "leak_rate_excl_form_words_pct": 8.02,
+      "char_recall_pct": 91.87
+     },
+     "over_masking_pct": 20.3,
+     "non_private_tokens": 54392,
+     "by_category": {
+      "ADDRESS": {
+       "spans": 253,
+       "leaked": 26,
+       "leak_rate_pct": 10.28,
+       "leak_rate_excl_form_words_pct": 10.28,
+       "char_recall_pct": 98.16
+      },
+      "DATE": {
+       "spans": 698,
+       "leaked": 344,
+       "leak_rate_pct": 49.28,
+       "leak_rate_excl_form_words_pct": 48.85,
+       "char_recall_pct": 51.6
+      },
+      "EMAIL": {
+       "spans": 92,
+       "leaked": 1,
+       "leak_rate_pct": 1.09,
+       "leak_rate_excl_form_words_pct": 1.09,
+       "char_recall_pct": 99.28
+      },
+      "FINANCIAL_ID": {
+       "spans": 71,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "GOV_ID": {
+       "spans": 25,
+       "leaked": 1,
+       "leak_rate_pct": 4.0,
+       "leak_rate_excl_form_words_pct": 4.0,
+       "char_recall_pct": 97.86
+      },
+      "LOCATION": {
+       "spans": 7,
+       "leaked": 3,
+       "leak_rate_pct": 42.86,
+       "leak_rate_excl_form_words_pct": 28.57,
+       "char_recall_pct": 88.31
+      },
+      "NETWORK": {
+       "spans": 24,
+       "leaked": 4,
+       "leak_rate_pct": 16.67,
+       "leak_rate_excl_form_words_pct": 16.67,
+       "char_recall_pct": 86.68
+      },
+      "ORG": {
+       "spans": 336,
+       "leaked": 201,
+       "leak_rate_pct": 59.82,
+       "leak_rate_excl_form_words_pct": 14.88,
+       "char_recall_pct": 75.06
+      },
+      "OTHER_ID": {
+       "spans": 19,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "PERSON": {
+       "spans": 514,
+       "leaked": 51,
+       "leak_rate_pct": 9.92,
+       "leak_rate_excl_form_words_pct": 4.86,
+       "char_recall_pct": 96.44
+      },
+      "PHONE": {
+       "spans": 64,
+       "leaked": 6,
+       "leak_rate_pct": 9.38,
+       "leak_rate_excl_form_words_pct": 9.38,
+       "char_recall_pct": 92.12
+      },
+      "SECRET": {
+       "spans": 27,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "TIME": {
+       "spans": 93,
+       "leaked": 64,
+       "leak_rate_pct": 68.82,
+       "leak_rate_excl_form_words_pct": 68.82,
+       "char_recall_pct": 27.88
+      },
+      "USERNAME": {
+       "spans": 2,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      }
+     },
+     "by_label": {
+      "account_pin": {
+       "spans": 11,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "api_key": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "bank_routing_number": {
+       "spans": 8,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "bban": {
+       "spans": 9,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "company": {
+       "spans": 336,
+       "leaked": 201,
+       "leak_rate_pct": 59.82,
+       "leak_rate_excl_form_words_pct": 14.88,
+       "char_recall_pct": 75.06
+      },
+      "credit_card_number": {
+       "spans": 14,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "credit_card_security_code": {
+       "spans": 4,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "customer_id": {
+       "spans": 14,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "date": {
+       "spans": 680,
+       "leaked": 341,
+       "leak_rate_pct": 50.15,
+       "leak_rate_excl_form_words_pct": 49.71,
+       "char_recall_pct": 50.56
+      },
+      "date_of_birth": {
+       "spans": 13,
+       "leaked": 1,
+       "leak_rate_pct": 7.69,
+       "leak_rate_excl_form_words_pct": 7.69,
+       "char_recall_pct": 94.39
+      },
+      "date_time": {
+       "spans": 5,
+       "leaked": 2,
+       "leak_rate_pct": 40.0,
+       "leak_rate_excl_form_words_pct": 40.0,
+       "char_recall_pct": 84.81
+      },
+      "driver_license_number": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "email": {
+       "spans": 92,
+       "leaked": 1,
+       "leak_rate_pct": 1.09,
+       "leak_rate_excl_form_words_pct": 1.09,
+       "char_recall_pct": 99.28
+      },
+      "employee_id": {
+       "spans": 5,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "first_name": {
+       "spans": 17,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "iban": {
+       "spans": 27,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ipv4": {
+       "spans": 11,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ipv6": {
+       "spans": 13,
+       "leaked": 4,
+       "leak_rate_pct": 30.77,
+       "leak_rate_excl_form_words_pct": 30.77,
+       "char_recall_pct": 83.17
+      },
+      "last_name": {
+       "spans": 5,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "local_latlng": {
+       "spans": 7,
+       "leaked": 3,
+       "leak_rate_pct": 42.86,
+       "leak_rate_excl_form_words_pct": 28.57,
+       "char_recall_pct": 88.31
+      },
+      "name": {
+       "spans": 492,
+       "leaked": 51,
+       "leak_rate_pct": 10.37,
+       "leak_rate_excl_form_words_pct": 5.08,
+       "char_recall_pct": 96.37
+      },
+      "passport_number": {
+       "spans": 15,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "password": {
+       "spans": 6,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "phone_number": {
+       "spans": 64,
+       "leaked": 6,
+       "leak_rate_pct": 9.38,
+       "leak_rate_excl_form_words_pct": 9.38,
+       "char_recall_pct": 92.12
+      },
+      "ssn": {
+       "spans": 4,
+       "leaked": 1,
+       "leak_rate_pct": 25.0,
+       "leak_rate_excl_form_words_pct": 25.0,
+       "char_recall_pct": 86.11
+      },
+      "street_address": {
+       "spans": 253,
+       "leaked": 26,
+       "leak_rate_pct": 10.28,
+       "leak_rate_excl_form_words_pct": 10.28,
+       "char_recall_pct": 98.16
+      },
+      "swift_bic_code": {
+       "spans": 13,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "time": {
+       "spans": 93,
+       "leaked": 64,
+       "leak_rate_pct": 68.82,
+       "leak_rate_excl_form_words_pct": 68.82,
+       "char_recall_pct": 27.88
+      },
+      "user_name": {
+       "spans": 2,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      }
+     },
+     "ms_per_1k_chars": 73.98,
+     "ms_per_doc": 101.8,
+     "errors": 0,
+     "coverage": "full"
+    },
+    "nemotron_pii": {
+     "docs": 300,
+     "chars": 277495,
+     "all": {
+      "spans": 2582,
+      "leaked": 446,
+      "leak_rate_pct": 17.27,
+      "leak_rate_excl_form_words_pct": 16.77,
+      "char_recall_pct": 88.27
+     },
+     "direct_identifiers": {
+      "spans": 1934,
+      "leaked": 134,
+      "leak_rate_pct": 6.93,
+      "leak_rate_excl_form_words_pct": 6.26,
+      "char_recall_pct": 96.89
+     },
+     "over_masking_pct": 11.41,
+     "non_private_tokens": 31613,
+     "by_category": {
+      "ADDRESS": {
+       "spans": 97,
+       "leaked": 4,
+       "leak_rate_pct": 4.12,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 99.62
+      },
+      "ATTRIBUTE": {
+       "spans": 276,
+       "leaked": 223,
+       "leak_rate_pct": 80.8,
+       "leak_rate_excl_form_words_pct": 80.8,
+       "char_recall_pct": 28.09
+      },
+      "DATE": {
+       "spans": 298,
+       "leaked": 17,
+       "leak_rate_pct": 5.7,
+       "leak_rate_excl_form_words_pct": 5.7,
+       "char_recall_pct": 96.09
+      },
+      "EMAIL": {
+       "spans": 127,
+       "leaked": 1,
+       "leak_rate_pct": 0.79,
+       "leak_rate_excl_form_words_pct": 0.79,
+       "char_recall_pct": 99.46
+      },
+      "FINANCIAL_ID": {
+       "spans": 92,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "GOV_ID": {
+       "spans": 118,
+       "leaked": 1,
+       "leak_rate_pct": 0.85,
+       "leak_rate_excl_form_words_pct": 0.85,
+       "char_recall_pct": 99.51
+      },
+      "LOCATION": {
+       "spans": 282,
+       "leaked": 76,
+       "leak_rate_pct": 26.95,
+       "leak_rate_excl_form_words_pct": 26.24,
+       "char_recall_pct": 89.89
+      },
+      "NETWORK": {
+       "spans": 162,
+       "leaked": 13,
+       "leak_rate_pct": 8.02,
+       "leak_rate_excl_form_words_pct": 8.02,
+       "char_recall_pct": 99.01
+      },
+      "ORG": {
+       "spans": 249,
+       "leaked": 13,
+       "leak_rate_pct": 5.22,
+       "leak_rate_excl_form_words_pct": 2.41,
+       "char_recall_pct": 97.81
+      },
+      "OTHER_ID": {
+       "spans": 178,
+       "leaked": 12,
+       "leak_rate_pct": 6.74,
+       "leak_rate_excl_form_words_pct": 6.74,
+       "char_recall_pct": 92.54
+      },
+      "PERSON": {
+       "spans": 410,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "PHONE": {
+       "spans": 127,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "SECRET": {
+       "spans": 69,
+       "leaked": 14,
+       "leak_rate_pct": 20.29,
+       "leak_rate_excl_form_words_pct": 20.29,
+       "char_recall_pct": 82.99
+      },
+      "TIME": {
+       "spans": 74,
+       "leaked": 72,
+       "leak_rate_pct": 97.3,
+       "leak_rate_excl_form_words_pct": 97.3,
+       "char_recall_pct": 3.84
+      },
+      "USERNAME": {
+       "spans": 23,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      }
+     },
+     "by_label": {
+      "account_number": {
+       "spans": 28,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "age": {
+       "spans": 15,
+       "leaked": 15,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 0.0
+      },
+      "api_key": {
+       "spans": 11,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "bank_routing_number": {
+       "spans": 17,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "biometric_identifier": {
+       "spans": 55,
+       "leaked": 3,
+       "leak_rate_pct": 5.45,
+       "leak_rate_excl_form_words_pct": 5.45,
+       "char_recall_pct": 98.66
+      },
+      "blood_type": {
+       "spans": 14,
+       "leaked": 13,
+       "leak_rate_pct": 92.86,
+       "leak_rate_excl_form_words_pct": 92.86,
+       "char_recall_pct": 10.53
+      },
+      "certificate_license_number": {
+       "spans": 27,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "city": {
+       "spans": 70,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "company_name": {
+       "spans": 249,
+       "leaked": 13,
+       "leak_rate_pct": 5.22,
+       "leak_rate_excl_form_words_pct": 2.41,
+       "char_recall_pct": 97.81
+      },
+      "coordinate": {
+       "spans": 30,
+       "leaked": 2,
+       "leak_rate_pct": 6.67,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 99.12
+      },
+      "country": {
+       "spans": 67,
+       "leaked": 65,
+       "leak_rate_pct": 97.01,
+       "leak_rate_excl_form_words_pct": 97.01,
+       "char_recall_pct": 2.99
+      },
+      "county": {
+       "spans": 38,
+       "leaked": 1,
+       "leak_rate_pct": 2.63,
+       "leak_rate_excl_form_words_pct": 2.63,
+       "char_recall_pct": 98.81
+      },
+      "credit_debit_card": {
+       "spans": 27,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "customer_id": {
+       "spans": 33,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "cvv": {
+       "spans": 9,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "date": {
+       "spans": 230,
+       "leaked": 15,
+       "leak_rate_pct": 6.52,
+       "leak_rate_excl_form_words_pct": 6.52,
+       "char_recall_pct": 95.26
+      },
+      "date_of_birth": {
+       "spans": 28,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "date_time": {
+       "spans": 40,
+       "leaked": 2,
+       "leak_rate_pct": 5.0,
+       "leak_rate_excl_form_words_pct": 5.0,
+       "char_recall_pct": 97.34
+      },
+      "device_identifier": {
+       "spans": 15,
+       "leaked": 5,
+       "leak_rate_pct": 33.33,
+       "leak_rate_excl_form_words_pct": 33.33,
+       "char_recall_pct": 71.43
+      },
+      "education_level": {
+       "spans": 37,
+       "leaked": 36,
+       "leak_rate_pct": 97.3,
+       "leak_rate_excl_form_words_pct": 97.3,
+       "char_recall_pct": 7.2
+      },
+      "email": {
+       "spans": 127,
+       "leaked": 1,
+       "leak_rate_pct": 0.79,
+       "leak_rate_excl_form_words_pct": 0.79,
+       "char_recall_pct": 99.46
+      },
+      "employee_id": {
+       "spans": 27,
+       "leaked": 1,
+       "leak_rate_pct": 3.7,
+       "leak_rate_excl_form_words_pct": 3.7,
+       "char_recall_pct": 95.53
+      },
+      "employment_status": {
+       "spans": 22,
+       "leaked": 21,
+       "leak_rate_pct": 95.45,
+       "leak_rate_excl_form_words_pct": 95.45,
+       "char_recall_pct": 4.4
+      },
+      "fax_number": {
+       "spans": 36,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "first_name": {
+       "spans": 230,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "gender": {
+       "spans": 18,
+       "leaked": 17,
+       "leak_rate_pct": 94.44,
+       "leak_rate_excl_form_words_pct": 94.44,
+       "char_recall_pct": 7.69
+      },
+      "health_plan_beneficiary_number": {
+       "spans": 19,
+       "leaked": 2,
+       "leak_rate_pct": 10.53,
+       "leak_rate_excl_form_words_pct": 10.53,
+       "char_recall_pct": 89.67
+      },
+      "http_cookie": {
+       "spans": 14,
+       "leaked": 14,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 68.34
+      },
+      "ipv4": {
+       "spans": 14,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "ipv6": {
+       "spans": 7,
+       "leaked": 1,
+       "leak_rate_pct": 14.29,
+       "leak_rate_excl_form_words_pct": 14.29,
+       "char_recall_pct": 96.59
+      },
+      "language": {
+       "spans": 15,
+       "leaked": 12,
+       "leak_rate_pct": 80.0,
+       "leak_rate_excl_form_words_pct": 80.0,
+       "char_recall_pct": 20.0
+      },
+      "last_name": {
+       "spans": 180,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "license_plate": {
+       "spans": 37,
+       "leaked": 1,
+       "leak_rate_pct": 2.7,
+       "leak_rate_excl_form_words_pct": 2.7,
+       "char_recall_pct": 97.51
+      },
+      "mac_address": {
+       "spans": 19,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "medical_record_number": {
+       "spans": 23,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "occupation": {
+       "spans": 100,
+       "leaked": 80,
+       "leak_rate_pct": 80.0,
+       "leak_rate_excl_form_words_pct": 80.0,
+       "char_recall_pct": 30.62
+      },
+      "password": {
+       "spans": 14,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "phone_number": {
+       "spans": 91,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "pin": {
+       "spans": 21,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "political_view": {
+       "spans": 11,
+       "leaked": 5,
+       "leak_rate_pct": 45.45,
+       "leak_rate_excl_form_words_pct": 45.45,
+       "char_recall_pct": 50.86
+      },
+      "postcode": {
+       "spans": 30,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "race_ethnicity": {
+       "spans": 20,
+       "leaked": 16,
+       "leak_rate_pct": 80.0,
+       "leak_rate_excl_form_words_pct": 80.0,
+       "char_recall_pct": 43.24
+      },
+      "religious_belief": {
+       "spans": 17,
+       "leaked": 2,
+       "leak_rate_pct": 11.76,
+       "leak_rate_excl_form_words_pct": 11.76,
+       "char_recall_pct": 88.89
+      },
+      "sexuality": {
+       "spans": 7,
+       "leaked": 6,
+       "leak_rate_pct": 85.71,
+       "leak_rate_excl_form_words_pct": 85.71,
+       "char_recall_pct": 20.69
+      },
+      "ssn": {
+       "spans": 23,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "state": {
+       "spans": 77,
+       "leaked": 8,
+       "leak_rate_pct": 10.39,
+       "leak_rate_excl_form_words_pct": 10.39,
+       "char_recall_pct": 96.71
+      },
+      "street_address": {
+       "spans": 67,
+       "leaked": 4,
+       "leak_rate_pct": 5.97,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 99.55
+      },
+      "swift_bic": {
+       "spans": 20,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "tax_id": {
+       "spans": 3,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "time": {
+       "spans": 74,
+       "leaked": 72,
+       "leak_rate_pct": 97.3,
+       "leak_rate_excl_form_words_pct": 97.3,
+       "char_recall_pct": 3.84
+      },
+      "unique_id": {
+       "spans": 6,
+       "leaked": 1,
+       "leak_rate_pct": 16.67,
+       "leak_rate_excl_form_words_pct": 16.67,
+       "char_recall_pct": 88.68
+      },
+      "url": {
+       "spans": 122,
+       "leaked": 12,
+       "leak_rate_pct": 9.84,
+       "leak_rate_excl_form_words_pct": 9.84,
+       "char_recall_pct": 99.03
+      },
+      "user_name": {
+       "spans": 23,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "vehicle_identifier": {
+       "spans": 28,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      }
+     },
+     "ms_per_1k_chars": 95.2,
+     "ms_per_doc": 88.1,
+     "errors": 0,
+     "coverage": "full"
+    },
+    "ai4privacy_500k": {
+     "docs": 300,
+     "chars": 36307,
+     "all": {
+      "spans": 957,
+      "leaked": 100,
+      "leak_rate_pct": 10.45,
+      "leak_rate_excl_form_words_pct": 10.34,
+      "char_recall_pct": 95.98
+     },
+     "direct_identifiers": {
+      "spans": 752,
+      "leaked": 7,
+      "leak_rate_pct": 0.93,
+      "leak_rate_excl_form_words_pct": 0.8,
+      "char_recall_pct": 99.69
+     },
+     "over_masking_pct": 4.61,
+     "non_private_tokens": 4383,
+     "by_category": {
+      "ADDRESS": {
+       "spans": 85,
+       "leaked": 4,
+       "leak_rate_pct": 4.71,
+       "leak_rate_excl_form_words_pct": 3.53,
+       "char_recall_pct": 98.79
+      },
+      "ATTRIBUTE": {
+       "spans": 100,
+       "leaked": 52,
+       "leak_rate_pct": 52.0,
+       "leak_rate_excl_form_words_pct": 52.0,
+       "char_recall_pct": 65.11
+      },
+      "DATE": {
+       "spans": 64,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "EMAIL": {
+       "spans": 35,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "FINANCIAL_ID": {
+       "spans": 5,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "GOV_ID": {
+       "spans": 75,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "LOCATION": {
+       "spans": 86,
+       "leaked": 1,
+       "leak_rate_pct": 1.16,
+       "leak_rate_excl_form_words_pct": 1.16,
+       "char_recall_pct": 99.43
+      },
+      "PERSON": {
+       "spans": 416,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "PHONE": {
+       "spans": 50,
+       "leaked": 2,
+       "leak_rate_pct": 4.0,
+       "leak_rate_excl_form_words_pct": 4.0,
+       "char_recall_pct": 98.58
+      },
+      "TIME": {
+       "spans": 41,
+       "leaked": 41,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 12.69
+      }
+     },
+     "by_label": {
+      "AGE": {
+       "spans": 30,
+       "leaked": 28,
+       "leak_rate_pct": 93.33,
+       "leak_rate_excl_form_words_pct": 93.33,
+       "char_recall_pct": 6.9
+      },
+      "BUILDINGNUM": {
+       "spans": 33,
+       "leaked": 1,
+       "leak_rate_pct": 3.03,
+       "leak_rate_excl_form_words_pct": 3.03,
+       "char_recall_pct": 98.23
+      },
+      "CITY": {
+       "spans": 86,
+       "leaked": 1,
+       "leak_rate_pct": 1.16,
+       "leak_rate_excl_form_words_pct": 1.16,
+       "char_recall_pct": 99.43
+      },
+      "CREDITCARDNUMBER": {
+       "spans": 5,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "DATE": {
+       "spans": 64,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "DRIVERLICENSENUM": {
+       "spans": 2,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "EMAIL": {
+       "spans": 35,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "GENDER": {
+       "spans": 16,
+       "leaked": 3,
+       "leak_rate_pct": 18.75,
+       "leak_rate_excl_form_words_pct": 18.75,
+       "char_recall_pct": 81.52
+      },
+      "GIVENNAME": {
+       "spans": 292,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "IDCARDNUM": {
+       "spans": 24,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "PASSPORTNUM": {
+       "spans": 13,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "SEX": {
+       "spans": 11,
+       "leaked": 5,
+       "leak_rate_pct": 45.45,
+       "leak_rate_excl_form_words_pct": 45.45,
+       "char_recall_pct": 86.84
+      },
+      "SOCIALNUM": {
+       "spans": 13,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "STREET": {
+       "spans": 42,
+       "leaked": 1,
+       "leak_rate_pct": 2.38,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 99.82
+      },
+      "SURNAME": {
+       "spans": 124,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "TAXNUM": {
+       "spans": 23,
+       "leaked": 0,
+       "leak_rate_pct": 0.0,
+       "leak_rate_excl_form_words_pct": 0.0,
+       "char_recall_pct": 100.0
+      },
+      "TELEPHONENUM": {
+       "spans": 50,
+       "leaked": 2,
+       "leak_rate_pct": 4.0,
+       "leak_rate_excl_form_words_pct": 4.0,
+       "char_recall_pct": 98.58
+      },
+      "TIME": {
+       "spans": 41,
+       "leaked": 41,
+       "leak_rate_pct": 100.0,
+       "leak_rate_excl_form_words_pct": 100.0,
+       "char_recall_pct": 12.69
+      },
+      "TITLE": {
+       "spans": 43,
+       "leaked": 16,
+       "leak_rate_pct": 37.21,
+       "leak_rate_excl_form_words_pct": 37.21,
+       "char_recall_pct": 69.46
+      },
+      "ZIPCODE": {
+       "spans": 10,
+       "leaked": 2,
+       "leak_rate_pct": 20.0,
+       "leak_rate_excl_form_words_pct": 20.0,
+       "char_recall_pct": 91.55
+      }
+     },
+     "ms_per_1k_chars": 85.63,
+     "ms_per_doc": 10.4,
+     "errors": 0,
+     "coverage": "full"
+    }
+   }
+  },
+  {
+   "name": "LLM Guard (Anonymize scanner)",
+   "kind": "open-source LLM guardrail",
+   "version": "not installed",
+   "notes": "Not run: does not fit in the disk budget on this machine. It needs PyTorch, transformers, Presidio and a DeBERTa-v3 PII model (roughly 2 GB in total; from the packages' published sizes, not measured here), and free disk stayed between 0.7 and 1.9 GB all day with a 1 GB floor. The runner is written: bash bench/setup_competitors.sh llm_guard. Its default model was trained on ai4privacy data, so its score on the ai4privacy set would not be a clean test.",
+   "install_ok": false,
+   "metrics": {}
+  },
+  {
+   "name": "GLiNER through the gliner Python package",
+   "kind": "open-source PII model",
+   "version": "not installed",
+   "notes": "Not run in that form: the package needs PyTorch. A GLiNER PII model was run instead from its published ONNX export (see 'GLiNER PII edge' above).",
+   "install_ok": false,
+   "metrics": {}
+  },
+  {
+   "name": "Open-source LLM privacy proxies (Dataiku Kiji, PasteGuard, PrivAiTe, prompt-anonymizer)",
+   "kind": "LLM privacy proxy",
+   "version": "not installed",
+   "notes": "Not attempted. Disk headroom allowed only small Python packages, and we did not check whether each of these installs on this machine. No numbers are given for them.",
+   "install_ok": false,
+   "metrics": {}
+  },
+  {
+   "name": "Amazon Comprehend PII (the engine behind Bedrock Guardrails' PII filters)",
+   "kind": "commercial API",
+   "version": "to be run outside this work",
+   "notes": "Not run here. It is to be run on bench/data/heldout_sample.jsonl and added with: python3 bench/score_external.py --tool \"Amazon Comprehend PII\" --pred preds.jsonl",
+   "install_ok": false,
+   "metrics": {}
+  }
+ ]
+}

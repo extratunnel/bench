@@ -1,0 +1,720 @@
+{"id": "gretel-21582", "spans": [[21, 66, "ORGANIZATION"], [83, 93, "DATE"], [109, 154, "ORGANIZATION"], [458, 467, "LOCATION"]], "ms": 0.47}
+{"id": "gretel-1661", "spans": [[93, 121, "PERSON_NAME"], [161, 178, "PHONE_NUMBER"], [247, 250, "PERSON_NAME"]], "ms": 0.38}
+{"id": "gretel-24948", "spans": [[105, 131, "STREET_ADDRESS"], [132, 139, "LOCATION"], [167, 182, "PHONE_NUMBER"], [192, 203, "EMAIL_ADDRESS"], [212, 223, "EMAIL_ADDRESS"], [1000, 1026, "STREET_ADDRESS"], [1027, 1034, "LOCATION"], [1062, 1077, "PHONE_NUMBER"], [1087, 1098, "EMAIL_ADDRESS"], [1107, 1118, "EMAIL_ADDRESS"]], "ms": 0.39}
+{"id": "gretel-1388", "spans": [], "ms": 0.37}
+{"id": "gretel-18035", "spans": [[64, 75, "SWIFT_BIC"], [120, 132, "REFERENCE_NUMBER"], [139, 149, "DATE"], [203, 212, "LOCATION"], [225, 242, "PERSON_NAME"], [243, 265, "STREET_ADDRESS"], [831, 842, "SWIFT_BIC"], [900, 912, "REFERENCE_NUMBER"], [920, 930, "DATE"], [986, 995, "LOCATION"], [1008, 1025, "PERSON_NAME"], [1026, 1048, "STREET_ADDRESS"]], "ms": 0.46}
+{"id": "gretel-9022", "spans": [[76, 86, "DATE"]], "ms": 0.4}
+{"id": "gretel-4264", "spans": [[437, 465, "STREET_ADDRESS"], [904, 910, "PERSON_NAME"]], "ms": 0.43}
+{"id": "gretel-21022", "spans": [[270, 279, "PERSON_NAME"], [846, 873, "STREET_ADDRESS"], [893, 913, "PERSON_NAME"], [968, 979, "US_SSN"]], "ms": 0.48}
+{"id": "gretel-4304", "spans": [[104, 114, "DATE"], [165, 175, "DATE"], [226, 236, "DATE"], [287, 297, "DATE"], [348, 358, "DATE"], [441, 451, "DATE"], [483, 496, "IP_ADDRESS"], [553, 567, "PERSON_NAME"]], "ms": 0.35}
+{"id": "gretel-24120", "spans": [[85, 95, "REFERENCE_NUMBER"], [115, 125, "DATE"], [154, 169, "PERSON_NAME"], [171, 189, "STREET_ADDRESS"], [197, 203, "LOCATION"], [213, 219, "LOCATION"], [300, 306, "LOCATION"], [316, 322, "LOCATION"], [380, 400, "STREET_ADDRESS"], [408, 414, "LOCATION"], [424, 430, "LOCATION"], [1065, 1075, "DATE"]], "ms": 0.41}
+{"id": "gretel-14764", "spans": [[217, 231, "CREDIT_CARD"], [614, 629, "DATE"]], "ms": 0.33}
+{"id": "gretel-21697", "spans": [[120, 148, "PERSON_NAME"], [157, 168, "STREET_ADDRESS"], [232, 242, "DATE"], [278, 289, "PERSON_NAME"], [312, 340, "STREET_ADDRESS"], [1103, 1125, "IBAN"]], "ms": 0.47}
+{"id": "gretel-28347", "spans": [[80, 90, "DATE"], [97, 122, "PERSON_NAME"], [215, 230, "PERSON_NAME"], [285, 295, "DATE"], [362, 373, "STREET_ADDRESS"], [479, 497, "CREDIT_CARD"], [858, 869, "LOCATION"], [1015, 1030, "PERSON_NAME"], [1049, 1053, "CUSTOMER_ID"]], "ms": 0.71}
+{"id": "gretel-24141", "spans": [[8, 21, "PERSON_NAME"], [132, 145, "PERSON_NAME"], [253, 266, "PERSON_NAME"], [431, 441, "DATE"], [575, 588, "PERSON_NAME"], [606, 628, "ORGANIZATION"], [724, 737, "PERSON_NAME"], [755, 777, "ORGANIZATION"], [872, 885, "PERSON_NAME"], [903, 925, "ORGANIZATION"], [1048, 1058, "DATE"], [1130, 1150, "ORGANIZATION"]], "ms": 0.43}
+{"id": "gretel-12229", "spans": [[19, 42, "PERSON_NAME"], [212, 224, "PERSON_NAME"], [301, 324, "PERSON_NAME"], [341, 351, "DATE_OF_BIRTH"], [363, 391, "STREET_ADDRESS"]], "ms": 0.45}
+{"id": "gretel-9061", "spans": [[56, 73, "PERSON_NAME"], [171, 181, "DATE"], [535, 545, "ORGANIZATION"], [740, 756, "PHONE_NUMBER"], [892, 907, "STREET_ADDRESS"], [914, 920, "LOCATION"], [921, 932, "LOCATION"], [940, 979, "IP_ADDRESS"]], "ms": 0.35}
+{"id": "gretel-776", "spans": [[40, 82, "CRYPTO_ADDRESS"], [105, 147, "CRYPTO_ADDRESS"], [233, 275, "CRYPTO_ADDRESS"], [298, 340, "CRYPTO_ADDRESS"], [426, 468, "CRYPTO_ADDRESS"], [491, 533, "CRYPTO_ADDRESS"]], "ms": 0.27}
+{"id": "gretel-28644", "spans": [[97, 115, "PERSON_NAME"], [127, 158, "STREET_ADDRESS"], [177, 190, "PERSON_NAME"], [213, 237, "EMAIL_ADDRESS"], [255, 271, "PHONE_NUMBER"], [540, 556, "ORGANIZATION"], [693, 709, "ORGANIZATION"], [784, 800, "ORGANIZATION"], [1143, 1160, "ORGANIZATION"], [1409, 1422, "PERSON_NAME"]], "ms": 0.6}
+{"id": "gretel-16511", "spans": [[473, 499, "PERSON_NAME"], [530, 540, "PHONE_NUMBER"]], "ms": 0.41}
+{"id": "gretel-15736", "spans": [[139, 153, "PERSON_NAME"], [179, 189, "STREET_ADDRESS"], [426, 435, "PERSON_NAME"], [575, 600, "CREDENTIAL"], [694, 705, "LOCATION"], [1228, 1237, "PERSON_NAME"]], "ms": 0.61}
+{"id": "gretel-1583", "spans": [[309, 316, "CUSTOMER_ID"], [334, 355, "PERSON_NAME"], [892, 906, "PERSON_NAME"], [1270, 1284, "PERSON_NAME"]], "ms": 0.46}
+{"id": "gretel-16677", "spans": [[94, 104, "DATE"], [105, 147, "CRYPTO_ADDRESS"], [175, 185, "DATE"], [186, 228, "CRYPTO_ADDRESS"], [255, 265, "DATE"], [266, 308, "CRYPTO_ADDRESS"], [335, 345, "DATE"], [346, 356, "STREET_ADDRESS"], [393, 403, "DATE"], [404, 414, "STREET_ADDRESS"], [452, 462, "DATE"], [463, 473, "STREET_ADDRESS"], [510, 520, "DATE"], [521, 531, "STREET_ADDRESS"], [568, 578, "DATE"], [579, 589, "STREET_ADDRESS"], [627, 637, "DATE"]], "ms": 0.41}
+{"id": "gretel-15940", "spans": [[567, 573, "LOCATION"], [597, 614, "PHONE_NUMBER"], [640, 658, "EMAIL_ADDRESS"], [667, 685, "EMAIL_ADDRESS"], [707, 724, "PHONE_NUMBER"], [789, 799, "DATE"]], "ms": 0.58}
+{"id": "gretel-14163", "spans": [[117, 127, "DATE"], [156, 177, "PERSON_NAME"], [295, 309, "PERSON_NAME"]], "ms": 0.19}
+{"id": "gretel-6558", "spans": [[52, 66, "REFERENCE_NUMBER"], [118, 128, "REFERENCE_NUMBER"], [156, 185, "CREDENTIAL"], [191, 221, "STREET_ADDRESS"], [394, 416, "REFERENCE_NUMBER"], [477, 506, "CREDENTIAL"], [512, 542, "STREET_ADDRESS"]], "ms": 0.31}
+{"id": "gretel-31096", "spans": [[48, 63, "REFERENCE_NUMBER"], [111, 130, "PERSON_NAME"], [132, 142, "DATE"]], "ms": 0.13}
+{"id": "gretel-22704", "spans": [[737, 748, "PERSON_NAME"]], "ms": 0.36}
+{"id": "gretel-5157", "spans": [[78, 104, "PERSON_NAME"], [148, 168, "STREET_ADDRESS"], [222, 232, "DATE"], [272, 282, "DATE"]], "ms": 0.42}
+{"id": "gretel-828", "spans": [[93, 107, "REFERENCE_NUMBER"], [137, 163, "STREET_ADDRESS"], [174, 185, "LOCATION"], [262, 301, "CREDENTIAL"]], "ms": 0.2}
+{"id": "gretel-6975", "spans": [[57, 62, "PERSON_NAME"], [804, 809, "PERSON_NAME"], [913, 918, "PERSON_NAME"]], "ms": 0.3}
+{"id": "gretel-4506", "spans": [[93, 103, "DATE"], [305, 314, "REFERENCE_NUMBER"]], "ms": 0.29}
+{"id": "gretel-30644", "spans": [[46, 75, "PERSON_NAME"], [165, 175, "DATE"], [274, 283, "ORGANIZATION"], [290, 294, "BANK_ACCOUNT"], [295, 309, "PHONE_NUMBER"], [335, 364, "PERSON_NAME"], [376, 387, "SWIFT_BIC"], [394, 398, "BANK_ACCOUNT"], [399, 413, "PHONE_NUMBER"], [446, 456, "DATE"], [880, 889, "ORGANIZATION"], [915, 925, "DATE"]], "ms": 0.39}
+{"id": "gretel-16591", "spans": [[28, 36, "PERSON_NAME"], [45, 60, "PERSON_NAME"]], "ms": 0.56}
+{"id": "gretel-6808", "spans": [[389, 406, "REFERENCE_NUMBER"]], "ms": 0.2}
+{"id": "gretel-22035", "spans": [[81, 92, "LOCATION"], [105, 119, "PERSON_NAME"], [159, 170, "LOCATION"], [821, 824, "CARD_CVV"]], "ms": 0.37}
+{"id": "gretel-24772", "spans": [[893, 913, "PERSON_NAME"], [971, 994, "STREET_ADDRESS"], [1087, 1090, "PERSON_NAME"], [1573, 1576, "PERSON_NAME"]], "ms": 0.46}
+{"id": "gretel-3928", "spans": [[53, 59, "REFERENCE_NUMBER"], [77, 87, "DATE"], [132, 147, "PERSON_NAME"], [1233, 1249, "STREET_ADDRESS"], [1317, 1332, "PERSON_NAME"]], "ms": 0.45}
+{"id": "gretel-8909", "spans": [[62, 95, "CREDENTIAL"], [185, 195, "DATE"], [210, 242, "CREDENTIAL"], [248, 258, "DATE"], [283, 308, "CREDENTIAL"], [314, 339, "CREDENTIAL"], [506, 527, "PERSON_NAME"], [557, 561, "PASSWORD"], [586, 609, "STREET_ADDRESS"], [760, 775, "DATE"]], "ms": 0.28}
+{"id": "gretel-15854", "spans": [], "ms": 0.38}
+{"id": "gretel-28777", "spans": [[154, 160, "LOCATION"], [238, 244, "LOCATION"]], "ms": 0.55}
+{"id": "gretel-21356", "spans": [], "ms": 0.49}
+{"id": "gretel-18419", "spans": [[253, 263, "DATE"], [275, 282, "PERSON_NAME"], [501, 511, "DATE"], [523, 530, "PERSON_NAME"], [753, 763, "DATE"], [775, 782, "PERSON_NAME"], [862, 874, "STREET_ADDRESS"], [894, 899, "PERSON_NAME"], [1016, 1026, "DATE"], [1038, 1045, "PERSON_NAME"], [1104, 1109, "PERSON_NAME"]], "ms": 0.38}
+{"id": "gretel-431", "spans": [[79, 93, "PERSON_NAME"], [144, 165, "STREET_ADDRESS"], [1243, 1247, "CREDENTIAL"], [1264, 1328, "CREDENTIAL"]], "ms": 0.58}
+{"id": "gretel-5687", "spans": [[44, 53, "PERSON_NAME"], [55, 66, "PERSON_NAME"], [71, 88, "PERSON_NAME"], [488, 505, "PERSON_NAME"], [519, 543, "STREET_ADDRESS"], [1166, 1186, "PHONE_NUMBER"], [1203, 1229, "EMAIL_ADDRESS"], [1238, 1264, "EMAIL_ADDRESS"], [1294, 1300, "LOCATION"], [1302, 1326, "STREET_ADDRESS"], [1340, 1346, "LOCATION"]], "ms": 0.57}
+{"id": "gretel-21531", "spans": [[305, 315, "DATE"], [333, 343, "DATE"], [461, 471, "DATE"], [491, 507, "ORGANIZATION"], [512, 528, "ORGANIZATION"]], "ms": 0.3}
+{"id": "gretel-28929", "spans": [[1153, 1190, "CREDENTIAL"], [1293, 1316, "STREET_ADDRESS"]], "ms": 0.51}
+{"id": "gretel-11018", "spans": [[54, 64, "DATE"], [103, 117, "PERSON_NAME"], [133, 139, "CUSTOMER_ID"], [191, 195, "PERSON_NAME"], [206, 209, "PERSON_NAME"], [362, 366, "PERSON_NAME"], [450, 454, "PERSON_NAME"], [567, 577, "DATE"], [737, 741, "PERSON_NAME"], [896, 906, "DATE"]], "ms": 0.52}
+{"id": "gretel-20174", "spans": [[100, 105, "PERSON_NAME"], [131, 146, "PERSON_NAME"], [353, 374, "STREET_ADDRESS"], [601, 609, "PERSON_NAME"], [620, 640, "STREET_ADDRESS"]], "ms": 0.33}
+{"id": "gretel-21001", "spans": [[70, 79, "LOCATION"], [139, 173, "STREET_ADDRESS"], [209, 230, "PERSON_NAME"], [274, 287, "STREET_ADDRESS"], [297, 306, "LOCATION"]], "ms": 0.5}
+{"id": "gretel-27121", "spans": [[62, 72, "DATE"], [107, 128, "PERSON_NAME"], [261, 274, "PERSON_NAME"]], "ms": 0.54}
+{"id": "gretel-2960", "spans": [[82, 93, "PERSON_NAME"], [125, 131, "BANK_ACCOUNT"], [153, 163, "DATE_OF_BIRTH"], [235, 245, "DATE"], [366, 389, "STREET_ADDRESS"], [398, 404, "LOCATION"], [420, 425, "POSTAL_CODE"], [703, 713, "DATE"], [794, 804, "DATE"], [876, 886, "DATE"]], "ms": 0.33}
+{"id": "gretel-24572", "spans": [], "ms": 0.47}
+{"id": "gretel-7284", "spans": [[31, 36, "PERSON_NAME"], [295, 300, "PERSON_NAME"], [505, 510, "PERSON_NAME"]], "ms": 0.45}
+{"id": "gretel-31101", "spans": [[57, 72, "REFERENCE_NUMBER"], [118, 150, "STREET_ADDRESS"], [158, 170, "PERSON_NAME"], [172, 208, "STREET_ADDRESS"], [220, 230, "DATE"]], "ms": 0.21}
+{"id": "gretel-9937", "spans": [[81, 95, "ORGANIZATION"], [121, 140, "STREET_ADDRESS"], [152, 158, "LOCATION"], [167, 173, "LOCATION"], [262, 302, "STREET_ADDRESS"], [304, 310, "LOCATION"], [508, 514, "LOCATION"], [535, 544, "LOCATION"], [546, 552, "LOCATION"], [576, 586, "REFERENCE_NUMBER"]], "ms": 0.47}
+{"id": "gretel-10926", "spans": [[1040, 1053, "PERSON_NAME"]], "ms": 0.46}
+{"id": "gretel-11484", "spans": [[212, 222, "DATE"], [299, 309, "DATE"], [386, 396, "DATE"], [555, 565, "DATE"], [718, 733, "PERSON_NAME"], [786, 800, "PERSON_NAME"]], "ms": 0.46}
+{"id": "gretel-578", "spans": [[15, 32, "STREET_ADDRESS"], [39, 43, "LOCATION"], [132, 144, "PERSON_NAME"], [175, 185, "DATE"], [290, 300, "DATE"], [338, 348, "DATE"], [400, 410, "DATE"], [458, 468, "DATE"], [520, 530, "DATE"], [578, 588, "DATE"], [635, 645, "DATE"]], "ms": 0.46}
+{"id": "gretel-9447", "spans": [[398, 412, "IP_ADDRESS"], [596, 610, "PERSON_NAME"], [723, 738, "STREET_ADDRESS"], [1107, 1117, "DATE"], [1170, 1180, "DATE"]], "ms": 0.37}
+{"id": "gretel-20091", "spans": [[910, 943, "EMAIL_ADDRESS"], [952, 985, "EMAIL_ADDRESS"]], "ms": 0.49}
+{"id": "gretel-21847", "spans": [[186, 197, "LOCATION"], [749, 767, "ORGANIZATION"]], "ms": 0.42}
+{"id": "gretel-9384", "spans": [[43, 56, "ORGANIZATION"], [63, 78, "PERSON_NAME"], [466, 479, "ORGANIZATION"], [565, 580, "PERSON_NAME"]], "ms": 0.32}
+{"id": "gretel-26338", "spans": [[147, 157, "DATE"], [386, 395, "PASSPORT_NUMBER"]], "ms": 0.28}
+{"id": "gretel-28592", "spans": [[102, 136, "CRYPTO_ADDRESS"], [137, 160, "PERSON_NAME"], [164, 205, "CREDENTIAL"], [237, 279, "CRYPTO_ADDRESS"], [295, 336, "CREDENTIAL"], [368, 402, "CREDENTIAL"], [417, 458, "CREDENTIAL"], [494, 528, "CREDENTIAL"], [543, 584, "CREDENTIAL"], [614, 646, "CREDENTIAL"]], "ms": 0.31}
+{"id": "gretel-28907", "spans": [[81, 86, "PERSON_NAME"]], "ms": 0.33}
+{"id": "gretel-27496", "spans": [[50, 61, "REFERENCE_NUMBER"], [100, 104, "LOCATION"], [283, 287, "LOCATION"], [342, 353, "REFERENCE_NUMBER"], [420, 424, "LOCATION"], [443, 447, "LOCATION"], [497, 501, "LOCATION"], [556, 567, "REFERENCE_NUMBER"]], "ms": 0.24}
+{"id": "gretel-19663", "spans": [[55, 74, "REFERENCE_NUMBER"], [172, 201, "STREET_ADDRESS"], [203, 209, "LOCATION"], [232, 243, "PERSON_NAME"], [254, 282, "STREET_ADDRESS"], [284, 290, "LOCATION"], [326, 336, "REFERENCE_NUMBER"], [465, 476, "PERSON_NAME"], [535, 564, "STREET_ADDRESS"], [566, 572, "LOCATION"], [573, 594, "EMAIL_ADDRESS"], [595, 612, "PHONE_NUMBER"]], "ms": 0.43}
+{"id": "gretel-7686", "spans": [[547, 561, "PHONE_NUMBER"], [1109, 1116, "LOCATION"]], "ms": 0.4}
+{"id": "gretel-30633", "spans": [[54, 70, "PERSON_NAME"], [150, 160, "DATE"], [560, 570, "DATE"], [585, 623, "PERSON_NAME"], [666, 672, "LOCATION"], [998, 1027, "EMAIL_ADDRESS"]], "ms": 0.46}
+{"id": "gretel-26780", "spans": [], "ms": 0.33}
+{"id": "gretel-13858", "spans": [[52, 78, "CREDENTIAL"], [84, 107, "PERSON_NAME"], [113, 133, "STREET_ADDRESS"], [216, 241, "CREDENTIAL"], [250, 275, "CREDENTIAL"], [284, 309, "CREDENTIAL"], [318, 343, "CREDENTIAL"], [352, 377, "CREDENTIAL"], [386, 411, "CREDENTIAL"], [419, 444, "CREDENTIAL"], [453, 467, "REFERENCE_NUMBER"], [473, 487, "REFERENCE_NUMBER"], [494, 508, "REFERENCE_NUMBER"], [515, 529, "REFERENCE_NUMBER"], [536, 550, "REFERENCE_NUMBER"], [557, 571, "REFERENCE_NUMBER"], [578, 587, "REFERENCE_NUMBER"]], "ms": 0.25}
+{"id": "gretel-14240", "spans": [], "ms": 0.1}
+{"id": "gretel-5996", "spans": [], "ms": 0.45}
+{"id": "gretel-10009", "spans": [], "ms": 0.61}
+{"id": "gretel-1097", "spans": [[0, 25, "PERSON_NAME"], [226, 236, "DATE"], [318, 341, "ORGANIZATION"], [610, 633, "ORGANIZATION"], [662, 687, "STREET_ADDRESS"], [700, 710, "DATE"]], "ms": 0.39}
+{"id": "gretel-20330", "spans": [[263, 269, "CUSTOMER_ID"], [307, 325, "PERSON_NAME"], [759, 769, "DATE"], [843, 853, "DATE"]], "ms": 0.43}
+{"id": "gretel-23310", "spans": [[110, 134, "PERSON_NAME"], [217, 240, "PERSON_NAME"], [256, 266, "DATE_OF_BIRTH"], [278, 323, "STREET_ADDRESS"], [335, 341, "LOCATION"], [352, 366, "PHONE_NUMBER"], [387, 409, "EMAIL_ADDRESS"], [484, 510, "PERSON_NAME"], [582, 629, "STREET_ADDRESS"], [641, 647, "LOCATION"], [658, 672, "PHONE_NUMBER"], [1047, 1057, "DATE"], [1076, 1086, "DATE"], [1115, 1133, "ORGANIZATION"], [1159, 1198, "STREET_ADDRESS"]], "ms": 0.53}
+{"id": "gretel-5360", "spans": [[45, 84, "IP_ADDRESS"], [95, 115, "PERSON_NAME"], [118, 129, "STREET_ADDRESS"]], "ms": 0.11}
+{"id": "gretel-18849", "spans": [[227, 280, "STREET_ADDRESS"], [978, 987, "LOCATION"]], "ms": 0.52}
+{"id": "gretel-23743", "spans": [], "ms": 0.22}
+{"id": "gretel-10713", "spans": [[93, 130, "ORGANIZATION"], [303, 315, "STREET_ADDRESS"], [366, 376, "DATE"], [399, 409, "DATE"], [1284, 1294, "DATE"]], "ms": 0.47}
+{"id": "gretel-20788", "spans": [[13, 32, "PERSON_NAME"], [381, 400, "PERSON_NAME"], [424, 434, "DATE"], [456, 466, "DATE"], [609, 619, "DATE"], [688, 692, "BANK_ACCOUNT"], [693, 707, "PHONE_NUMBER"], [895, 936, "EMAIL_ADDRESS"], [945, 986, "EMAIL_ADDRESS"], [989, 997, "PERSON_NAME"], [1088, 1136, "EMAIL_ADDRESS"], [1145, 1193, "EMAIL_ADDRESS"]], "ms": 0.82}
+{"id": "gretel-15191", "spans": [[65, 73, "CUSTOMER_ID"], [96, 108, "PERSON_NAME"], [112, 129, "PERSON_NAME"]], "ms": 0.19}
+{"id": "gretel-17002", "spans": [[381, 395, "PERSON_NAME"], [434, 444, "DATE"]], "ms": 0.31}
+{"id": "gretel-16962", "spans": [[171, 190, "STREET_ADDRESS"], [192, 198, "LOCATION"], [200, 206, "LOCATION"], [217, 233, "PHONE_NUMBER"], [255, 280, "EMAIL_ADDRESS"], [289, 314, "EMAIL_ADDRESS"]], "ms": 0.44}
+{"id": "gretel-15444", "spans": [[59, 81, "ORGANIZATION"], [100, 113, "PERSON_NAME"], [226, 248, "ORGANIZATION"], [873, 895, "ORGANIZATION"]], "ms": 0.31}
+{"id": "gretel-21714", "spans": [[196, 207, "ORGANIZATION"], [216, 231, "STREET_ADDRESS"], [242, 249, "POSTAL_CODE"], [344, 360, "EMAIL_ADDRESS"], [369, 385, "EMAIL_ADDRESS"]], "ms": 0.36}
+{"id": "gretel-29752", "spans": [[134, 169, "CREDENTIAL"], [176, 198, "IBAN"], [284, 294, "DATE"], [301, 328, "CREDENTIAL"], [398, 408, "DATE"], [431, 441, "DATE"]], "ms": 0.33}
+{"id": "gretel-31310", "spans": [[143, 153, "DATE_OF_BIRTH"], [229, 239, "DATE"], [361, 377, "PERSON_NAME"]], "ms": 0.28}
+{"id": "gretel-212", "spans": [[160, 174, "PERSON_NAME"]], "ms": 0.49}
+{"id": "gretel-13624", "spans": [[43, 70, "IBAN"], [73, 95, "PERSON_NAME"]], "ms": 0.11}
+{"id": "gretel-6759", "spans": [[252, 264, "CUSTOMER_ID"], [274, 292, "PERSON_NAME"], [396, 401, "LOCATION"], [582, 601, "ORGANIZATION"], [611, 629, "PERSON_NAME"]], "ms": 0.35}
+{"id": "gretel-13098", "spans": [], "ms": 0.53}
+{"id": "gretel-20715", "spans": [[101, 135, "CRYPTO_ADDRESS"], [280, 314, "CREDENTIAL"], [459, 493, "CRYPTO_ADDRESS"]], "ms": 0.29}
+{"id": "gretel-14614", "spans": [[168, 186, "STREET_ADDRESS"], [564, 567, "PERSON_NAME"], [836, 843, "PERSON_NAME"]], "ms": 0.53}
+{"id": "gretel-8470", "spans": [[118, 137, "PERSON_NAME"], [189, 199, "DATE"], [442, 452, "DATE"]], "ms": 0.2}
+{"id": "gretel-22659", "spans": [[0, 4, "PERSON_NAME"], [379, 404, "STREET_ADDRESS"], [529, 534, "PERSON_NAME"], [640, 653, "PERSON_NAME"]], "ms": 0.24}
+{"id": "gretel-28736", "spans": [[122, 132, "STREET_ADDRESS"]], "ms": 0.23}
+{"id": "gretel-25042", "spans": [[1024, 1045, "PERSON_NAME"]], "ms": 0.52}
+{"id": "gretel-22013", "spans": [[21, 37, "REFERENCE_NUMBER"], [144, 164, "ORGANIZATION"], [190, 205, "REFERENCE_NUMBER"], [372, 392, "ORGANIZATION"]], "ms": 0.16}
+{"id": "gretel-11203", "spans": [[94, 105, "PERSON_NAME"], [1616, 1627, "PERSON_NAME"], [1645, 1655, "DATE_OF_BIRTH"], [1667, 1698, "STREET_ADDRESS"], [1754, 1764, "DATE"]], "ms": 0.56}
+{"id": "gretel-15594", "spans": [[40, 53, "ORGANIZATION"], [67, 80, "STREET_ADDRESS"], [262, 275, "ORGANIZATION"], [1271, 1289, "ORGANIZATION"]], "ms": 0.48}
+{"id": "gretel-27462", "spans": [[58, 77, "PERSON_NAME"], [90, 100, "DATE"], [114, 137, "STREET_ADDRESS"], [149, 155, "LOCATION"], [244, 262, "PERSON_NAME"], [1259, 1278, "PERSON_NAME"], [1292, 1306, "IP_ADDRESS"]], "ms": 0.44}
+{"id": "gretel-14395", "spans": [[19, 33, "PERSON_NAME"], [58, 66, "REFERENCE_NUMBER"], [120, 130, "REFERENCE_NUMBER"], [145, 204, "CREDENTIAL"], [205, 319, "CREDENTIAL"], [385, 444, "CREDENTIAL"], [445, 559, "CREDENTIAL"]], "ms": 0.21}
+{"id": "gretel-13871", "spans": [[0, 12, "PERSON_NAME"], [442, 455, "PERSON_NAME"], [505, 514, "LOCATION"], [524, 536, "PERSON_NAME"], [600, 609, "LOCATION"], [624, 638, "PERSON_NAME"], [650, 661, "STREET_ADDRESS"], [670, 679, "LOCATION"], [825, 842, "PHONE_NUMBER"], [865, 869, "PERSON_NAME"]], "ms": 0.46}
+{"id": "gretel-17598", "spans": [[90, 105, "DATE"], [122, 138, "PERSON_NAME"], [624, 642, "DATE"]], "ms": 0.48}
+{"id": "gretel-2579", "spans": [], "ms": 0.47}
+{"id": "gretel-24033", "spans": [[73, 91, "PERSON_NAME"]], "ms": 0.4}
+{"id": "gretel-16610", "spans": [], "ms": 0.41}
+{"id": "gretel-13911", "spans": [[96, 113, "PERSON_NAME"], [125, 145, "EMAIL_ADDRESS"], [154, 174, "EMAIL_ADDRESS"], [441, 447, "ORGANIZATION"], [456, 460, "BANK_ACCOUNT"], [461, 475, "PHONE_NUMBER"], [514, 518, "BANK_ACCOUNT"], [519, 533, "PHONE_NUMBER"], [967, 995, "PERSON_NAME"], [1001, 1021, "EMAIL_ADDRESS"], [1030, 1050, "EMAIL_ADDRESS"]], "ms": 0.44}
+{"id": "gretel-11373", "spans": [[68, 83, "PERSON_NAME"], [96, 106, "DATE"]], "ms": 0.12}
+{"id": "gretel-31278", "spans": [[338, 346, "PERSON_NAME"], [355, 374, "EMAIL_ADDRESS"], [383, 395, "PHONE_NUMBER"], [604, 614, "PERSON_NAME"], [623, 644, "EMAIL_ADDRESS"], [653, 665, "PHONE_NUMBER"], [1194, 1202, "PERSON_NAME"]], "ms": 0.35}
+{"id": "gretel-19876", "spans": [[0, 21, "STREET_ADDRESS"], [102, 115, "SE_PERSONNUMMER"], [122, 151, "PERSON_NAME"], [153, 166, "STREET_ADDRESS"], [507, 529, "PERSON_NAME"], [547, 557, "DATE"]], "ms": 0.23}
+{"id": "gretel-22897", "spans": [[313, 329, "PERSON_NAME"], [619, 637, "PERSON_NAME"], [642, 658, "PERSON_NAME"], [945, 962, "PERSON_NAME"]], "ms": 0.49}
+{"id": "gretel-27908", "spans": [[1112, 1122, "DATE"]], "ms": 0.3}
+{"id": "gretel-7652", "spans": [], "ms": 0.36}
+{"id": "gretel-20626", "spans": [[73, 83, "DATE"], [141, 176, "STREET_ADDRESS"], [178, 184, "LOCATION"], [197, 214, "PHONE_NUMBER"], [224, 253, "EMAIL_ADDRESS"], [287, 307, "PERSON_NAME"], [318, 345, "STREET_ADDRESS"], [347, 353, "LOCATION"], [366, 383, "PHONE_NUMBER"], [393, 422, "EMAIL_ADDRESS"], [1273, 1293, "PERSON_NAME"]], "ms": 0.45}
+{"id": "gretel-15054", "spans": [[50, 72, "IBAN"], [75, 84, "PASSPORT_NUMBER"], [87, 101, "PERSON_NAME"], [104, 117, "STREET_ADDRESS"]], "ms": 0.11}
+{"id": "gretel-9620", "spans": [[54, 72, "PERSON_NAME"], [124, 153, "EMAIL_ADDRESS"], [162, 191, "EMAIL_ADDRESS"], [281, 319, "IP_ADDRESS"], [337, 356, "EMAIL_ADDRESS"], [365, 384, "EMAIL_ADDRESS"], [500, 524, "ORGANIZATION"], [641, 659, "PERSON_NAME"], [784, 811, "ORGANIZATION"], [1611, 1629, "PERSON_NAME"]], "ms": 0.55}
+{"id": "gretel-12498", "spans": [[55, 69, "STREET_ADDRESS"], [82, 93, "PERSON_NAME"]], "ms": 0.24}
+{"id": "gretel-30756", "spans": [[155, 180, "STREET_ADDRESS"], [209, 223, "PHONE_NUMBER"]], "ms": 0.27}
+{"id": "gretel-20016", "spans": [[36, 46, "DATE"], [58, 73, "IP_ADDRESS"], [80, 98, "PERSON_NAME"], [105, 132, "IBAN"], [146, 172, "STREET_ADDRESS"]], "ms": 0.29}
+{"id": "gretel-22753", "spans": [[145, 161, "PERSON_NAME"]], "ms": 0.47}
+{"id": "gretel-9908", "spans": [[258, 264, "CUSTOMER_ID"], [339, 345, "CUSTOMER_ID"], [384, 400, "PERSON_NAME"], [455, 466, "STREET_ADDRESS"], [614, 618, "PERSON_NAME"], [1006, 1016, "DATE"], [1049, 1059, "DATE"], [1141, 1151, "DATE"]], "ms": 0.35}
+{"id": "gretel-25079", "spans": [[289, 298, "CUSTOMER_ID"], [316, 326, "PERSON_NAME"], [384, 396, "STREET_ADDRESS"], [469, 483, "CUSTOMER_ID"], [501, 517, "PERSON_NAME"], [575, 598, "STREET_ADDRESS"], [711, 725, "PERSON_NAME"], [906, 914, "PERSON_NAME"], [1121, 1131, "PERSON_NAME"], [1502, 1512, "DATE"]], "ms": 0.41}
+{"id": "gretel-15759", "spans": [[198, 209, "LOCATION"], [1626, 1637, "LOCATION"]], "ms": 0.55}
+{"id": "gretel-26976", "spans": [[177, 187, "DATE"], [238, 248, "DATE"], [299, 309, "DATE"], [360, 370, "DATE"], [453, 463, "DATE"], [540, 573, "PERSON_NAME"]], "ms": 0.45}
+{"id": "gretel-110", "spans": [[18, 30, "PERSON_NAME"], [128, 161, "CREDENTIAL"], [174, 184, "DATE"], [434, 444, "DATE"], [683, 693, "PERSON_NAME"], [724, 734, "DATE"], [1132, 1155, "STREET_ADDRESS"], [1156, 1162, "LOCATION"]], "ms": 0.4}
+{"id": "gretel-21654", "spans": [[0, 13, "PERSON_NAME"], [143, 153, "DATE"], [194, 204, "DATE"], [226, 236, "DATE"], [268, 278, "DATE"], [356, 366, "DATE"], [768, 776, "PASSWORD"]], "ms": 0.39}
+{"id": "gretel-19246", "spans": [[49, 70, "PERSON_NAME"], [81, 102, "PERSON_NAME"], [1852, 1868, "DATE_OF_BIRTH"], [1881, 1889, "PASSWORD"], [1908, 1933, "STREET_ADDRESS"]], "ms": 0.57}
+{"id": "gretel-13370", "spans": [[51, 61, "DATE"], [107, 110, "REFERENCE_NUMBER"], [310, 320, "DATE"], [385, 401, "ORGANIZATION"], [466, 480, "ORGANIZATION"], [506, 519, "PERSON_NAME"], [562, 582, "STREET_ADDRESS"], [733, 744, "BANK_ACCOUNT"]], "ms": 0.38}
+{"id": "gretel-10565", "spans": [[140, 162, "STREET_ADDRESS"], [387, 399, "CUSTOMER_ID"]], "ms": 0.47}
+{"id": "gretel-27501", "spans": [], "ms": 0.61}
+{"id": "gretel-21490", "spans": [[53, 71, "STREET_ADDRESS"], [90, 109, "EMAIL_ADDRESS"], [118, 137, "EMAIL_ADDRESS"], [163, 173, "DATE"]], "ms": 0.53}
+{"id": "gretel-22472", "spans": [], "ms": 0.16}
+{"id": "gretel-16144", "spans": [[109, 123, "PERSON_NAME"], [125, 146, "PERSON_NAME"], [148, 161, "NATIONAL_ID"], [170, 181, "STREET_ADDRESS"], [190, 199, "LOCATION"], [209, 233, "EMAIL_ADDRESS"], [242, 266, "EMAIL_ADDRESS"], [277, 290, "PHONE_NUMBER"], [342, 352, "DATE"], [383, 392, "LOCATION"], [417, 425, "PERSON_NAME"], [883, 896, "PERSON_NAME"], [905, 915, "DATE"]], "ms": 0.37}
+{"id": "gretel-9848", "spans": [[73, 93, "PERSON_NAME"], [95, 123, "STREET_ADDRESS"], [276, 291, "ORGANIZATION"], [1248, 1262, "PHONE_NUMBER"], [1267, 1283, "ORGANIZATION"]], "ms": 0.5}
+{"id": "gretel-17542", "spans": [[186, 201, "PERSON_NAME"], [237, 254, "STREET_ADDRESS"], [1369, 1377, "PERSON_NAME"], [1391, 1406, "PERSON_NAME"]], "ms": 0.6}
+{"id": "gretel-3265", "spans": [[142, 151, "REFERENCE_NUMBER"], [213, 223, "CUSTOMER_ID"], [487, 495, "ORGANIZATION"], [607, 616, "LOCATION"], [707, 716, "REFERENCE_NUMBER"]], "ms": 0.38}
+{"id": "gretel-29208", "spans": [[66, 75, "LOCATION"], [85, 96, "PHONE_NUMBER"], [115, 124, "REFERENCE_NUMBER"], [163, 197, "PERSON_NAME"], [214, 230, "PERSON_NAME"], [249, 260, "PHONE_NUMBER"], [273, 288, "ORGANIZATION"], [297, 313, "PERSON_NAME"], [325, 334, "LOCATION"], [427, 435, "LOCATION"], [521, 526, "PERSON_NAME"]], "ms": 0.32}
+{"id": "gretel-7667", "spans": [[1011, 1021, "STREET_ADDRESS"], [1030, 1039, "LOCATION"]], "ms": 0.44}
+{"id": "gretel-20089", "spans": [[593, 613, "PERSON_NAME"], [691, 703, "PERSON_NAME"], [972, 977, "PERSON_NAME"]], "ms": 0.33}
+{"id": "gretel-11761", "spans": [[85, 98, "ORGANIZATION"], [938, 953, "PERSON_NAME"]], "ms": 0.35}
+{"id": "gretel-21317", "spans": [[138, 151, "ORGANIZATION"], [165, 171, "USERNAME"], [173, 183, "PERSON_NAME"], [200, 209, "BANK_ACCOUNT"], [225, 235, "DATE"], [338, 348, "DATE"], [369, 379, "DATE"], [454, 464, "DATE"], [486, 496, "DATE"], [515, 525, "DATE"], [565, 575, "DATE"], [702, 715, "ORGANIZATION"], [724, 733, "PHONE_NUMBER"]], "ms": 0.33}
+{"id": "gretel-15355", "spans": [[15, 39, "PERSON_NAME"], [41, 75, "STREET_ADDRESS"], [121, 131, "DATE"], [132, 135, "PERSON_NAME"], [170, 198, "STREET_ADDRESS"], [293, 303, "DATE"], [813, 827, "PERSON_NAME"], [988, 1002, "PERSON_NAME"], [1009, 1019, "DATE"]], "ms": 0.38}
+{"id": "gretel-11380", "spans": [[54, 64, "REFERENCE_NUMBER"], [575, 579, "LOCATION"], [922, 932, "DATE"], [1006, 1020, "PHONE_NUMBER"], [1022, 1047, "EMAIL_ADDRESS"], [1056, 1081, "EMAIL_ADDRESS"]], "ms": 0.51}
+{"id": "gretel-22510", "spans": [[165, 181, "PERSON_NAME"], [201, 217, "PERSON_NAME"], [237, 246, "LOCATION"], [248, 254, "LOCATION"], [345, 362, "STREET_ADDRESS"], [371, 380, "LOCATION"], [382, 388, "LOCATION"], [1534, 1550, "PERSON_NAME"], [1570, 1579, "LOCATION"], [1581, 1587, "LOCATION"], [1610, 1619, "CUSTOMER_ID"]], "ms": 0.53}
+{"id": "gretel-3263", "spans": [[89, 99, "PERSON_NAME"], [109, 126, "STREET_ADDRESS"], [202, 212, "DATE"], [239, 249, "DATE"], [276, 286, "DATE"], [313, 323, "DATE"], [350, 360, "DATE"], [387, 397, "DATE"], [424, 434, "DATE"], [461, 471, "DATE"], [498, 508, "DATE"], [535, 545, "DATE"]], "ms": 0.3}
+{"id": "gretel-13719", "spans": [[99, 105, "PERSON_NAME"], [685, 691, "PERSON_NAME"], [1119, 1125, "PERSON_NAME"]], "ms": 0.47}
+{"id": "gretel-26792", "spans": [[88, 107, "PERSON_NAME"], [109, 114, "PERSON_NAME"], [132, 142, "DATE"], [154, 176, "STREET_ADDRESS"], [178, 184, "LOCATION"], [201, 217, "NATIONAL_ID"], [366, 376, "DATE"]], "ms": 0.61}
+{"id": "gretel-9709", "spans": [[178, 198, "PERSON_NAME"], [228, 260, "ORGANIZATION"], [1365, 1403, "STREET_ADDRESS"]], "ms": 0.59}
+{"id": "gretel-12007", "spans": [[87, 105, "PERSON_NAME"]], "ms": 0.48}
+{"id": "gretel-13774", "spans": [[77, 116, "CREDENTIAL"], [117, 129, "PERSON_NAME"], [153, 208, "CREDENTIAL"]], "ms": 0.18}
+{"id": "gretel-25250", "spans": [[33, 52, "PERSON_NAME"], [86, 119, "STREET_ADDRESS"], [561, 574, "PERSON_NAME"], [1037, 1050, "PERSON_NAME"], [1056, 1069, "PERSON_NAME"], [1144, 1157, "PERSON_NAME"], [1264, 1270, "LOCATION"], [1273, 1279, "LOCATION"]], "ms": 0.44}
+{"id": "gretel-2399", "spans": [[326, 335, "LOCATION"]], "ms": 0.28}
+{"id": "gretel-16348", "spans": [[54, 64, "DATE"], [115, 136, "EMAIL_ADDRESS"], [145, 166, "EMAIL_ADDRESS"], [179, 191, "PHONE_NUMBER"], [199, 211, "PERSON_NAME"], [213, 225, "PERSON_NAME"], [227, 237, "PERSON_NAME"], [428, 445, "PERSON_NAME"], [595, 607, "PERSON_NAME"], [842, 844, "PERSON_NAME"], [971, 983, "PERSON_NAME"], [1244, 1252, "PERSON_NAME"], [1352, 1364, "PERSON_NAME"]], "ms": 0.49}
+{"id": "gretel-16842", "spans": [[89, 93, "LOCATION"], [107, 129, "IBAN"], [188, 198, "PHONE_NUMBER"], [214, 222, "LOCATION"], [243, 251, "LOCATION"], [272, 280, "LOCATION"], [301, 309, "LOCATION"], [330, 338, "LOCATION"], [359, 367, "LOCATION"], [388, 396, "LOCATION"], [417, 425, "LOCATION"], [446, 454, "LOCATION"], [475, 483, "LOCATION"], [504, 512, "LOCATION"], [533, 541, "LOCATION"], [562, 570, "LOCATION"], [591, 599, "LOCATION"], [620, 628, "LOCATION"], [649, 657, "LOCATION"], [678, 686, "LOCATION"], [707, 715, "LOCATION"], [736, 744, "LOCATION"], [765, 773, "LOCATION"], [794, 802, "LOCATION"], [823, 831, "LOCATION"], [852, 860, "LOCATION"], [881, 889, "LOCATION"], [910, 918, "LOCATION"]], "ms": 0.43}
+{"id": "gretel-6468", "spans": [[142, 150, "ORGANIZATION"], [214, 226, "STREET_ADDRESS"], [228, 237, "LOCATION"], [239, 245, "LOCATION"], [295, 316, "STREET_ADDRESS"], [473, 494, "ORGANIZATION"], [2002, 2008, "LOCATION"]], "ms": 0.52}
+{"id": "gretel-7427", "spans": [[10, 16, "LOCATION"], [49, 62, "STREET_ADDRESS"], [69, 75, "LOCATION"], [122, 132, "DATE"], [225, 241, "PERSON_NAME"], [257, 263, "LOCATION"], [527, 553, "PERSON_NAME"], [555, 571, "STREET_ADDRESS"], [588, 594, "LOCATION"], [611, 627, "NATIONAL_ID"], [1017, 1027, "DATE"]], "ms": 0.46}
+{"id": "gretel-11266", "spans": [[45, 49, "PERSON_NAME"], [413, 424, "USERNAME"], [426, 448, "PERSON_NAME"], [474, 478, "PASSWORD"], [494, 508, "STREET_ADDRESS"], [531, 535, "PERSON_NAME"], [895, 917, "PERSON_NAME"]], "ms": 0.29}
+{"id": "gretel-28652", "spans": [[58, 68, "DATE"], [71, 81, "DATE"], [735, 758, "PERSON_NAME"]], "ms": 0.37}
+{"id": "gretel-9353", "spans": [[51, 61, "DATE"], [115, 152, "PERSON_NAME"], [166, 172, "PERSON_NAME"], [375, 386, "PERSON_NAME"], [490, 493, "PERSON_NAME"], [596, 623, "PERSON_NAME"], [746, 757, "PERSON_NAME"]], "ms": 0.41}
+{"id": "gretel-15024", "spans": [], "ms": 0.44}
+{"id": "gretel-11097", "spans": [[21, 54, "EMAIL_ADDRESS"], [72, 97, "EMAIL_ADDRESS"], [138, 152, "PERSON_NAME"]], "ms": 0.55}
+{"id": "gretel-9313", "spans": [[1146, 1150, "PERSON_NAME"]], "ms": 0.45}
+{"id": "gretel-7063", "spans": [[90, 101, "DATE"], [162, 173, "US_SSN"], [220, 236, "PERSON_NAME"], [278, 300, "STREET_ADDRESS"], [832, 848, "PHONE_NUMBER"]], "ms": 0.36}
+{"id": "gretel-16423", "spans": [[63, 73, "DATE"], [455, 475, "ORGANIZATION"], [991, 1011, "ORGANIZATION"], [1231, 1257, "PERSON_NAME"], [1273, 1286, "PHONE_NUMBER"]], "ms": 0.43}
+{"id": "gretel-2493", "spans": [[156, 180, "STREET_ADDRESS"], [187, 193, "LOCATION"], [195, 201, "LOCATION"], [224, 230, "LOCATION"], [262, 268, "CUSTOMER_ID"], [302, 314, "PERSON_NAME"], [330, 343, "PERSON_NAME"], [350, 356, "LOCATION"], [358, 364, "LOCATION"], [370, 381, "US_SSN"], [1036, 1066, "ORGANIZATION"], [1095, 1105, "PERSON_NAME"], [1118, 1130, "PERSON_NAME"], [1158, 1169, "PERSON_NAME"]], "ms": 0.52}
+{"id": "gretel-3940", "spans": [[0, 15, "PERSON_NAME"], [213, 223, "DATE"], [352, 366, "PERSON_NAME"]], "ms": 0.29}
+{"id": "gretel-25231", "spans": [], "ms": 0.21}
+{"id": "gretel-16276", "spans": [[282, 288, "CUSTOMER_ID"], [306, 323, "PERSON_NAME"], [350, 402, "STREET_ADDRESS"], [445, 451, "CUSTOMER_ID"], [469, 473, "PERSON_NAME"], [499, 544, "STREET_ADDRESS"], [1103, 1114, "LOCATION"]], "ms": 0.42}
+{"id": "gretel-1866", "spans": [[311, 315, "PERSON_NAME"], [1337, 1346, "PERSON_NAME"], [1360, 1369, "PERSON_NAME"], [1384, 1393, "PERSON_NAME"]], "ms": 0.41}
+{"id": "gretel-29213", "spans": [[70, 94, "PERSON_NAME"], [213, 226, "ORGANIZATION"], [243, 252, "BANK_ACCOUNT"], [994, 998, "PERSON_NAME"]], "ms": 0.65}
+{"id": "gretel-5970", "spans": [[75, 102, "PERSON_NAME"], [189, 211, "PERSON_NAME"], [626, 633, "PERSON_NAME"], [647, 669, "PERSON_NAME"], [766, 779, "PERSON_NAME"], [1057, 1070, "PERSON_NAME"], [1253, 1275, "PERSON_NAME"], [1347, 1359, "PERSON_NAME"], [1361, 1374, "PERSON_NAME"]], "ms": 0.47}
+{"id": "gretel-5835", "spans": [[140, 158, "PERSON_NAME"], [272, 290, "PERSON_NAME"], [294, 312, "PERSON_NAME"]], "ms": 0.38}
+{"id": "gretel-30950", "spans": [[64, 88, "PERSON_NAME"], [115, 126, "SE_PERSONNUMMER"], [136, 150, "STREET_ADDRESS"], [1039, 1051, "PHONE_NUMBER"]], "ms": 0.64}
+{"id": "gretel-22292", "spans": [[32, 45, "PERSON_NAME"], [424, 434, "DATE"], [960, 969, "ORGANIZATION"]], "ms": 0.47}
+{"id": "gretel-7683", "spans": [[480, 494, "PERSON_NAME"]], "ms": 0.55}
+{"id": "gretel-292", "spans": [], "ms": 0.51}
+{"id": "gretel-24270", "spans": [[29, 39, "DATE"], [147, 158, "LOCATION"], [314, 319, "LOCATION"], [570, 580, "DATE"], [781, 799, "PERSON_NAME"], [801, 824, "EMAIL_ADDRESS"], [886, 898, "PERSON_NAME"]], "ms": 0.39}
+{"id": "gretel-19557", "spans": [[85, 95, "DATE"], [138, 144, "PASSWORD"], [406, 416, "DATE"], [694, 704, "DATE"], [714, 721, "PERSON_NAME"], [744, 750, "POSTAL_CODE"], [760, 779, "STREET_ADDRESS"], [794, 806, "ORGANIZATION"], [1005, 1015, "DATE"]], "ms": 0.59}
+{"id": "gretel-18194", "spans": [[238, 252, "PERSON_NAME"], [264, 303, "IP_ADDRESS"], [332, 346, "STREET_ADDRESS"]], "ms": 0.22}
+{"id": "gretel-24745", "spans": [[275, 292, "PERSON_NAME"], [349, 363, "PERSON_NAME"], [1012, 1028, "PERSON_NAME"], [1375, 1391, "PERSON_NAME"]], "ms": 0.41}
+{"id": "gretel-7456", "spans": [[56, 73, "PERSON_NAME"], [75, 84, "PERSON_NAME"], [172, 182, "DATE"], [287, 297, "DATE"], [304, 320, "ORGANIZATION"], [329, 335, "USERNAME"], [337, 354, "PERSON_NAME"], [371, 382, "BANK_ACCOUNT"], [710, 727, "PERSON_NAME"], [739, 748, "PERSON_NAME"], [765, 794, "STREET_ADDRESS"]], "ms": 0.4}
+{"id": "gretel-12263", "spans": [[441, 456, "PERSON_NAME"], [512, 522, "DATE"], [600, 603, "PERSON_NAME"]], "ms": 0.34}
+{"id": "gretel-15982", "spans": [[309, 313, "PERSON_NAME"]], "ms": 0.4}
+{"id": "gretel-24412", "spans": [[30, 40, "DATE"], [45, 55, "DATE"], [121, 136, "PHONE_NUMBER"]], "ms": 0.42}
+{"id": "gretel-1182", "spans": [[241, 253, "PERSON_NAME"]], "ms": 0.17}
+{"id": "gretel-7251", "spans": [[442, 452, "DATE"], [486, 496, "DATE"], [530, 540, "DATE"], [574, 584, "DATE"], [878, 888, "DATE"], [922, 932, "DATE"], [966, 976, "DATE"], [1010, 1020, "DATE"], [1163, 1168, "LOCATION"]], "ms": 0.25}
+{"id": "gretel-28062", "spans": [[24, 35, "ORGANIZATION"], [39, 54, "ORGANIZATION"]], "ms": 0.35}
+{"id": "gretel-29880", "spans": [[59, 91, "CREDENTIAL"], [163, 195, "CREDENTIAL"], [214, 246, "CREDENTIAL"], [251, 261, "DATE"], [288, 320, "CREDENTIAL"], [364, 396, "CREDENTIAL"], [412, 444, "CREDENTIAL"], [471, 503, "CREDENTIAL"], [509, 519, "DATE"], [535, 549, "REFERENCE_NUMBER"]], "ms": 0.26}
+{"id": "gretel-28136", "spans": [[665, 690, "PERSON_NAME"], [737, 754, "PERSON_NAME"]], "ms": 0.46}
+{"id": "gretel-24383", "spans": [[60, 70, "DATE"], [93, 112, "PERSON_NAME"], [206, 215, "PASSPORT_NUMBER"]], "ms": 0.18}
+{"id": "gretel-454", "spans": [[270, 276, "CUSTOMER_ID"], [294, 318, "PERSON_NAME"], [393, 399, "CUSTOMER_ID"], [417, 449, "PERSON_NAME"], [552, 563, "PERSON_NAME"], [926, 955, "PERSON_NAME"], [1036, 1043, "PERSON_NAME"], [1198, 1209, "PERSON_NAME"], [1364, 1372, "PERSON_NAME"]], "ms": 0.37}
+{"id": "gretel-10279", "spans": [[132, 138, "LOCATION"], [325, 341, "PERSON_NAME"], [352, 356, "PERSON_NAME"], [388, 398, "DATE"], [439, 456, "NATIONAL_ID"], [503, 519, "PERSON_NAME"], [544, 580, "STREET_ADDRESS"], [759, 791, "STREET_ADDRESS"], [813, 823, "DATE"]], "ms": 0.37}
+{"id": "gretel-20177", "spans": [[1165, 1177, "PERSON_NAME"]], "ms": 0.42}
+{"id": "gretel-7706", "spans": [[41, 56, "PERSON_NAME"], [84, 88, "PERSON_NAME"], [161, 172, "SE_PERSONNUMMER"], [261, 276, "PERSON_NAME"], [1139, 1154, "PERSON_NAME"]], "ms": 0.48}
+{"id": "gretel-1246", "spans": [[59, 89, "PERSON_NAME"]], "ms": 0.42}
+{"id": "gretel-28953", "spans": [[73, 88, "PERSON_NAME"], [736, 745, "LOCATION"]], "ms": 0.48}
+{"id": "gretel-7613", "spans": [[20, 26, "REFERENCE_NUMBER"], [252, 272, "PERSON_NAME"], [518, 538, "PERSON_NAME"], [686, 706, "PERSON_NAME"], [763, 783, "PERSON_NAME"], [975, 995, "PERSON_NAME"], [1188, 1208, "PERSON_NAME"]], "ms": 0.32}
+{"id": "gretel-23891", "spans": [], "ms": 0.41}
+{"id": "gretel-7132", "spans": [[98, 102, "PERSON_NAME"]], "ms": 0.34}
+{"id": "gretel-26678", "spans": [[77, 89, "PERSON_NAME"], [91, 100, "PERSON_NAME"], [102, 108, "PERSON_NAME"]], "ms": 0.42}
+{"id": "gretel-30291", "spans": [[278, 284, "CUSTOMER_ID"], [302, 321, "PERSON_NAME"], [374, 387, "STREET_ADDRESS"], [455, 461, "CUSTOMER_ID"], [541, 563, "EMAIL_ADDRESS"], [952, 962, "DATE"], [997, 1007, "DATE"], [1042, 1052, "DATE"], [1206, 1216, "DATE"], [1251, 1261, "DATE"], [1296, 1306, "DATE"]], "ms": 0.35}
+{"id": "gretel-25442", "spans": [[44, 55, "STREET_ADDRESS"]], "ms": 0.05}
+{"id": "gretel-22573", "spans": [[80, 91, "ORGANIZATION"], [112, 129, "STREET_ADDRESS"], [131, 135, "LOCATION"], [137, 143, "LOCATION"], [182, 187, "PERSON_NAME"], [252, 267, "NATIONAL_ID"]], "ms": 0.47}
+{"id": "gretel-13124", "spans": [[9, 23, "ORGANIZATION"], [32, 50, "STREET_ADDRESS"], [61, 68, "POSTAL_CODE"], [77, 86, "LOCATION"], [95, 105, "DATE"], [120, 130, "PERSON_NAME"], [200, 214, "ORGANIZATION"], [383, 393, "DATE"], [480, 494, "ORGANIZATION"], [1128, 1137, "LOCATION"]], "ms": 0.46}
+{"id": "gretel-30006", "spans": [[292, 303, "PERSON_NAME"], [341, 354, "PERSON_NAME"], [373, 381, "LOCATION"], [746, 757, "ORGANIZATION"], [798, 802, "BANK_ACCOUNT"], [803, 817, "PHONE_NUMBER"], [841, 849, "SWIFT_BIC"], [877, 893, "STREET_ADDRESS"], [901, 910, "LOCATION"]], "ms": 0.39}
+{"id": "gretel-3882", "spans": [[28, 46, "PERSON_NAME"]], "ms": 0.25}
+{"id": "gretel-25007", "spans": [[38, 64, "PERSON_NAME"], [85, 111, "PERSON_NAME"], [329, 355, "PERSON_NAME"], [711, 718, "PERSON_NAME"], [732, 758, "PERSON_NAME"], [1164, 1170, "LOCATION"], [1195, 1210, "STREET_ADDRESS"], [1339, 1344, "LOCATION"]], "ms": 0.55}
+{"id": "gretel-3142", "spans": [[104, 131, "PERSON_NAME"], [134, 143, "STREET_ADDRESS"], [223, 235, "PERSON_NAME"], [325, 339, "PERSON_NAME"]], "ms": 0.55}
+{"id": "gretel-21916", "spans": [[70, 97, "PERSON_NAME"], [99, 109, "REFERENCE_NUMBER"], [118, 136, "STREET_ADDRESS"], [178, 188, "DATE"], [231, 248, "PERSON_NAME"], [252, 270, "STREET_ADDRESS"], [287, 293, "LOCATION"], [688, 698, "DATE"], [738, 752, "PERSON_NAME"]], "ms": 0.43}
+{"id": "gretel-10644", "spans": [[130, 145, "PERSON_NAME"], [162, 181, "STREET_ADDRESS"], [193, 199, "LOCATION"], [208, 214, "LOCATION"], [225, 241, "PHONE_NUMBER"], [263, 289, "EMAIL_ADDRESS"], [298, 324, "EMAIL_ADDRESS"]], "ms": 0.56}
+{"id": "gretel-428", "spans": [], "ms": 0.36}
+{"id": "gretel-21449", "spans": [[950, 953, "PERSON_NAME"], [1640, 1652, "PERSON_NAME"]], "ms": 0.49}
+{"id": "gretel-1491", "spans": [[72, 82, "DATE"], [118, 134, "PERSON_NAME"], [148, 162, "PERSON_NAME"], [172, 189, "EMAIL_ADDRESS"], [201, 225, "STREET_ADDRESS"], [264, 278, "REFERENCE_NUMBER"], [294, 331, "ORGANIZATION"], [350, 360, "DATE"], [380, 390, "DATE"], [639, 653, "ORGANIZATION"], [1106, 1117, "LOCATION"]], "ms": 0.87}
+{"id": "gretel-18517", "spans": [[618, 637, "PERSON_NAME"]], "ms": 0.51}
+{"id": "gretel-936", "spans": [[40, 55, "PERSON_NAME"], [133, 148, "STREET_ADDRESS"], [150, 156, "LOCATION"], [158, 164, "LOCATION"], [417, 428, "ORGANIZATION"], [1098, 1113, "PERSON_NAME"], [1121, 1131, "DATE"]], "ms": 0.56}
+{"id": "gretel-9987", "spans": [[0, 48, "ORGANIZATION"], [143, 164, "PERSON_NAME"], [253, 263, "DATE"]], "ms": 0.38}
+{"id": "gretel-24456", "spans": [[62, 77, "PERSON_NAME"], [136, 161, "STREET_ADDRESS"]], "ms": 0.43}
+{"id": "gretel-24184", "spans": [[202, 224, "PERSON_NAME"], [237, 257, "STREET_ADDRESS"], [285, 299, "PHONE_NUMBER"], [808, 813, "PERSON_NAME"]], "ms": 0.43}
+{"id": "gretel-6271", "spans": [[83, 95, "STREET_ADDRESS"]], "ms": 0.13}
+{"id": "gretel-2210", "spans": [[78, 95, "PERSON_NAME"], [908, 912, "PERSON_NAME"]], "ms": 0.4}
+{"id": "gretel-5348", "spans": [[50, 60, "DATE"], [203, 224, "PERSON_NAME"], [261, 269, "REFERENCE_NUMBER"], [270, 276, "LOCATION"], [496, 512, "PERSON_NAME"]], "ms": 0.52}
+{"id": "gretel-29264", "spans": [[0, 10, "DATE"], [46, 71, "PERSON_NAME"], [213, 252, "IP_ADDRESS"], [270, 280, "PERSON_NAME"], [405, 415, "DATE"], [459, 479, "PERSON_NAME"], [717, 727, "DATE"], [860, 880, "PERSON_NAME"], [941, 951, "DATE"], [995, 1015, "PERSON_NAME"], [1174, 1184, "DATE"]], "ms": 0.44}
+{"id": "gretel-15517", "spans": [[119, 136, "PERSON_NAME"], [138, 153, "STREET_ADDRESS"], [162, 176, "PERSON_NAME"], [233, 243, "DATE"], [265, 284, "STREET_ADDRESS"], [296, 302, "LOCATION"], [304, 310, "LOCATION"], [400, 419, "STREET_ADDRESS"], [431, 437, "LOCATION"], [439, 445, "LOCATION"], [970, 980, "PERSON_NAME"], [1005, 1017, "PERSON_NAME"], [1065, 1081, "PERSON_NAME"], [1083, 1098, "PHONE_NUMBER"], [1120, 1142, "EMAIL_ADDRESS"], [1151, 1173, "EMAIL_ADDRESS"], [1217, 1227, "DATE"]], "ms": 0.51}
+{"id": "gretel-6425", "spans": [[22, 43, "PERSON_NAME"], [77, 87, "DATE"], [90, 100, "DATE"]], "ms": 0.32}
+{"id": "gretel-16778", "spans": [[261, 274, "PERSON_NAME"]], "ms": 0.2}
+{"id": "gretel-5975", "spans": [[79, 89, "DATE"], [145, 155, "DATE"], [199, 214, "STREET_ADDRESS"], [265, 282, "ORGANIZATION"], [292, 317, "STREET_ADDRESS"], [386, 402, "PHONE_NUMBER"], [412, 434, "EMAIL_ADDRESS"], [443, 465, "EMAIL_ADDRESS"], [938, 946, "PERSON_NAME"], [955, 979, "EMAIL_ADDRESS"], [989, 1005, "PHONE_NUMBER"]], "ms": 0.45}
+{"id": "gretel-10986", "spans": [[44, 55, "PERSON_NAME"], [78, 87, "PASSPORT_NUMBER"], [245, 263, "PERSON_NAME"], [278, 287, "PASSPORT_NUMBER"], [299, 338, "STREET_ADDRESS"], [540, 552, "PHONE_NUMBER"], [555, 575, "EMAIL_ADDRESS"], [584, 604, "EMAIL_ADDRESS"], [895, 912, "PERSON_NAME"], [914, 924, "DATE"]], "ms": 0.38}
+{"id": "gretel-7703", "spans": [[359, 369, "DATE"], [387, 409, "PERSON_NAME"], [418, 423, "PERSON_NAME"], [436, 452, "PERSON_NAME"], [549, 559, "DATE"], [587, 618, "STREET_ADDRESS"], [659, 664, "PERSON_NAME"], [833, 843, "DATE"], [865, 879, "PERSON_NAME"], [966, 971, "PERSON_NAME"], [1065, 1075, "DATE"], [1093, 1115, "PERSON_NAME"], [1178, 1183, "PERSON_NAME"], [1347, 1357, "DATE"], [1375, 1397, "PERSON_NAME"], [1456, 1461, "PERSON_NAME"], [1632, 1642, "DATE"]], "ms": 0.49}
+{"id": "gretel-9621", "spans": [[926, 950, "CREDENTIAL"], [1234, 1244, "DATE"], [1293, 1303, "DATE"], [1352, 1362, "DATE"], [1411, 1421, "DATE"]], "ms": 0.34}
+{"id": "gretel-22949", "spans": [[93, 103, "DATE"], [154, 164, "DATE"], [215, 225, "DATE"], [276, 286, "DATE"], [337, 347, "DATE"], [410, 414, "CREDENTIAL"], [435, 445, "DATE"]], "ms": 0.38}
+{"id": "gretel-14951", "spans": [[173, 184, "SWIFT_BIC"], [231, 248, "PHONE_NUMBER"]], "ms": 0.44}
+{"id": "gretel-25915", "spans": [[90, 100, "DATE"], [186, 195, "REFERENCE_NUMBER"], [420, 431, "PERSON_NAME"], [649, 659, "DATE"]], "ms": 0.36}
+{"id": "gretel-21391", "spans": [], "ms": 0.55}
+{"id": "gretel-11396", "spans": [[85, 95, "PERSON_NAME"], [489, 499, "PERSON_NAME"]], "ms": 0.28}
+{"id": "gretel-20495", "spans": [[86, 111, "PERSON_NAME"], [200, 210, "DATE"], [346, 358, "PERSON_NAME"], [681, 690, "PERSON_NAME"], [1285, 1295, "DATE"]], "ms": 0.45}
+{"id": "gretel-30610", "spans": [[98, 102, "PERSON_NAME"], [190, 194, "PERSON_NAME"], [395, 406, "PERSON_NAME"], [410, 415, "PERSON_NAME"]], "ms": 0.44}
+{"id": "gretel-15742", "spans": [[8, 28, "PERSON_NAME"], [381, 388, "LOCATION"], [538, 556, "PERSON_NAME"], [576, 610, "STREET_ADDRESS"]], "ms": 0.34}
+{"id": "gretel-29591", "spans": [[235, 245, "DATE"], [264, 270, "LOCATION"], [479, 489, "DATE"], [518, 532, "PHONE_NUMBER"]], "ms": 0.29}
+{"id": "gretel-29261", "spans": [], "ms": 0.4}
+{"id": "gretel-13053", "spans": [[57, 80, "PERSON_NAME"], [243, 253, "DATE"], [588, 593, "PERSON_NAME"], [671, 691, "PHONE_NUMBER"], [701, 726, "EMAIL_ADDRESS"], [745, 773, "STREET_ADDRESS"], [775, 781, "LOCATION"]], "ms": 0.4}
+{"id": "gretel-11872", "spans": [[430, 435, "PERSON_NAME"]], "ms": 0.35}
+{"id": "gretel-12285", "spans": [[113, 125, "REFERENCE_NUMBER"], [288, 327, "IP_ADDRESS"], [332, 343, "US_SSN"]], "ms": 0.19}
+{"id": "gretel-6010", "spans": [[43, 53, "DATE"], [99, 124, "STREET_ADDRESS"], [126, 132, "LOCATION"], [143, 158, "PHONE_NUMBER"], [182, 197, "PERSON_NAME"], [199, 227, "STREET_ADDRESS"], [229, 235, "LOCATION"], [246, 261, "PHONE_NUMBER"], [283, 305, "PERSON_NAME"], [307, 335, "STREET_ADDRESS"], [337, 343, "LOCATION"], [354, 369, "PHONE_NUMBER"]], "ms": 0.4}
+{"id": "gretel-29065", "spans": [], "ms": 0.5}
+{"id": "gretel-21579", "spans": [[338, 356, "PERSON_NAME"], [399, 405, "LOCATION"], [407, 418, "LOCATION"], [999, 1017, "PERSON_NAME"]], "ms": 0.38}
+{"id": "gretel-18218", "spans": [[476, 482, "LOCATION"], [501, 518, "PHONE_NUMBER"], [536, 566, "EMAIL_ADDRESS"], [824, 845, "PERSON_NAME"], [865, 882, "PHONE_NUMBER"], [901, 943, "EMAIL_ADDRESS"], [1073, 1090, "PHONE_NUMBER"], [1156, 1173, "PHONE_NUMBER"]], "ms": 0.4}
+{"id": "gretel-30210", "spans": [[63, 80, "STREET_ADDRESS"], [89, 93, "LOCATION"], [103, 109, "USERNAME"], [111, 133, "PERSON_NAME"], [143, 183, "STREET_ADDRESS"], [201, 228, "BANK_ACCOUNT"], [614, 624, "DATE"], [651, 661, "DATE"], [687, 697, "DATE"], [724, 734, "DATE"], [777, 787, "DATE"], [1050, 1055, "CARD_EXPIRY"], [1061, 1064, "CARD_CVV"], [1082, 1104, "PERSON_NAME"]], "ms": 0.59}
+{"id": "gretel-1219", "spans": [], "ms": 0.49}
+{"id": "gretel-15118", "spans": [[117, 135, "PERSON_NAME"], [193, 211, "PERSON_NAME"], [337, 348, "PERSON_NAME"], [997, 1008, "PERSON_NAME"], [1377, 1388, "PERSON_NAME"]], "ms": 0.41}
+{"id": "gretel-2593", "spans": [[320, 325, "PERSON_NAME"]], "ms": 0.31}
+{"id": "gretel-22041", "spans": [[114, 124, "DATE"], [129, 139, "DATE"], [801, 810, "PERSON_NAME"], [890, 908, "PERSON_NAME"]], "ms": 0.38}
+{"id": "gretel-24654", "spans": [[60, 82, "PERSON_NAME"], [86, 111, "STREET_ADDRESS"], [128, 133, "LOCATION"], [349, 358, "BANK_ACCOUNT"], [377, 388, "SWIFT_BIC"], [397, 419, "PERSON_NAME"], [438, 476, "STREET_ADDRESS"]], "ms": 0.29}
+{"id": "gretel-15981", "spans": [], "ms": 0.43}
+{"id": "gretel-20033", "spans": [[35, 48, "ORGANIZATION"], [810, 822, "PERSON_NAME"], [838, 849, "ORGANIZATION"], [1154, 1165, "ORGANIZATION"], [1271, 1282, "ORGANIZATION"], [1468, 1480, "PERSON_NAME"]], "ms": 0.44}
+{"id": "gretel-4219", "spans": [[344, 358, "PERSON_NAME"], [384, 404, "BANK_ACCOUNT"], [847, 853, "USERNAME"], [855, 869, "PERSON_NAME"], [887, 901, "PERSON_NAME"]], "ms": 0.33}
+{"id": "gretel-8874", "spans": [[396, 402, "NATIONAL_ID"], [861, 874, "NATIONAL_ID"], [883, 906, "STREET_ADDRESS"], [920, 924, "LOCATION"]], "ms": 0.43}
+{"id": "gretel-29094", "spans": [[132, 155, "PERSON_NAME"], [305, 311, "LOCATION"]], "ms": 0.58}
+{"id": "gretel-21846", "spans": [[112, 122, "DATE"], [301, 312, "PERSON_NAME"], [317, 323, "CUSTOMER_ID"], [335, 351, "STREET_ADDRESS"], [1097, 1103, "REFERENCE_NUMBER"], [1106, 1116, "DATE"], [1155, 1161, "REFERENCE_NUMBER"], [1164, 1174, "DATE"], [1223, 1229, "REFERENCE_NUMBER"], [1232, 1242, "DATE"], [1275, 1281, "REFERENCE_NUMBER"], [1284, 1294, "DATE"], [1342, 1348, "REFERENCE_NUMBER"], [1351, 1361, "DATE"]], "ms": 0.46}
+{"id": "gretel-11337", "spans": [[112, 133, "PERSON_NAME"], [267, 273, "LOCATION"]], "ms": 0.57}
+{"id": "gretel-14894", "spans": [[220, 251, "CREDENTIAL"], [333, 360, "CREDENTIAL"], [522, 555, "CREDENTIAL"], [660, 670, "DATE"], [812, 822, "DATE"]], "ms": 0.29}
+{"id": "gretel-31102", "spans": [[63, 75, "PERSON_NAME"], [76, 89, "PERSON_NAME"], [202, 212, "DATE"], [393, 419, "STREET_ADDRESS"], [425, 432, "PERSON_NAME"]], "ms": 0.44}
+{"id": "gretel-7845", "spans": [], "ms": 0.45}
+{"id": "gretel-1632", "spans": [[149, 167, "PERSON_NAME"], [200, 215, "DRIVER_LICENSE"], [235, 247, "PERSON_NAME"], [341, 358, "STREET_ADDRESS"], [367, 376, "LOCATION"], [378, 384, "LOCATION"]], "ms": 0.56}
+{"id": "gretel-9829", "spans": [[27, 34, "ORGANIZATION"], [92, 99, "ORGANIZATION"], [659, 683, "PERSON_NAME"], [718, 731, "PERSON_NAME"], [740, 751, "PERSON_NAME"], [782, 806, "PERSON_NAME"], [932, 946, "PERSON_NAME"], [974, 986, "PERSON_NAME"], [1012, 1025, "PERSON_NAME"], [1065, 1079, "PERSON_NAME"], [1097, 1110, "PERSON_NAME"], [1132, 1146, "PERSON_NAME"]], "ms": 0.49}
+{"id": "gretel-1655", "spans": [[104, 119, "PERSON_NAME"], [121, 137, "PHONE_NUMBER"], [140, 173, "EMAIL_ADDRESS"], [182, 215, "EMAIL_ADDRESS"], [384, 396, "PERSON_NAME"]], "ms": 0.43}
+{"id": "gretel-30334", "spans": [[41, 72, "PERSON_NAME"], [335, 350, "ORGANIZATION"], [529, 543, "ORGANIZATION"], [558, 567, "LOCATION"], [569, 580, "LOCATION"], [829, 840, "LOCATION"]], "ms": 0.43}
+{"id": "gretel-15459", "spans": [[134, 139, "PERSON_NAME"], [425, 444, "STREET_ADDRESS"]], "ms": 0.36}
+{"id": "gretel-25612", "spans": [[775, 800, "PERSON_NAME"], [1405, 1420, "PHONE_NUMBER"]], "ms": 0.41}
+{"id": "gretel-26591", "spans": [[346, 366, "PERSON_NAME"], [368, 381, "STREET_ADDRESS"], [405, 417, "NATIONAL_ID"], [434, 444, "DATE"]], "ms": 0.22}
+{"id": "gretel-13748", "spans": [[129, 135, "PERSON_NAME"], [147, 160, "PERSON_NAME"], [177, 205, "STREET_ADDRESS"], [930, 950, "ORGANIZATION"]], "ms": 0.48}
+{"id": "gretel-7932", "spans": [], "ms": 0.33}
+{"id": "gretel-18998", "spans": [[122, 130, "ORGANIZATION"], [207, 214, "LOCATION"], [256, 286, "STREET_ADDRESS"], [288, 295, "LOCATION"], [324, 343, "ORGANIZATION"], [420, 427, "LOCATION"], [469, 503, "STREET_ADDRESS"], [505, 512, "LOCATION"], [727, 761, "STREET_ADDRESS"], [771, 778, "LOCATION"], [1823, 1857, "STREET_ADDRESS"]], "ms": 0.64}
+{"id": "gretel-1641", "spans": [[419, 430, "ORGANIZATION"], [439, 463, "STREET_ADDRESS"], [492, 507, "PHONE_NUMBER"], [518, 535, "EMAIL_ADDRESS"], [544, 561, "EMAIL_ADDRESS"]], "ms": 0.47}
+{"id": "gretel-21908", "spans": [[80, 111, "PERSON_NAME"], [162, 171, "NATIONAL_ID"], [229, 239, "DATE"], [263, 274, "PERSON_NAME"], [313, 317, "LOCATION"], [334, 350, "NATIONAL_ID"], [629, 650, "PERSON_NAME"], [931, 935, "LOCATION"]], "ms": 0.5}
+{"id": "gretel-20787", "spans": [], "ms": 0.67}
+{"id": "gretel-14286", "spans": [[71, 81, "DATE"], [149, 162, "PERSON_NAME"], [186, 199, "STREET_ADDRESS"], [207, 216, "LOCATION"], [254, 266, "STREET_ADDRESS"], [390, 399, "LOCATION"], [633, 639, "LOCATION"], [705, 714, "LOCATION"], [936, 949, "PERSON_NAME"]], "ms": 0.38}
+{"id": "gretel-19972", "spans": [[270, 292, "PERSON_NAME"], [339, 354, "PERSON_NAME"], [562, 584, "PERSON_NAME"], [958, 980, "PERSON_NAME"], [1313, 1335, "PERSON_NAME"]], "ms": 0.46}
+{"id": "gretel-16079", "spans": [[234, 265, "ORGANIZATION"], [308, 314, "LOCATION"], [316, 322, "LOCATION"], [335, 349, "PHONE_NUMBER"], [360, 382, "EMAIL_ADDRESS"]], "ms": 0.44}
+{"id": "gretel-3788", "spans": [[82, 92, "DATE"], [162, 189, "ORGANIZATION"], [309, 319, "DATE"], [752, 762, "DATE"], [1172, 1182, "DATE"]], "ms": 0.35}
+{"id": "gretel-14976", "spans": [], "ms": 0.55}
+{"id": "gretel-16253", "spans": [[59, 81, "PERSON_NAME"], [108, 123, "NATIONAL_ID"], [142, 155, "STREET_ADDRESS"], [195, 208, "PHONE_NUMBER"], [219, 251, "EMAIL_ADDRESS"], [260, 292, "EMAIL_ADDRESS"], [896, 910, "PERSON_NAME"], [935, 958, "EMAIL_ADDRESS"], [967, 990, "EMAIL_ADDRESS"], [1018, 1031, "PERSON_NAME"], [1053, 1078, "EMAIL_ADDRESS"], [1087, 1112, "EMAIL_ADDRESS"], [1214, 1236, "PERSON_NAME"], [1243, 1253, "DATE"]], "ms": 0.5}
+{"id": "gretel-25031", "spans": [[74, 84, "DATE"], [106, 120, "PERSON_NAME"], [124, 140, "STREET_ADDRESS"], [150, 161, "LOCATION"], [186, 206, "PERSON_NAME"], [406, 426, "PERSON_NAME"], [441, 452, "LOCATION"], [620, 630, "DATE"]], "ms": 0.31}
+{"id": "gretel-21861", "spans": [[78, 93, "PERSON_NAME"], [195, 210, "PERSON_NAME"], [212, 231, "STREET_ADDRESS"], [243, 249, "LOCATION"]], "ms": 0.42}
+{"id": "gretel-19412", "spans": [[602, 607, "PERSON_NAME"]], "ms": 0.4}
+{"id": "gretel-19011", "spans": [[488, 530, "PERSON_NAME"]], "ms": 0.26}
+{"id": "gretel-13325", "spans": [[137, 150, "STREET_ADDRESS"]], "ms": 0.15}
+{"id": "gretel-14835", "spans": [[26, 33, "LOCATION"], [35, 46, "LOCATION"], [219, 226, "LOCATION"], [228, 239, "LOCATION"], [249, 266, "PHONE_NUMBER"], [298, 318, "ORGANIZATION"], [338, 366, "STREET_ADDRESS"], [368, 379, "LOCATION"], [389, 406, "PHONE_NUMBER"], [478, 485, "LOCATION"], [487, 498, "LOCATION"]], "ms": 0.38}
+{"id": "gretel-23436", "spans": [[705, 713, "PERSON_NAME"], [781, 791, "DATE"], [865, 868, "PERSON_NAME"], [1009, 1017, "PERSON_NAME"]], "ms": 0.29}
+{"id": "gretel-273", "spans": [[10, 43, "ORGANIZATION"], [455, 481, "PERSON_NAME"], [518, 523, "LOCATION"], [866, 899, "ORGANIZATION"], [937, 947, "PERSON_NAME"]], "ms": 0.44}
+{"id": "gretel-4229", "spans": [[38, 63, "PERSON_NAME"], [110, 123, "STREET_ADDRESS"]], "ms": 0.39}
+{"id": "gretel-3955", "spans": [[375, 385, "DATE"], [1051, 1061, "PERSON_NAME"], [1081, 1088, "PERSON_NAME"], [1111, 1123, "PERSON_NAME"], [1150, 1173, "STREET_ADDRESS"]], "ms": 0.34}
+{"id": "gretel-2322", "spans": [[1049, 1079, "EMAIL_ADDRESS"], [1088, 1118, "EMAIL_ADDRESS"], [1229, 1267, "PERSON_NAME"], [1269, 1301, "STREET_ADDRESS"], [1302, 1308, "LOCATION"], [1309, 1320, "LOCATION"]], "ms": 0.44}
+{"id": "gretel-22722", "spans": [[355, 362, "POSTAL_CODE"], [371, 380, "LOCATION"], [557, 575, "PERSON_NAME"]], "ms": 0.45}
+{"id": "gretel-10430", "spans": [], "ms": 0.4}
+{"id": "gretel-22824", "spans": [[32, 46, "ORGANIZATION"], [50, 68, "ORGANIZATION"], [241, 253, "PERSON_NAME"], [405, 419, "ORGANIZATION"], [432, 443, "SWIFT_BIC"], [737, 750, "PERSON_NAME"], [1037, 1053, "PERSON_NAME"]], "ms": 0.53}
+{"id": "gretel-13511", "spans": [[121, 142, "PERSON_NAME"], [244, 271, "STREET_ADDRESS"]], "ms": 0.15}
+{"id": "gretel-10520", "spans": [[94, 104, "DATE"], [113, 125, "PERSON_NAME"]], "ms": 0.13}
+{"id": "gretel-29649", "spans": [], "ms": 0.36}
+{"id": "gretel-22088", "spans": [[91, 121, "PERSON_NAME"], [236, 245, "BANK_ACCOUNT"], [319, 337, "PASSWORD"], [611, 618, "LOCATION"], [885, 892, "LOCATION"]], "ms": 0.66}
+{"id": "gretel-30463", "spans": [[34, 67, "PERSON_NAME"], [75, 82, "PERSON_NAME"], [108, 118, "DATE"], [148, 158, "DATE"], [275, 285, "DATE"], [306, 316, "DATE"], [341, 351, "DATE"], [371, 381, "DATE"], [434, 438, "PERSON_NAME"], [440, 450, "DATE"], [470, 480, "DATE"], [499, 509, "DATE"], [565, 575, "DATE"], [632, 642, "DATE"], [662, 672, "DATE"], [692, 702, "DATE"]], "ms": 0.61}
+{"id": "gretel-26983", "spans": [[467, 484, "ORGANIZATION"], [527, 533, "LOCATION"]], "ms": 0.54}
+{"id": "gretel-9568", "spans": [[256, 266, "DATE"]], "ms": 0.21}
+{"id": "gretel-5359", "spans": [[386, 392, "LOCATION"], [580, 587, "PERSON_NAME"], [649, 656, "PERSON_NAME"], [737, 744, "PERSON_NAME"]], "ms": 0.48}
+{"id": "gretel-17113", "spans": [[94, 109, "PERSON_NAME"], [246, 268, "PERSON_NAME"], [270, 291, "STREET_ADDRESS"], [305, 311, "LOCATION"], [870, 883, "PERSON_NAME"], [1401, 1407, "LOCATION"], [1500, 1515, "PERSON_NAME"]], "ms": 0.49}
+{"id": "gretel-9584", "spans": [[53, 67, "PERSON_NAME"], [115, 119, "BANK_ACCOUNT"], [573, 587, "PERSON_NAME"], [597, 611, "STREET_ADDRESS"], [623, 627, "ORGANIZATION"], [634, 638, "BANK_ACCOUNT"], [934, 945, "LOCATION"]], "ms": 0.46}
+{"id": "gretel-28309", "spans": [[48, 58, "DATE"], [69, 79, "DATE"], [93, 109, "PERSON_NAME"], [127, 140, "PERSON_NAME"], [161, 177, "NATIONAL_ID"], [297, 313, "PERSON_NAME"]], "ms": 0.56}
+{"id": "gretel-27544", "spans": [[32, 38, "PERSON_NAME"], [55, 61, "LOCATION"], [246, 252, "PERSON_NAME"], [320, 326, "LOCATION"]], "ms": 0.2}
+{"id": "gretel-4039", "spans": [[71, 77, "LOCATION"], [79, 85, "LOCATION"]], "ms": 0.46}
+{"id": "gretel-27123", "spans": [[31, 41, "DATE"], [45, 55, "DATE"], [67, 81, "STREET_ADDRESS"]], "ms": 0.44}
+{"id": "gretel-8925", "spans": [[94, 118, "EMAIL_ADDRESS"], [137, 155, "ORGANIZATION"], [258, 264, "REFERENCE_NUMBER"], [453, 459, "REFERENCE_NUMBER"], [576, 587, "PERSON_NAME"], [642, 648, "REFERENCE_NUMBER"], [801, 808, "PERSON_NAME"]], "ms": 0.31}
+{"id": "gretel-10880", "spans": [[186, 196, "DATE"], [314, 322, "PERSON_NAME"], [459, 469, "DATE"], [683, 711, "EMAIL_ADDRESS"], [720, 748, "EMAIL_ADDRESS"], [751, 754, "PERSON_NAME"], [939, 949, "DATE"], [1025, 1028, "USERNAME"], [1301, 1306, "PERSON_NAME"]], "ms": 0.48}
+{"id": "gretel-3394", "spans": [[59, 69, "REFERENCE_NUMBER"], [124, 129, "PERSON_NAME"], [221, 234, "PERSON_NAME"]], "ms": 0.23}
+{"id": "gretel-17552", "spans": [[235, 252, "ORGANIZATION"], [507, 530, "ORGANIZATION"], [1122, 1126, "PERSON_NAME"], [1583, 1597, "PHONE_NUMBER"]], "ms": 0.47}
+{"id": "gretel-25284", "spans": [[231, 245, "ORGANIZATION"], [260, 267, "LOCATION"], [288, 322, "STREET_ADDRESS"], [324, 331, "LOCATION"], [366, 390, "ORGANIZATION"], [416, 459, "STREET_ADDRESS"], [620, 646, "STREET_ADDRESS"], [648, 662, "LOCATION"], [1560, 1566, "LOCATION"]], "ms": 0.72}
+{"id": "gretel-30070", "spans": [[606, 613, "PERSON_NAME"], [968, 975, "PERSON_NAME"], [1271, 1278, "PERSON_NAME"]], "ms": 0.43}
+{"id": "gretel-20149", "spans": [], "ms": 0.38}
+{"id": "gretel-22833", "spans": [[105, 134, "PERSON_NAME"], [720, 730, "DATE"], [1026, 1051, "PERSON_NAME"], [1053, 1063, "DATE"]], "ms": 0.33}
+{"id": "gretel-15004", "spans": [[76, 99, "EMAIL_ADDRESS"]], "ms": 0.11}
+{"id": "gretel-2072", "spans": [[52, 76, "PERSON_NAME"], [85, 102, "STREET_ADDRESS"], [193, 203, "DATE"], [232, 242, "DATE"], [347, 371, "PERSON_NAME"], [381, 390, "BANK_ACCOUNT"], [462, 471, "BANK_ACCOUNT"], [491, 501, "DATE"], [647, 672, "ORGANIZATION"]], "ms": 0.28}
+{"id": "gretel-462", "spans": [[67, 81, "PERSON_NAME"], [93, 119, "STREET_ADDRESS"]], "ms": 0.09}
+{"id": "gretel-3335", "spans": [[145, 163, "PERSON_NAME"], [187, 211, "STREET_ADDRESS"], [1377, 1395, "PERSON_NAME"], [1538, 1556, "PERSON_NAME"]], "ms": 0.5}
+{"id": "gretel-24672", "spans": [[147, 165, "PERSON_NAME"], [258, 272, "PERSON_NAME"], [647, 662, "PERSON_NAME"], [669, 673, "BANK_ACCOUNT"], [674, 688, "PHONE_NUMBER"], [816, 831, "PERSON_NAME"], [840, 863, "EMAIL_ADDRESS"], [873, 891, "PHONE_NUMBER"]], "ms": 0.45}
+{"id": "gretel-28510", "spans": [[123, 147, "IBAN"]], "ms": 0.13}
+{"id": "gretel-28359", "spans": [[226, 248, "IBAN"], [665, 676, "USERNAME"]], "ms": 0.33}
+{"id": "gretel-30275", "spans": [[89, 101, "PERSON_NAME"], [104, 139, "STREET_ADDRESS"]], "ms": 0.1}
+{"id": "gretel-30277", "spans": [[160, 179, "NATIONAL_ID"], [241, 270, "CREDENTIAL"], [310, 342, "CREDENTIAL"], [403, 435, "CREDENTIAL"], [492, 524, "CREDENTIAL"]], "ms": 0.32}
+{"id": "gretel-26772", "spans": [[348, 360, "NATIONAL_ID"], [480, 496, "STREET_ADDRESS"]], "ms": 0.36}
+{"id": "gretel-18576", "spans": [[44, 59, "HEALTH_PLAN_ID"], [133, 151, "PERSON_NAME"], [204, 231, "ORGANIZATION"], [340, 358, "PERSON_NAME"], [359, 375, "STREET_ADDRESS"], [385, 394, "LOCATION"], [396, 402, "LOCATION"], [1415, 1421, "LOCATION"], [1506, 1515, "LOCATION"], [1517, 1523, "LOCATION"], [1664, 1691, "IBAN"], [1706, 1717, "PHONE_NUMBER"]], "ms": 0.56}
+{"id": "gretel-27743", "spans": [[71, 80, "REFERENCE_NUMBER"], [93, 103, "DATE"], [126, 143, "ORGANIZATION"], [165, 174, "LOCATION"], [211, 228, "ORGANIZATION"], [250, 259, "LOCATION"], [299, 323, "ORGANIZATION"], [324, 338, "STREET_ADDRESS"], [836, 853, "ORGANIZATION"], [875, 884, "LOCATION"], [931, 941, "DATE"], [1015, 1024, "REFERENCE_NUMBER"]], "ms": 0.38}
+{"id": "gretel-5169", "spans": [[104, 128, "PERSON_NAME"], [130, 149, "STREET_ADDRESS"], [161, 167, "LOCATION"], [176, 182, "LOCATION"], [242, 252, "DATE"], [299, 309, "DATE"], [356, 375, "STREET_ADDRESS"], [387, 393, "LOCATION"], [402, 408, "LOCATION"], [740, 762, "ORGANIZATION"], [947, 969, "ORGANIZATION"], [1077, 1091, "PERSON_NAME"]], "ms": 0.46}
+{"id": "gretel-4890", "spans": [[136, 145, "LOCATION"], [495, 504, "LOCATION"]], "ms": 0.39}
+{"id": "gretel-20570", "spans": [[103, 127, "PERSON_NAME"], [143, 167, "PERSON_NAME"], [168, 190, "STREET_ADDRESS"], [197, 203, "LOCATION"], [205, 216, "LOCATION"], [226, 261, "EMAIL_ADDRESS"], [270, 305, "EMAIL_ADDRESS"], [316, 333, "PHONE_NUMBER"], [350, 362, "PERSON_NAME"]], "ms": 0.52}
+{"id": "gretel-19718", "spans": [[706, 720, "PERSON_NAME"], [818, 832, "PERSON_NAME"]], "ms": 0.46}
+{"id": "gretel-1584", "spans": [], "ms": 0.48}
+{"id": "gretel-6013", "spans": [[67, 79, "PERSON_NAME"], [238, 262, "STREET_ADDRESS"], [631, 657, "PERSON_NAME"]], "ms": 0.22}
+{"id": "gretel-27468", "spans": [[278, 285, "PERSON_NAME"], [293, 304, "PERSON_NAME"], [320, 330, "DATE_OF_BIRTH"], [340, 350, "STREET_ADDRESS"], [357, 364, "POSTAL_CODE"]], "ms": 0.44}
+{"id": "gretel-20082", "spans": [[89, 110, "ORGANIZATION"], [167, 174, "LOCATION"], [193, 204, "LOCATION"], [215, 233, "PERSON_NAME"], [267, 281, "PERSON_NAME"], [351, 369, "PERSON_NAME"], [403, 417, "PERSON_NAME"], [629, 668, "IP_ADDRESS"], [697, 704, "LOCATION"], [706, 717, "LOCATION"], [729, 737, "LOCATION"], [771, 796, "ORGANIZATION"], [1098, 1105, "LOCATION"], [1111, 1121, "DATE"], [1123, 1144, "ORGANIZATION"], [1250, 1271, "ORGANIZATION"], [1322, 1329, "LOCATION"], [1345, 1352, "LOCATION"]], "ms": 0.48}
+{"id": "gretel-22417", "spans": [[138, 144, "PERSON_NAME"], [154, 177, "STREET_ADDRESS"], [197, 220, "EMAIL_ADDRESS"], [229, 252, "EMAIL_ADDRESS"], [256, 266, "DATE"], [278, 288, "DATE"], [304, 309, "PERSON_NAME"], [312, 340, "STREET_ADDRESS"], [360, 384, "EMAIL_ADDRESS"], [393, 417, "EMAIL_ADDRESS"], [421, 431, "DATE"], [443, 453, "DATE"], [469, 475, "PERSON_NAME"], [478, 504, "STREET_ADDRESS"], [524, 549, "EMAIL_ADDRESS"], [558, 583, "EMAIL_ADDRESS"], [587, 597, "DATE"], [609, 619, "DATE"], [636, 642, "PERSON_NAME"], [688, 714, "EMAIL_ADDRESS"], [723, 749, "EMAIL_ADDRESS"], [753, 763, "DATE"], [775, 785, "DATE"], [792, 798, "PERSON_NAME"], [801, 807, "PERSON_NAME"], [810, 826, "STREET_ADDRESS"], [846, 871, "EMAIL_ADDRESS"], [880, 905, "EMAIL_ADDRESS"], [909, 919, "DATE"], [931, 941, "DATE"], [948, 955, "PERSON_NAME"], [958, 963, "PERSON_NAME"], [966, 986, "STREET_ADDRESS"]], "ms": 0.55}
+{"id": "gretel-31443", "spans": [[275, 285, "DATE"], [349, 360, "PERSON_NAME"], [398, 404, "LOCATION"], [676, 699, "EMAIL_ADDRESS"], [708, 731, "EMAIL_ADDRESS"], [753, 767, "PHONE_NUMBER"], [1003, 1026, "EMAIL_ADDRESS"], [1035, 1058, "EMAIL_ADDRESS"]], "ms": 0.37}
+{"id": "gretel-12358", "spans": [[42, 59, "PERSON_NAME"], [111, 134, "BANK_ACCOUNT"], [280, 290, "DATE"], [374, 384, "DATE"], [429, 439, "DATE"], [486, 496, "DATE"], [547, 557, "DATE"], [607, 617, "DATE"], [669, 679, "DATE"], [730, 740, "DATE"], [926, 936, "DATE"]], "ms": 0.45}
+{"id": "gretel-31061", "spans": [], "ms": 0.49}
+{"id": "gretel-3184", "spans": [[468, 483, "PERSON_NAME"], [510, 541, "STREET_ADDRESS"], [1021, 1043, "IBAN"]], "ms": 0.41}
+{"id": "gretel-27047", "spans": [[0, 4, "PERSON_NAME"], [197, 207, "DATE"], [257, 271, "STREET_ADDRESS"], [629, 645, "EMAIL_ADDRESS"], [654, 670, "EMAIL_ADDRESS"], [706, 733, "ORGANIZATION"]], "ms": 0.33}
+{"id": "gretel-3279", "spans": [[202, 225, "PERSON_NAME"], [231, 257, "STREET_ADDRESS"], [263, 293, "CREDENTIAL"], [320, 350, "CREDENTIAL"], [356, 385, "CREDENTIAL"], [524, 553, "CREDENTIAL"]], "ms": 0.22}
+{"id": "gretel-18163", "spans": [[0, 16, "PERSON_NAME"], [47, 57, "DATE"], [102, 126, "STREET_ADDRESS"], [134, 138, "LOCATION"], [146, 152, "LOCATION"], [192, 216, "STREET_ADDRESS"], [224, 228, "LOCATION"], [236, 242, "LOCATION"], [495, 509, "PERSON_NAME"], [511, 526, "PHONE_NUMBER"], [536, 559, "EMAIL_ADDRESS"], [568, 591, "EMAIL_ADDRESS"], [1042, 1056, "ORGANIZATION"], [1057, 1090, "STREET_ADDRESS"], [1092, 1098, "LOCATION"], [1104, 1118, "PHONE_NUMBER"], [1126, 1140, "PHONE_NUMBER"], [1150, 1166, "EMAIL_ADDRESS"]], "ms": 0.44}
+{"id": "gretel-10881", "spans": [[1487, 1504, "STREET_ADDRESS"], [1513, 1537, "EMAIL_ADDRESS"], [1538, 1554, "PHONE_NUMBER"]], "ms": 0.46}
+{"id": "gretel-14061", "spans": [[52, 57, "PERSON_NAME"], [1342, 1363, "PERSON_NAME"]], "ms": 0.44}
+{"id": "gretel-10648", "spans": [[175, 184, "LOCATION"], [224, 247, "PERSON_NAME"], [423, 438, "PERSON_NAME"], [464, 487, "PERSON_NAME"], [526, 541, "PERSON_NAME"], [766, 789, "PERSON_NAME"], [804, 819, "PERSON_NAME"], [899, 908, "PERSON_NAME"], [951, 960, "PERSON_NAME"], [1042, 1051, "PERSON_NAME"], [1096, 1111, "PERSON_NAME"], [1118, 1127, "PERSON_NAME"], [1297, 1306, "PERSON_NAME"]], "ms": 0.47}
+{"id": "gretel-27271", "spans": [[170, 193, "PERSON_NAME"], [208, 218, "CUSTOMER_ID"], [245, 261, "STREET_ADDRESS"], [1156, 1166, "DATE"]], "ms": 0.4}
+{"id": "gretel-17960", "spans": [[471, 478, "PERSON_NAME"]], "ms": 0.18}
+{"id": "gretel-21018", "spans": [[199, 229, "ORGANIZATION"], [398, 422, "IBAN"]], "ms": 0.31}
+{"id": "gretel-28434", "spans": [[29, 43, "IP_ADDRESS"], [47, 62, "ORGANIZATION"], [112, 132, "PERSON_NAME"], [135, 149, "STREET_ADDRESS"], [165, 174, "LOCATION"], [176, 182, "LOCATION"], [354, 369, "ORGANIZATION"], [374, 389, "ORGANIZATION"], [419, 433, "IP_ADDRESS"], [634, 640, "USERNAME"], [645, 665, "PERSON_NAME"], [693, 707, "STREET_ADDRESS"], [723, 732, "LOCATION"], [734, 740, "LOCATION"]], "ms": 0.33}
+{"id": "gretel-30012", "spans": [[349, 355, "LOCATION"]], "ms": 0.42}
+{"id": "gretel-25807", "spans": [[902, 928, "STREET_ADDRESS"], [952, 970, "PERSON_NAME"]], "ms": 0.29}
+{"id": "gretel-10424", "spans": [[126, 140, "PERSON_NAME"], [158, 188, "STREET_ADDRESS"], [190, 196, "LOCATION"], [207, 222, "PHONE_NUMBER"], [244, 265, "EMAIL_ADDRESS"], [274, 295, "EMAIL_ADDRESS"]], "ms": 0.44}
+{"id": "gretel-6132", "spans": [], "ms": 0.29}
+{"id": "gretel-5936", "spans": [[28, 38, "DATE"], [50, 62, "PERSON_NAME"], [72, 94, "EMAIL_ADDRESS"], [103, 125, "EMAIL_ADDRESS"], [726, 732, "PASSWORD"], [776, 786, "PERSON_NAME"]], "ms": 0.4}
+{"id": "gretel-26964", "spans": [[133, 144, "PERSON_NAME"]], "ms": 0.45}
+{"id": "gretel-27438", "spans": [[48, 65, "PERSON_NAME"], [147, 171, "STREET_ADDRESS"], [173, 185, "PERSON_NAME"], [265, 290, "PERSON_NAME"], [293, 317, "STREET_ADDRESS"], [324, 338, "PERSON_NAME"], [361, 372, "US_ITIN"]], "ms": 0.4}
+{"id": "gretel-29384", "spans": [[207, 219, "IN_AADHAAR"], [220, 232, "IN_AADHAAR"], [293, 309, "ORGANIZATION"], [318, 330, "IN_AADHAAR"], [331, 343, "IN_AADHAAR"], [815, 825, "DATE"]], "ms": 0.35}
+{"id": "gretel-7343", "spans": [[49, 65, "DATE"], [102, 107, "PERSON_NAME"], [119, 124, "PERSON_NAME"], [141, 160, "STREET_ADDRESS"], [276, 296, "PERSON_NAME"], [478, 489, "PERSON_NAME"], [547, 558, "PERSON_NAME"], [674, 685, "PERSON_NAME"], [781, 792, "PERSON_NAME"], [889, 900, "PERSON_NAME"], [1244, 1255, "PERSON_NAME"]], "ms": 0.57}
+{"id": "gretel-13602", "spans": [[0, 10, "DATE"], [117, 127, "DATE"], [147, 163, "PERSON_NAME"], [210, 220, "DATE"], [390, 400, "DATE"], [420, 436, "PERSON_NAME"], [465, 480, "FR_NIR"], [483, 493, "DATE"], [582, 599, "STREET_ADDRESS"], [620, 630, "DATE"], [650, 666, "PERSON_NAME"], [691, 701, "DATE"], [1061, 1071, "DATE"], [1091, 1107, "PERSON_NAME"]], "ms": 0.45}
+{"id": "gretel-7272", "spans": [[307, 340, "CREDENTIAL"], [515, 519, "PERSON_NAME"], [562, 567, "PERSON_NAME"], [743, 753, "DATE"], [946, 956, "DATE"]], "ms": 0.43}
+{"id": "gretel-7621", "spans": [[412, 429, "PERSON_NAME"]], "ms": 0.51}
+{"id": "gretel-3419", "spans": [[321, 331, "DATE"], [715, 729, "PERSON_NAME"]], "ms": 0.28}
+{"id": "gretel-30965", "spans": [[100, 110, "DATE_OF_BIRTH"], [204, 219, "STREET_ADDRESS"], [225, 230, "POSTAL_CODE"], [236, 242, "LOCATION"], [270, 288, "EMAIL_ADDRESS"], [298, 308, "PHONE_NUMBER"], [342, 353, "ORGANIZATION"]], "ms": 0.53}
+{"id": "gretel-8960", "spans": [[310, 327, "STREET_ADDRESS"], [346, 360, "PHONE_NUMBER"], [385, 401, "EMAIL_ADDRESS"], [410, 426, "EMAIL_ADDRESS"], [457, 480, "PERSON_NAME"]], "ms": 0.44}
+{"id": "gretel-21114", "spans": [[106, 141, "ORGANIZATION"], [227, 245, "ORGANIZATION"], [270, 288, "ORGANIZATION"], [517, 526, "CUSTOMER_ID"], [563, 573, "PERSON_NAME"], [1997, 2023, "STREET_ADDRESS"]], "ms": 0.57}
+{"id": "gretel-16671", "spans": [[50, 55, "PERSON_NAME"], [126, 139, "DATE"], [196, 215, "PERSON_NAME"], [686, 702, "STREET_ADDRESS"], [934, 947, "PERSON_NAME"]], "ms": 0.35}
+{"id": "gretel-10577", "spans": [[206, 216, "DATE"], [220, 230, "DATE"]], "ms": 0.46}
+{"id": "gretel-29625", "spans": [[37, 74, "PERSON_NAME"], [76, 86, "DATE"], [88, 100, "PERSON_NAME"]], "ms": 0.58}
+{"id": "gretel-20333", "spans": [[375, 388, "PERSON_NAME"], [449, 469, "EMAIL_ADDRESS"], [481, 501, "PERSON_NAME"], [1008, 1021, "PERSON_NAME"], [1399, 1405, "LOCATION"]], "ms": 0.43}
+{"id": "gretel-20839", "spans": [[185, 214, "ORGANIZATION"], [871, 886, "PERSON_NAME"]], "ms": 0.45}
+{"id": "gretel-29973", "spans": [[144, 152, "LOCATION"], [181, 189, "LOCATION"], [204, 212, "LOCATION"], [306, 314, "LOCATION"], [343, 351, "LOCATION"], [371, 381, "DATE"], [396, 404, "LOCATION"], [419, 427, "LOCATION"], [433, 443, "DATE"], [458, 466, "LOCATION"], [580, 588, "LOCATION"], [641, 660, "PERSON_NAME"], [800, 815, "DATE"]], "ms": 0.28}
+{"id": "gretel-12443", "spans": [[229, 240, "US_SSN"], [270, 284, "PERSON_NAME"]], "ms": 0.45}
+{"id": "gretel-9266", "spans": [[222, 232, "DATE"], [254, 266, "PERSON_NAME"], [323, 333, "DATE"], [426, 436, "DATE"], [458, 462, "PERSON_NAME"], [528, 538, "DATE"], [629, 639, "DATE"], [732, 742, "DATE"], [912, 922, "DATE"], [1046, 1056, "DATE"], [1255, 1268, "ORGANIZATION"]], "ms": 0.51}
+{"id": "gretel-5707", "spans": [[90, 119, "PERSON_NAME"]], "ms": 0.44}
+{"id": "gretel-16311", "spans": [[397, 407, "DATE"], [596, 606, "DATE"], [705, 717, "ORGANIZATION"], [871, 881, "DATE"], [1176, 1186, "DATE"]], "ms": 0.45}
+{"id": "gretel-13685", "spans": [[110, 123, "ORGANIZATION"]], "ms": 0.27}
+{"id": "gretel-22225", "spans": [], "ms": 0.43}
+{"id": "gretel-10583", "spans": [[41, 47, "PERSON_NAME"], [87, 92, "PERSON_NAME"], [114, 120, "PERSON_NAME"], [123, 129, "PERSON_NAME"], [150, 156, "PERSON_NAME"], [159, 163, "PERSON_NAME"], [229, 235, "PERSON_NAME"], [238, 244, "PERSON_NAME"], [271, 278, "PERSON_NAME"], [281, 285, "PERSON_NAME"], [319, 327, "PERSON_NAME"], [352, 358, "PERSON_NAME"]], "ms": 0.31}
+{"id": "gretel-12407", "spans": [], "ms": 0.44}
+{"id": "gretel-7920", "spans": [[538, 545, "LOCATION"], [1004, 1012, "LOCATION"], [1336, 1343, "LOCATION"], [1419, 1426, "LOCATION"]], "ms": 0.69}
+{"id": "gretel-15382", "spans": [[30, 40, "DATE"], [180, 197, "PERSON_NAME"], [253, 267, "PHONE_NUMBER"]], "ms": 0.41}
+{"id": "gretel-31316", "spans": [[123, 133, "ORGANIZATION"], [406, 416, "DATE_OF_BIRTH"], [492, 507, "STREET_ADDRESS"], [513, 518, "POSTAL_CODE"], [524, 530, "LOCATION"], [539, 557, "EMAIL_ADDRESS"], [567, 578, "PHONE_NUMBER"], [615, 626, "ORGANIZATION"], [665, 675, "DATE"], [990, 995, "LOCATION"]], "ms": 0.52}
+{"id": "gretel-1281", "spans": [[763, 775, "PERSON_NAME"], [930, 943, "PERSON_NAME"], [962, 984, "STREET_ADDRESS"]], "ms": 0.47}
+{"id": "gretel-25313", "spans": [], "ms": 0.52}
+{"id": "gretel-16332", "spans": [[131, 151, "ORGANIZATION"], [164, 184, "PERSON_NAME"], [203, 216, "STREET_ADDRESS"], [219, 225, "PERSON_NAME"], [229, 249, "PERSON_NAME"], [383, 396, "STREET_ADDRESS"], [398, 404, "LOCATION"], [762, 782, "PERSON_NAME"], [1308, 1314, "PERSON_NAME"], [1318, 1338, "PERSON_NAME"]], "ms": 0.58}
+{"id": "gretel-7780", "spans": [[74, 94, "ORGANIZATION"], [116, 138, "STREET_ADDRESS"], [140, 146, "LOCATION"], [252, 266, "PERSON_NAME"], [316, 329, "PERSON_NAME"], [338, 344, "LOCATION"], [348, 358, "DATE"], [374, 400, "STREET_ADDRESS"], [402, 408, "LOCATION"], [425, 441, "NATIONAL_ID"]], "ms": 0.6}
+{"id": "gretel-971", "spans": [[88, 107, "CREDIT_CARD"], [113, 129, "PERSON_NAME"], [189, 207, "PERSON_NAME"], [299, 318, "CREDIT_CARD"], [329, 346, "STREET_ADDRESS"], [352, 358, "LOCATION"], [389, 407, "PERSON_NAME"], [448, 466, "PERSON_NAME"], [855, 871, "PERSON_NAME"], [917, 926, "BANK_ACCOUNT"], [965, 973, "PERSON_NAME"], [985, 990, "LOCATION"], [995, 1000, "LOCATION"]], "ms": 0.37}
+{"id": "gretel-24057", "spans": [[54, 80, "CREDENTIAL"], [140, 152, "STREET_ADDRESS"], [503, 517, "PERSON_NAME"], [544, 554, "BANK_ACCOUNT"]], "ms": 0.22}
+{"id": "gretel-16261", "spans": [[328, 334, "LOCATION"], [336, 342, "LOCATION"], [748, 754, "LOCATION"], [757, 763, "LOCATION"], [1125, 1147, "EMAIL_ADDRESS"], [1148, 1163, "PHONE_NUMBER"]], "ms": 0.43}
+{"id": "gretel-30546", "spans": [[4, 11, "LOCATION"], [823, 836, "PERSON_NAME"]], "ms": 0.41}
+{"id": "gretel-12557", "spans": [[71, 82, "PERSON_NAME"], [85, 95, "DATE"]], "ms": 0.11}
+{"id": "gretel-4091", "spans": [[98, 113, "ORGANIZATION"], [134, 156, "STREET_ADDRESS"], [158, 164, "LOCATION"], [448, 463, "ORGANIZATION"], [681, 699, "PERSON_NAME"]], "ms": 0.46}
+{"id": "gretel-2965", "spans": [[20, 41, "PERSON_NAME"]], "ms": 0.3}
+{"id": "gretel-9807", "spans": [[1506, 1527, "PERSON_NAME"]], "ms": 0.41}
+{"id": "gretel-31163", "spans": [[104, 115, "LOCATION"], [184, 201, "PERSON_NAME"], [218, 225, "PERSON_NAME"], [239, 251, "PERSON_NAME"], [269, 281, "PERSON_NAME"], [299, 310, "PERSON_NAME"], [331, 340, "PERSON_NAME"], [359, 368, "PERSON_NAME"], [388, 403, "PERSON_NAME"], [419, 426, "PERSON_NAME"], [446, 460, "PERSON_NAME"], [477, 488, "PERSON_NAME"], [504, 510, "PERSON_NAME"], [532, 536, "PERSON_NAME"], [552, 564, "PERSON_NAME"], [601, 605, "PERSON_NAME"], [640, 648, "PERSON_NAME"], [756, 765, "ORGANIZATION"]], "ms": 0.39}
+{"id": "gretel-7743", "spans": [[0, 16, "PERSON_NAME"], [17, 33, "PERSON_NAME"], [994, 1021, "STREET_ADDRESS"]], "ms": 0.38}
+{"id": "gretel-19110", "spans": [[135, 140, "PERSON_NAME"], [184, 199, "ORGANIZATION"], [1958, 1969, "LOCATION"]], "ms": 0.54}
+{"id": "gretel-21428", "spans": [[210, 251, "ORGANIZATION"], [293, 300, "LOCATION"], [313, 332, "LOCATION"], [342, 348, "LOCATION"], [377, 402, "PERSON_NAME"], [416, 424, "CUSTOMER_ID"], [442, 451, "PASSPORT_NUMBER"], [465, 495, "STREET_ADDRESS"], [1118, 1148, "STREET_ADDRESS"]], "ms": 0.55}
+{"id": "gretel-26394", "spans": [[385, 388, "PERSON_NAME"], [459, 473, "CUSTOMER_ID"], [528, 547, "EMAIL_ADDRESS"], [657, 660, "PERSON_NAME"], [731, 745, "CUSTOMER_ID"], [800, 815, "EMAIL_ADDRESS"]], "ms": 0.33}
+{"id": "gretel-7175", "spans": [[247, 262, "ORGANIZATION"], [282, 304, "STREET_ADDRESS"], [306, 312, "LOCATION"]], "ms": 0.25}
+{"id": "gretel-27680", "spans": [[122, 128, "LOCATION"], [134, 159, "CREDENTIAL"], [197, 203, "LOCATION"], [209, 225, "ORGANIZATION"], [231, 237, "LOCATION"], [544, 573, "ORGANIZATION"], [626, 632, "LOCATION"]], "ms": 0.18}
+{"id": "gretel-28008", "spans": [[27, 52, "CREDENTIAL"], [58, 69, "STREET_ADDRESS"], [120, 130, "DATE"], [164, 174, "REFERENCE_NUMBER"], [247, 258, "STREET_ADDRESS"], [333, 384, "CREDENTIAL"], [385, 433, "CREDENTIAL"], [434, 484, "CREDENTIAL"], [485, 518, "CREDENTIAL"]], "ms": 0.22}
+{"id": "gretel-1005", "spans": [[46, 52, "LOCATION"], [54, 60, "LOCATION"], [171, 203, "PERSON_NAME"], [205, 216, "STREET_ADDRESS"], [228, 234, "LOCATION"], [236, 242, "LOCATION"], [258, 262, "PERSON_NAME"], [949, 953, "PERSON_NAME"], [1391, 1395, "PERSON_NAME"]], "ms": 0.48}
+{"id": "gretel-27443", "spans": [[292, 304, "STREET_ADDRESS"], [323, 356, "EMAIL_ADDRESS"], [601, 634, "EMAIL_ADDRESS"], [736, 748, "STREET_ADDRESS"]], "ms": 0.28}
+{"id": "gretel-14233", "spans": [[90, 114, "PERSON_NAME"], [134, 144, "DATE"], [147, 157, "DATE"], [325, 335, "DATE"], [369, 379, "DATE"], [409, 419, "DATE"], [453, 463, "DATE"], [672, 682, "DATE"], [700, 710, "DATE"], [776, 797, "EMAIL_ADDRESS"], [807, 820, "PHONE_NUMBER"], [855, 864, "LOCATION"]], "ms": 0.46}
+{"id": "gretel-29451", "spans": [], "ms": 0.35}
+{"id": "gretel-14471", "spans": [[392, 404, "PERSON_NAME"], [625, 635, "DATE"]], "ms": 0.5}
+{"id": "gretel-8943", "spans": [[0, 4, "PERSON_NAME"], [35, 39, "PERSON_NAME"], [72, 82, "DATE"], [195, 213, "STREET_ADDRESS"], [235, 239, "PERSON_NAME"], [364, 368, "PERSON_NAME"], [461, 471, "DATE"], [475, 485, "DATE"], [920, 930, "DATE"]], "ms": 0.55}
+{"id": "gretel-9389", "spans": [[71, 102, "PERSON_NAME"], [137, 147, "DATE"], [317, 327, "DATE"], [341, 351, "DATE"], [365, 375, "DATE"], [389, 399, "DATE"], [413, 423, "DATE"], [437, 447, "DATE"], [461, 471, "DATE"]], "ms": 0.44}
+{"id": "gretel-6976", "spans": [[294, 298, "PERSON_NAME"], [312, 320, "PERSON_NAME"], [337, 350, "NATIONAL_ID"], [368, 392, "EMAIL_ADDRESS"], [401, 425, "EMAIL_ADDRESS"], [480, 491, "STREET_ADDRESS"], [500, 509, "LOCATION"], [747, 757, "DATE"]], "ms": 0.41}
+{"id": "gretel-1221", "spans": [], "ms": 0.37}
+{"id": "gretel-28122", "spans": [[149, 169, "PERSON_NAME"], [308, 326, "CREDIT_CARD"], [883, 902, "PERSON_NAME"], [904, 914, "DATE"], [928, 966, "IP_ADDRESS"]], "ms": 0.43}
+{"id": "gretel-8478", "spans": [[69, 92, "PERSON_NAME"], [455, 472, "PERSON_NAME"]], "ms": 0.3}
+{"id": "gretel-24925", "spans": [[57, 72, "CREDIT_CARD"], [177, 192, "CREDIT_CARD"], [275, 290, "CREDIT_CARD"], [449, 465, "PHONE_NUMBER"], [511, 526, "CREDIT_CARD"]], "ms": 0.27}
+{"id": "gretel-17193", "spans": [[343, 352, "ORGANIZATION"]], "ms": 0.3}
+{"id": "gretel-28785", "spans": [[313, 321, "REFERENCE_NUMBER"], [432, 440, "REFERENCE_NUMBER"], [509, 518, "LOCATION"], [604, 629, "PERSON_NAME"], [765, 774, "LOCATION"], [851, 864, "PERSON_NAME"]], "ms": 0.36}
+{"id": "gretel-5692", "spans": [[142, 152, "DATE"], [183, 186, "PERSON_NAME"]], "ms": 0.48}
+{"id": "gretel-10727", "spans": [[406, 430, "PERSON_NAME"], [580, 604, "PERSON_NAME"], [1168, 1192, "PERSON_NAME"]], "ms": 0.51}
+{"id": "gretel-697", "spans": [[30, 49, "ORGANIZATION"], [63, 69, "LOCATION"], [71, 82, "LOCATION"], [159, 169, "PERSON_NAME"], [212, 222, "STREET_ADDRESS"], [246, 267, "PERSON_NAME"], [279, 289, "STREET_ADDRESS"], [371, 380, "REFERENCE_NUMBER"], [403, 413, "DATE"], [433, 443, "DATE"], [683, 706, "PERSON_NAME"], [872, 895, "PERSON_NAME"], [1012, 1020, "PERSON_NAME"], [1095, 1114, "ORGANIZATION"], [1132, 1155, "PERSON_NAME"]], "ms": 0.46}
+{"id": "gretel-12248", "spans": [], "ms": 0.54}
+{"id": "gretel-25177", "spans": [], "ms": 0.39}
+{"id": "gretel-1138", "spans": [[139, 148, "PERSON_NAME"], [1222, 1231, "PERSON_NAME"]], "ms": 0.55}
+{"id": "gretel-23975", "spans": [[23, 48, "EMAIL_ADDRESS"], [253, 263, "DATE"], [310, 320, "DATE"], [367, 377, "DATE"], [424, 434, "DATE"], [481, 491, "DATE"], [538, 548, "DATE"], [595, 605, "DATE"], [652, 662, "DATE"], [709, 719, "DATE"]], "ms": 0.37}
+{"id": "gretel-3519", "spans": [[80, 109, "PERSON_NAME"], [111, 121, "DATE"], [146, 158, "STREET_ADDRESS"], [760, 775, "PERSON_NAME"]], "ms": 0.33}
+{"id": "gretel-8676", "spans": [[157, 163, "ORGANIZATION"], [229, 241, "STREET_ADDRESS"], [243, 252, "LOCATION"], [254, 260, "LOCATION"], [278, 301, "PERSON_NAME"], [329, 348, "STREET_ADDRESS"]], "ms": 0.58}
+{"id": "gretel-4028", "spans": [[273, 279, "CUSTOMER_ID"], [289, 312, "PERSON_NAME"], [408, 430, "PERSON_NAME"], [595, 605, "DATE"], [628, 638, "DATE"], [942, 952, "DATE"], [975, 985, "DATE"]], "ms": 0.49}
+{"id": "gretel-24683", "spans": [[19, 24, "PERSON_NAME"], [34, 49, "PERSON_NAME"], [150, 168, "BANK_ACCOUNT"], [217, 221, "PERSON_NAME"], [413, 415, "PERSON_NAME"], [777, 782, "PERSON_NAME"], [1006, 1014, "PERSON_NAME"], [1282, 1293, "PERSON_NAME"]], "ms": 0.47}
+{"id": "gretel-8740", "spans": [[29, 57, "PERSON_NAME"], [59, 84, "STREET_ADDRESS"], [204, 214, "DATE"], [274, 284, "DATE"], [350, 360, "DATE"], [427, 437, "DATE"], [471, 481, "DATE"], [588, 598, "DATE"], [888, 898, "DATE"]], "ms": 0.41}
+{"id": "gretel-11547", "spans": [[8, 21, "PERSON_NAME"], [51, 78, "IBAN"], [83, 123, "STREET_ADDRESS"]], "ms": 0.11}
+{"id": "gretel-7598", "spans": [[277, 299, "ORGANIZATION"], [324, 337, "STREET_ADDRESS"], [346, 350, "LOCATION"], [358, 364, "LOCATION"], [504, 536, "PERSON_NAME"], [575, 590, "STREET_ADDRESS"], [599, 603, "LOCATION"], [611, 617, "LOCATION"], [697, 706, "CUSTOMER_ID"], [736, 751, "ORGANIZATION"], [971, 977, "REFERENCE_NUMBER"]], "ms": 0.53}
+{"id": "gretel-30156", "spans": [[190, 200, "DATE"], [219, 229, "DATE"], [409, 430, "ORGANIZATION"], [431, 449, "ORGANIZATION"], [1042, 1063, "ORGANIZATION"], [1196, 1213, "ORGANIZATION"]], "ms": 0.51}
+{"id": "gretel-8854", "spans": [[104, 128, "PERSON_NAME"], [141, 157, "STREET_ADDRESS"]], "ms": 0.39}
+{"id": "gretel-21166", "spans": [[74, 84, "DATE"], [141, 151, "ORGANIZATION"], [318, 343, "PERSON_NAME"], [409, 419, "ORGANIZATION"], [420, 439, "STREET_ADDRESS"], [575, 585, "ORGANIZATION"], [996, 1006, "DATE"], [1031, 1041, "DATE"], [1148, 1156, "PERSON_NAME"]], "ms": 0.44}
+{"id": "gretel-26846", "spans": [[33, 39, "PERSON_NAME"], [102, 108, "PERSON_NAME"]], "ms": 0.5}
+{"id": "gretel-30427", "spans": [[14, 33, "ORGANIZATION"], [278, 292, "REFERENCE_NUMBER"], [321, 335, "REFERENCE_NUMBER"], [364, 378, "REFERENCE_NUMBER"], [407, 421, "REFERENCE_NUMBER"], [450, 464, "REFERENCE_NUMBER"], [493, 507, "REFERENCE_NUMBER"], [536, 550, "REFERENCE_NUMBER"]], "ms": 0.17}
+{"id": "gretel-22245", "spans": [[230, 240, "DATE"], [798, 817, "EMAIL_ADDRESS"], [826, 845, "EMAIL_ADDRESS"], [870, 885, "PHONE_NUMBER"], [1026, 1048, "PERSON_NAME"], [1072, 1084, "ORGANIZATION"], [1085, 1107, "STREET_ADDRESS"], [1119, 1130, "LOCATION"]], "ms": 0.41}
+{"id": "gretel-7327", "spans": [[150, 163, "PERSON_NAME"], [239, 260, "STREET_ADDRESS"], [426, 443, "STREET_ADDRESS"], [452, 461, "LOCATION"], [657, 678, "STREET_ADDRESS"]], "ms": 0.53}
+{"id": "gretel-11458", "spans": [[125, 148, "PERSON_NAME"], [170, 192, "STREET_ADDRESS"]], "ms": 0.54}
+{"id": "gretel-26938", "spans": [], "ms": 0.43}
+{"id": "gretel-4918", "spans": [[408, 414, "PASSWORD"], [1263, 1267, "PERSON_NAME"]], "ms": 0.4}
+{"id": "gretel-16987", "spans": [[302, 308, "CUSTOMER_ID"], [599, 605, "CUSTOMER_ID"], [823, 834, "PERSON_NAME"]], "ms": 0.37}
+{"id": "gretel-2630", "spans": [[600, 639, "IP_ADDRESS"], [648, 662, "PERSON_NAME"], [686, 699, "PERSON_NAME"]], "ms": 0.4}
+{"id": "gretel-31176", "spans": [[283, 294, "LOCATION"], [837, 852, "PERSON_NAME"], [909, 924, "PERSON_NAME"]], "ms": 0.45}
+{"id": "gretel-16290", "spans": [[555, 561, "PERSON_NAME"]], "ms": 0.41}
+{"id": "gretel-14971", "spans": [[846, 855, "PERSON_NAME"], [962, 1017, "API_KEY"], [1026, 1041, "PERSON_NAME"], [1079, 1096, "PERSON_NAME"], [1127, 1142, "PERSON_NAME"], [1344, 1361, "PERSON_NAME"]], "ms": 0.49}
+{"id": "gretel-21345", "spans": [[837, 847, "DATE"], [1063, 1074, "US_SSN"]], "ms": 0.32}
+{"id": "gretel-1856", "spans": [[178, 200, "PERSON_NAME"], [213, 223, "DATE"], [299, 311, "PERSON_NAME"], [421, 443, "PERSON_NAME"], [554, 559, "PERSON_NAME"], [787, 809, "PERSON_NAME"], [1084, 1106, "PERSON_NAME"]], "ms": 0.44}
+{"id": "gretel-7892", "spans": [[100, 112, "PERSON_NAME"], [142, 155, "STREET_ADDRESS"], [1105, 1117, "PERSON_NAME"], [1203, 1215, "PERSON_NAME"], [1225, 1238, "STREET_ADDRESS"]], "ms": 0.4}
+{"id": "gretel-23629", "spans": [[30, 40, "DATE"], [209, 220, "ORGANIZATION"], [246, 252, "LOCATION"], [254, 265, "LOCATION"]], "ms": 0.44}
+{"id": "gretel-26174", "spans": [[48, 71, "PERSON_NAME"], [263, 273, "DATE"], [319, 329, "DATE"], [374, 384, "DATE"], [430, 440, "DATE"], [485, 495, "DATE"], [539, 549, "DATE"], [594, 604, "DATE"], [647, 657, "DATE"], [701, 711, "DATE"]], "ms": 0.42}
+{"id": "gretel-26163", "spans": [[423, 433, "PERSON_NAME"], [438, 457, "PERSON_NAME"], [465, 475, "NATIONAL_ID"], [517, 523, "LOCATION"], [609, 627, "PERSON_NAME"], [635, 645, "NATIONAL_ID"], [688, 694, "LOCATION"]], "ms": 0.6}
+{"id": "gretel-23278", "spans": [[8, 25, "PERSON_NAME"], [29, 50, "STREET_ADDRESS"], [63, 102, "IP_ADDRESS"], [119, 136, "PERSON_NAME"], [140, 161, "STREET_ADDRESS"], [174, 213, "IP_ADDRESS"], [230, 247, "PERSON_NAME"], [251, 272, "STREET_ADDRESS"], [344, 383, "IP_ADDRESS"], [400, 417, "PERSON_NAME"], [421, 442, "STREET_ADDRESS"], [514, 553, "IP_ADDRESS"], [570, 587, "PERSON_NAME"], [591, 612, "STREET_ADDRESS"]], "ms": 0.23}
+{"id": "gretel-11742", "spans": [[33, 37, "PERSON_NAME"], [465, 478, "PERSON_NAME"], [550, 566, "PHONE_NUMBER"], [635, 645, "DATE"], [670, 680, "DATE"]], "ms": 0.52}
+{"id": "gretel-25607", "spans": [[11, 29, "PERSON_NAME"]], "ms": 0.46}
+{"id": "gretel-251", "spans": [[110, 133, "PERSON_NAME"], [176, 186, "DATE_OF_BIRTH"], [217, 245, "PERSON_NAME"], [328, 347, "STREET_ADDRESS"], [382, 388, "LOCATION"], [411, 425, "PHONE_NUMBER"], [662, 672, "DATE"], [696, 706, "DATE"], [854, 864, "PHONE_NUMBER"], [893, 903, "DATE"], [927, 937, "DATE"]], "ms": 0.45}
+{"id": "gretel-15393", "spans": [[40, 48, "REFERENCE_NUMBER"], [64, 86, "PERSON_NAME"], [96, 121, "STREET_ADDRESS"], [139, 149, "DATE"], [152, 162, "DATE"], [450, 472, "ORGANIZATION"], [553, 570, "ORGANIZATION"], [644, 661, "ORGANIZATION"], [707, 730, "ORGANIZATION"], [1621, 1627, "LOCATION"]], "ms": 0.57}
+{"id": "gretel-16992", "spans": [[268, 273, "PERSON_NAME"]], "ms": 0.36}
+{"id": "gretel-2298", "spans": [[60, 74, "PHONE_NUMBER"], [101, 111, "DATE"], [114, 124, "DATE"], [373, 383, "DATE"], [421, 431, "DATE"], [476, 486, "DATE"], [525, 535, "DATE"], [581, 591, "DATE"], [629, 639, "DATE"], [677, 687, "DATE"], [806, 821, "ORGANIZATION"], [842, 855, "PHONE_NUMBER"], [865, 897, "EMAIL_ADDRESS"], [906, 938, "EMAIL_ADDRESS"]], "ms": 0.55}
+{"id": "gretel-2296", "spans": [[135, 146, "LOCATION"], [274, 287, "PERSON_NAME"], [288, 300, "PERSON_NAME"], [440, 457, "PERSON_NAME"], [499, 523, "STREET_ADDRESS"], [525, 536, "LOCATION"], [653, 664, "LOCATION"], [712, 723, "LOCATION"]], "ms": 0.44}
+{"id": "gretel-19313", "spans": [[86, 98, "PERSON_NAME"], [502, 515, "PERSON_NAME"], [558, 572, "PERSON_NAME"], [1344, 1368, "PERSON_NAME"]], "ms": 0.44}
+{"id": "gretel-29658", "spans": [[197, 208, "REFERENCE_NUMBER"], [442, 462, "PHONE_NUMBER"]], "ms": 0.19}
+{"id": "gretel-8510", "spans": [[258, 268, "DATE"], [573, 583, "DATE"], [755, 765, "DATE"], [915, 925, "DATE"], [1090, 1100, "DATE"], [1246, 1256, "DATE"], [1493, 1503, "DATE"], [1614, 1619, "CUSTOMER_ID"]], "ms": 0.52}
+{"id": "gretel-31441", "spans": [[205, 228, "STREET_ADDRESS"], [230, 236, "LOCATION"], [238, 244, "LOCATION"], [255, 270, "PHONE_NUMBER"]], "ms": 0.4}
+{"id": "gretel-30915", "spans": [[64, 70, "LOCATION"]], "ms": 0.44}
+{"id": "gretel-29976", "spans": [[508, 514, "LOCATION"], [583, 593, "DATE"], [896, 918, "PERSON_NAME"]], "ms": 0.32}
+{"id": "gretel-10955", "spans": [[1024, 1028, "PERSON_NAME"], [1320, 1340, "EMAIL_ADDRESS"], [1349, 1369, "EMAIL_ADDRESS"], [1392, 1406, "ORGANIZATION"], [1435, 1439, "LOCATION"]], "ms": 0.42}
+{"id": "gretel-1696", "spans": [[552, 562, "DATE"], [1148, 1165, "PERSON_NAME"]], "ms": 0.42}
+{"id": "gretel-13399", "spans": [[88, 91, "PERSON_NAME"], [114, 141, "STREET_ADDRESS"]], "ms": 0.42}
+{"id": "gretel-9632", "spans": [[87, 117, "PERSON_NAME"], [127, 143, "NATIONAL_ID"], [155, 172, "STREET_ADDRESS"], [378, 381, "PERSON_NAME"], [397, 400, "PERSON_NAME"], [915, 938, "PERSON_NAME"]], "ms": 0.48}
+{"id": "gretel-7182", "spans": [[128, 139, "PERSON_NAME"], [156, 183, "STREET_ADDRESS"], [501, 528, "STREET_ADDRESS"]], "ms": 0.25}
+{"id": "gretel-19652", "spans": [[71, 76, "PERSON_NAME"]], "ms": 0.53}
+{"id": "gretel-4729", "spans": [[61, 73, "ORGANIZATION"], [76, 85, "PERSON_NAME"], [192, 204, "ORGANIZATION"], [380, 392, "PERSON_NAME"], [553, 565, "ORGANIZATION"], [613, 630, "ORGANIZATION"], [645, 657, "ORGANIZATION"], [734, 746, "ORGANIZATION"], [1248, 1260, "ORGANIZATION"], [1311, 1323, "ORGANIZATION"]], "ms": 0.44}
+{"id": "gretel-13449", "spans": [[96, 107, "PERSON_NAME"], [135, 145, "DATE"], [157, 179, "STREET_ADDRESS"], [181, 187, "LOCATION"], [204, 220, "NATIONAL_ID"], [480, 484, "LOCATION"], [528, 538, "DATE"], [820, 838, "PERSON_NAME"], [1011, 1031, "PERSON_NAME"]], "ms": 0.56}
+{"id": "gretel-10406", "spans": [[223, 243, "PERSON_NAME"]], "ms": 0.35}
+{"id": "gretel-20385", "spans": [[9, 23, "PERSON_NAME"], [39, 49, "DATE"], [102, 107, "POSTAL_CODE"], [117, 123, "LOCATION"], [134, 149, "STREET_ADDRESS"], [188, 203, "PERSON_NAME"], [219, 229, "DATE"], [281, 286, "POSTAL_CODE"], [296, 303, "LOCATION"], [314, 327, "STREET_ADDRESS"], [364, 377, "PERSON_NAME"], [393, 403, "DATE"], [456, 461, "POSTAL_CODE"], [471, 481, "LOCATION"], [492, 506, "STREET_ADDRESS"]], "ms": 0.22}
+{"id": "gretel-3418", "spans": [[71, 82, "LOCATION"], [182, 208, "CREDENTIAL"]], "ms": 0.2}
+{"id": "gretel-11893", "spans": [[196, 224, "STREET_ADDRESS"], [275, 289, "PERSON_NAME"], [302, 330, "STREET_ADDRESS"], [411, 424, "PERSON_NAME"], [642, 654, "PERSON_NAME"], [802, 814, "PERSON_NAME"]], "ms": 0.39}
+{"id": "gretel-10496", "spans": [[14, 30, "ORGANIZATION"], [62, 88, "CREDENTIAL"]], "ms": 0.07}
+{"id": "gretel-21218", "spans": [[13, 23, "DATE"], [101, 118, "PERSON_NAME"], [216, 223, "PERSON_NAME"], [668, 675, "PERSON_NAME"], [906, 913, "PERSON_NAME"], [990, 1000, "DATE"]], "ms": 0.4}
+{"id": "gretel-25148", "spans": [[0, 28, "PERSON_NAME"], [210, 225, "PERSON_NAME"], [245, 261, "STREET_ADDRESS"], [397, 401, "PASSWORD"]], "ms": 0.22}
+{"id": "gretel-13167", "spans": [[65, 81, "ORGANIZATION"], [129, 135, "LOCATION"], [205, 217, "PERSON_NAME"], [264, 285, "PERSON_NAME"], [301, 310, "PASSPORT_NUMBER"], [461, 477, "ORGANIZATION"], [718, 734, "ORGANIZATION"], [781, 797, "ORGANIZATION"], [929, 945, "ORGANIZATION"], [1196, 1212, "ORGANIZATION"], [1276, 1292, "ORGANIZATION"]], "ms": 0.49}
+{"id": "gretel-25478", "spans": [[68, 79, "STREET_ADDRESS"], [264, 274, "DATE"], [280, 290, "DATE"], [346, 356, "DATE"], [362, 372, "DATE"]], "ms": 0.2}
+{"id": "gretel-26642", "spans": [[237, 252, "PERSON_NAME"]], "ms": 0.47}
+{"id": "gretel-23389", "spans": [[176, 186, "PERSON_NAME"], [202, 212, "DATE"], [282, 292, "DATE"], [323, 341, "PERSON_NAME"], [359, 378, "PERSON_NAME"], [380, 394, "STREET_ADDRESS"], [405, 412, "POSTAL_CODE"], [419, 426, "LOCATION"], [703, 713, "DATE"], [731, 743, "PERSON_NAME"], [794, 804, "DATE"], [834, 846, "PERSON_NAME"], [888, 917, "PERSON_NAME"], [1027, 1037, "PERSON_NAME"]], "ms": 0.42}
+{"id": "gretel-3003", "spans": [[93, 104, "LOCATION"]], "ms": 0.37}
+{"id": "gretel-29819", "spans": [[47, 60, "PERSON_NAME"], [79, 92, "PERSON_NAME"], [144, 150, "LOCATION"], [642, 655, "PERSON_NAME"], [702, 715, "PERSON_NAME"]], "ms": 0.47}
+{"id": "gretel-18349", "spans": [[163, 174, "PERSON_NAME"], [185, 215, "STREET_ADDRESS"], [217, 223, "LOCATION"], [287, 328, "STREET_ADDRESS"], [330, 336, "LOCATION"], [937, 946, "BANK_ACCOUNT"], [960, 968, "SWIFT_BIC"], [1090, 1101, "PERSON_NAME"], [1146, 1152, "PERSON_NAME"], [1285, 1307, "PERSON_NAME"]], "ms": 0.48}
+{"id": "gretel-17471", "spans": [[106, 125, "PERSON_NAME"], [138, 144, "PERSON_NAME"], [168, 181, "PHONE_NUMBER"], [263, 273, "DATE"], [306, 321, "PERSON_NAME"], [350, 362, "STREET_ADDRESS"], [364, 373, "LOCATION"], [384, 396, "PHONE_NUMBER"], [703, 713, "DATE"], [728, 747, "PERSON_NAME"]], "ms": 0.46}
+{"id": "gretel-21393", "spans": [[23, 28, "PERSON_NAME"], [105, 139, "PERSON_NAME"], [141, 157, "STREET_ADDRESS"], [224, 240, "DATE"], [723, 728, "PERSON_NAME"], [916, 921, "PERSON_NAME"], [960, 973, "DATE"]], "ms": 0.33}
+{"id": "gretel-8239", "spans": [[310, 347, "STREET_ADDRESS"], [349, 355, "LOCATION"], [369, 386, "PHONE_NUMBER"], [400, 412, "EMAIL_ADDRESS"], [421, 433, "EMAIL_ADDRESS"], [476, 486, "DATE"]], "ms": 0.5}
+{"id": "gretel-1967", "spans": [[1477, 1488, "SWIFT_BIC"]], "ms": 0.46}
+{"id": "gretel-25930", "spans": [], "ms": 0.42}
+{"id": "gretel-25386", "spans": [[59, 69, "DATE"], [127, 136, "LOCATION"], [169, 176, "LOCATION"], [178, 185, "LOCATION"], [196, 220, "ORGANIZATION"], [237, 248, "PERSON_NAME"], [267, 277, "STREET_ADDRESS"], [288, 295, "POSTAL_CODE"], [343, 354, "PERSON_NAME"], [360, 375, "STREET_ADDRESS"]], "ms": 0.33}
+{"id": "gretel-14295", "spans": [[90, 100, "DATE"], [215, 229, "STREET_ADDRESS"], [253, 260, "ORGANIZATION"], [261, 275, "STREET_ADDRESS"]], "ms": 0.2}
+{"id": "gretel-15278", "spans": [[165, 179, "ORGANIZATION"], [1804, 1815, "LOCATION"]], "ms": 0.53}
+{"id": "gretel-25139", "spans": [], "ms": 0.58}
+{"id": "gretel-22902", "spans": [[71, 79, "POSTAL_CODE"], [434, 438, "PERSON_NAME"]], "ms": 0.22}
+{"id": "gretel-25907", "spans": [[1186, 1189, "PERSON_NAME"], [1588, 1591, "PERSON_NAME"]], "ms": 0.49}
+{"id": "gretel-20198", "spans": [[148, 167, "STREET_ADDRESS"], [178, 184, "LOCATION"], [192, 198, "LOCATION"], [240, 260, "STREET_ADDRESS"], [284, 290, "LOCATION"], [337, 355, "STREET_ADDRESS"], [356, 365, "LOCATION"], [373, 379, "LOCATION"], [1115, 1119, "PERSON_NAME"]], "ms": 0.49}
+{"id": "gretel-14104", "spans": [[263, 269, "CUSTOMER_ID"], [279, 292, "PERSON_NAME"], [322, 328, "CUSTOMER_ID"], [338, 347, "PERSON_NAME"], [447, 457, "DATE"], [692, 717, "PERSON_NAME"], [894, 904, "DATE"], [919, 929, "DATE"], [944, 954, "DATE"]], "ms": 0.34}
+{"id": "gretel-5879", "spans": [], "ms": 0.43}
+{"id": "gretel-8517", "spans": [[168, 177, "LOCATION"]], "ms": 0.44}
+{"id": "gretel-29699", "spans": [[57, 76, "PERSON_NAME"], [216, 235, "PERSON_NAME"]], "ms": 0.37}
+{"id": "gretel-1842", "spans": [[76, 82, "LOCATION"], [91, 105, "PERSON_NAME"], [167, 181, "PERSON_NAME"]], "ms": 0.4}
+{"id": "gretel-10814", "spans": [[544, 568, "ORGANIZATION"], [574, 583, "NATIONAL_ID"], [595, 610, "STREET_ADDRESS"], [662, 672, "DATE"], [675, 685, "DATE"]], "ms": 0.6}
+{"id": "gretel-18265", "spans": [[91, 118, "STREET_ADDRESS"], [171, 184, "DATE"]], "ms": 0.21}
+{"id": "gretel-17832", "spans": [[77, 81, "PERSON_NAME"], [175, 188, "PERSON_NAME"], [225, 237, "STREET_ADDRESS"], [1284, 1310, "EMAIL_ADDRESS"], [1319, 1345, "EMAIL_ADDRESS"]], "ms": 0.49}
+{"id": "gretel-15944", "spans": [[30, 47, "ORGANIZATION"], [62, 78, "PERSON_NAME"], [86, 96, "DATE"], [128, 148, "PERSON_NAME"], [165, 183, "BANK_ACCOUNT"], [295, 303, "PERSON_NAME"], [416, 444, "STREET_ADDRESS"], [448, 457, "LOCATION"], [458, 469, "LOCATION"]], "ms": 0.32}
+{"id": "gretel-1410", "spans": [[572, 577, "PERSON_NAME"], [661, 680, "PERSON_NAME"]], "ms": 0.47}
+{"id": "gretel-8426", "spans": [[0, 4, "PERSON_NAME"], [86, 92, "PERSON_NAME"], [109, 122, "IP_ADDRESS"], [926, 930, "BANK_ACCOUNT"], [931, 945, "PHONE_NUMBER"], [946, 960, "PHONE_NUMBER"], [1127, 1140, "PHONE_NUMBER"]], "ms": 0.5}
+{"id": "gretel-3899", "spans": [[554, 577, "PERSON_NAME"]], "ms": 0.36}
+{"id": "gretel-10499", "spans": [[1280, 1304, "IBAN"], [1330, 1336, "PERSON_NAME"]], "ms": 0.5}
+{"id": "gretel-6288", "spans": [[93, 115, "STREET_ADDRESS"], [117, 123, "LOCATION"], [165, 169, "LOCATION"]], "ms": 0.43}
+{"id": "gretel-14237", "spans": [], "ms": 0.52}
+{"id": "gretel-13203", "spans": [[202, 206, "PERSON_NAME"], [222, 231, "PERSON_NAME"], [335, 340, "ICD10_CODE"], [600, 610, "DATE"], [812, 826, "PERSON_NAME"], [839, 864, "EMAIL_ADDRESS"], [1033, 1047, "PERSON_NAME"], [1175, 1185, "DATE"], [1201, 1215, "PERSON_NAME"]], "ms": 0.49}
+{"id": "gretel-800", "spans": [[96, 106, "DATE"], [312, 326, "PHONE_NUMBER"]], "ms": 0.44}
+{"id": "gretel-12117", "spans": [[317, 324, "PERSON_NAME"], [508, 515, "PERSON_NAME"], [820, 827, "PERSON_NAME"], [1182, 1189, "PERSON_NAME"]], "ms": 0.53}
+{"id": "gretel-24384", "spans": [], "ms": 0.45}
+{"id": "gretel-4877", "spans": [[53, 77, "PERSON_NAME"], [79, 106, "PERSON_NAME"], [108, 118, "DATE"], [169, 178, "PERSON_NAME"], [230, 241, "PERSON_NAME"], [387, 398, "PERSON_NAME"], [415, 432, "PERSON_NAME"], [446, 456, "DATE"]], "ms": 0.3}
+{"id": "gretel-23469", "spans": [[89, 102, "ORGANIZATION"], [114, 143, "STREET_ADDRESS"], [145, 156, "LOCATION"], [193, 215, "PERSON_NAME"], [227, 255, "STREET_ADDRESS"], [257, 268, "LOCATION"], [301, 336, "STREET_ADDRESS"], [346, 357, "LOCATION"], [608, 618, "DATE"]], "ms": 0.48}
+{"id": "gretel-6", "spans": [[58, 73, "PERSON_NAME"], [114, 136, "STREET_ADDRESS"], [138, 144, "PERSON_NAME"], [146, 152, "LOCATION"], [197, 210, "ORGANIZATION"], [232, 236, "LOCATION"], [238, 244, "LOCATION"], [1230, 1252, "STREET_ADDRESS"], [1254, 1260, "PERSON_NAME"], [1262, 1268, "LOCATION"], [1405, 1416, "PERSON_NAME"]], "ms": 0.47}
+{"id": "gretel-31271", "spans": [[44, 52, "PERSON_NAME"], [53, 65, "PERSON_NAME"], [77, 85, "PERSON_NAME"], [86, 98, "PERSON_NAME"], [173, 183, "DATE"], [193, 203, "DATE"], [667, 678, "PERSON_NAME"]], "ms": 0.48}
+{"id": "gretel-3095", "spans": [[184, 196, "PERSON_NAME"], [206, 217, "SE_PERSONNUMMER"]], "ms": 0.48}
+{"id": "gretel-10915", "spans": [[83, 93, "DATE"], [116, 145, "PERSON_NAME"], [147, 164, "STREET_ADDRESS"], [166, 172, "LOCATION"], [174, 180, "LOCATION"], [191, 206, "PHONE_NUMBER"], [256, 269, "PERSON_NAME"], [292, 298, "LOCATION"], [300, 306, "LOCATION"], [317, 332, "PHONE_NUMBER"], [362, 368, "LOCATION"], [380, 401, "STREET_ADDRESS"], [403, 409, "LOCATION"], [411, 417, "LOCATION"]], "ms": 0.44}
+{"id": "gretel-29105", "spans": [[41, 54, "PERSON_NAME"], [63, 81, "STREET_ADDRESS"], [316, 326, "DATE"], [329, 339, "DATE"], [874, 892, "PERSON_NAME"], [906, 929, "PERSON_NAME"]], "ms": 0.5}
+{"id": "gretel-1414", "spans": [[0, 10, "DATE"], [1225, 1237, "PERSON_NAME"]], "ms": 0.45}
+{"id": "gretel-10981", "spans": [[66, 88, "PERSON_NAME"], [464, 474, "DATE"], [1552, 1574, "STREET_ADDRESS"]], "ms": 0.43}
+{"id": "gretel-18698", "spans": [[51, 55, "PERSON_NAME"], [76, 102, "STREET_ADDRESS"], [145, 165, "PHONE_NUMBER"], [168, 184, "PERSON_NAME"], [425, 429, "PERSON_NAME"], [803, 807, "PERSON_NAME"], [844, 848, "PERSON_NAME"], [1060, 1077, "PERSON_NAME"], [1323, 1329, "LOCATION"], [1443, 1449, "LOCATION"], [1498, 1502, "PERSON_NAME"], [1530, 1546, "PERSON_NAME"]], "ms": 0.45}
+{"id": "gretel-25485", "spans": [[85, 102, "PERSON_NAME"], [512, 526, "PHONE_NUMBER"], [923, 936, "STREET_ADDRESS"]], "ms": 0.32}
+{"id": "gretel-9024", "spans": [[22, 37, "PERSON_NAME"], [39, 75, "STREET_ADDRESS"], [77, 83, "LOCATION"], [178, 188, "DATE"], [213, 252, "ORGANIZATION"], [266, 271, "PERSON_NAME"], [294, 304, "DATE"], [380, 390, "DATE"], [483, 488, "PERSON_NAME"], [490, 507, "PERSON_NAME"], [984, 995, "PERSON_NAME"], [1002, 1012, "DATE"]], "ms": 0.45}
+{"id": "gretel-31224", "spans": [], "ms": 0.33}
+{"id": "gretel-19574", "spans": [], "ms": 0.43}
+{"id": "gretel-12465", "spans": [[129, 143, "PERSON_NAME"], [224, 238, "IP_ADDRESS"], [261, 280, "STREET_ADDRESS"], [353, 367, "PERSON_NAME"], [423, 433, "PERSON_NAME"], [593, 607, "IP_ADDRESS"], [616, 640, "PERSON_NAME"], [659, 685, "STREET_ADDRESS"]], "ms": 0.27}
+{"id": "gretel-10803", "spans": [[83, 97, "ORGANIZATION"]], "ms": 0.47}
+{"id": "gretel-30943", "spans": [[69, 79, "DATE"], [82, 92, "DATE"], [111, 121, "DATE"], [420, 430, "DATE"], [492, 502, "DATE"], [565, 575, "DATE"], [639, 649, "DATE"], [712, 722, "DATE"], [936, 963, "PERSON_NAME"], [965, 977, "STREET_ADDRESS"], [987, 993, "LOCATION"]], "ms": 0.38}
+{"id": "gretel-659", "spans": [[213, 224, "DATE"], [229, 232, "PERSON_NAME"], [315, 340, "STREET_ADDRESS"], [355, 369, "PHONE_NUMBER"], [383, 402, "EMAIL_ADDRESS"], [411, 430, "EMAIL_ADDRESS"]], "ms": 0.49}
+{"id": "gretel-21496", "spans": [[238, 247, "PERSON_NAME"], [458, 472, "PERSON_NAME"]], "ms": 0.47}
+{"id": "gretel-7836", "spans": [[37, 59, "PERSON_NAME"], [251, 273, "PERSON_NAME"], [302, 316, "STREET_ADDRESS"], [354, 368, "PHONE_NUMBER"]], "ms": 0.46}
+{"id": "gretel-2885", "spans": [[100, 106, "LOCATION"], [122, 127, "POSTAL_CODE"], [138, 149, "CA_SIN"], [171, 198, "EMAIL_ADDRESS"], [207, 234, "EMAIL_ADDRESS"], [288, 304, "ORGANIZATION"], [439, 452, "CREDIT_CARD"]], "ms": 0.46}
+{"id": "gretel-16613", "spans": [[47, 61, "PERSON_NAME"], [103, 108, "POSTAL_CODE"], [141, 151, "DATE"], [154, 164, "DATE"], [254, 264, "DATE"], [294, 304, "DATE"], [356, 366, "DATE"], [410, 420, "DATE"], [462, 472, "DATE"], [511, 521, "DATE"], [558, 572, "PHONE_NUMBER"], [594, 607, "PHONE_NUMBER"]], "ms": 0.32}
+{"id": "gretel-18737", "spans": [[35, 45, "DATE"], [70, 80, "REFERENCE_NUMBER"], [97, 107, "PERSON_NAME"], [138, 146, "PERSON_NAME"], [157, 161, "LOCATION"], [169, 175, "LOCATION"], [186, 213, "ORGANIZATION"], [255, 261, "LOCATION"], [269, 275, "LOCATION"], [463, 469, "LOCATION"], [550, 560, "DATE"], [579, 589, "DATE"], [717, 727, "DATE"], [746, 756, "DATE"], [860, 870, "DATE"], [889, 899, "DATE"]], "ms": 0.47}
+{"id": "gretel-21768", "spans": [[232, 245, "ORGANIZATION"], [317, 331, "PERSON_NAME"], [813, 826, "ORGANIZATION"], [1035, 1048, "ORGANIZATION"], [1232, 1245, "ORGANIZATION"], [1365, 1378, "ORGANIZATION"]], "ms": 0.5}
+{"id": "gretel-8665", "spans": [[83, 87, "PERSON_NAME"], [419, 422, "PERSON_NAME"]], "ms": 0.35}
+{"id": "gretel-14603", "spans": [[33, 58, "STREET_ADDRESS"], [60, 66, "LOCATION"], [88, 99, "PERSON_NAME"], [100, 122, "STREET_ADDRESS"], [123, 127, "LOCATION"], [129, 135, "LOCATION"], [153, 169, "NATIONAL_ID"], [177, 187, "DATE"], [265, 270, "PERSON_NAME"]], "ms": 0.56}
+{"id": "gretel-16062", "spans": [[217, 233, "PERSON_NAME"], [1369, 1384, "PERSON_NAME"]], "ms": 0.44}
+{"id": "gretel-15711", "spans": [[461, 499, "IP_ADDRESS"]], "ms": 0.26}
+{"id": "gretel-24633", "spans": [[121, 126, "PERSON_NAME"], [296, 324, "PERSON_NAME"], [729, 734, "PERSON_NAME"], [1311, 1339, "PERSON_NAME"]], "ms": 0.39}
+{"id": "gretel-8745", "spans": [[163, 173, "DATE"], [176, 186, "DATE"], [242, 256, "PERSON_NAME"], [448, 458, "DATE"], [502, 512, "DATE"], [726, 736, "DATE"], [878, 888, "DATE"], [1150, 1160, "DATE"]], "ms": 0.61}
+{"id": "gretel-13477", "spans": [[325, 355, "EMAIL_ADDRESS"], [369, 384, "PERSON_NAME"], [545, 555, "PERSON_NAME"], [1080, 1090, "PERSON_NAME"]], "ms": 0.71}
+{"id": "gretel-30404", "spans": [[101, 111, "DATE"], [147, 158, "ORGANIZATION"], [168, 201, "STREET_ADDRESS"], [203, 214, "LOCATION"], [258, 297, "STREET_ADDRESS"], [299, 310, "LOCATION"], [565, 576, "ORGANIZATION"]], "ms": 0.27}
+{"id": "gretel-11647", "spans": [[11, 27, "PERSON_NAME"], [339, 358, "STREET_ADDRESS"]], "ms": 0.44}
+{"id": "gretel-31436", "spans": [], "ms": 0.49}
+{"id": "gretel-22377", "spans": [[19, 28, "REFERENCE_NUMBER"], [290, 302, "REFERENCE_NUMBER"], [320, 347, "CREDENTIAL"]], "ms": 0.19}
+{"id": "gretel-2182", "spans": [[62, 78, "STREET_ADDRESS"], [167, 183, "STREET_ADDRESS"], [697, 713, "STREET_ADDRESS"], [984, 1000, "STREET_ADDRESS"], [1244, 1260, "STREET_ADDRESS"]], "ms": 0.42}
+{"id": "gretel-20071", "spans": [[26, 49, "ORGANIZATION"], [76, 103, "STREET_ADDRESS"], [113, 119, "LOCATION"], [143, 149, "LOCATION"]], "ms": 0.42}
+{"id": "gretel-6491", "spans": [[92, 138, "CREDENTIAL"], [317, 329, "PERSON_NAME"], [363, 378, "PERSON_NAME"], [476, 513, "CREDENTIAL"]], "ms": 0.22}
+{"id": "gretel-6418", "spans": [[299, 304, "LOCATION"], [492, 506, "PERSON_NAME"], [543, 548, "PERSON_NAME"], [967, 972, "LOCATION"]], "ms": 0.33}
+{"id": "gretel-14081", "spans": [[57, 73, "STREET_ADDRESS"], [80, 87, "LOCATION"], [152, 166, "STREET_ADDRESS"], [333, 356, "PERSON_NAME"], [568, 591, "PERSON_NAME"], [600, 610, "DATE"], [806, 821, "PERSON_NAME"], [1180, 1190, "DATE"]], "ms": 0.38}
+{"id": "gretel-2761", "spans": [[44, 53, "PERSON_NAME"], [1185, 1208, "EMAIL_ADDRESS"], [1217, 1240, "EMAIL_ADDRESS"], [1365, 1378, "STREET_ADDRESS"]], "ms": 0.43}
+{"id": "gretel-28115", "spans": [[104, 128, "CREDENTIAL"], [134, 149, "CREDIT_CARD"], [207, 222, "CREDIT_CARD"], [256, 280, "CREDENTIAL"], [323, 355, "CREDENTIAL"], [364, 396, "CREDENTIAL"], [420, 430, "REFERENCE_NUMBER"], [463, 473, "REFERENCE_NUMBER"], [521, 552, "CREDENTIAL"]], "ms": 0.24}
+{"id": "gretel-1253", "spans": [[58, 94, "REFERENCE_NUMBER"], [101, 111, "DATE"], [169, 183, "PERSON_NAME"], [193, 227, "CRYPTO_ADDRESS"], [240, 256, "PERSON_NAME"], [266, 300, "STREET_ADDRESS"]], "ms": 0.24}
+{"id": "gretel-14448", "spans": [[312, 318, "CUSTOMER_ID"], [336, 360, "PERSON_NAME"], [420, 441, "STREET_ADDRESS"], [476, 485, "LOCATION"], [515, 520, "POSTAL_CODE"], [553, 555, "LOCATION"], [624, 630, "CUSTOMER_ID"], [648, 662, "PERSON_NAME"], [722, 739, "STREET_ADDRESS"], [774, 781, "LOCATION"], [811, 816, "POSTAL_CODE"], [849, 851, "LOCATION"], [1033, 1043, "DATE"], [1390, 1400, "DATE"]], "ms": 0.36}
+{"id": "gretel-5187", "spans": [[13, 31, "PERSON_NAME"], [256, 268, "PERSON_NAME"], [438, 448, "DATE"]], "ms": 0.49}
+{"id": "gretel-15179", "spans": [], "ms": 0.97}
+{"id": "gretel-15716", "spans": [], "ms": 0.45}
+{"id": "gretel-21840", "spans": [[0, 4, "PERSON_NAME"], [188, 198, "DATE"], [230, 245, "PERSON_NAME"], [286, 290, "PERSON_NAME"], [669, 675, "LOCATION"]], "ms": 0.35}
+{"id": "gretel-28332", "spans": [[325, 338, "PERSON_NAME"], [601, 614, "PERSON_NAME"], [756, 769, "PERSON_NAME"], [897, 907, "PERSON_NAME"], [1115, 1128, "PERSON_NAME"], [1224, 1237, "PERSON_NAME"]], "ms": 0.42}
+{"id": "gretel-2360", "spans": [[42, 51, "PERSON_NAME"], [59, 70, "PERSON_NAME"], [211, 220, "PERSON_NAME"], [228, 239, "PERSON_NAME"], [765, 779, "PERSON_NAME"], [952, 966, "PERSON_NAME"], [1230, 1244, "PERSON_NAME"]], "ms": 0.38}
+{"id": "gretel-30665", "spans": [], "ms": 0.38}
+{"id": "gretel-7149", "spans": [[305, 311, "CUSTOMER_ID"], [329, 345, "PERSON_NAME"], [385, 391, "CUSTOMER_ID"], [409, 416, "PERSON_NAME"], [562, 572, "DATE"], [905, 919, "PERSON_NAME"], [1134, 1144, "DATE"]], "ms": 0.37}
+{"id": "gretel-16413", "spans": [[116, 134, "PERSON_NAME"]], "ms": 0.39}
+{"id": "gretel-4377", "spans": [[144, 166, "ORGANIZATION"], [272, 303, "ORGANIZATION"], [549, 584, "ORGANIZATION"]], "ms": 0.44}
+{"id": "gretel-16162", "spans": [[55, 60, "PERSON_NAME"], [1141, 1152, "STREET_ADDRESS"]], "ms": 0.35}
+{"id": "gretel-16454", "spans": [[189, 199, "DATE"], [245, 255, "PERSON_NAME"], [263, 276, "STREET_ADDRESS"], [312, 322, "DATE"], [1021, 1031, "DATE"]], "ms": 0.51}
+{"id": "gretel-18572", "spans": [], "ms": 0.42}
+{"id": "gretel-19387", "spans": [[80, 88, "PERSON_NAME"], [174, 182, "PERSON_NAME"], [259, 279, "STREET_ADDRESS"], [1071, 1086, "DATE"], [1091, 1108, "DATE"]], "ms": 0.7}
+{"id": "gretel-21656", "spans": [[62, 71, "LOCATION"], [172, 181, "LOCATION"], [197, 207, "DATE"], [212, 222, "DATE"], [541, 550, "LOCATION"]], "ms": 0.42}
+{"id": "gretel-2616", "spans": [[342, 359, "STREET_ADDRESS"]], "ms": 0.15}
+{"id": "gretel-12967", "spans": [[97, 108, "SWIFT_BIC"], [368, 377, "STREET_ADDRESS"]], "ms": 0.43}
+{"id": "gretel-21926", "spans": [[0, 12, "PERSON_NAME"], [13, 29, "PERSON_NAME"], [171, 181, "DATE"], [829, 839, "DATE"], [1074, 1083, "BANK_ACCOUNT"], [1090, 1094, "BANK_ACCOUNT"], [1095, 1109, "PHONE_NUMBER"], [1129, 1137, "SWIFT_BIC"], [1313, 1330, "PHONE_NUMBER"]], "ms": 0.43}
+{"id": "gretel-28655", "spans": [[32, 42, "DATE"], [59, 75, "ORGANIZATION"], [76, 109, "STREET_ADDRESS"], [111, 117, "LOCATION"], [123, 137, "PHONE_NUMBER"], [143, 157, "PHONE_NUMBER"], [196, 222, "STREET_ADDRESS"], [224, 230, "LOCATION"], [246, 274, "ORGANIZATION"], [275, 305, "STREET_ADDRESS"], [307, 313, "LOCATION"], [476, 505, "ORGANIZATION"]], "ms": 0.41}
+{"id": "gretel-21232", "spans": [[39, 45, "PERSON_NAME"], [48, 51, "PERSON_NAME"], [54, 65, "SE_PERSONNUMMER"]], "ms": 0.09}
+{"id": "gretel-11245", "spans": [[186, 202, "PERSON_NAME"], [226, 240, "STREET_ADDRESS"]], "ms": 0.32}
+{"id": "gretel-28751", "spans": [[17, 36, "STREET_ADDRESS"], [47, 53, "LOCATION"], [143, 162, "PERSON_NAME"], [174, 183, "BANK_ACCOUNT"], [582, 588, "USERNAME"]], "ms": 0.39}
+{"id": "gretel-16408", "spans": [[265, 279, "PERSON_NAME"], [800, 804, "LOCATION"]], "ms": 0.24}
+{"id": "gretel-30145", "spans": [[38, 42, "PERSON_NAME"], [61, 68, "PERSON_NAME"], [294, 298, "PERSON_NAME"], [317, 327, "DATE"], [480, 490, "DATE"], [1129, 1144, "PHONE_NUMBER"]], "ms": 0.49}
+{"id": "gretel-19182", "spans": [[123, 135, "IN_AADHAAR"], [216, 227, "PHONE_NUMBER"], [405, 429, "ORGANIZATION"], [445, 483, "ORGANIZATION"], [585, 609, "ORGANIZATION"], [762, 772, "REFERENCE_NUMBER"], [1021, 1031, "DATE"]], "ms": 0.31}
+{"id": "gretel-24195", "spans": [[234, 246, "PERSON_NAME"], [275, 281, "LOCATION"], [297, 311, "PHONE_NUMBER"], [325, 348, "EMAIL_ADDRESS"], [443, 457, "PHONE_NUMBER"]], "ms": 0.39}
+{"id": "gretel-24208", "spans": [[52, 56, "PASSWORD"]], "ms": 0.07}
+{"id": "gretel-4060", "spans": [[160, 172, "PHONE_NUMBER"], [285, 295, "DATE"], [380, 392, "PHONE_NUMBER"], [647, 659, "PHONE_NUMBER"]], "ms": 0.24}
+{"id": "gretel-6537", "spans": [[665, 674, "LOCATION"], [676, 695, "PERSON_NAME"], [701, 710, "LOCATION"], [712, 725, "STREET_ADDRESS"], [728, 735, "LOCATION"], [1175, 1183, "PERSON_NAME"], [1201, 1210, "LOCATION"], [1223, 1232, "LOCATION"], [1234, 1245, "PERSON_NAME"]], "ms": 0.51}
+{"id": "gretel-24753", "spans": [[570, 579, "PASSPORT_NUMBER"], [642, 659, "PERSON_NAME"], [727, 737, "STREET_ADDRESS"]], "ms": 0.33}
+{"id": "gretel-21035", "spans": [[343, 348, "PERSON_NAME"], [408, 415, "PERSON_NAME"], [419, 430, "PERSON_NAME"]], "ms": 0.48}
+{"id": "gretel-396", "spans": [], "ms": 0.36}
+{"id": "gretel-10276", "spans": [[44, 52, "LOCATION"], [82, 109, "STREET_ADDRESS"], [154, 159, "POSTAL_CODE"], [171, 177, "LOCATION"], [197, 203, "LOCATION"], [442, 469, "PERSON_NAME"], [471, 496, "STREET_ADDRESS"], [1168, 1174, "LOCATION"], [1194, 1200, "LOCATION"], [1331, 1339, "LOCATION"]], "ms": 0.5}
+{"id": "gretel-6230", "spans": [[630, 652, "ORGANIZATION"], [725, 742, "PHONE_NUMBER"], [808, 816, "SWIFT_BIC"], [840, 858, "CREDIT_CARD"], [901, 904, "CARD_CVV"]], "ms": 0.51}
+{"id": "gretel-3638", "spans": [], "ms": 0.45}
+{"id": "gretel-12400", "spans": [[53, 76, "PERSON_NAME"], [88, 103, "STREET_ADDRESS"], [234, 257, "PERSON_NAME"], [272, 289, "STREET_ADDRESS"]], "ms": 0.39}
+{"id": "gretel-25281", "spans": [[101, 109, "PERSON_NAME"], [133, 145, "PERSON_NAME"], [191, 212, "PERSON_NAME"], [350, 361, "PERSON_NAME"], [439, 447, "PERSON_NAME"]], "ms": 0.52}
+{"id": "gretel-14169", "spans": [[124, 130, "LOCATION"], [208, 220, "IP_ADDRESS"], [271, 291, "PERSON_NAME"], [314, 348, "STREET_ADDRESS"], [461, 467, "LOCATION"], [545, 557, "IP_ADDRESS"], [608, 628, "PERSON_NAME"], [651, 685, "STREET_ADDRESS"], [798, 804, "LOCATION"], [882, 894, "IP_ADDRESS"], [945, 965, "PERSON_NAME"], [988, 1022, "STREET_ADDRESS"]], "ms": 0.41}
+{"id": "gretel-9738", "spans": [[133, 153, "PERSON_NAME"], [155, 166, "STREET_ADDRESS"], [175, 184, "LOCATION"], [194, 207, "PHONE_NUMBER"], [217, 242, "EMAIL_ADDRESS"], [251, 276, "EMAIL_ADDRESS"], [386, 396, "DATE"], [443, 454, "STREET_ADDRESS"], [463, 472, "LOCATION"], [1086, 1096, "DATE"], [1117, 1130, "PERSON_NAME"]], "ms": 0.39}
+{"id": "gretel-22858", "spans": [[269, 294, "CREDENTIAL"], [402, 426, "PERSON_NAME"], [472, 482, "DATE"], [582, 606, "PERSON_NAME"], [652, 662, "DATE"]], "ms": 0.27}
+{"id": "gretel-25722", "spans": [[93, 112, "PERSON_NAME"]], "ms": 0.45}
+{"id": "gretel-27069", "spans": [[37, 50, "PERSON_NAME"], [164, 168, "PERSON_NAME"], [301, 305, "PERSON_NAME"], [795, 809, "PHONE_NUMBER"], [953, 961, "SWIFT_BIC"], [1073, 1103, "STREET_ADDRESS"], [1354, 1367, "PERSON_NAME"]], "ms": 0.53}
+{"id": "gretel-14341", "spans": [[0, 48, "ORGANIZATION"], [167, 192, "STREET_ADDRESS"], [315, 325, "DATE"], [360, 375, "PERSON_NAME"], [427, 459, "STREET_ADDRESS"], [752, 761, "BANK_ACCOUNT"], [1026, 1036, "DATE"], [1049, 1068, "PERSON_NAME"]], "ms": 0.51}
+{"id": "gretel-28061", "spans": [[42, 52, "DATE"], [125, 145, "PERSON_NAME"], [169, 205, "STREET_ADDRESS"], [231, 270, "IP_ADDRESS"], [382, 392, "DATE"], [502, 512, "DATE"], [582, 597, "PERSON_NAME"], [626, 673, "STREET_ADDRESS"], [778, 788, "DATE"], [893, 903, "DATE"], [977, 991, "PERSON_NAME"], [1017, 1056, "IP_ADDRESS"], [1114, 1130, "PERSON_NAME"], [1163, 1173, "DATE_OF_BIRTH"]], "ms": 0.45}
+{"id": "gretel-24047", "spans": [[157, 162, "ORGANIZATION"], [214, 223, "LOCATION"], [225, 236, "LOCATION"], [1024, 1037, "DATE"]], "ms": 0.54}
+{"id": "gretel-19653", "spans": [[194, 200, "CUSTOMER_ID"], [327, 351, "PERSON_NAME"], [591, 603, "LOCATION"], [645, 651, "POSTAL_CODE"], [905, 914, "REFERENCE_NUMBER"], [948, 958, "DATE"], [1324, 1339, "IP_ADDRESS"], [1561, 1571, "DATE"], [1611, 1621, "DATE"]], "ms": 0.36}
+{"id": "gretel-27602", "spans": [], "ms": 0.44}
+{"id": "gretel-6788", "spans": [[1026, 1032, "LOCATION"], [1035, 1041, "LOCATION"]], "ms": 0.46}
+{"id": "gretel-4850", "spans": [[48, 62, "STREET_ADDRESS"], [73, 80, "POSTAL_CODE"], [142, 157, "STREET_ADDRESS"], [168, 175, "POSTAL_CODE"], [249, 259, "DATE"], [788, 802, "STREET_ADDRESS"], [816, 823, "POSTAL_CODE"], [830, 839, "LOCATION"], [849, 860, "LOCATION"], [888, 903, "STREET_ADDRESS"], [917, 924, "POSTAL_CODE"], [931, 940, "LOCATION"], [950, 961, "LOCATION"], [1004, 1014, "DATE"], [1052, 1059, "PERSON_NAME"]], "ms": 0.43}
+{"id": "gretel-12345", "spans": [[63, 79, "PERSON_NAME"], [513, 519, "LOCATION"], [748, 752, "PERSON_NAME"], [805, 809, "PERSON_NAME"], [1011, 1026, "CREDIT_CARD"], [1526, 1535, "PERSON_NAME"]], "ms": 0.54}
+{"id": "gretel-20427", "spans": [[17, 44, "IBAN"], [78, 140, "CREDENTIAL"], [154, 175, "ORGANIZATION"], [181, 214, "STREET_ADDRESS"], [216, 221, "LOCATION"], [227, 259, "CREDENTIAL"], [270, 274, "LOCATION"], [276, 281, "LOCATION"], [300, 307, "USERNAME"], [317, 402, "CREDENTIAL"], [407, 492, "CREDENTIAL"], [497, 582, "CREDENTIAL"]], "ms": 0.21}
+{"id": "gretel-9960", "spans": [[16, 43, "PERSON_NAME"], [831, 846, "PERSON_NAME"]], "ms": 0.29}
+{"id": "gretel-29950", "spans": [[367, 372, "LOCATION"], [691, 696, "LOCATION"], [1093, 1103, "DATE"], [1138, 1148, "DATE"], [1183, 1193, "DATE"]], "ms": 0.45}
+{"id": "gretel-7785", "spans": [[63, 73, "DATE"], [167, 180, "PERSON_NAME"], [216, 230, "STREET_ADDRESS"], [299, 308, "REFERENCE_NUMBER"], [329, 334, "PERSON_NAME"]], "ms": 0.25}
+{"id": "gretel-26659", "spans": [[94, 104, "DATE"], [105, 108, "PERSON_NAME"], [1032, 1047, "PERSON_NAME"]], "ms": 0.44}
+{"id": "gretel-28518", "spans": [[67, 81, "PHONE_NUMBER"], [131, 137, "LOCATION"], [183, 189, "LOCATION"], [510, 522, "PERSON_NAME"], [581, 591, "DATE"], [635, 641, "USERNAME"]], "ms": 0.29}
+{"id": "gretel-1390", "spans": [[35, 40, "PERSON_NAME"], [300, 310, "DATE"], [362, 372, "DATE"], [425, 435, "DATE"], [486, 496, "DATE"], [547, 557, "DATE"], [614, 624, "DATE"], [676, 686, "DATE"], [727, 737, "DATE"], [740, 750, "DATE"]], "ms": 0.43}
+{"id": "gretel-3375", "spans": [[189, 212, "LOCATION"], [287, 297, "PERSON_NAME"], [335, 371, "PERSON_NAME"], [372, 379, "PERSON_NAME"], [383, 394, "PERSON_NAME"], [412, 418, "LOCATION"], [449, 459, "PERSON_NAME"], [461, 487, "EMAIL_ADDRESS"], [489, 505, "PHONE_NUMBER"], [921, 937, "PERSON_NAME"], [957, 976, "PERSON_NAME"]], "ms": 0.45}
+{"id": "gretel-15483", "spans": [[43, 49, "PERSON_NAME"], [52, 58, "PERSON_NAME"], [106, 112, "PERSON_NAME"], [120, 124, "LOCATION"], [152, 158, "PERSON_NAME"], [173, 182, "LOCATION"], [204, 210, "PERSON_NAME"], [218, 226, "LOCATION"], [249, 256, "PERSON_NAME"], [309, 317, "LOCATION"], [342, 348, "PERSON_NAME"], [356, 366, "LOCATION"], [381, 387, "PERSON_NAME"], [390, 399, "PERSON_NAME"], [407, 412, "LOCATION"], [426, 432, "PERSON_NAME"], [435, 441, "PERSON_NAME"], [449, 455, "LOCATION"]], "ms": 0.3}
+{"id": "gretel-13103", "spans": [[66, 76, "DATE"], [80, 90, "DATE"], [245, 255, "DATE"], [294, 304, "DATE"], [345, 355, "DATE"], [398, 408, "DATE"], [445, 450, "PERSON_NAME"]], "ms": 0.32}
+{"id": "gretel-26495", "spans": [[332, 348, "DATE"]], "ms": 0.38}
+{"id": "gretel-1901", "spans": [[53, 64, "PERSON_NAME"], [195, 206, "PERSON_NAME"], [253, 259, "LOCATION"], [971, 981, "PERSON_NAME"], [998, 1009, "PERSON_NAME"], [1228, 1239, "PERSON_NAME"], [1570, 1579, "PERSON_NAME"]], "ms": 0.43}
+{"id": "gretel-20286", "spans": [[71, 85, "PERSON_NAME"]], "ms": 0.51}
+{"id": "gretel-8596", "spans": [[85, 108, "PERSON_NAME"], [110, 127, "STREET_ADDRESS"], [411, 421, "DATE"], [469, 480, "PERSON_NAME"], [618, 628, "DATE"], [676, 687, "PERSON_NAME"], [857, 867, "DATE"], [1008, 1018, "DATE"], [1021, 1031, "DATE"], [1130, 1143, "PERSON_NAME"]], "ms": 0.56}
+{"id": "gretel-21373", "spans": [[65, 101, "PERSON_NAME"], [103, 115, "STREET_ADDRESS"], [135, 145, "DATE"], [531, 550, "STREET_ADDRESS"], [562, 568, "LOCATION"], [589, 598, "REFERENCE_NUMBER"]], "ms": 0.3}
+{"id": "gretel-18466", "spans": [[310, 331, "PERSON_NAME"], [371, 409, "STREET_ADDRESS"], [441, 447, "LOCATION"], [473, 475, "LOCATION"]], "ms": 0.24}
+{"id": "gretel-21214", "spans": [[145, 154, "PERSON_NAME"], [177, 191, "STREET_ADDRESS"], [294, 310, "DATE"], [568, 573, "PERSON_NAME"], [664, 673, "PERSON_NAME"], [692, 706, "STREET_ADDRESS"], [723, 728, "PERSON_NAME"], [897, 915, "ORGANIZATION"], [987, 1005, "ORGANIZATION"], [1043, 1052, "PERSON_NAME"], [1079, 1093, "STREET_ADDRESS"], [1185, 1202, "DATE"]], "ms": 0.43}
+{"id": "gretel-12181", "spans": [[117, 128, "PERSON_NAME"], [169, 179, "DATE"], [191, 202, "STREET_ADDRESS"], [211, 215, "LOCATION"], [231, 246, "PHONE_NUMBER"], [255, 277, "EMAIL_ADDRESS"], [1015, 1019, "LOCATION"]], "ms": 0.53}
+{"id": "gretel-14802", "spans": [[268, 277, "LOCATION"], [292, 297, "LOCATION"]], "ms": 0.27}
+{"id": "gretel-12510", "spans": [[438, 448, "DATE"], [506, 509, "PERSON_NAME"], [574, 581, "PERSON_NAME"]], "ms": 0.3}
+{"id": "gretel-4046", "spans": [[492, 502, "PERSON_NAME"], [582, 592, "DATE"], [779, 789, "PERSON_NAME"]], "ms": 0.3}
+{"id": "gretel-8188", "spans": [[149, 174, "PERSON_NAME"], [194, 200, "LOCATION"], [221, 234, "PHONE_NUMBER"], [244, 269, "EMAIL_ADDRESS"], [278, 303, "EMAIL_ADDRESS"]], "ms": 0.43}
+{"id": "gretel-3645", "spans": [[114, 124, "DATE"], [195, 217, "PERSON_NAME"], [227, 250, "EMAIL_ADDRESS"], [259, 282, "EMAIL_ADDRESS"], [336, 364, "EMAIL_ADDRESS"], [373, 401, "EMAIL_ADDRESS"], [600, 627, "PERSON_NAME"], [644, 654, "DATE"], [682, 691, "LOCATION"], [1119, 1147, "EMAIL_ADDRESS"], [1156, 1184, "EMAIL_ADDRESS"], [1195, 1211, "PHONE_NUMBER"]], "ms": 0.39}
+{"id": "gretel-17941", "spans": [[139, 149, "DATE"], [213, 223, "DATE"], [287, 297, "DATE"], [430, 440, "DATE"]], "ms": 0.41}
+{"id": "gretel-6994", "spans": [[78, 88, "DATE"], [662, 677, "FR_NIR"], [691, 720, "STREET_ADDRESS"]], "ms": 0.45}
+{"id": "gretel-11499", "spans": [[102, 111, "PERSON_NAME"], [408, 415, "LOCATION"], [562, 568, "PERSON_NAME"], [581, 618, "PERSON_NAME"], [1031, 1035, "PERSON_NAME"]], "ms": 0.59}
+{"id": "gretel-22864", "spans": [[120, 126, "LOCATION"], [129, 135, "LOCATION"], [761, 767, "LOCATION"], [799, 805, "LOCATION"], [838, 846, "PERSON_NAME"], [968, 974, "LOCATION"]], "ms": 0.53}
+{"id": "gretel-890", "spans": [[73, 78, "PERSON_NAME"], [90, 99, "PERSON_NAME"], [115, 125, "DATE_OF_BIRTH"], [168, 187, "STREET_ADDRESS"], [194, 203, "LOCATION"], [217, 223, "POSTAL_CODE"], [239, 264, "EMAIL_ADDRESS"], [279, 292, "PHONE_NUMBER"], [332, 339, "ORGANIZATION"], [409, 419, "DATE"], [849, 864, "PERSON_NAME"], [1138, 1153, "PERSON_NAME"], [1160, 1170, "DATE"]], "ms": 0.47}
+{"id": "gretel-14902", "spans": [[34, 52, "PERSON_NAME"], [53, 76, "STREET_ADDRESS"]], "ms": 0.73}
+{"id": "gretel-708", "spans": [[134, 144, "DATE"], [164, 174, "BANK_ACCOUNT"], [195, 225, "PERSON_NAME"], [231, 245, "PERSON_NAME"], [379, 389, "DATE"], [425, 435, "DATE"], [474, 484, "DATE"], [535, 545, "DATE"], [587, 597, "DATE"], [636, 646, "DATE"], [684, 694, "DATE"], [734, 744, "DATE"], [780, 790, "DATE"]], "ms": 0.54}
+{"id": "gretel-4157", "spans": [[182, 198, "DATE"], [1009, 1031, "STREET_ADDRESS"]], "ms": 0.41}
+{"id": "gretel-2101", "spans": [[86, 95, "ORGANIZATION"], [111, 122, "LOCATION"], [136, 145, "ORGANIZATION"], [190, 208, "ORGANIZATION"], [244, 253, "ORGANIZATION"], [338, 347, "ORGANIZATION"], [371, 389, "ORGANIZATION"], [473, 482, "ORGANIZATION"], [527, 545, "ORGANIZATION"], [633, 649, "ORGANIZATION"], [877, 893, "ORGANIZATION"], [1025, 1034, "PERSON_NAME"]], "ms": 0.33}
+{"id": "gretel-21915", "spans": [[160, 188, "PERSON_NAME"], [212, 222, "DATE"], [497, 511, "PHONE_NUMBER"], [871, 882, "PHONE_NUMBER"], [892, 915, "EMAIL_ADDRESS"], [924, 947, "EMAIL_ADDRESS"], [1060, 1074, "STREET_ADDRESS"]], "ms": 0.54}
+{"id": "gretel-13150", "spans": [[77, 82, "PERSON_NAME"], [756, 761, "PERSON_NAME"]], "ms": 0.47}
+{"id": "gretel-17835", "spans": [[89, 106, "ORGANIZATION"], [135, 145, "DATE"], [385, 398, "ORGANIZATION"], [426, 436, "DATE"], [677, 689, "ORGANIZATION"], [718, 728, "DATE"]], "ms": 0.28}
+{"id": "gretel-12840", "spans": [[158, 169, "AU_TFN"], [523, 532, "LOCATION"], [1024, 1035, "AU_TFN"]], "ms": 0.43}
+{"id": "gretel-3085", "spans": [], "ms": 0.36}
+{"id": "gretel-7200", "spans": [[52, 78, "STREET_ADDRESS"], [111, 125, "REFERENCE_NUMBER"], [146, 164, "PERSON_NAME"], [165, 191, "STREET_ADDRESS"], [405, 423, "PERSON_NAME"], [424, 450, "STREET_ADDRESS"], [490, 506, "PERSON_NAME"], [507, 533, "STREET_ADDRESS"]], "ms": 0.27}
+{"id": "gretel-9195", "spans": [[157, 165, "ORGANIZATION"], [240, 251, "LOCATION"], [341, 352, "LOCATION"], [533, 544, "LOCATION"], [588, 623, "STREET_ADDRESS"], [629, 640, "LOCATION"]], "ms": 0.62}
+{"id": "gretel-2893", "spans": [[12, 17, "REFERENCE_NUMBER"], [95, 122, "IBAN"]], "ms": 0.39}
+{"id": "gretel-26645", "spans": [[45, 54, "PERSON_NAME"], [118, 130, "STREET_ADDRESS"], [422, 433, "PERSON_NAME"], [437, 446, "PERSON_NAME"]], "ms": 0.43}
+{"id": "gretel-12153", "spans": [[83, 89, "LOCATION"], [223, 229, "LOCATION"]], "ms": 0.39}
+{"id": "gretel-4488", "spans": [], "ms": 0.37}
+{"id": "gretel-4053", "spans": [[306, 328, "IBAN"]], "ms": 0.43}
+{"id": "gretel-10407", "spans": [[114, 133, "STREET_ADDRESS"], [135, 141, "LOCATION"], [143, 149, "LOCATION"], [170, 185, "PHONE_NUMBER"]], "ms": 0.43}
+{"id": "gretel-26542", "spans": [[93, 110, "DATE"], [143, 163, "ORGANIZATION"], [177, 198, "STREET_ADDRESS"], [288, 299, "LOCATION"], [1620, 1631, "LOCATION"]], "ms": 0.65}
+{"id": "gretel-11902", "spans": [[356, 389, "CREDENTIAL"], [522, 586, "CREDENTIAL"], [655, 665, "DATE"], [802, 840, "IP_ADDRESS"], [909, 919, "DATE"]], "ms": 0.27}
+{"id": "gretel-25980", "spans": [[43, 56, "PERSON_NAME"], [64, 100, "STREET_ADDRESS"], [138, 156, "EMAIL_ADDRESS"], [165, 183, "EMAIL_ADDRESS"], [223, 233, "DATE"], [766, 776, "DATE"], [989, 1002, "PERSON_NAME"]], "ms": 0.58}
+{"id": "gretel-15639", "spans": [], "ms": 0.45}
+{"id": "gretel-5011", "spans": [[247, 262, "PERSON_NAME"], [377, 390, "PHONE_NUMBER"], [410, 426, "EMAIL_ADDRESS"], [435, 451, "EMAIL_ADDRESS"]], "ms": 0.42}
+{"id": "gretel-6434", "spans": [[8, 19, "PERSON_NAME"], [50, 66, "STREET_ADDRESS"]], "ms": 0.09}
+{"id": "gretel-25949", "spans": [[491, 501, "DATE"], [709, 726, "PERSON_NAME"]], "ms": 0.28}
+{"id": "gretel-29335", "spans": [], "ms": 0.38}
+{"id": "gretel-11810", "spans": [[172, 187, "STREET_ADDRESS"], [189, 195, "LOCATION"], [294, 319, "STREET_ADDRESS"], [321, 327, "LOCATION"], [475, 481, "LOCATION"]], "ms": 0.44}
+{"id": "gretel-3025", "spans": [[560, 570, "DATE"], [576, 586, "DATE"], [614, 624, "DATE"], [630, 640, "DATE"], [688, 698, "DATE"], [704, 714, "DATE"]], "ms": 0.32}
+{"id": "gretel-10544", "spans": [[17, 29, "DATE"], [256, 268, "PERSON_NAME"], [289, 301, "IP_ADDRESS"], [319, 337, "PERSON_NAME"]], "ms": 0.22}
+{"id": "gretel-15815", "spans": [[49, 71, "PERSON_NAME"], [524, 553, "PERSON_NAME"], [572, 583, "US_SSN"], [595, 610, "STREET_ADDRESS"]], "ms": 0.41}
+{"id": "gretel-18457", "spans": [[57, 77, "PERSON_NAME"], [501, 507, "LOCATION"], [509, 515, "LOCATION"], [1203, 1222, "PERSON_NAME"]], "ms": 0.42}
+{"id": "gretel-1621", "spans": [[39, 66, "PERSON_NAME"], [72, 99, "CREDENTIAL"], [119, 129, "REFERENCE_NUMBER"], [153, 163, "REFERENCE_NUMBER"], [342, 352, "REFERENCE_NUMBER"], [355, 363, "PERSON_NAME"], [366, 392, "STREET_ADDRESS"], [415, 425, "REFERENCE_NUMBER"], [435, 445, "REFERENCE_NUMBER"], [457, 484, "PERSON_NAME"], [503, 511, "PERSON_NAME"], [514, 540, "STREET_ADDRESS"], [583, 610, "PERSON_NAME"], [629, 637, "PERSON_NAME"], [640, 666, "STREET_ADDRESS"]], "ms": 0.22}
+{"id": "gretel-22726", "spans": [[34, 48, "ORGANIZATION"], [61, 71, "DATE"], [227, 240, "PERSON_NAME"]], "ms": 0.29}
+{"id": "gretel-14067", "spans": [[90, 100, "DATE"], [168, 175, "PERSON_NAME"], [230, 240, "DATE"], [301, 307, "LOCATION"], [342, 346, "LOCATION"], [499, 526, "BANK_ACCOUNT"], [534, 542, "SWIFT_BIC"], [824, 830, "LOCATION"], [929, 935, "LOCATION"], [936, 950, "STREET_ADDRESS"], [952, 958, "LOCATION"], [964, 978, "PHONE_NUMBER"], [987, 1016, "EMAIL_ADDRESS"], [1025, 1054, "EMAIL_ADDRESS"]], "ms": 0.38}
+{"id": "gretel-8455", "spans": [[60, 70, "DATE"], [729, 746, "PERSON_NAME"]], "ms": 0.39}
+{"id": "gretel-16674", "spans": [[98, 102, "PERSON_NAME"], [114, 122, "PERSON_NAME"], [149, 160, "NATIONAL_ID"], [170, 199, "STREET_ADDRESS"], [214, 227, "PHONE_NUMBER"], [243, 265, "EMAIL_ADDRESS"], [310, 335, "PERSON_NAME"], [345, 376, "STREET_ADDRESS"], [391, 403, "PHONE_NUMBER"], [448, 453, "ICD10_CODE"], [569, 579, "DATE"], [600, 610, "DATE"], [790, 803, "PERSON_NAME"], [924, 937, "PERSON_NAME"], [944, 954, "DATE"]], "ms": 0.47}
+{"id": "gretel-26259", "spans": [[434, 447, "STREET_ADDRESS"]], "ms": 0.39}
+{"id": "gretel-19120", "spans": [[145, 172, "PERSON_NAME"], [258, 274, "PERSON_NAME"], [304, 332, "STREET_ADDRESS"], [563, 590, "PERSON_NAME"], [681, 690, "PERSON_NAME"], [963, 972, "PERSON_NAME"], [1058, 1074, "PERSON_NAME"], [1104, 1132, "STREET_ADDRESS"]], "ms": 0.41}
+{"id": "gretel-28856", "spans": [], "ms": 0.4}
+{"id": "gretel-27857", "spans": [[300, 320, "STREET_ADDRESS"], [327, 331, "LOCATION"], [333, 339, "LOCATION"], [362, 376, "PHONE_NUMBER"], [405, 416, "PERSON_NAME"], [427, 451, "EMAIL_ADDRESS"]], "ms": 0.5}
+{"id": "gretel-26388", "spans": [[112, 122, "DATE"], [207, 217, "DATE_OF_BIRTH"], [238, 252, "PERSON_NAME"], [277, 283, "LOCATION"], [453, 483, "STREET_ADDRESS"], [485, 491, "LOCATION"], [504, 518, "PHONE_NUMBER"], [576, 586, "DATE"], [590, 600, "DATE"], [939, 954, "PERSON_NAME"], [956, 996, "STREET_ADDRESS"], [998, 1004, "LOCATION"], [1078, 1097, "PERSON_NAME"]], "ms": 0.66}
+{"id": "gretel-3272", "spans": [[115, 129, "PERSON_NAME"], [173, 223, "CREDENTIAL"], [293, 338, "STREET_ADDRESS"], [340, 346, "LOCATION"], [573, 583, "PERSON_NAME"], [654, 670, "PHONE_NUMBER"], [673, 678, "PERSON_NAME"]], "ms": 0.3}
+{"id": "gretel-6809", "spans": [[86, 90, "LOCATION"], [142, 165, "BANK_ACCOUNT"], [182, 195, "PERSON_NAME"], [279, 297, "STREET_ADDRESS"], [306, 310, "LOCATION"], [336, 346, "DATE"], [349, 359, "DATE"], [489, 499, "DATE"], [559, 569, "DATE"], [630, 640, "DATE"], [702, 712, "DATE"], [773, 783, "DATE"], [869, 895, "PERSON_NAME"], [1092, 1096, "LOCATION"], [1299, 1303, "LOCATION"]], "ms": 0.65}
+{"id": "gretel-12481", "spans": [[36, 52, "ORGANIZATION"], [158, 162, "LOCATION"], [164, 170, "LOCATION"], [288, 304, "ORGANIZATION"], [898, 904, "LOCATION"], [932, 964, "ORGANIZATION"]], "ms": 0.5}
+{"id": "gretel-285", "spans": [[447, 467, "PERSON_NAME"], [480, 505, "STREET_ADDRESS"]], "ms": 0.58}
+{"id": "gretel-19327", "spans": [[0, 4, "PERSON_NAME"], [81, 84, "PERSON_NAME"], [128, 138, "DATE"], [228, 239, "PERSON_NAME"], [246, 270, "BANK_ACCOUNT"]], "ms": 0.2}
+{"id": "gretel-24421", "spans": [[78, 102, "PERSON_NAME"], [229, 239, "DATE"], [371, 378, "LOCATION"], [467, 491, "PERSON_NAME"]], "ms": 0.39}
+{"id": "gretel-29298", "spans": [[8, 11, "CREDENTIAL"], [47, 57, "DATE"], [130, 142, "PERSON_NAME"], [174, 184, "DATE"], [284, 294, "DATE"], [412, 422, "DATE"], [518, 528, "DATE"], [625, 635, "DATE"]], "ms": 0.33}
+{"id": "gretel-1372", "spans": [[144, 181, "STREET_ADDRESS"], [183, 189, "LOCATION"], [645, 659, "PERSON_NAME"]], "ms": 0.41}
+{"id": "gretel-476", "spans": [[52, 70, "PERSON_NAME"], [86, 96, "DATE_OF_BIRTH"], [114, 123, "PASSPORT_NUMBER"], [140, 177, "STREET_ADDRESS"], [405, 425, "ORGANIZATION"], [474, 484, "DATE"], [1303, 1313, "DATE"], [1325, 1343, "PERSON_NAME"]], "ms": 0.63}
+{"id": "gretel-26346", "spans": [[114, 127, "PERSON_NAME"], [183, 197, "PHONE_NUMBER"], [402, 415, "PERSON_NAME"], [437, 451, "PHONE_NUMBER"], [996, 1001, "PERSON_NAME"]], "ms": 0.47}
+{"id": "gretel-17777", "spans": [], "ms": 0.42}
+{"id": "gretel-28912", "spans": [[63, 72, "PERSON_NAME"], [1107, 1116, "STREET_ADDRESS"], [1135, 1144, "LOCATION"], [1145, 1159, "PHONE_NUMBER"], [1161, 1183, "EMAIL_ADDRESS"], [1192, 1214, "EMAIL_ADDRESS"], [1331, 1345, "PHONE_NUMBER"]], "ms": 0.51}
+{"id": "gretel-23899", "spans": [[82, 103, "ORGANIZATION"], [235, 246, "AU_TFN"], [281, 312, "STREET_ADDRESS"], [341, 352, "PERSON_NAME"], [404, 417, "PERSON_NAME"], [431, 468, "STREET_ADDRESS"], [478, 488, "DATE"], [493, 497, "LOCATION"], [818, 828, "DATE"]], "ms": 0.49}
+{"id": "gretel-1314", "spans": [[48, 58, "DATE"], [95, 110, "PERSON_NAME"], [407, 417, "DATE"], [422, 432, "DATE"], [485, 495, "DATE"], [500, 510, "DATE"], [679, 689, "DATE"], [775, 785, "DATE"], [790, 800, "DATE"], [834, 844, "DATE"], [849, 859, "DATE"]], "ms": 0.49}
+{"id": "gretel-19761", "spans": [[30, 45, "PERSON_NAME"], [494, 532, "IP_ADDRESS"]], "ms": 0.42}
+{"id": "gretel-6919", "spans": [[188, 212, "STREET_ADDRESS"], [220, 246, "PERSON_NAME"], [323, 349, "PERSON_NAME"]], "ms": 0.18}
+{"id": "gretel-11096", "spans": [[41, 49, "PERSON_NAME"], [62, 70, "REFERENCE_NUMBER"], [156, 169, "PERSON_NAME"], [199, 212, "STREET_ADDRESS"]], "ms": 0.57}
+{"id": "gretel-2710", "spans": [[34, 52, "PERSON_NAME"], [114, 132, "PERSON_NAME"], [521, 539, "PERSON_NAME"], [816, 826, "DATE"]], "ms": 0.59}
+{"id": "gretel-5058", "spans": [[136, 139, "PERSON_NAME"], [142, 162, "PERSON_NAME"], [173, 194, "STREET_ADDRESS"], [204, 209, "POSTAL_CODE"], [234, 264, "EMAIL_ADDRESS"], [273, 303, "EMAIL_ADDRESS"], [317, 331, "PHONE_NUMBER"], [374, 389, "PERSON_NAME"], [390, 404, "PERSON_NAME"], [407, 436, "STREET_ADDRESS"], [446, 451, "POSTAL_CODE"], [478, 492, "PHONE_NUMBER"], [548, 558, "DATE"], [690, 695, "POSTAL_CODE"], [794, 799, "POSTAL_CODE"], [974, 996, "STREET_ADDRESS"], [1006, 1011, "POSTAL_CODE"], [1038, 1052, "PHONE_NUMBER"], [1060, 1064, "BANK_ACCOUNT"], [1065, 1079, "PHONE_NUMBER"], [1120, 1122, "PERSON_NAME"]], "ms": 0.55}
+{"id": "gretel-14384", "spans": [[55, 65, "DATE"], [104, 115, "US_SSN"], [141, 152, "PERSON_NAME"], [332, 342, "DATE"], [533, 547, "IP_ADDRESS"], [706, 716, "DATE"]], "ms": 0.31}
+{"id": "gretel-12451", "spans": [[57, 75, "PERSON_NAME"], [76, 99, "STREET_ADDRESS"], [321, 347, "PERSON_NAME"], [1528, 1533, "PERSON_NAME"]], "ms": 0.45}
+{"id": "gretel-1483", "spans": [[26, 40, "PERSON_NAME"], [45, 96, "CREDENTIAL"]], "ms": 0.12}
+{"id": "gretel-31157", "spans": [[71, 81, "DATE"], [96, 110, "PERSON_NAME"], [111, 130, "STREET_ADDRESS"], [143, 149, "LOCATION"], [235, 241, "LOCATION"], [834, 844, "DATE"]], "ms": 0.33}
+{"id": "gretel-30719", "spans": [[36, 50, "PERSON_NAME"], [53, 69, "PHONE_NUMBER"], [72, 91, "STREET_ADDRESS"]], "ms": 0.11}
+{"id": "gretel-22146", "spans": [], "ms": 0.44}
+{"id": "gretel-26310", "spans": [[221, 231, "DATE"], [459, 479, "PERSON_NAME"], [516, 522, "LOCATION"], [524, 530, "LOCATION"], [612, 622, "LOCATION"], [624, 630, "LOCATION"], [868, 878, "DATE"], [903, 938, "STREET_ADDRESS"], [940, 946, "LOCATION"], [947, 964, "PHONE_NUMBER"], [966, 993, "EMAIL_ADDRESS"], [1002, 1029, "EMAIL_ADDRESS"]], "ms": 0.46}
+{"id": "gretel-19682", "spans": [[99, 105, "LOCATION"], [664, 673, "ORGANIZATION"]], "ms": 0.3}
+{"id": "gretel-16768", "spans": [[694, 705, "DATE"]], "ms": 0.49}
+{"id": "gretel-25234", "spans": [[38, 53, "PERSON_NAME"], [54, 74, "STREET_ADDRESS"], [355, 378, "PERSON_NAME"], [380, 425, "STREET_ADDRESS"], [1122, 1127, "PERSON_NAME"]], "ms": 0.36}
+{"id": "gretel-7982", "spans": [[64, 80, "STREET_ADDRESS"]], "ms": 0.4}
+{"id": "gretel-7744", "spans": [], "ms": 0.53}
+{"id": "gretel-1603", "spans": [[117, 123, "LOCATION"]], "ms": 0.39}
+{"id": "gretel-16714", "spans": [[49, 65, "PERSON_NAME"], [1478, 1505, "EMAIL_ADDRESS"], [1514, 1541, "EMAIL_ADDRESS"]], "ms": 0.47}
+{"id": "gretel-26960", "spans": [[67, 79, "PERSON_NAME"], [233, 245, "PERSON_NAME"], [338, 362, "EMAIL_ADDRESS"], [371, 395, "EMAIL_ADDRESS"], [419, 434, "PHONE_NUMBER"], [513, 523, "DATE"]], "ms": 0.6}

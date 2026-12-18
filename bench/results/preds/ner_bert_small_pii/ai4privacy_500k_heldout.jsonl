@@ -1,0 +1,150 @@
+{"id": "ai4p-5285093", "spans": [[35, 42, "PERSON"], [44, 59, "PERSON"], [65, 74, "PERSON"]], "ms": 1.97}
+{"id": "ai4p-5285094", "spans": [[0, 10, "DATE_TIME"], [30, 39, "PERSON"]], "ms": 2.32}
+{"id": "ai4p-5285238", "spans": [[0, 30, "PERSON"], [73, 91, "ORGANIZATION"]], "ms": 2.71}
+{"id": "ai4p-5366838", "spans": [[0, 8, "ORGANIZATION"], [47, 59, "PHONE_NUMBER"], [72, 81, "ORGANIZATION"]], "ms": 6.81}
+{"id": "ai4p-5715861", "spans": [[19, 30, "US_SSN"]], "ms": 2.25}
+{"id": "ai4p-5400075", "spans": [[0, 18, "PERSON"], [43, 62, "ORGANIZATION"], [66, 76, "DATE_TIME"]], "ms": 1.85}
+{"id": "ai4p-5462943", "spans": [[27, 38, "PERSON"], [41, 59, "DATE_TIME"]], "ms": 1.61}
+{"id": "ai4p-5479966", "spans": [[0, 8, "DATE_TIME"], [9, 22, "PERSON"], [107, 112, "DATE_TIME"]], "ms": 3.05}
+{"id": "ai4p-5481020", "spans": [[160, 182, "LOCATION"]], "ms": 7.87}
+{"id": "ai4p-5481223", "spans": [[23, 29, "ORGANIZATION"], [65, 93, "PERSON"]], "ms": 3.92}
+{"id": "ai4p-5491242", "spans": [[4, 23, "PERSON"], [101, 102, "LOCATION"], [108, 119, "PERSON"]], "ms": 3.78}
+{"id": "ai4p-5491859", "spans": [[19, 30, "PERSON"], [67, 75, "DATE_TIME"], [79, 84, "DATE_TIME"], [148, 154, "PERSON"]], "ms": 4.51}
+{"id": "ai4p-5501932", "spans": [[8, 15, "PERSON"], [103, 126, "LOCATION"]], "ms": 3.35}
+{"id": "ai4p-5507807", "spans": [[42, 52, "PERSON"]], "ms": 1.45}
+{"id": "ai4p-5509716", "spans": [[5, 18, "PERSON"], [115, 121, "PERSON"], [134, 150, "DATE_TIME"], [162, 175, "PERSON"], [193, 208, "CREDIT_CARD"]], "ms": 3.51}
+{"id": "ai4p-5511353", "spans": [[0, 22, "PERSON"]], "ms": 1.85}
+{"id": "ai4p-5516191", "spans": [[16, 22, "PERSON"], [77, 92, "PERSON"]], "ms": 2.49}
+{"id": "ai4p-5518047", "spans": [[44, 60, "DATE_TIME"], [64, 69, "DATE_TIME"], [77, 79, "ORGANIZATION"], [79, 83, "LOCATION"]], "ms": 6.02}
+{"id": "ai4p-5531020", "spans": [[32, 44, "PERSON"], [90, 103, "ORGANIZATION"]], "ms": 3.68}
+{"id": "ai4p-5531392", "spans": [[34, 43, "LOCATION"], [86, 95, "PERSON"]], "ms": 4.05}
+{"id": "ai4p-5537507", "spans": [[95, 112, "DATE_TIME"]], "ms": 3.19}
+{"id": "ai4p-5546641", "spans": [[15, 20, "ORGANIZATION"], [36, 61, "ORGANIZATION"], [74, 78, "ORGANIZATION"]], "ms": 6.29}
+{"id": "ai4p-5552638", "spans": [[0, 8, "DATE_TIME"], [9, 25, "PERSON"], [76, 100, "ORGANIZATION"], [116, 131, "PHONE_NUMBER"]], "ms": 6.09}
+{"id": "ai4p-5552682", "spans": [[102, 105, "PERSON"], [105, 113, "ORGANIZATION"], [114, 115, "PERSON"], [115, 121, "ORGANIZATION"], [154, 169, "PHONE_NUMBER"]], "ms": 9.19}
+{"id": "ai4p-5552813", "spans": [[0, 14, "PERSON"], [20, 25, "PERSON"]], "ms": 3.08}
+{"id": "ai4p-5553096", "spans": [[113, 124, "LOCATION"], [126, 132, "LOCATION"], [134, 142, "LOCATION"]], "ms": 9.36}
+{"id": "ai4p-5554606", "spans": [[53, 78, "PERSON"], [82, 100, "DATE_TIME"], [141, 145, "PERSON"], [152, 162, "DATE_TIME"]], "ms": 7.87}
+{"id": "ai4p-5554647", "spans": [[4, 11, "PERSON"], [28, 48, "LOCATION"], [136, 143, "LOCATION"]], "ms": 4.48}
+{"id": "ai4p-5619126", "spans": [[60, 80, "EMAIL_ADDRESS"], [85, 99, "PHONE_NUMBER"]], "ms": 3.92}
+{"id": "ai4p-5635483", "spans": [[0, 10, "DATE_TIME"], [11, 27, "PERSON"]], "ms": 16.4}
+{"id": "ai4p-5636632", "spans": [[0, 20, "PERSON"], [40, 42, "ORGANIZATION"]], "ms": 9.6}
+{"id": "ai4p-5650503", "spans": [[3, 8, "ORGANIZATION"], [45, 54, "ORGANIZATION"], [93, 105, "LOCATION"]], "ms": 9.07}
+{"id": "ai4p-5667120", "spans": [[0, 14, "PHONE_NUMBER"], [27, 37, "LOCATION"], [38, 46, "DATE_TIME"]], "ms": 5.57}
+{"id": "ai4p-5676492", "spans": [[8, 16, "LOCATION"], [20, 36, "PHONE_NUMBER"]], "ms": 2.4}
+{"id": "ai4p-5677551", "spans": [[0, 4, "DATE_TIME"], [5, 26, "PERSON"]], "ms": 3.83}
+{"id": "ai4p-5677660", "spans": [[6, 19, "PERSON"], [55, 66, "ORGANIZATION"], [154, 164, "DATE_TIME"], [168, 188, "LOCATION"]], "ms": 7.56}
+{"id": "ai4p-5697051", "spans": [[24, 33, "PERSON"]], "ms": 2.84}
+{"id": "ai4p-5697493", "spans": [], "ms": 1.87}
+{"id": "ai4p-5700816", "spans": [[42, 59, "PERSON"], [140, 150, "DATE_TIME"], [168, 171, "PHONE_NUMBER"], [171, 173, "US_SSN"], [173, 182, "PHONE_NUMBER"], [196, 250, "LOCATION"]], "ms": 7.05}
+{"id": "ai4p-5720384", "spans": [[3, 7, "PERSON"], [120, 130, "DATE_TIME"]], "ms": 6.19}
+{"id": "ai4p-5733365", "spans": [[0, 23, "PERSON"], [45, 61, "LOCATION"]], "ms": 3.23}
+{"id": "ai4p-5749635", "spans": [[0, 12, "PERSON"]], "ms": 2.65}
+{"id": "ai4p-5750692", "spans": [[0, 5, "DATE_TIME"], [6, 8, "CREDIT_CARD"], [8, 19, "PHONE_NUMBER"], [162, 173, "PHONE_NUMBER"]], "ms": 5.54}
+{"id": "ai4p-5752360", "spans": [[26, 31, "ORGANIZATION"], [69, 92, "PERSON"], [97, 107, "DATE_TIME"]], "ms": 5.48}
+{"id": "ai4p-5765384", "spans": [[5, 16, "PERSON"]], "ms": 0.97}
+{"id": "ai4p-5765553", "spans": [[0, 15, "PHONE_NUMBER"]], "ms": 2.6}
+{"id": "ai4p-5779404", "spans": [[47, 63, "CREDIT_CARD"]], "ms": 1.74}
+{"id": "ai4p-5788761", "spans": [[16, 21, "PASSWORD"], [25, 35, "PERSON"]], "ms": 1.66}
+{"id": "ai4p-5789895", "spans": [[15, 20, "ORGANIZATION"]], "ms": 1.63}
+{"id": "ai4p-5796779", "spans": [[57, 64, "PERSON"], [78, 90, "PHONE_NUMBER"], [95, 107, "EMAIL_ADDRESS"]], "ms": 3.19}
+{"id": "ai4p-5821385", "spans": [[0, 7, "PERSON"], [38, 53, "EMAIL_ADDRESS"]], "ms": 5.45}
+{"id": "ai4p-5821765", "spans": [[18, 35, "PERSON"], [39, 60, "LOCATION"], [64, 69, "LOCATION"]], "ms": 2.04}
+{"id": "ai4p-5830088", "spans": [[112, 142, "PERSON"], [170, 178, "US_DRIVER_LICENSE"], [200, 219, "EMAIL_ADDRESS"]], "ms": 6.43}
+{"id": "ai4p-5830224", "spans": [[95, 105, "US_LICENSE_PLATE"]], "ms": 8.31}
+{"id": "ai4p-5830539", "spans": [[60, 75, "DATE_TIME"]], "ms": 2.72}
+{"id": "ai4p-5837816", "spans": [[4, 16, "PERSON"], [28, 39, "LOCATION"]], "ms": 12.51}
+{"id": "ai4p-5846582", "spans": [[0, 5, "DATE_TIME"], [6, 8, "PERSON"], [12, 26, "PERSON"]], "ms": 8.27}
+{"id": "ai4p-5847233", "spans": [[0, 12, "ORGANIZATION"], [47, 60, "PERSON"], [78, 90, "PHONE_NUMBER"]], "ms": 3.88}
+{"id": "ai4p-5848167", "spans": [[7, 21, "PERSON"], [55, 74, "DATE_TIME"], [101, 118, "PHONE_NUMBER"]], "ms": 14.04}
+{"id": "ai4p-5864858", "spans": [[0, 12, "PERSON"], [23, 29, "PERSON"]], "ms": 2.11}
+{"id": "ai4p-5889044", "spans": [[37, 40, "LOCATION"], [60, 73, "PERSON"]], "ms": 5.71}
+{"id": "ai4p-5899932", "spans": [[34, 53, "PERSON"]], "ms": 1.46}
+{"id": "ai4p-5899974", "spans": [[72, 78, "PERSON"]], "ms": 1.73}
+{"id": "ai4p-5900738", "spans": [[0, 10, "PERSON"], [34, 38, "PERSON"], [53, 63, "DATE_TIME"]], "ms": 2.12}
+{"id": "ai4p-5909357", "spans": [], "ms": 1.32}
+{"id": "ai4p-5909687", "spans": [[0, 16, "PERSON"]], "ms": 1.45}
+{"id": "ai4p-5920089", "spans": [[24, 46, "EMAIL_ADDRESS"]], "ms": 1.66}
+{"id": "ai4p-5925569", "spans": [[18, 23, "LOCATION"]], "ms": 1.06}
+{"id": "ai4p-5938548", "spans": [], "ms": 3.1}
+{"id": "ai4p-5938585", "spans": [[51, 61, "DATE_TIME"], [72, 92, "LOCATION"]], "ms": 2.43}
+{"id": "ai4p-5939259", "spans": [[1, 42, "PERSON"], [89, 104, "DATE_TIME"]], "ms": 2.97}
+{"id": "ai4p-5950856", "spans": [[35, 55, "LOCATION"]], "ms": 3.05}
+{"id": "ai4p-5951247", "spans": [[34, 37, "LOCATION"]], "ms": 1.55}
+{"id": "ai4p-5955686", "spans": [[48, 68, "LOCATION"]], "ms": 2.86}
+{"id": "ai4p-5956133", "spans": [], "ms": 4.89}
+{"id": "ai4p-5964279", "spans": [[59, 68, "EMAIL_ADDRESS"]], "ms": 2.88}
+{"id": "ai4p-5964793", "spans": [[59, 77, "EMAIL_ADDRESS"], [82, 96, "PHONE_NUMBER"]], "ms": 2.62}
+{"id": "ai4p-5976781", "spans": [[18, 23, "PERSON"], [39, 50, "DATE_TIME"]], "ms": 1.4}
+{"id": "ai4p-5981983", "spans": [[101, 130, "LOCATION"], [227, 241, "EMAIL_ADDRESS"]], "ms": 4.82}
+{"id": "ai4p-5994345", "spans": [[0, 17, "PERSON"], [56, 95, "LOCATION"]], "ms": 4.49}
+{"id": "ai4p-6006268", "spans": [[3, 15, "PERSON"], [168, 187, "DATE_TIME"]], "ms": 3.02}
+{"id": "ai4p-6008548", "spans": [[3, 12, "PERSON"]], "ms": 1.66}
+{"id": "ai4p-6015956", "spans": [[27, 43, "PHONE_NUMBER"]], "ms": 1.81}
+{"id": "ai4p-6023133", "spans": [[48, 58, "DATE_TIME"], [62, 76, "DATE_TIME"]], "ms": 1.67}
+{"id": "ai4p-5402135", "spans": [[0, 4, "PERSON"], [8, 15, "PERSON"]], "ms": 2.09}
+{"id": "ai4p-5405815", "spans": [[0, 3, "PERSON"], [36, 48, "PERSON"]], "ms": 1.35}
+{"id": "ai4p-5429149", "spans": [[3, 16, "PERSON"], [121, 144, "EMAIL_ADDRESS"]], "ms": 5.92}
+{"id": "ai4p-5374967", "spans": [[0, 7, "PERSON"], [33, 39, "PERSON"], [75, 82, "LOCATION"]], "ms": 2.37}
+{"id": "ai4p-5267443", "spans": [[5, 16, "PERSON"]], "ms": 2.71}
+{"id": "ai4p-5268012", "spans": [[0, 5, "DATE_TIME"], [6, 13, "PERSON"], [20, 32, "PERSON"]], "ms": 1.85}
+{"id": "ai4p-5289552", "spans": [[49, 78, "LOCATION"], [149, 164, "EMAIL_ADDRESS"]], "ms": 4.39}
+{"id": "ai4p-5305135", "spans": [[10, 23, "LOCATION"], [34, 58, "PERSON"]], "ms": 4.55}
+{"id": "ai4p-5305562", "spans": [[4, 18, "PERSON"]], "ms": 1.71}
+{"id": "ai4p-5317977", "spans": [[0, 8, "PERSON"]], "ms": 1.67}
+{"id": "ai4p-5323940", "spans": [[0, 10, "DATE_TIME"], [11, 20, "PERSON"], [76, 105, "PERSON"]], "ms": 2.5}
+{"id": "ai4p-5332506", "spans": [[0, 6, "PERSON"]], "ms": 1.57}
+{"id": "ai4p-5240343", "spans": [[0, 15, "EMAIL_ADDRESS"], [98, 105, "PERSON"], [107, 131, "PERSON"], [137, 151, "PERSON"]], "ms": 2.88}
+{"id": "ai4p-5253501", "spans": [[13, 19, "PERSON"], [26, 36, "PERSON"], [152, 165, "LOCATION"]], "ms": 2.87}
+{"id": "ai4p-5272864", "spans": [[23, 39, "PERSON"], [99, 108, "LOCATION"], [141, 161, "LOCATION"]], "ms": 3.26}
+{"id": "ai4p-5295770", "spans": [[0, 8, "PERSON"], [21, 36, "PERSON"], [63, 85, "LOCATION"]], "ms": 2.1}
+{"id": "ai4p-5297686", "spans": [[0, 7, "DATE_TIME"], [8, 22, "PERSON"], [67, 70, "LOCATION"], [75, 95, "LOCATION"]], "ms": 2.3}
+{"id": "ai4p-5328076", "spans": [[6, 13, "PERSON"], [147, 160, "EMAIL_ADDRESS"], [164, 182, "EMAIL_ADDRESS"]], "ms": 3.4}
+{"id": "ai4p-5354416", "spans": [[63, 79, "PERSON"]], "ms": 1.23}
+{"id": "ai4p-5359250", "spans": [[0, 15, "PHONE_NUMBER"]], "ms": 1.2}
+{"id": "ai4p-5359771", "spans": [[0, 14, "AGE"], [55, 60, "PERSON"]], "ms": 1.13}
+{"id": "ai4p-5264796", "spans": [[20, 34, "PERSON"], [56, 58, "US_BANK_NUMBER"], [58, 62, "PHONE_NUMBER"], [62, 64, "US_BANK_NUMBER"], [64, 68, "PHONE_NUMBER"]], "ms": 1.54}
+{"id": "ai4p-5264947", "spans": [[0, 5, "PERSON"], [185, 200, "PHONE_NUMBER"]], "ms": 3.97}
+{"id": "ai4p-5266074", "spans": [[3, 15, "PERSON"], [133, 139, "LOCATION"], [143, 148, "LOCATION"]], "ms": 2.21}
+{"id": "ai4p-5288024", "spans": [[31, 46, "PERSON"], [51, 56, "PERSON"], [139, 147, "ORGANIZATION"], [159, 164, "LOCATION"]], "ms": 2.27}
+{"id": "ai4p-5292931", "spans": [[0, 9, "PERSON"], [79, 89, "PERSON"], [104, 121, "LOCATION"]], "ms": 2.19}
+{"id": "ai4p-5304995", "spans": [[0, 19, "PERSON"], [66, 85, "PHONE_NUMBER"], [146, 169, "ORGANIZATION"]], "ms": 2.93}
+{"id": "ai4p-5317617", "spans": [[0, 11, "US_SSN"], [44, 69, "LOCATION"]], "ms": 1.41}
+{"id": "ai4p-5336904", "spans": [[0, 9, "PERSON"], [52, 58, "PERSON"], [63, 69, "PERSON"], [91, 100, "LOCATION"]], "ms": 1.77}
+{"id": "ai4p-5338702", "spans": [[0, 13, "PERSON"]], "ms": 5.17}
+{"id": "ai4p-5348860", "spans": [[0, 5, "PERSON"], [58, 71, "PERSON"], [86, 88, "LOCATION"], [88, 90, "PHONE_NUMBER"]], "ms": 2.1}
+{"id": "ai4p-5373048", "spans": [[4, 24, "ORGANIZATION"], [27, 30, "LOCATION"]], "ms": 1.91}
+{"id": "ai4p-5384643", "spans": [[29, 31, "PERSON"], [44, 51, "PERSON"]], "ms": 1.39}
+{"id": "ai4p-5384816", "spans": [[68, 83, "DATE_TIME"]], "ms": 1.32}
+{"id": "ai4p-5441792", "spans": [[15, 38, "PERSON"], [55, 74, "LOCATION"], [78, 88, "DATE_TIME"], [107, 108, "DATE_TIME"]], "ms": 2.24}
+{"id": "ai4p-5470490", "spans": [[12, 30, "PHONE_NUMBER"], [45, 59, "PERSON"], [95, 112, "PERSON"], [154, 178, "LOCATION"]], "ms": 2.98}
+{"id": "ai4p-5471916", "spans": [[3, 14, "PERSON"], [134, 148, "DATE_TIME"]], "ms": 7.92}
+{"id": "ai4p-5472404", "spans": [[29, 39, "US_SSN"], [87, 98, "US_ITIN"]], "ms": 2.43}
+{"id": "ai4p-5472410", "spans": [[5, 19, "PERSON"], [67, 76, "EMAIL_ADDRESS"]], "ms": 1.99}
+{"id": "ai4p-5514226", "spans": [[43, 68, "PERSON"], [72, 74, "AGE"], [97, 109, "LOCATION"]], "ms": 1.85}
+{"id": "ai4p-5514674", "spans": [[0, 15, "PERSON"]], "ms": 2.16}
+{"id": "ai4p-5515236", "spans": [[74, 83, "LOCATION"], [94, 108, "DATE_TIME"]], "ms": 5.1}
+{"id": "ai4p-5526739", "spans": [[21, 29, "PERSON"], [32, 36, "LOCATION"], [72, 93, "PHONE_NUMBER"]], "ms": 3.04}
+{"id": "ai4p-5527217", "spans": [[102, 104, "AGE"]], "ms": 2.46}
+{"id": "ai4p-5542953", "spans": [[88, 100, "PHONE_NUMBER"], [107, 115, "EMAIL_ADDRESS"]], "ms": 2.41}
+{"id": "ai4p-5544825", "spans": [[66, 79, "PHONE_NUMBER"]], "ms": 2.74}
+{"id": "ai4p-5545135", "spans": [[5, 7, "PERSON"], [7, 8, "LOCATION"], [8, 10, "PERSON"], [29, 51, "PERSON"], [55, 69, "LOCATION"], [74, 77, "LOCATION"], [81, 89, "DATE_TIME"]], "ms": 4.4}
+{"id": "ai4p-5556897", "spans": [[5, 10, "PERSON"], [177, 193, "PERSON"]], "ms": 5.01}
+{"id": "ai4p-5557605", "spans": [[0, 8, "DATE_TIME"], [17, 27, "PERSON"]], "ms": 6.04}
+{"id": "ai4p-5573311", "spans": [[57, 71, "PERSON"], [131, 139, "DATE_TIME"]], "ms": 8.99}
+{"id": "ai4p-5573552", "spans": [[77, 92, "PHONE_NUMBER"]], "ms": 3.61}
+{"id": "ai4p-5600437", "spans": [[46, 64, "PERSON"], [68, 85, "PHONE_NUMBER"]], "ms": 3.26}
+{"id": "ai4p-5611916", "spans": [[9, 25, "PERSON"], [90, 104, "PERSON"], [133, 152, "DATE_TIME"], [181, 193, "PHONE_NUMBER"]], "ms": 3.84}
+{"id": "ai4p-5613229", "spans": [[59, 74, "US_SSN"]], "ms": 1.39}
+{"id": "ai4p-5615408", "spans": [[5, 15, "PERSON"], [57, 82, "ORGANIZATION"], [113, 125, "AGE"]], "ms": 2.38}
+{"id": "ai4p-5629772", "spans": [[0, 7, "PERSON"], [9, 13, "PERSON"], [32, 37, "PERSON"]], "ms": 1.87}
+{"id": "ai4p-5630170", "spans": [[0, 6, "PERSON"], [40, 50, "DATE_TIME"]], "ms": 1.17}
+{"id": "ai4p-5630723", "spans": [[0, 9, "DATE_TIME"], [55, 72, "PERSON"]], "ms": 1.9}
+{"id": "ai4p-5643803", "spans": [[16, 29, "PERSON"], [71, 81, "DATE_TIME"], [85, 89, "DATE_TIME"]], "ms": 2.17}
+{"id": "ai4p-5645117", "spans": [[87, 93, "LOCATION"], [97, 114, "LOCATION"]], "ms": 3.11}
+{"id": "ai4p-5645608", "spans": [[0, 3, "MAC_ADDRESS"], [3, 5, "DATE_TIME"], [6, 21, "US_SSN"]], "ms": 6.53}
+{"id": "ai4p-5684483", "spans": [[23, 36, "PERSON"]], "ms": 2.26}
+{"id": "ai4p-5686208", "spans": [[53, 82, "PERSON"]], "ms": 2.54}
+{"id": "ai4p-5694440", "spans": [[0, 4, "DATE_TIME"], [69, 81, "PERSON"], [84, 99, "PHONE_NUMBER"]], "ms": 2.75}
+{"id": "ai4p-5695043", "spans": [[35, 51, "PHONE_NUMBER"], [78, 90, "PERSON"]], "ms": 1.94}
+{"id": "ai4p-5708385", "spans": [[0, 8, "DATE_TIME"], [9, 11, "PERSON"], [60, 72, "PERSON"]], "ms": 2.63}

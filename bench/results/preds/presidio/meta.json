@@ -1,0 +1,61 @@
+{
+ "name": "Microsoft Presidio",
+ "version": "presidio-analyzer 2.2.366, spaCy model en_core_web_lg",
+ "kind": "open-source PII detector",
+ "install_ok": true,
+ "notes": "AnalyzerEngine defaults, language en, every entity type, no score threshold, with Presidio's default spaCy model en_core_web_lg (re-run 15 Dec 2026; the November run used en_core_web_md for lack of disk).",
+ "setup_seconds": 1.5,
+ "runs": {
+  "adversarial_heldout": {
+   "docs": 1525,
+   "chars": 143110,
+   "errors": 0,
+   "ms_per_1k_chars": 32.9,
+   "ms_per_doc": 3.1
+  },
+  "gretel_finance_heldout": {
+   "docs": 1000,
+   "chars": 1450262,
+   "errors": 0,
+   "ms_per_1k_chars": 19.51,
+   "ms_per_doc": 28.3
+  },
+  "nemotron_pii_heldout": {
+   "docs": 1000,
+   "chars": 895689,
+   "errors": 0,
+   "ms_per_1k_chars": 20.92,
+   "ms_per_doc": 18.7
+  },
+  "ai4privacy_500k_heldout": {
+   "docs": 939,
+   "chars": 107094,
+   "errors": 0,
+   "ms_per_1k_chars": 32.88,
+   "ms_per_doc": 3.7
+  },
+  "gretel_finance_multilingual_heldout": {
+   "docs": 720,
+   "chars": 865896,
+   "errors": 0,
+   "ms_per_1k_chars": 19.42,
+   "ms_per_doc": 23.4
+  },
+  "ai4privacy_500k_multilingual_heldout": {
+   "docs": 700,
+   "chars": 82529,
+   "errors": 0,
+   "ms_per_1k_chars": 36.84,
+   "ms_per_doc": 4.3
+  },
+  "industry_heldout": {
+   "docs": 360,
+   "chars": 71998,
+   "errors": 0,
+   "ms_per_1k_chars": 28.0,
+   "ms_per_doc": 5.6
+  }
+ },
+ "peak_rss_mb": 473,
+ "install_mb": 180
+}

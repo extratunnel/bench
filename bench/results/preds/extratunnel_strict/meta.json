@@ -1,0 +1,89 @@
+{
+ "name": "ExtraTunnel strict",
+ "version": "engine in app/ (working tree, Nov 2026)",
+ "kind": "privacy tunnel (this project)",
+ "install_ok": true,
+ "notes": "Default mode. Fail-closed word rule plus detectors and the on-device name model (auto tier).",
+ "setup_seconds": 0.7,
+ "runs": {
+  "adversarial_dev": {
+   "docs": 1526,
+   "chars": 147078,
+   "errors": 0,
+   "ms_per_1k_chars": 133.14,
+   "ms_per_doc": 12.8
+  },
+  "gretel_finance_dev": {
+   "docs": 300,
+   "chars": 412648,
+   "errors": 0,
+   "ms_per_1k_chars": 73.98,
+   "ms_per_doc": 101.8
+  },
+  "nemotron_pii_dev": {
+   "docs": 300,
+   "chars": 277495,
+   "errors": 0,
+   "ms_per_1k_chars": 95.2,
+   "ms_per_doc": 88.1
+  },
+  "ai4privacy_500k_dev": {
+   "docs": 300,
+   "chars": 36307,
+   "errors": 0,
+   "ms_per_1k_chars": 85.63,
+   "ms_per_doc": 10.4
+  },
+  "adversarial_heldout": {
+   "docs": 1525,
+   "chars": 143110,
+   "errors": 0,
+   "ms_per_1k_chars": 133.02,
+   "ms_per_doc": 12.5
+  },
+  "gretel_finance_heldout": {
+   "docs": 1000,
+   "chars": 1450262,
+   "errors": 0,
+   "ms_per_1k_chars": 23.11,
+   "ms_per_doc": 33.5
+  },
+  "nemotron_pii_heldout": {
+   "docs": 1000,
+   "chars": 895689,
+   "errors": 0,
+   "ms_per_1k_chars": 76.32,
+   "ms_per_doc": 68.4
+  },
+  "ai4privacy_500k_heldout": {
+   "docs": 939,
+   "chars": 107094,
+   "errors": 0,
+   "ms_per_1k_chars": 267.27,
+   "ms_per_doc": 30.5
+  },
+  "gretel_finance_multilingual_heldout": {
+   "docs": 720,
+   "chars": 865896,
+   "errors": 0,
+   "ms_per_1k_chars": 62.56,
+   "ms_per_doc": 75.2
+  },
+  "ai4privacy_500k_multilingual_heldout": {
+   "docs": 700,
+   "chars": 82529,
+   "errors": 0,
+   "ms_per_1k_chars": 244.85,
+   "ms_per_doc": 28.9
+  },
+  "industry_heldout": {
+   "docs": 360,
+   "chars": 71998,
+   "errors": 0,
+   "ms_per_1k_chars": 3.14,
+   "ms_per_doc": 0.6
+  }
+ },
+ "peak_rss_mb": 59,
+ "install_mb": 143.2
+}

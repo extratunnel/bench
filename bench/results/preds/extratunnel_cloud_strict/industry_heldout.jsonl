@@ -1,0 +1,360 @@
+{"id": "ind-hotel-000", "spans": [[42, 53, "PERSON_NAME"], [60, 63, "PERSON_NAME"], [72, 83, "PERSON_NAME"], [91, 114, "EMAIL_ADDRESS"], [123, 136, "PHONE_NUMBER"], [158, 175, "CREDIT_CARD"], [180, 185, "CARD_EXPIRY"], [205, 214, "PASSPORT_NUMBER"], [228, 240, "CUSTOMER_ID"]], "ms": 0.23}
+{"id": "ind-hotel-001", "spans": [[38, 49, "PERSON_NAME"], [51, 72, "EMAIL_ADDRESS"], [83, 92, "REFERENCE_NUMBER"], [143, 151, "PERSON_NAME"], [164, 174, "CUSTOMER_ID"]], "ms": 0.13}
+{"id": "ind-hotel-002", "spans": [[18, 22, "PRIVATE_ID"], [24, 37, "PERSON_NAME"], [78, 105, "STREET_ADDRESS"], [128, 145, "PHONE_NUMBER"]], "ms": 0.14}
+{"id": "ind-hotel-003", "spans": [[38, 52, "PERSON_NAME"], [54, 79, "EMAIL_ADDRESS"], [90, 99, "REFERENCE_NUMBER"], [150, 158, "PERSON_NAME"], [171, 181, "CUSTOMER_ID"]], "ms": 0.13}
+{"id": "ind-hotel-004", "spans": [[38, 49, "PERSON_NAME"], [51, 74, "EMAIL_ADDRESS"], [85, 94, "REFERENCE_NUMBER"], [145, 153, "PERSON_NAME"], [166, 176, "CUSTOMER_ID"]], "ms": 0.12}
+{"id": "ind-hotel-005", "spans": [[18, 22, "PRIVATE_ID"], [24, 34, "PERSON_NAME"], [75, 108, "STREET_ADDRESS"], [131, 147, "PHONE_NUMBER"]], "ms": 0.14}
+{"id": "ind-hotel-006", "spans": [[42, 53, "PERSON_NAME"], [60, 63, "PERSON_NAME"], [72, 85, "PERSON_NAME"], [93, 117, "EMAIL_ADDRESS"], [126, 141, "PHONE_NUMBER"], [163, 182, "CREDIT_CARD"], [187, 192, "CARD_EXPIRY"], [212, 221, "PASSPORT_NUMBER"], [235, 247, "CUSTOMER_ID"]], "ms": 0.22}
+{"id": "ind-hotel-007", "spans": [[42, 53, "PERSON_NAME"], [60, 63, "PERSON_NAME"], [72, 84, "PERSON_NAME"], [92, 116, "EMAIL_ADDRESS"], [125, 142, "PHONE_NUMBER"], [164, 181, "CREDIT_CARD"], [186, 191, "CARD_EXPIRY"], [211, 220, "PASSPORT_NUMBER"], [234, 246, "CUSTOMER_ID"]], "ms": 0.19}
+{"id": "ind-hotel-008", "spans": [[38, 50, "PERSON_NAME"], [52, 74, "EMAIL_ADDRESS"], [85, 94, "REFERENCE_NUMBER"], [145, 153, "PERSON_NAME"], [166, 176, "CUSTOMER_ID"]], "ms": 0.13}
+{"id": "ind-hotel-009", "spans": [[18, 22, "PRIVATE_ID"], [24, 36, "PERSON_NAME"], [77, 109, "STREET_ADDRESS"], [132, 145, "PHONE_NUMBER"]], "ms": 0.16}
+{"id": "ind-hotel-010", "spans": [[18, 22, "PRIVATE_ID"], [24, 38, "PERSON_NAME"], [79, 108, "STREET_ADDRESS"], [109, 113, "PRIVATE_ID"], [136, 153, "PHONE_NUMBER"]], "ms": 0.13}
+{"id": "ind-hotel-011", "spans": [[42, 53, "PERSON_NAME"], [60, 63, "PERSON_NAME"], [72, 84, "PERSON_NAME"], [92, 114, "EMAIL_ADDRESS"], [123, 140, "PHONE_NUMBER"], [162, 181, "CREDIT_CARD"], [186, 191, "CARD_EXPIRY"], [211, 220, "PASSPORT_NUMBER"], [234, 246, "CUSTOMER_ID"]], "ms": 0.21}
+{"id": "ind-hotel-012", "spans": [[38, 50, "PERSON_NAME"], [52, 74, "EMAIL_ADDRESS"], [85, 94, "REFERENCE_NUMBER"], [145, 153, "PERSON_NAME"], [166, 176, "CUSTOMER_ID"]], "ms": 0.13}
+{"id": "ind-hotel-013", "spans": [[18, 22, "PRIVATE_ID"], [24, 36, "PERSON_NAME"], [77, 110, "STREET_ADDRESS"], [133, 150, "PHONE_NUMBER"]], "ms": 0.12}
+{"id": "ind-hotel-014", "spans": [[18, 22, "PRIVATE_ID"], [24, 38, "PERSON_NAME"], [79, 112, "STREET_ADDRESS"], [135, 151, "PHONE_NUMBER"]], "ms": 0.12}
+{"id": "ind-hotel-015", "spans": [[18, 22, "PRIVATE_ID"], [24, 42, "PERSON_NAME"], [83, 107, "STREET_ADDRESS"], [108, 115, "POSTAL_CODE"], [138, 151, "PHONE_NUMBER"]], "ms": 0.11}
+{"id": "ind-hotel-016", "spans": [[18, 22, "PRIVATE_ID"], [24, 35, "PERSON_NAME"], [76, 101, "STREET_ADDRESS"], [102, 109, "POSTAL_CODE"], [132, 148, "PHONE_NUMBER"]], "ms": 0.11}
+{"id": "ind-hotel-017", "spans": [[18, 22, "PRIVATE_ID"], [24, 35, "PERSON_NAME"], [76, 100, "STREET_ADDRESS"], [101, 108, "POSTAL_CODE"], [131, 148, "PHONE_NUMBER"]], "ms": 0.11}
+{"id": "ind-hotel-018", "spans": [[42, 53, "PERSON_NAME"], [60, 63, "PERSON_NAME"], [72, 85, "PERSON_NAME"], [93, 117, "EMAIL_ADDRESS"], [126, 143, "PHONE_NUMBER"], [165, 184, "CREDIT_CARD"], [189, 194, "CARD_EXPIRY"], [214, 223, "PASSPORT_NUMBER"], [237, 249, "CUSTOMER_ID"]], "ms": 0.2}
+{"id": "ind-hotel-019", "spans": [[18, 22, "PRIVATE_ID"], [24, 35, "PERSON_NAME"], [76, 105, "STREET_ADDRESS"], [128, 141, "PHONE_NUMBER"]], "ms": 0.12}
+{"id": "ind-hotel-020", "spans": [[38, 51, "PERSON_NAME"], [53, 76, "EMAIL_ADDRESS"], [87, 96, "REFERENCE_NUMBER"], [147, 155, "PERSON_NAME"], [168, 178, "CUSTOMER_ID"]], "ms": 0.12}
+{"id": "ind-hotel-021", "spans": [[42, 53, "PERSON_NAME"], [60, 63, "PERSON_NAME"], [72, 82, "PERSON_NAME"], [90, 112, "EMAIL_ADDRESS"], [121, 134, "PHONE_NUMBER"], [156, 175, "CREDIT_CARD"], [180, 185, "CARD_EXPIRY"], [205, 214, "PASSPORT_NUMBER"], [228, 240, "CUSTOMER_ID"]], "ms": 0.19}
+{"id": "ind-hotel-022", "spans": [[18, 22, "PRIVATE_ID"], [24, 40, "PERSON_NAME"], [81, 113, "STREET_ADDRESS"], [136, 153, "PHONE_NUMBER"]], "ms": 0.12}
+{"id": "ind-hotel-023", "spans": [[38, 52, "PERSON_NAME"], [54, 78, "EMAIL_ADDRESS"], [89, 98, "REFERENCE_NUMBER"], [149, 157, "PERSON_NAME"], [170, 180, "CUSTOMER_ID"]], "ms": 0.12}
+{"id": "ind-hotel-024", "spans": [[38, 49, "PERSON_NAME"], [51, 72, "EMAIL_ADDRESS"], [83, 92, "REFERENCE_NUMBER"], [143, 151, "PERSON_NAME"], [164, 174, "CUSTOMER_ID"]], "ms": 0.13}
+{"id": "ind-hotel-025", "spans": [[42, 53, "PERSON_NAME"], [60, 63, "PERSON_NAME"], [72, 83, "PERSON_NAME"], [91, 112, "EMAIL_ADDRESS"], [121, 138, "PHONE_NUMBER"], [160, 179, "CREDIT_CARD"], [184, 189, "CARD_EXPIRY"], [209, 218, "PASSPORT_NUMBER"], [232, 244, "CUSTOMER_ID"]], "ms": 0.25}
+{"id": "ind-hotel-026", "spans": [[38, 52, "PERSON_NAME"], [54, 78, "EMAIL_ADDRESS"], [89, 98, "REFERENCE_NUMBER"], [149, 157, "PERSON_NAME"], [170, 180, "CUSTOMER_ID"]], "ms": 0.12}
+{"id": "ind-hotel-027", "spans": [[42, 53, "PERSON_NAME"], [60, 63, "PERSON_NAME"], [72, 85, "PERSON_NAME"], [93, 116, "EMAIL_ADDRESS"], [125, 140, "PHONE_NUMBER"], [162, 181, "CREDIT_CARD"], [186, 191, "CARD_EXPIRY"], [211, 220, "PASSPORT_NUMBER"], [234, 246, "CUSTOMER_ID"]], "ms": 0.2}
+{"id": "ind-hotel-028", "spans": [[42, 53, "PERSON_NAME"], [60, 63, "PERSON_NAME"], [72, 84, "PERSON_NAME"], [92, 114, "EMAIL_ADDRESS"], [123, 139, "PHONE_NUMBER"], [161, 178, "CREDIT_CARD"], [183, 188, "CARD_EXPIRY"], [208, 217, "PASSPORT_NUMBER"], [231, 243, "CUSTOMER_ID"]], "ms": 0.2}
+{"id": "ind-hotel-029", "spans": [[42, 53, "PERSON_NAME"], [60, 63, "PERSON_NAME"], [72, 86, "PERSON_NAME"], [94, 120, "EMAIL_ADDRESS"], [129, 144, "PHONE_NUMBER"], [166, 183, "CREDIT_CARD"], [188, 193, "CARD_EXPIRY"], [213, 222, "PASSPORT_NUMBER"], [236, 248, "CUSTOMER_ID"]], "ms": 0.18}
+{"id": "ind-hotel-030", "spans": [[18, 22, "PRIVATE_ID"], [24, 35, "PERSON_NAME"], [76, 112, "STREET_ADDRESS"], [135, 148, "PHONE_NUMBER"]], "ms": 0.13}
+{"id": "ind-hotel-031", "spans": [[18, 22, "PRIVATE_ID"], [24, 36, "PERSON_NAME"], [77, 101, "STREET_ADDRESS"], [102, 106, "PRIVATE_ID"], [129, 146, "PHONE_NUMBER"]], "ms": 0.12}
+{"id": "ind-hotel-032", "spans": [[38, 49, "PERSON_NAME"], [51, 74, "EMAIL_ADDRESS"], [85, 94, "REFERENCE_NUMBER"], [145, 153, "PERSON_NAME"], [166, 176, "CUSTOMER_ID"]], "ms": 0.13}
+{"id": "ind-hotel-033", "spans": [[38, 47, "PERSON_NAME"], [49, 69, "EMAIL_ADDRESS"], [80, 89, "REFERENCE_NUMBER"], [140, 148, "PERSON_NAME"], [161, 171, "CUSTOMER_ID"]], "ms": 0.12}
+{"id": "ind-hotel-034", "spans": [[38, 49, "PERSON_NAME"], [51, 72, "EMAIL_ADDRESS"], [83, 92, "REFERENCE_NUMBER"], [143, 151, "PERSON_NAME"], [164, 174, "CUSTOMER_ID"]], "ms": 0.11}
+{"id": "ind-hotel-035", "spans": [[18, 22, "PRIVATE_ID"], [24, 35, "PERSON_NAME"], [76, 109, "STREET_ADDRESS"], [132, 145, "PHONE_NUMBER"]], "ms": 0.12}
+{"id": "ind-hotel-036", "spans": [[38, 48, "PERSON_NAME"], [50, 72, "EMAIL_ADDRESS"], [83, 92, "REFERENCE_NUMBER"], [143, 151, "PERSON_NAME"], [164, 174, "CUSTOMER_ID"]], "ms": 0.11}
+{"id": "ind-hotel-037", "spans": [[42, 53, "PERSON_NAME"], [60, 63, "PERSON_NAME"], [72, 82, "PERSON_NAME"], [90, 112, "EMAIL_ADDRESS"], [121, 138, "PHONE_NUMBER"], [160, 179, "CREDIT_CARD"], [184, 189, "CARD_EXPIRY"], [209, 218, "PASSPORT_NUMBER"], [232, 244, "CUSTOMER_ID"]], "ms": 0.21}
+{"id": "ind-hotel-038", "spans": [[18, 22, "PRIVATE_ID"], [24, 33, "PERSON_NAME"], [74, 111, "STREET_ADDRESS"], [134, 150, "PHONE_NUMBER"]], "ms": 0.16}
+{"id": "ind-hotel-039", "spans": [[38, 50, "PERSON_NAME"], [52, 74, "EMAIL_ADDRESS"], [85, 94, "REFERENCE_NUMBER"], [145, 153, "PERSON_NAME"], [166, 176, "CUSTOMER_ID"]], "ms": 0.14}
+{"id": "ind-hospital-000", "spans": [[27, 33, "PERSON_NAME"], [35, 40, "PERSON_NAME"], [48, 56, "MEDICAL_RECORD_NUMBER"], [64, 74, "DATE_OF_BIRTH"], [83, 95, "UK_NHS_NUMBER"], [110, 123, "PERSON_NAME"], [165, 170, "ICD10_CODE"], [190, 195, "ICD10_CODE"], [223, 226, "PERSON_NAME"], [269, 272, "PRIVATE_WORD"], [274, 287, "PERSON_NAME"], [289, 306, "PHONE_NUMBER"]], "ms": 0.32}
+{"id": "ind-hospital-001", "spans": [[27, 36, "PERSON_NAME"], [38, 43, "PERSON_NAME"], [51, 59, "MEDICAL_RECORD_NUMBER"], [67, 77, "DATE_OF_BIRTH"], [86, 98, "UK_NHS_NUMBER"], [113, 125, "PERSON_NAME"], [167, 172, "ICD10_CODE"], [192, 197, "ICD10_CODE"], [225, 228, "PERSON_NAME"], [271, 274, "PRIVATE_WORD"], [276, 291, "PERSON_NAME"], [293, 309, "PHONE_NUMBER"]], "ms": 0.29}
+{"id": "ind-hospital-002", "spans": [[15, 29, "PERSON_NAME"], [35, 42, "MEDICAL_RECORD_NUMBER"], [78, 83, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ind-hospital-003", "spans": [[0, 9, "PERSON_NAME"], [35, 39, "PRIVATE_ID"], [43, 58, "PERSON_NAME"], [64, 74, "DATE_OF_BIRTH"], [96, 106, "HEALTH_PLAN_ID"], [114, 118, "PERSON_NAME"], [120, 125, "ICD10_CODE"], [170, 182, "PRIVATE_WORD"], [199, 230, "STREET_ADDRESS"], [240, 265, "EMAIL_ADDRESS"]], "ms": 0.19}
+{"id": "ind-hospital-004", "spans": [[27, 32, "PERSON_NAME"], [34, 39, "PERSON_NAME"], [47, 55, "MEDICAL_RECORD_NUMBER"], [63, 73, "DATE_OF_BIRTH"], [82, 92, "UK_NHS_NUMBER"], [107, 121, "PERSON_NAME"], [163, 168, "ICD10_CODE"], [188, 193, "ICD10_CODE"], [221, 224, "PERSON_NAME"], [267, 270, "PRIVATE_WORD"], [272, 281, "PERSON_NAME"], [283, 296, "PHONE_NUMBER"]], "ms": 0.21}
+{"id": "ind-hospital-005", "spans": [[0, 9, "PERSON_NAME"], [35, 39, "PRIVATE_ID"], [43, 54, "PERSON_NAME"], [60, 70, "DATE_OF_BIRTH"], [92, 102, "HEALTH_PLAN_ID"], [110, 114, "PERSON_NAME"], [116, 121, "ICD10_CODE"], [166, 178, "PRIVATE_WORD"], [195, 229, "STREET_ADDRESS"], [239, 262, "EMAIL_ADDRESS"]], "ms": 0.17}
+{"id": "ind-hospital-006", "spans": [[0, 9, "PERSON_NAME"], [35, 39, "PRIVATE_ID"], [43, 57, "PERSON_NAME"], [63, 73, "DATE_OF_BIRTH"], [95, 105, "HEALTH_PLAN_ID"], [113, 117, "PERSON_NAME"], [119, 124, "ICD10_CODE"], [169, 181, "PRIVATE_WORD"], [198, 230, "STREET_ADDRESS"], [240, 264, "EMAIL_ADDRESS"]], "ms": 0.16}
+{"id": "ind-hospital-007", "spans": [[0, 9, "PERSON_NAME"], [35, 39, "PRIVATE_ID"], [43, 53, "PERSON_NAME"], [59, 69, "DATE_OF_BIRTH"], [91, 101, "HEALTH_PLAN_ID"], [109, 113, "PERSON_NAME"], [115, 120, "ICD10_CODE"], [165, 177, "PRIVATE_WORD"], [194, 227, "STREET_ADDRESS"], [237, 258, "EMAIL_ADDRESS"]], "ms": 0.16}
+{"id": "ind-hospital-008", "spans": [[0, 9, "PERSON_NAME"], [35, 39, "PRIVATE_ID"], [43, 54, "PERSON_NAME"], [60, 70, "DATE_OF_BIRTH"], [92, 102, "HEALTH_PLAN_ID"], [110, 114, "PERSON_NAME"], [116, 121, "ICD10_CODE"], [166, 178, "PRIVATE_WORD"], [195, 221, "STREET_ADDRESS"], [231, 254, "EMAIL_ADDRESS"]], "ms": 0.15}
+{"id": "ind-hospital-009", "spans": [[15, 26, "PERSON_NAME"], [32, 39, "MEDICAL_RECORD_NUMBER"], [75, 81, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ind-hospital-010", "spans": [[27, 34, "PERSON_NAME"], [36, 41, "PERSON_NAME"], [49, 57, "MEDICAL_RECORD_NUMBER"], [65, 75, "DATE_OF_BIRTH"], [84, 94, "UK_NHS_NUMBER"], [109, 123, "PERSON_NAME"], [165, 170, "ICD10_CODE"], [190, 195, "ICD10_CODE"], [223, 226, "PERSON_NAME"], [269, 272, "PRIVATE_WORD"], [274, 287, "PERSON_NAME"], [289, 305, "PHONE_NUMBER"]], "ms": 0.2}
+{"id": "ind-hospital-011", "spans": [[0, 9, "PERSON_NAME"], [35, 39, "PRIVATE_ID"], [43, 54, "PERSON_NAME"], [60, 70, "DATE_OF_BIRTH"], [92, 102, "HEALTH_PLAN_ID"], [110, 114, "PERSON_NAME"], [116, 121, "ICD10_CODE"], [166, 178, "PRIVATE_WORD"], [195, 233, "STREET_ADDRESS"], [243, 266, "EMAIL_ADDRESS"]], "ms": 0.16}
+{"id": "ind-hospital-012", "spans": [[27, 35, "PERSON_NAME"], [37, 42, "PERSON_NAME"], [50, 58, "MEDICAL_RECORD_NUMBER"], [66, 76, "DATE_OF_BIRTH"], [85, 97, "UK_NHS_NUMBER"], [112, 126, "PERSON_NAME"], [168, 173, "ICD10_CODE"], [193, 198, "ICD10_CODE"], [226, 229, "PERSON_NAME"], [272, 275, "PRIVATE_WORD"], [277, 291, "PERSON_NAME"], [293, 308, "PHONE_NUMBER"]], "ms": 0.2}
+{"id": "ind-hospital-013", "spans": [[15, 26, "PERSON_NAME"], [32, 39, "MEDICAL_RECORD_NUMBER"], [75, 80, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ind-hospital-014", "spans": [[15, 27, "PERSON_NAME"], [33, 40, "MEDICAL_RECORD_NUMBER"], [76, 81, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ind-hospital-015", "spans": [[27, 34, "PERSON_NAME"], [36, 42, "PERSON_NAME"], [50, 58, "MEDICAL_RECORD_NUMBER"], [66, 76, "DATE_OF_BIRTH"], [85, 95, "UK_NHS_NUMBER"], [110, 123, "PERSON_NAME"], [165, 170, "ICD10_CODE"], [190, 195, "ICD10_CODE"], [223, 226, "PERSON_NAME"], [269, 272, "PRIVATE_WORD"], [274, 289, "PERSON_NAME"], [291, 304, "PHONE_NUMBER"]], "ms": 0.2}
+{"id": "ind-hospital-016", "spans": [[0, 9, "PERSON_NAME"], [35, 39, "PRIVATE_ID"], [43, 54, "PERSON_NAME"], [60, 70, "DATE_OF_BIRTH"], [92, 102, "HEALTH_PLAN_ID"], [110, 114, "PERSON_NAME"], [116, 121, "ICD10_CODE"], [166, 178, "PRIVATE_WORD"], [195, 219, "STREET_ADDRESS"], [220, 224, "PRIVATE_ID"], [234, 256, "EMAIL_ADDRESS"]], "ms": 0.18}
+{"id": "ind-hospital-017", "spans": [[27, 32, "PERSON_NAME"], [34, 40, "PERSON_NAME"], [48, 56, "MEDICAL_RECORD_NUMBER"], [64, 74, "DATE_OF_BIRTH"], [83, 95, "UK_NHS_NUMBER"], [110, 122, "PERSON_NAME"], [164, 169, "ICD10_CODE"], [189, 194, "ICD10_CODE"], [222, 225, "PERSON_NAME"], [268, 271, "PRIVATE_WORD"], [273, 283, "PERSON_NAME"], [285, 302, "PHONE_NUMBER"]], "ms": 0.21}
+{"id": "ind-hospital-018", "spans": [[15, 28, "PERSON_NAME"], [34, 41, "MEDICAL_RECORD_NUMBER"], [77, 86, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ind-hospital-019", "spans": [[27, 32, "PERSON_NAME"], [34, 39, "LOCATION"], [47, 55, "MEDICAL_RECORD_NUMBER"], [63, 73, "DATE_OF_BIRTH"], [82, 94, "UK_NHS_NUMBER"], [109, 122, "PERSON_NAME"], [164, 169, "ICD10_CODE"], [189, 194, "ICD10_CODE"], [222, 225, "PERSON_NAME"], [268, 271, "PRIVATE_WORD"], [273, 284, "PERSON_NAME"], [286, 301, "PHONE_NUMBER"]], "ms": 0.22}
+{"id": "ind-hospital-020", "spans": [[0, 9, "PERSON_NAME"], [35, 39, "PRIVATE_ID"], [43, 55, "PERSON_NAME"], [61, 71, "DATE_OF_BIRTH"], [93, 103, "HEALTH_PLAN_ID"], [111, 115, "PERSON_NAME"], [117, 122, "ICD10_CODE"], [167, 179, "PRIVATE_WORD"], [196, 220, "STREET_ADDRESS"], [221, 225, "PRIVATE_ID"], [235, 257, "EMAIL_ADDRESS"]], "ms": 0.19}
+{"id": "ind-hospital-021", "spans": [[0, 9, "PERSON_NAME"], [35, 39, "PRIVATE_ID"], [43, 55, "PERSON_NAME"], [61, 71, "DATE_OF_BIRTH"], [93, 103, "HEALTH_PLAN_ID"], [111, 115, "PERSON_NAME"], [117, 122, "ICD10_CODE"], [167, 179, "PRIVATE_WORD"], [196, 235, "STREET_ADDRESS"], [245, 268, "EMAIL_ADDRESS"]], "ms": 0.32}
+{"id": "ind-hospital-022", "spans": [[15, 28, "PERSON_NAME"], [34, 41, "MEDICAL_RECORD_NUMBER"], [77, 85, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ind-hospital-023", "spans": [[15, 26, "PERSON_NAME"], [32, 39, "MEDICAL_RECORD_NUMBER"], [75, 81, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ind-hospital-024", "spans": [[15, 29, "PERSON_NAME"], [35, 42, "MEDICAL_RECORD_NUMBER"], [78, 84, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ind-hospital-025", "spans": [[15, 25, "PERSON_NAME"], [31, 38, "MEDICAL_RECORD_NUMBER"], [74, 80, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ind-hospital-026", "spans": [[0, 9, "PERSON_NAME"], [35, 39, "PRIVATE_ID"], [43, 55, "PERSON_NAME"], [61, 71, "DATE_OF_BIRTH"], [93, 103, "HEALTH_PLAN_ID"], [111, 115, "PERSON_NAME"], [117, 122, "ICD10_CODE"], [167, 179, "PRIVATE_WORD"], [196, 227, "STREET_ADDRESS"], [237, 261, "EMAIL_ADDRESS"]], "ms": 0.17}
+{"id": "ind-hospital-027", "spans": [[27, 33, "PERSON_NAME"], [35, 39, "PERSON_NAME"], [47, 55, "MEDICAL_RECORD_NUMBER"], [63, 73, "DATE_OF_BIRTH"], [82, 92, "UK_NHS_NUMBER"], [107, 118, "PERSON_NAME"], [160, 165, "ICD10_CODE"], [185, 190, "ICD10_CODE"], [218, 221, "PERSON_NAME"], [264, 267, "PRIVATE_WORD"], [269, 281, "PERSON_NAME"], [283, 300, "PHONE_NUMBER"]], "ms": 0.22}
+{"id": "ind-hospital-028", "spans": [[0, 9, "PERSON_NAME"], [35, 39, "PRIVATE_ID"], [43, 55, "PERSON_NAME"], [61, 71, "DATE_OF_BIRTH"], [93, 103, "HEALTH_PLAN_ID"], [111, 115, "PERSON_NAME"], [117, 122, "ICD10_CODE"], [167, 179, "PRIVATE_WORD"], [196, 229, "STREET_ADDRESS"], [239, 261, "EMAIL_ADDRESS"]], "ms": 0.18}
+{"id": "ind-hospital-029", "spans": [[0, 9, "PERSON_NAME"], [35, 39, "PRIVATE_ID"], [43, 57, "PERSON_NAME"], [63, 73, "DATE_OF_BIRTH"], [95, 105, "HEALTH_PLAN_ID"], [113, 117, "PERSON_NAME"], [119, 124, "ICD10_CODE"], [169, 181, "PRIVATE_WORD"], [198, 234, "STREET_ADDRESS"], [244, 269, "EMAIL_ADDRESS"]], "ms": 0.23}
+{"id": "ind-hospital-030", "spans": [[0, 9, "PERSON_NAME"], [35, 39, "PRIVATE_ID"], [43, 54, "PERSON_NAME"], [60, 70, "DATE_OF_BIRTH"], [92, 102, "HEALTH_PLAN_ID"], [110, 114, "PERSON_NAME"], [116, 121, "ICD10_CODE"], [166, 178, "PRIVATE_WORD"], [195, 228, "STREET_ADDRESS"], [238, 259, "EMAIL_ADDRESS"]], "ms": 0.2}
+{"id": "ind-hospital-031", "spans": [[27, 31, "PERSON_NAME"], [33, 38, "PERSON_NAME"], [46, 54, "MEDICAL_RECORD_NUMBER"], [62, 72, "DATE_OF_BIRTH"], [81, 91, "UK_NHS_NUMBER"], [106, 118, "PERSON_NAME"], [160, 165, "ICD10_CODE"], [185, 190, "ICD10_CODE"], [218, 221, "PERSON_NAME"], [264, 267, "PRIVATE_WORD"], [269, 283, "PERSON_NAME"], [285, 302, "PHONE_NUMBER"]], "ms": 0.24}
+{"id": "ind-hospital-032", "spans": [[27, 33, "PERSON_NAME"], [35, 40, "PERSON_NAME"], [48, 56, "MEDICAL_RECORD_NUMBER"], [64, 74, "DATE_OF_BIRTH"], [83, 93, "UK_NHS_NUMBER"], [108, 118, "PERSON_NAME"], [160, 165, "ICD10_CODE"], [185, 190, "ICD10_CODE"], [218, 221, "PERSON_NAME"], [264, 267, "PRIVATE_WORD"], [269, 282, "PERSON_NAME"], [284, 300, "PHONE_NUMBER"]], "ms": 0.25}
+{"id": "ind-hospital-033", "spans": [[27, 33, "PERSON_NAME"], [35, 41, "PERSON_NAME"], [49, 57, "MEDICAL_RECORD_NUMBER"], [65, 75, "DATE_OF_BIRTH"], [84, 96, "UK_NHS_NUMBER"], [111, 121, "PERSON_NAME"], [163, 168, "ICD10_CODE"], [188, 193, "ICD10_CODE"], [221, 224, "PERSON_NAME"], [267, 270, "PRIVATE_WORD"], [272, 282, "PERSON_NAME"], [284, 299, "PHONE_NUMBER"]], "ms": 0.22}
+{"id": "ind-hospital-034", "spans": [[0, 9, "PERSON_NAME"], [35, 39, "PRIVATE_ID"], [43, 55, "PERSON_NAME"], [61, 71, "DATE_OF_BIRTH"], [93, 103, "HEALTH_PLAN_ID"], [111, 115, "PERSON_NAME"], [117, 122, "ICD10_CODE"], [167, 179, "PRIVATE_WORD"], [196, 234, "STREET_ADDRESS"], [244, 267, "EMAIL_ADDRESS"]], "ms": 0.2}
+{"id": "ind-hospital-035", "spans": [[27, 32, "PERSON_NAME"], [34, 39, "PERSON_NAME"], [47, 55, "MEDICAL_RECORD_NUMBER"], [63, 73, "DATE_OF_BIRTH"], [82, 94, "UK_NHS_NUMBER"], [109, 121, "PERSON_NAME"], [163, 168, "ICD10_CODE"], [188, 193, "ICD10_CODE"], [221, 224, "PERSON_NAME"], [267, 270, "PRIVATE_WORD"], [272, 284, "PERSON_NAME"], [286, 299, "PHONE_NUMBER"]], "ms": 0.23}
+{"id": "ind-hospital-036", "spans": [[0, 9, "PERSON_NAME"], [35, 39, "PRIVATE_ID"], [43, 56, "PERSON_NAME"], [62, 72, "DATE_OF_BIRTH"], [94, 104, "HEALTH_PLAN_ID"], [112, 116, "PERSON_NAME"], [118, 123, "ICD10_CODE"], [168, 180, "PRIVATE_WORD"], [197, 230, "STREET_ADDRESS"], [240, 263, "EMAIL_ADDRESS"]], "ms": 0.18}
+{"id": "ind-hospital-037", "spans": [[27, 32, "PERSON_NAME"], [34, 39, "PERSON_NAME"], [47, 55, "MEDICAL_RECORD_NUMBER"], [63, 73, "DATE_OF_BIRTH"], [82, 94, "UK_NHS_NUMBER"], [109, 122, "PERSON_NAME"], [164, 169, "ICD10_CODE"], [189, 194, "ICD10_CODE"], [222, 225, "PERSON_NAME"], [268, 271, "PRIVATE_WORD"], [273, 283, "PERSON_NAME"], [285, 300, "PHONE_NUMBER"]], "ms": 0.2}
+{"id": "ind-hospital-038", "spans": [[15, 28, "PERSON_NAME"], [34, 41, "MEDICAL_RECORD_NUMBER"], [77, 83, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ind-hospital-039", "spans": [[15, 27, "PERSON_NAME"], [33, 40, "MEDICAL_RECORD_NUMBER"], [76, 82, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ind-bank_kyc-000", "spans": [[9, 21, "PERSON_NAME"], [23, 30, "PERSON_NAME"], [31, 45, "IN_AADHAAR"], [47, 50, "PERSON_NAME"], [51, 61, "IN_PAN"], [112, 136, "EMAIL_ADDRESS"]], "ms": 0.14}
+{"id": "ind-bank_kyc-001", "spans": [[39, 52, "PERSON_NAME"], [68, 78, "DATE_OF_BIRTH"], [84, 95, "US_SSN"], [105, 139, "STREET_ADDRESS"], [150, 172, "ORGANIZATION"], [198, 207, "ROUTING_NUMBER"], [217, 227, "BANK_ACCOUNT"]], "ms": 0.24}
+{"id": "ind-bank_kyc-002", "spans": [[9, 20, "PERSON_NAME"], [22, 29, "PERSON_NAME"], [30, 44, "IN_AADHAAR"], [46, 49, "PERSON_NAME"], [50, 60, "IN_PAN"], [111, 132, "EMAIL_ADDRESS"]], "ms": 0.12}
+{"id": "ind-bank_kyc-003", "spans": [[49, 58, "PERSON_NAME"], [70, 83, "UK_NINO"], [90, 117, "IBAN"], [152, 174, "IBAN"]], "ms": 0.18}
+{"id": "ind-bank_kyc-004", "spans": [[9, 21, "PERSON_NAME"], [23, 30, "PERSON_NAME"], [31, 45, "IN_AADHAAR"], [47, 50, "PERSON_NAME"], [51, 61, "IN_PAN"], [112, 134, "EMAIL_ADDRESS"]], "ms": 0.11}
+{"id": "ind-bank_kyc-005", "spans": [[9, 20, "PERSON_NAME"], [22, 29, "PERSON_NAME"], [30, 44, "IN_AADHAAR"], [46, 49, "PERSON_NAME"], [50, 60, "IN_PAN"], [111, 132, "EMAIL_ADDRESS"]], "ms": 0.11}
+{"id": "ind-bank_kyc-006", "spans": [[49, 63, "PERSON_NAME"], [75, 88, "UK_NINO"], [95, 122, "IBAN"], [157, 184, "IBAN"]], "ms": 0.19}
+{"id": "ind-bank_kyc-007", "spans": [[49, 64, "PERSON_NAME"], [76, 89, "UK_NINO"], [96, 123, "IBAN"], [158, 185, "IBAN"]], "ms": 0.23}
+{"id": "ind-bank_kyc-008", "spans": [[49, 61, "PERSON_NAME"], [73, 86, "UK_NINO"], [93, 115, "IBAN"], [150, 172, "IBAN"]], "ms": 0.15}
+{"id": "ind-bank_kyc-009", "spans": [[39, 52, "PERSON_NAME"], [68, 78, "DATE_OF_BIRTH"], [84, 95, "US_SSN"], [105, 136, "STREET_ADDRESS"], [147, 163, "ORGANIZATION"], [189, 198, "ROUTING_NUMBER"], [208, 218, "BANK_ACCOUNT"]], "ms": 0.28}
+{"id": "ind-bank_kyc-010", "spans": [[39, 54, "PERSON_NAME"], [70, 80, "DATE_OF_BIRTH"], [86, 97, "US_SSN"], [107, 138, "STREET_ADDRESS"], [149, 167, "ORGANIZATION"], [193, 202, "ROUTING_NUMBER"], [212, 222, "BANK_ACCOUNT"]], "ms": 0.22}
+{"id": "ind-bank_kyc-011", "spans": [[39, 54, "PERSON_NAME"], [70, 80, "DATE_OF_BIRTH"], [86, 97, "US_SSN"], [107, 135, "STREET_ADDRESS"], [146, 165, "ORGANIZATION"], [191, 200, "ROUTING_NUMBER"], [210, 220, "BANK_ACCOUNT"]], "ms": 0.21}
+{"id": "ind-bank_kyc-012", "spans": [[39, 51, "PERSON_NAME"], [67, 77, "DATE_OF_BIRTH"], [83, 94, "US_SSN"], [104, 135, "STREET_ADDRESS"], [146, 164, "ORGANIZATION"], [190, 199, "ROUTING_NUMBER"], [209, 219, "BANK_ACCOUNT"]], "ms": 0.21}
+{"id": "ind-bank_kyc-013", "spans": [[9, 22, "PERSON_NAME"], [24, 31, "PERSON_NAME"], [32, 46, "IN_AADHAAR"], [48, 51, "PERSON_NAME"], [52, 62, "IN_PAN"], [113, 138, "EMAIL_ADDRESS"]], "ms": 0.12}
+{"id": "ind-bank_kyc-014", "spans": [[39, 49, "PERSON_NAME"], [65, 75, "DATE_OF_BIRTH"], [81, 92, "US_SSN"], [102, 129, "STREET_ADDRESS"], [140, 157, "ORGANIZATION"], [183, 192, "ROUTING_NUMBER"], [202, 212, "BANK_ACCOUNT"]], "ms": 0.18}
+{"id": "ind-bank_kyc-015", "spans": [[9, 21, "PERSON_NAME"], [23, 30, "PERSON_NAME"], [31, 45, "IN_AADHAAR"], [47, 50, "PERSON_NAME"], [51, 61, "IN_PAN"], [112, 135, "EMAIL_ADDRESS"]], "ms": 0.11}
+{"id": "ind-bank_kyc-016", "spans": [[39, 51, "PERSON_NAME"], [67, 77, "DATE_OF_BIRTH"], [83, 94, "US_SSN"], [104, 135, "STREET_ADDRESS"], [146, 164, "ORGANIZATION"], [190, 199, "ROUTING_NUMBER"], [209, 219, "BANK_ACCOUNT"]], "ms": 0.19}
+{"id": "ind-bank_kyc-017", "spans": [[39, 49, "PERSON_NAME"], [65, 75, "DATE_OF_BIRTH"], [81, 92, "US_SSN"], [102, 135, "STREET_ADDRESS"], [146, 164, "ORGANIZATION"], [190, 199, "ROUTING_NUMBER"], [209, 219, "BANK_ACCOUNT"]], "ms": 0.17}
+{"id": "ind-bank_kyc-018", "spans": [[49, 61, "PERSON_NAME"], [73, 82, "UK_NINO"], [89, 111, "IBAN"], [146, 173, "IBAN"]], "ms": 0.14}
+{"id": "ind-bank_kyc-019", "spans": [[39, 50, "PERSON_NAME"], [66, 76, "DATE_OF_BIRTH"], [82, 93, "US_SSN"], [103, 134, "STREET_ADDRESS"], [145, 167, "ORGANIZATION"], [193, 202, "ROUTING_NUMBER"], [212, 222, "BANK_ACCOUNT"]], "ms": 0.18}
+{"id": "ind-bank_kyc-020", "spans": [[9, 23, "PERSON_NAME"], [25, 32, "PERSON_NAME"], [33, 47, "IN_AADHAAR"], [49, 52, "PERSON_NAME"], [53, 63, "IN_PAN"], [114, 139, "EMAIL_ADDRESS"]], "ms": 0.11}
+{"id": "ind-bank_kyc-021", "spans": [[49, 61, "PERSON_NAME"], [73, 82, "UK_NINO"], [89, 111, "IBAN"], [146, 173, "IBAN"]], "ms": 0.18}
+{"id": "ind-bank_kyc-022", "spans": [[39, 50, "PERSON_NAME"], [66, 76, "DATE_OF_BIRTH"], [82, 93, "US_SSN"], [103, 144, "STREET_ADDRESS"], [155, 177, "ORGANIZATION"], [203, 212, "ROUTING_NUMBER"], [222, 232, "BANK_ACCOUNT"]], "ms": 0.24}
+{"id": "ind-bank_kyc-023", "spans": [[9, 21, "PERSON_NAME"], [23, 30, "PERSON_NAME"], [31, 45, "IN_AADHAAR"], [47, 50, "PERSON_NAME"], [51, 61, "IN_PAN"], [112, 134, "EMAIL_ADDRESS"]], "ms": 0.13}
+{"id": "ind-bank_kyc-024", "spans": [[39, 51, "PERSON_NAME"], [67, 77, "DATE_OF_BIRTH"], [83, 94, "US_SSN"], [104, 136, "STREET_ADDRESS"], [147, 164, "ORGANIZATION"], [190, 199, "ROUTING_NUMBER"], [209, 219, "BANK_ACCOUNT"]], "ms": 0.21}
+{"id": "ind-bank_kyc-025", "spans": [[9, 22, "PERSON_NAME"], [24, 31, "PERSON_NAME"], [32, 46, "IN_AADHAAR"], [48, 51, "PERSON_NAME"], [52, 62, "IN_PAN"], [113, 136, "EMAIL_ADDRESS"]], "ms": 0.12}
+{"id": "ind-bank_kyc-026", "spans": [[49, 63, "PERSON_NAME"], [75, 84, "UK_NINO"], [91, 118, "IBAN"], [153, 180, "IBAN"]], "ms": 0.16}
+{"id": "ind-bank_kyc-027", "spans": [[9, 20, "PERSON_NAME"], [22, 29, "PERSON_NAME"], [30, 44, "IN_AADHAAR"], [46, 49, "PERSON_NAME"], [50, 60, "IN_PAN"], [111, 134, "EMAIL_ADDRESS"]], "ms": 0.11}
+{"id": "ind-bank_kyc-028", "spans": [[39, 52, "PERSON_NAME"], [68, 78, "DATE_OF_BIRTH"], [84, 95, "US_SSN"], [105, 140, "STREET_ADDRESS"], [151, 168, "ORGANIZATION"], [194, 203, "ROUTING_NUMBER"], [213, 223, "BANK_ACCOUNT"]], "ms": 0.2}
+{"id": "ind-bank_kyc-029", "spans": [[49, 62, "PERSON_NAME"], [74, 87, "UK_NINO"], [94, 116, "IBAN"], [151, 173, "IBAN"]], "ms": 0.13}
+{"id": "ind-bank_kyc-030", "spans": [[49, 60, "PERSON_NAME"], [72, 81, "UK_NINO"], [88, 115, "IBAN"], [150, 177, "IBAN"]], "ms": 0.15}
+{"id": "ind-bank_kyc-031", "spans": [[49, 61, "PERSON_NAME"], [73, 82, "UK_NINO"], [89, 116, "IBAN"], [151, 178, "IBAN"]], "ms": 0.14}
+{"id": "ind-bank_kyc-032", "spans": [[49, 62, "PERSON_NAME"], [74, 83, "UK_NINO"], [90, 117, "IBAN"], [152, 174, "IBAN"]], "ms": 0.12}
+{"id": "ind-bank_kyc-033", "spans": [[39, 50, "PERSON_NAME"], [66, 76, "DATE_OF_BIRTH"], [82, 93, "US_SSN"], [103, 136, "STREET_ADDRESS"], [147, 163, "ORGANIZATION"], [189, 198, "ROUTING_NUMBER"], [208, 218, "BANK_ACCOUNT"]], "ms": 0.19}
+{"id": "ind-bank_kyc-034", "spans": [[39, 50, "PERSON_NAME"], [66, 76, "DATE_OF_BIRTH"], [82, 93, "US_SSN"], [103, 133, "STREET_ADDRESS"], [144, 162, "ORGANIZATION"], [188, 197, "ROUTING_NUMBER"], [207, 217, "BANK_ACCOUNT"]], "ms": 0.19}
+{"id": "ind-bank_kyc-035", "spans": [[39, 51, "PERSON_NAME"], [67, 77, "DATE_OF_BIRTH"], [83, 94, "US_SSN"], [104, 136, "STREET_ADDRESS"], [147, 165, "ORGANIZATION"], [191, 200, "ROUTING_NUMBER"], [210, 220, "BANK_ACCOUNT"]], "ms": 0.19}
+{"id": "ind-bank_kyc-036", "spans": [[9, 22, "PERSON_NAME"], [24, 31, "PERSON_NAME"], [32, 46, "IN_AADHAAR"], [48, 51, "PERSON_NAME"], [52, 62, "IN_PAN"], [113, 137, "EMAIL_ADDRESS"]], "ms": 0.12}
+{"id": "ind-bank_kyc-037", "spans": [[9, 22, "PERSON_NAME"], [24, 31, "PERSON_NAME"], [32, 46, "IN_AADHAAR"], [48, 51, "PERSON_NAME"], [52, 62, "IN_PAN"], [113, 136, "EMAIL_ADDRESS"]], "ms": 0.11}
+{"id": "ind-bank_kyc-038", "spans": [[39, 53, "PERSON_NAME"], [69, 79, "DATE_OF_BIRTH"], [85, 96, "US_SSN"], [106, 141, "STREET_ADDRESS"], [152, 168, "ORGANIZATION"], [194, 203, "ROUTING_NUMBER"], [213, 223, "BANK_ACCOUNT"]], "ms": 0.18}
+{"id": "ind-bank_kyc-039", "spans": [[49, 57, "PERSON_NAME"], [69, 78, "UK_NINO"], [85, 107, "IBAN"], [142, 164, "IBAN"]], "ms": 0.11}
+{"id": "ind-payments-000", "spans": [[45, 57, "PERSON_NAME"], [68, 91, "EMAIL_ADDRESS"], [112, 128, "CREDIT_CARD"], [137, 140, "CARD_CVV"], [149, 154, "PRIVATE_ID"], [163, 173, "IP_ADDRESS"]], "ms": 0.19}
+{"id": "ind-payments-001", "spans": [[11, 15, "REFERENCE_NUMBER"], [31, 35, "PRIVATE_ID"], [48, 57, "PERSON_NAME"], [89, 96, "REFERENCE_NUMBER"], [103, 106, "PERSON_NAME"], [127, 146, "CREDIT_CARD"], [158, 171, "PRIVATE_WORD"]], "ms": 0.12}
+{"id": "ind-payments-002", "spans": [[45, 61, "PERSON_NAME"], [72, 98, "EMAIL_ADDRESS"], [119, 135, "CREDIT_CARD"], [144, 147, "CARD_CVV"], [156, 161, "PRIVATE_ID"], [170, 184, "IP_ADDRESS"]], "ms": 0.18}
+{"id": "ind-payments-003", "spans": [[11, 15, "REFERENCE_NUMBER"], [31, 35, "PRIVATE_ID"], [48, 60, "PERSON_NAME"], [92, 99, "REFERENCE_NUMBER"], [106, 109, "PERSON_NAME"], [130, 149, "CREDIT_CARD"], [161, 174, "PRIVATE_WORD"]], "ms": 0.12}
+{"id": "ind-payments-004", "spans": [[45, 59, "PERSON_NAME"], [70, 95, "EMAIL_ADDRESS"], [116, 131, "CREDIT_CARD"], [140, 143, "CARD_CVV"], [152, 157, "PRIVATE_ID"], [166, 180, "IP_ADDRESS"]], "ms": 0.18}
+{"id": "ind-payments-005", "spans": [[45, 58, "PERSON_NAME"], [69, 94, "EMAIL_ADDRESS"], [115, 131, "CREDIT_CARD"], [140, 143, "CARD_CVV"], [152, 157, "PRIVATE_ID"], [166, 180, "IP_ADDRESS"]], "ms": 0.17}
+{"id": "ind-payments-006", "spans": [[11, 15, "REFERENCE_NUMBER"], [31, 35, "PRIVATE_ID"], [48, 59, "PERSON_NAME"], [91, 98, "REFERENCE_NUMBER"], [105, 108, "PERSON_NAME"], [129, 148, "CREDIT_CARD"], [160, 173, "PRIVATE_WORD"]], "ms": 0.11}
+{"id": "ind-payments-007", "spans": [[11, 15, "REFERENCE_NUMBER"], [31, 35, "PRIVATE_ID"], [48, 62, "PERSON_NAME"], [94, 101, "REFERENCE_NUMBER"], [108, 111, "PERSON_NAME"], [132, 149, "CREDIT_CARD"], [161, 174, "PRIVATE_WORD"]], "ms": 0.11}
+{"id": "ind-payments-008", "spans": [[11, 15, "REFERENCE_NUMBER"], [31, 35, "PRIVATE_ID"], [48, 62, "PERSON_NAME"], [94, 101, "REFERENCE_NUMBER"], [108, 111, "PERSON_NAME"], [132, 149, "CREDIT_CARD"], [161, 174, "PRIVATE_WORD"]], "ms": 0.1}
+{"id": "ind-payments-009", "spans": [[45, 57, "PERSON_NAME"], [68, 92, "EMAIL_ADDRESS"], [113, 129, "CREDIT_CARD"], [138, 141, "CARD_CVV"], [150, 155, "PRIVATE_ID"], [164, 177, "IP_ADDRESS"]], "ms": 0.16}
+{"id": "ind-payments-010", "spans": [[45, 55, "PERSON_NAME"], [66, 86, "EMAIL_ADDRESS"], [107, 123, "CREDIT_CARD"], [132, 135, "CARD_CVV"], [144, 149, "PRIVATE_ID"], [158, 171, "IP_ADDRESS"]], "ms": 0.16}
+{"id": "ind-payments-011", "spans": [[11, 15, "REFERENCE_NUMBER"], [31, 35, "PRIVATE_ID"], [48, 62, "PERSON_NAME"], [94, 101, "REFERENCE_NUMBER"], [108, 111, "PERSON_NAME"], [132, 151, "CREDIT_CARD"], [163, 176, "PRIVATE_WORD"]], "ms": 0.1}
+{"id": "ind-payments-012", "spans": [[45, 58, "PERSON_NAME"], [69, 93, "EMAIL_ADDRESS"], [114, 130, "CREDIT_CARD"], [139, 142, "CARD_CVV"], [151, 156, "PRIVATE_ID"], [165, 178, "IP_ADDRESS"]], "ms": 0.18}
+{"id": "ind-payments-013", "spans": [[11, 15, "REFERENCE_NUMBER"], [31, 35, "PRIVATE_ID"], [48, 58, "PERSON_NAME"], [90, 97, "REFERENCE_NUMBER"], [104, 107, "PERSON_NAME"], [128, 147, "CREDIT_CARD"], [159, 172, "PRIVATE_WORD"]], "ms": 0.11}
+{"id": "ind-payments-014", "spans": [[45, 58, "PERSON_NAME"], [69, 92, "EMAIL_ADDRESS"], [113, 129, "CREDIT_CARD"], [138, 141, "CARD_CVV"], [150, 155, "PRIVATE_ID"], [164, 178, "IP_ADDRESS"]], "ms": 0.19}
+{"id": "ind-payments-015", "spans": [[45, 56, "PERSON_NAME"], [67, 90, "EMAIL_ADDRESS"], [111, 127, "CREDIT_CARD"], [136, 139, "CARD_CVV"], [148, 153, "PRIVATE_ID"], [162, 174, "IP_ADDRESS"]], "ms": 0.16}
+{"id": "ind-payments-016", "spans": [[45, 56, "PERSON_NAME"], [67, 90, "EMAIL_ADDRESS"], [111, 126, "CREDIT_CARD"], [135, 138, "CARD_CVV"], [147, 152, "PRIVATE_ID"], [161, 175, "IP_ADDRESS"]], "ms": 0.16}
+{"id": "ind-payments-017", "spans": [[11, 15, "REFERENCE_NUMBER"], [31, 35, "PRIVATE_ID"], [48, 59, "PERSON_NAME"], [91, 98, "REFERENCE_NUMBER"], [105, 108, "PERSON_NAME"], [129, 148, "CREDIT_CARD"], [160, 173, "PRIVATE_WORD"]], "ms": 0.11}
+{"id": "ind-payments-018", "spans": [[11, 15, "REFERENCE_NUMBER"], [31, 35, "PRIVATE_ID"], [48, 61, "PERSON_NAME"], [93, 100, "REFERENCE_NUMBER"], [107, 110, "PERSON_NAME"], [131, 150, "CREDIT_CARD"], [162, 175, "PRIVATE_WORD"]], "ms": 0.11}
+{"id": "ind-payments-019", "spans": [[45, 58, "PERSON_NAME"], [69, 92, "EMAIL_ADDRESS"], [113, 127, "CREDIT_CARD"], [136, 139, "CARD_CVV"], [148, 153, "PRIVATE_ID"], [162, 173, "IP_ADDRESS"]], "ms": 0.16}
+{"id": "ind-payments-020", "spans": [[45, 54, "PERSON_NAME"], [65, 86, "EMAIL_ADDRESS"], [107, 123, "CREDIT_CARD"], [132, 135, "CARD_CVV"], [144, 149, "PRIVATE_ID"], [158, 171, "IP_ADDRESS"]], "ms": 0.16}
+{"id": "ind-payments-021", "spans": [[11, 15, "REFERENCE_NUMBER"], [31, 35, "PRIVATE_ID"], [48, 66, "PERSON_NAME"], [98, 105, "REFERENCE_NUMBER"], [112, 115, "PERSON_NAME"], [136, 155, "CREDIT_CARD"], [167, 180, "PRIVATE_WORD"]], "ms": 0.11}
+{"id": "ind-payments-022", "spans": [[11, 15, "REFERENCE_NUMBER"], [31, 35, "PRIVATE_ID"], [48, 59, "PERSON_NAME"], [91, 98, "REFERENCE_NUMBER"], [105, 108, "PERSON_NAME"], [129, 148, "CREDIT_CARD"], [160, 173, "PRIVATE_WORD"]], "ms": 0.1}
+{"id": "ind-payments-023", "spans": [[11, 15, "REFERENCE_NUMBER"], [31, 35, "PRIVATE_ID"], [48, 59, "PERSON_NAME"], [91, 98, "REFERENCE_NUMBER"], [105, 108, "PERSON_NAME"], [129, 148, "CREDIT_CARD"], [160, 173, "PRIVATE_WORD"]], "ms": 0.11}
+{"id": "ind-payments-024", "spans": [[45, 56, "PERSON_NAME"], [67, 89, "EMAIL_ADDRESS"], [110, 126, "CREDIT_CARD"], [135, 138, "CARD_CVV"], [147, 152, "PRIVATE_ID"], [161, 174, "IP_ADDRESS"]], "ms": 0.17}
+{"id": "ind-payments-025", "spans": [[11, 15, "REFERENCE_NUMBER"], [31, 35, "PRIVATE_ID"], [48, 62, "PERSON_NAME"], [94, 101, "REFERENCE_NUMBER"], [108, 111, "PERSON_NAME"], [132, 151, "CREDIT_CARD"], [163, 176, "PRIVATE_WORD"]], "ms": 0.14}
+{"id": "ind-payments-026", "spans": [[11, 15, "REFERENCE_NUMBER"], [31, 35, "PRIVATE_ID"], [48, 60, "PERSON_NAME"], [92, 99, "REFERENCE_NUMBER"], [106, 109, "PERSON_NAME"], [130, 147, "CREDIT_CARD"], [159, 172, "PRIVATE_WORD"]], "ms": 0.13}
+{"id": "ind-payments-027", "spans": [[45, 57, "PERSON_NAME"], [68, 90, "EMAIL_ADDRESS"], [111, 127, "CREDIT_CARD"], [136, 139, "CARD_CVV"], [148, 153, "PRIVATE_ID"], [162, 177, "IP_ADDRESS"]], "ms": 0.2}
+{"id": "ind-payments-028", "spans": [[11, 15, "REFERENCE_NUMBER"], [31, 35, "PRIVATE_ID"], [48, 59, "PERSON_NAME"], [91, 98, "REFERENCE_NUMBER"], [105, 108, "PERSON_NAME"], [129, 148, "CREDIT_CARD"], [160, 173, "PRIVATE_WORD"]], "ms": 0.12}
+{"id": "ind-payments-029", "spans": [[45, 53, "PERSON_NAME"], [64, 84, "EMAIL_ADDRESS"], [105, 119, "CREDIT_CARD"], [128, 131, "CARD_CVV"], [140, 145, "PRIVATE_ID"], [154, 167, "IP_ADDRESS"]], "ms": 0.18}
+{"id": "ind-payments-030", "spans": [[45, 58, "PERSON_NAME"], [69, 92, "EMAIL_ADDRESS"], [113, 129, "CREDIT_CARD"], [138, 141, "CARD_CVV"], [150, 155, "PRIVATE_ID"], [164, 177, "IP_ADDRESS"]], "ms": 0.17}
+{"id": "ind-payments-031", "spans": [[11, 15, "REFERENCE_NUMBER"], [31, 35, "PRIVATE_ID"], [48, 60, "PERSON_NAME"], [92, 99, "REFERENCE_NUMBER"], [106, 109, "PERSON_NAME"], [130, 149, "CREDIT_CARD"], [161, 174, "PRIVATE_WORD"]], "ms": 0.12}
+{"id": "ind-payments-032", "spans": [[45, 58, "PERSON_NAME"], [69, 92, "EMAIL_ADDRESS"], [113, 127, "CREDIT_CARD"], [136, 139, "CARD_CVV"], [148, 153, "PRIVATE_ID"], [162, 174, "IP_ADDRESS"]], "ms": 0.17}
+{"id": "ind-payments-033", "spans": [[45, 58, "PERSON_NAME"], [69, 94, "EMAIL_ADDRESS"], [115, 131, "CREDIT_CARD"], [140, 143, "CARD_CVV"], [152, 157, "PRIVATE_ID"], [166, 179, "IP_ADDRESS"]], "ms": 0.17}
+{"id": "ind-payments-034", "spans": [[45, 58, "PERSON_NAME"], [69, 93, "EMAIL_ADDRESS"], [114, 130, "CREDIT_CARD"], [139, 142, "CARD_CVV"], [151, 156, "PRIVATE_ID"], [165, 176, "IP_ADDRESS"]], "ms": 0.16}
+{"id": "ind-payments-035", "spans": [[45, 60, "PERSON_NAME"], [71, 98, "EMAIL_ADDRESS"], [119, 135, "CREDIT_CARD"], [144, 147, "CARD_CVV"], [156, 161, "PRIVATE_ID"], [170, 183, "IP_ADDRESS"]], "ms": 0.16}
+{"id": "ind-payments-036", "spans": [[11, 15, "REFERENCE_NUMBER"], [31, 35, "PRIVATE_ID"], [48, 63, "PERSON_NAME"], [95, 102, "REFERENCE_NUMBER"], [109, 112, "PERSON_NAME"], [133, 150, "CREDIT_CARD"], [162, 175, "PRIVATE_WORD"]], "ms": 0.12}
+{"id": "ind-payments-037", "spans": [[11, 15, "REFERENCE_NUMBER"], [31, 35, "PRIVATE_ID"], [48, 62, "PERSON_NAME"], [94, 101, "REFERENCE_NUMBER"], [108, 111, "PERSON_NAME"], [132, 151, "CREDIT_CARD"], [163, 176, "PRIVATE_WORD"]], "ms": 0.11}
+{"id": "ind-payments-038", "spans": [[45, 55, "PERSON_NAME"], [66, 88, "EMAIL_ADDRESS"], [109, 125, "CREDIT_CARD"], [134, 137, "CARD_CVV"], [146, 151, "PRIVATE_ID"], [160, 172, "IP_ADDRESS"]], "ms": 0.18}
+{"id": "ind-payments-039", "spans": [[45, 55, "PERSON_NAME"], [66, 88, "EMAIL_ADDRESS"], [109, 125, "CREDIT_CARD"], [134, 137, "CARD_CVV"], [146, 151, "PRIVATE_ID"], [160, 174, "IP_ADDRESS"]], "ms": 0.16}
+{"id": "ind-support-000", "spans": [[5, 13, "USERNAME"], [67, 80, "IP_ADDRESS"], [105, 127, "EMAIL_ADDRESS"]], "ms": 0.11}
+{"id": "ind-support-001", "spans": [[8, 14, "REFERENCE_NUMBER"], [20, 33, "PERSON_NAME"], [35, 60, "EMAIL_ADDRESS"], [133, 159, "STREET_ADDRESS"], [172, 189, "PHONE_NUMBER"], [190, 193, "PRIVATE_WORD"]], "ms": 0.14}
+{"id": "ind-support-002", "spans": [[5, 13, "USERNAME"], [67, 80, "IP_ADDRESS"], [105, 132, "EMAIL_ADDRESS"]], "ms": 0.1}
+{"id": "ind-support-003", "spans": [[8, 14, "REFERENCE_NUMBER"], [20, 31, "PERSON_NAME"], [33, 56, "EMAIL_ADDRESS"], [129, 161, "STREET_ADDRESS"], [174, 190, "PHONE_NUMBER"], [191, 194, "PRIVATE_WORD"]], "ms": 0.13}
+{"id": "ind-support-004", "spans": [[5, 16, "USERNAME"], [70, 83, "IP_ADDRESS"], [108, 132, "EMAIL_ADDRESS"]], "ms": 0.1}
+{"id": "ind-support-005", "spans": [[5, 13, "USERNAME"], [67, 80, "IP_ADDRESS"], [105, 126, "EMAIL_ADDRESS"]], "ms": 0.1}
+{"id": "ind-support-006", "spans": [[43, 54, "PERSON_NAME"], [72, 89, "PHONE_NUMBER"], [114, 123, "REFERENCE_NUMBER"], [125, 134, "PRIVATE_WORD"]], "ms": 0.11}
+{"id": "ind-support-007", "spans": [[5, 12, "USERNAME"], [66, 80, "IP_ADDRESS"], [105, 124, "EMAIL_ADDRESS"]], "ms": 0.09}
+{"id": "ind-support-008", "spans": [[43, 47, "PRIVATE_WORD"], [48, 54, "PRIVATE_WORD"], [72, 89, "PHONE_NUMBER"], [114, 123, "REFERENCE_NUMBER"], [125, 134, "PRIVATE_WORD"]], "ms": 0.1}
+{"id": "ind-support-009", "spans": [[8, 14, "REFERENCE_NUMBER"], [20, 31, "PERSON_NAME"], [33, 56, "EMAIL_ADDRESS"], [129, 161, "STREET_ADDRESS"], [174, 191, "PHONE_NUMBER"], [192, 195, "PRIVATE_WORD"]], "ms": 0.13}
+{"id": "ind-support-010", "spans": [[8, 14, "REFERENCE_NUMBER"], [20, 33, "PERSON_NAME"], [35, 59, "EMAIL_ADDRESS"], [132, 166, "STREET_ADDRESS"], [179, 195, "PHONE_NUMBER"], [196, 199, "PRIVATE_WORD"]], "ms": 0.13}
+{"id": "ind-support-011", "spans": [[8, 14, "REFERENCE_NUMBER"], [20, 31, "PERSON_NAME"], [33, 54, "EMAIL_ADDRESS"], [127, 162, "STREET_ADDRESS"], [175, 190, "PHONE_NUMBER"], [191, 194, "PRIVATE_WORD"]], "ms": 0.12}
+{"id": "ind-support-012", "spans": [[43, 55, "PERSON_NAME"], [73, 89, "PHONE_NUMBER"], [114, 123, "REFERENCE_NUMBER"], [125, 134, "PRIVATE_WORD"]], "ms": 0.1}
+{"id": "ind-support-013", "spans": [[8, 14, "REFERENCE_NUMBER"], [20, 30, "PERSON_NAME"], [32, 54, "EMAIL_ADDRESS"], [127, 158, "STREET_ADDRESS"], [171, 186, "PHONE_NUMBER"], [187, 190, "PRIVATE_WORD"]], "ms": 0.13}
+{"id": "ind-support-014", "spans": [[43, 55, "PERSON_NAME"], [73, 89, "PHONE_NUMBER"], [114, 123, "REFERENCE_NUMBER"], [125, 134, "PRIVATE_WORD"]], "ms": 0.1}
+{"id": "ind-support-015", "spans": [[43, 56, "PERSON_NAME"], [74, 89, "PHONE_NUMBER"], [114, 123, "REFERENCE_NUMBER"], [125, 134, "PRIVATE_WORD"]], "ms": 0.1}
+{"id": "ind-support-016", "spans": [[43, 54, "PERSON_NAME"], [72, 85, "PHONE_NUMBER"], [110, 119, "REFERENCE_NUMBER"], [121, 130, "PRIVATE_WORD"]], "ms": 0.1}
+{"id": "ind-support-017", "spans": [[8, 14, "REFERENCE_NUMBER"], [20, 32, "PERSON_NAME"], [34, 56, "EMAIL_ADDRESS"], [129, 162, "STREET_ADDRESS"], [175, 191, "PHONE_NUMBER"], [192, 195, "PRIVATE_WORD"]], "ms": 0.13}
+{"id": "ind-support-018", "spans": [[8, 14, "REFERENCE_NUMBER"], [20, 32, "PERSON_NAME"], [34, 58, "EMAIL_ADDRESS"], [131, 163, "STREET_ADDRESS"], [176, 191, "PHONE_NUMBER"], [192, 195, "PRIVATE_WORD"]], "ms": 0.12}
+{"id": "ind-support-019", "spans": [[43, 49, "PRIVATE_WORD"], [50, 54, "PRIVATE_WORD"], [72, 85, "PHONE_NUMBER"], [110, 119, "REFERENCE_NUMBER"], [121, 130, "PRIVATE_WORD"]], "ms": 0.09}
+{"id": "ind-support-020", "spans": [[43, 55, "PERSON_NAME"], [73, 86, "PHONE_NUMBER"], [111, 120, "REFERENCE_NUMBER"], [122, 131, "PRIVATE_WORD"]], "ms": 0.09}
+{"id": "ind-support-021", "spans": [[5, 14, "USERNAME"], [68, 81, "IP_ADDRESS"], [106, 128, "EMAIL_ADDRESS"]], "ms": 0.11}
+{"id": "ind-support-022", "spans": [[5, 15, "USERNAME"], [69, 83, "IP_ADDRESS"], [108, 133, "EMAIL_ADDRESS"]], "ms": 0.26}
+{"id": "ind-support-023", "spans": [[43, 54, "PERSON_NAME"], [72, 89, "PHONE_NUMBER"], [114, 123, "REFERENCE_NUMBER"], [125, 134, "PRIVATE_WORD"]], "ms": 0.1}
+{"id": "ind-support-024", "spans": [[43, 56, "PERSON_NAME"], [74, 91, "PHONE_NUMBER"], [116, 125, "REFERENCE_NUMBER"], [127, 136, "PRIVATE_WORD"]], "ms": 0.09}
+{"id": "ind-support-025", "spans": [[8, 14, "REFERENCE_NUMBER"], [20, 31, "PERSON_NAME"], [33, 55, "EMAIL_ADDRESS"], [128, 165, "STREET_ADDRESS"], [178, 195, "PHONE_NUMBER"], [196, 199, "PRIVATE_WORD"]], "ms": 0.14}
+{"id": "ind-support-026", "spans": [[43, 55, "PERSON_NAME"], [73, 89, "PHONE_NUMBER"], [114, 123, "REFERENCE_NUMBER"], [125, 134, "PRIVATE_WORD"]], "ms": 0.09}
+{"id": "ind-support-027", "spans": [[8, 14, "REFERENCE_NUMBER"], [20, 31, "PERSON_NAME"], [33, 55, "EMAIL_ADDRESS"], [128, 157, "STREET_ADDRESS"], [170, 186, "PHONE_NUMBER"], [187, 190, "PRIVATE_WORD"]], "ms": 0.13}
+{"id": "ind-support-028", "spans": [[8, 14, "REFERENCE_NUMBER"], [20, 32, "PERSON_NAME"], [34, 56, "EMAIL_ADDRESS"], [129, 157, "STREET_ADDRESS"], [170, 183, "PHONE_NUMBER"], [184, 187, "PRIVATE_WORD"]], "ms": 0.12}
+{"id": "ind-support-029", "spans": [[8, 14, "REFERENCE_NUMBER"], [20, 32, "PERSON_NAME"], [34, 58, "EMAIL_ADDRESS"], [131, 166, "STREET_ADDRESS"], [179, 196, "PHONE_NUMBER"], [197, 200, "PRIVATE_WORD"]], "ms": 0.12}
+{"id": "ind-support-030", "spans": [[8, 14, "REFERENCE_NUMBER"], [20, 30, "PERSON_NAME"], [32, 53, "EMAIL_ADDRESS"], [126, 165, "STREET_ADDRESS"], [178, 194, "PHONE_NUMBER"], [195, 198, "PRIVATE_WORD"]], "ms": 0.13}
+{"id": "ind-support-031", "spans": [[5, 14, "USERNAME"], [68, 82, "IP_ADDRESS"], [107, 129, "EMAIL_ADDRESS"]], "ms": 0.09}
+{"id": "ind-support-032", "spans": [[5, 16, "USERNAME"], [70, 82, "IP_ADDRESS"], [107, 131, "EMAIL_ADDRESS"]], "ms": 0.09}
+{"id": "ind-support-033", "spans": [[5, 15, "USERNAME"], [69, 82, "IP_ADDRESS"], [107, 132, "EMAIL_ADDRESS"]], "ms": 0.09}
+{"id": "ind-support-034", "spans": [[43, 56, "PERSON_NAME"], [74, 90, "PHONE_NUMBER"], [115, 124, "REFERENCE_NUMBER"], [126, 135, "PRIVATE_WORD"]], "ms": 0.09}
+{"id": "ind-support-035", "spans": [[8, 14, "REFERENCE_NUMBER"], [20, 31, "PERSON_NAME"], [33, 54, "EMAIL_ADDRESS"], [127, 162, "STREET_ADDRESS"], [175, 188, "PHONE_NUMBER"], [189, 192, "PRIVATE_WORD"]], "ms": 0.12}
+{"id": "ind-support-036", "spans": [[5, 12, "USERNAME"], [66, 78, "IP_ADDRESS"], [103, 124, "EMAIL_ADDRESS"]], "ms": 0.09}
+{"id": "ind-support-037", "spans": [[5, 14, "USERNAME"], [68, 81, "IP_ADDRESS"], [106, 129, "EMAIL_ADDRESS"]], "ms": 0.09}
+{"id": "ind-support-038", "spans": [[8, 14, "REFERENCE_NUMBER"], [20, 31, "PERSON_NAME"], [33, 54, "EMAIL_ADDRESS"], [127, 158, "STREET_ADDRESS"], [171, 187, "PHONE_NUMBER"], [188, 191, "PRIVATE_WORD"]], "ms": 0.12}
+{"id": "ind-support-039", "spans": [[43, 48, "PRIVATE_WORD"], [49, 56, "PRIVATE_WORD"], [74, 90, "PHONE_NUMBER"], [115, 124, "REFERENCE_NUMBER"], [126, 135, "PRIVATE_WORD"]], "ms": 0.09}
+{"id": "ind-code-000", "spans": [[69, 89, "API_KEY"], [116, 156, "CREDENTIAL"]], "ms": 0.14}
+{"id": "ind-code-001", "spans": [[69, 89, "API_KEY"], [116, 156, "CREDENTIAL"]], "ms": 0.11}
+{"id": "ind-code-002", "spans": [[69, 89, "API_KEY"], [116, 156, "CREDENTIAL"]], "ms": 0.14}
+{"id": "ind-code-003", "spans": [[38, 50, "PERSON_NAME"], [61, 81, "EMAIL_ADDRESS"], [113, 145, "API_KEY"]], "ms": 0.15}
+{"id": "ind-code-004", "spans": [[38, 50, "PERSON_NAME"], [61, 81, "EMAIL_ADDRESS"], [113, 145, "API_KEY"]], "ms": 0.14}
+{"id": "ind-code-005", "spans": [[69, 89, "API_KEY"], [116, 156, "CREDENTIAL"]], "ms": 0.11}
+{"id": "ind-code-006", "spans": [[38, 47, "PERSON_NAME"], [58, 75, "EMAIL_ADDRESS"], [107, 139, "API_KEY"]], "ms": 0.12}
+{"id": "ind-code-007", "spans": [[28, 42, "PASSWORD"], [43, 64, "WEB_ADDRESS"], [78, 118, "API_KEY"], [134, 190, "API_KEY"]], "ms": 0.21}
+{"id": "ind-code-008", "spans": [[28, 42, "PASSWORD"], [43, 64, "WEB_ADDRESS"], [78, 118, "API_KEY"], [134, 190, "API_KEY"]], "ms": 0.17}
+{"id": "ind-code-009", "spans": [[69, 89, "API_KEY"], [116, 156, "CREDENTIAL"]], "ms": 0.12}
+{"id": "ind-code-010", "spans": [[38, 54, "PERSON_NAME"], [65, 89, "EMAIL_ADDRESS"], [121, 153, "API_KEY"]], "ms": 0.13}
+{"id": "ind-code-011", "spans": [[38, 51, "PERSON_NAME"], [62, 83, "EMAIL_ADDRESS"], [115, 147, "API_KEY"]], "ms": 0.12}
+{"id": "ind-code-012", "spans": [[28, 42, "PASSWORD"], [43, 64, "WEB_ADDRESS"], [78, 118, "API_KEY"], [134, 190, "API_KEY"]], "ms": 0.19}
+{"id": "ind-code-013", "spans": [[38, 48, "PERSON_NAME"], [59, 77, "EMAIL_ADDRESS"], [109, 141, "API_KEY"]], "ms": 0.13}
+{"id": "ind-code-014", "spans": [[69, 89, "API_KEY"], [116, 156, "CREDENTIAL"]], "ms": 0.11}
+{"id": "ind-code-015", "spans": [[38, 53, "PERSON_NAME"], [64, 87, "EMAIL_ADDRESS"], [119, 151, "API_KEY"]], "ms": 0.12}
+{"id": "ind-code-016", "spans": [[38, 55, "PERSON_NAME"], [66, 91, "EMAIL_ADDRESS"], [123, 155, "API_KEY"]], "ms": 0.12}
+{"id": "ind-code-017", "spans": [[69, 89, "API_KEY"], [116, 156, "CREDENTIAL"]], "ms": 0.11}
+{"id": "ind-code-018", "spans": [[69, 89, "API_KEY"], [116, 156, "CREDENTIAL"]], "ms": 0.11}
+{"id": "ind-code-019", "spans": [[38, 51, "PERSON_NAME"], [62, 83, "EMAIL_ADDRESS"], [115, 147, "API_KEY"]], "ms": 0.12}
+{"id": "ind-code-020", "spans": [[69, 89, "API_KEY"], [116, 156, "CREDENTIAL"]], "ms": 0.11}
+{"id": "ind-code-021", "spans": [[38, 53, "PERSON_NAME"], [64, 87, "EMAIL_ADDRESS"], [119, 151, "API_KEY"]], "ms": 0.11}
+{"id": "ind-code-022", "spans": [[69, 89, "API_KEY"], [116, 156, "CREDENTIAL"]], "ms": 0.11}
+{"id": "ind-code-023", "spans": [[38, 48, "PERSON_NAME"], [59, 77, "EMAIL_ADDRESS"], [109, 141, "API_KEY"]], "ms": 0.11}
+{"id": "ind-code-024", "spans": [[28, 42, "PASSWORD"], [43, 64, "WEB_ADDRESS"], [78, 118, "API_KEY"], [134, 190, "API_KEY"]], "ms": 0.17}
+{"id": "ind-code-025", "spans": [[69, 89, "API_KEY"], [116, 156, "CREDENTIAL"]], "ms": 0.11}
+{"id": "ind-code-026", "spans": [[28, 42, "PASSWORD"], [43, 64, "WEB_ADDRESS"], [78, 118, "API_KEY"], [134, 190, "API_KEY"]], "ms": 0.19}
+{"id": "ind-code-027", "spans": [[28, 42, "PASSWORD"], [43, 64, "WEB_ADDRESS"], [78, 118, "API_KEY"], [134, 190, "API_KEY"]], "ms": 0.17}
+{"id": "ind-code-028", "spans": [[69, 89, "API_KEY"], [116, 156, "CREDENTIAL"]], "ms": 0.11}
+{"id": "ind-code-029", "spans": [[28, 42, "PASSWORD"], [43, 64, "WEB_ADDRESS"], [78, 118, "API_KEY"], [134, 190, "API_KEY"]], "ms": 0.16}
+{"id": "ind-code-030", "spans": [[28, 42, "PASSWORD"], [43, 64, "WEB_ADDRESS"], [78, 118, "API_KEY"], [134, 190, "API_KEY"]], "ms": 0.16}
+{"id": "ind-code-031", "spans": [[38, 49, "PERSON_NAME"], [60, 79, "EMAIL_ADDRESS"], [111, 143, "API_KEY"]], "ms": 0.12}
+{"id": "ind-code-032", "spans": [[38, 51, "PERSON_NAME"], [62, 83, "EMAIL_ADDRESS"], [115, 147, "API_KEY"]], "ms": 0.11}
+{"id": "ind-code-033", "spans": [[69, 89, "API_KEY"], [116, 156, "CREDENTIAL"]], "ms": 0.11}
+{"id": "ind-code-034", "spans": [[28, 42, "PASSWORD"], [43, 64, "WEB_ADDRESS"], [78, 118, "API_KEY"], [134, 190, "API_KEY"]], "ms": 0.17}
+{"id": "ind-code-035", "spans": [[69, 89, "API_KEY"], [116, 156, "CREDENTIAL"]], "ms": 0.11}
+{"id": "ind-code-036", "spans": [[28, 42, "PASSWORD"], [43, 64, "WEB_ADDRESS"], [78, 118, "API_KEY"], [134, 190, "API_KEY"]], "ms": 0.16}
+{"id": "ind-code-037", "spans": [[69, 89, "API_KEY"], [116, 156, "CREDENTIAL"]], "ms": 0.11}
+{"id": "ind-code-038", "spans": [[69, 89, "API_KEY"], [116, 156, "CREDENTIAL"]], "ms": 0.14}
+{"id": "ind-code-039", "spans": [[69, 89, "API_KEY"], [116, 156, "CREDENTIAL"]], "ms": 0.12}
+{"id": "ind-agent_tools-000", "spans": [[88, 100, "PERSON_NAME"], [103, 127, "EMAIL_ADDRESS"], [130, 141, "US_SSN"]], "ms": 0.14}
+{"id": "ind-agent_tools-001", "spans": [[88, 101, "PERSON_NAME"], [104, 127, "EMAIL_ADDRESS"], [130, 141, "US_SSN"]], "ms": 0.12}
+{"id": "ind-agent_tools-002", "spans": [[88, 99, "PERSON_NAME"], [102, 124, "EMAIL_ADDRESS"], [127, 138, "US_SSN"]], "ms": 0.13}
+{"id": "ind-agent_tools-003", "spans": [[43, 61, "CUSTOMER_ID"], [76, 89, "PERSON_NAME"], [100, 115, "PHONE_NUMBER"], [136, 170, "STREET_ADDRESS"], [198, 202, "PRIVATE_ID"]], "ms": 0.18}
+{"id": "ind-agent_tools-004", "spans": [[88, 102, "PERSON_NAME"], [105, 131, "EMAIL_ADDRESS"], [134, 145, "US_SSN"]], "ms": 0.12}
+{"id": "ind-agent_tools-005", "spans": [[43, 61, "CUSTOMER_ID"], [76, 89, "PERSON_NAME"], [100, 115, "PHONE_NUMBER"], [136, 169, "STREET_ADDRESS"], [197, 201, "PRIVATE_ID"]], "ms": 0.14}
+{"id": "ind-agent_tools-006", "spans": [[43, 61, "CUSTOMER_ID"], [76, 89, "PERSON_NAME"], [100, 113, "PHONE_NUMBER"], [134, 167, "STREET_ADDRESS"], [195, 199, "PRIVATE_ID"]], "ms": 0.16}
+{"id": "ind-agent_tools-007", "spans": [[43, 61, "CUSTOMER_ID"], [76, 88, "PERSON_NAME"], [99, 116, "PHONE_NUMBER"], [137, 168, "STREET_ADDRESS"], [196, 200, "PRIVATE_ID"]], "ms": 0.14}
+{"id": "ind-agent_tools-008", "spans": [[43, 61, "CUSTOMER_ID"], [76, 89, "PERSON_NAME"], [100, 117, "PHONE_NUMBER"], [138, 164, "STREET_ADDRESS"], [192, 196, "PRIVATE_ID"]], "ms": 0.13}
+{"id": "ind-agent_tools-009", "spans": [[43, 61, "CUSTOMER_ID"], [76, 88, "PERSON_NAME"], [99, 116, "PHONE_NUMBER"], [137, 171, "STREET_ADDRESS"], [199, 203, "PRIVATE_ID"]], "ms": 0.13}
+{"id": "ind-agent_tools-010", "spans": [[43, 61, "CUSTOMER_ID"], [76, 89, "PERSON_NAME"], [100, 115, "PHONE_NUMBER"], [136, 166, "STREET_ADDRESS"], [194, 198, "PRIVATE_ID"]], "ms": 0.14}
+{"id": "ind-agent_tools-011", "spans": [[88, 99, "PERSON_NAME"], [102, 123, "EMAIL_ADDRESS"], [126, 137, "US_SSN"]], "ms": 0.13}
+{"id": "ind-agent_tools-012", "spans": [[88, 105, "PERSON_NAME"], [108, 135, "EMAIL_ADDRESS"], [138, 149, "US_SSN"]], "ms": 0.12}
+{"id": "ind-agent_tools-013", "spans": [[43, 61, "CUSTOMER_ID"], [76, 88, "PERSON_NAME"], [99, 114, "PHONE_NUMBER"], [135, 170, "STREET_ADDRESS"], [198, 202, "PRIVATE_ID"]], "ms": 0.13}
+{"id": "ind-agent_tools-014", "spans": [[88, 97, "PERSON_NAME"], [100, 120, "EMAIL_ADDRESS"], [123, 134, "US_SSN"]], "ms": 0.11}
+{"id": "ind-agent_tools-015", "spans": [[88, 101, "PERSON_NAME"], [104, 129, "EMAIL_ADDRESS"], [132, 143, "US_SSN"]], "ms": 0.11}
+{"id": "ind-agent_tools-016", "spans": [[88, 100, "PERSON_NAME"], [103, 125, "EMAIL_ADDRESS"], [128, 139, "US_SSN"]], "ms": 0.11}
+{"id": "ind-agent_tools-017", "spans": [[88, 102, "PERSON_NAME"], [105, 129, "EMAIL_ADDRESS"], [132, 143, "US_SSN"]], "ms": 0.11}
+{"id": "ind-agent_tools-018", "spans": [[88, 100, "PERSON_NAME"], [103, 125, "EMAIL_ADDRESS"], [128, 139, "US_SSN"]], "ms": 0.1}
+{"id": "ind-agent_tools-019", "spans": [[88, 99, "PERSON_NAME"], [102, 124, "EMAIL_ADDRESS"], [127, 138, "US_SSN"]], "ms": 0.11}
+{"id": "ind-agent_tools-020", "spans": [[88, 100, "PERSON_NAME"], [103, 127, "EMAIL_ADDRESS"], [130, 141, "US_SSN"]], "ms": 0.11}
+{"id": "ind-agent_tools-021", "spans": [[88, 100, "PERSON_NAME"], [103, 127, "EMAIL_ADDRESS"], [130, 141, "US_SSN"]], "ms": 0.1}
+{"id": "ind-agent_tools-022", "spans": [[43, 61, "CUSTOMER_ID"], [76, 90, "PERSON_NAME"], [101, 116, "PHONE_NUMBER"], [137, 172, "STREET_ADDRESS"], [200, 204, "PRIVATE_ID"]], "ms": 0.14}
+{"id": "ind-agent_tools-023", "spans": [[88, 97, "PERSON_NAME"], [100, 121, "EMAIL_ADDRESS"], [124, 135, "US_SSN"]], "ms": 0.1}
+{"id": "ind-agent_tools-024", "spans": [[88, 101, "PERSON_NAME"], [104, 127, "EMAIL_ADDRESS"], [130, 141, "US_SSN"]], "ms": 0.1}
+{"id": "ind-agent_tools-025", "spans": [[43, 61, "CUSTOMER_ID"], [76, 88, "PERSON_NAME"], [99, 114, "PHONE_NUMBER"], [135, 168, "STREET_ADDRESS"], [196, 200, "PRIVATE_ID"]], "ms": 0.13}
+{"id": "ind-agent_tools-026", "spans": [[43, 61, "CUSTOMER_ID"], [76, 89, "PERSON_NAME"], [100, 116, "PHONE_NUMBER"], [137, 171, "STREET_ADDRESS"], [199, 203, "PRIVATE_ID"]], "ms": 0.13}
+{"id": "ind-agent_tools-027", "spans": [[88, 98, "PERSON_NAME"], [101, 121, "EMAIL_ADDRESS"], [124, 135, "US_SSN"]], "ms": 0.1}
+{"id": "ind-agent_tools-028", "spans": [[43, 61, "CUSTOMER_ID"], [76, 86, "PERSON_NAME"], [97, 112, "PHONE_NUMBER"], [133, 165, "STREET_ADDRESS"], [193, 197, "PRIVATE_ID"]], "ms": 0.13}
+{"id": "ind-agent_tools-029", "spans": [[43, 61, "CUSTOMER_ID"], [76, 91, "PERSON_NAME"], [102, 117, "PHONE_NUMBER"], [138, 175, "STREET_ADDRESS"], [203, 207, "PRIVATE_ID"]], "ms": 0.13}
+{"id": "ind-agent_tools-030", "spans": [[88, 104, "PERSON_NAME"], [107, 135, "EMAIL_ADDRESS"], [138, 149, "US_SSN"]], "ms": 0.11}
+{"id": "ind-agent_tools-031", "spans": [[43, 61, "CUSTOMER_ID"], [76, 88, "PERSON_NAME"], [99, 115, "PHONE_NUMBER"], [136, 163, "STREET_ADDRESS"], [191, 195, "PRIVATE_ID"]], "ms": 0.12}
+{"id": "ind-agent_tools-032", "spans": [[43, 61, "CUSTOMER_ID"], [76, 87, "PERSON_NAME"], [98, 111, "PHONE_NUMBER"], [132, 163, "STREET_ADDRESS"], [191, 195, "PRIVATE_ID"]], "ms": 0.12}
+{"id": "ind-agent_tools-033", "spans": [[88, 100, "PERSON_NAME"], [103, 127, "EMAIL_ADDRESS"], [130, 141, "US_SSN"]], "ms": 0.11}
+{"id": "ind-agent_tools-034", "spans": [[43, 61, "CUSTOMER_ID"], [76, 89, "PERSON_NAME"], [100, 117, "PHONE_NUMBER"], [138, 169, "STREET_ADDRESS"], [197, 201, "PRIVATE_ID"]], "ms": 0.13}
+{"id": "ind-agent_tools-035", "spans": [[88, 101, "PERSON_NAME"], [104, 127, "EMAIL_ADDRESS"], [130, 141, "US_SSN"]], "ms": 0.11}
+{"id": "ind-agent_tools-036", "spans": [[88, 98, "PERSON_NAME"], [101, 123, "EMAIL_ADDRESS"], [126, 137, "US_SSN"]], "ms": 0.11}
+{"id": "ind-agent_tools-037", "spans": [[88, 99, "PERSON_NAME"], [102, 123, "EMAIL_ADDRESS"], [126, 137, "US_SSN"]], "ms": 0.1}
+{"id": "ind-agent_tools-038", "spans": [[88, 97, "PERSON_NAME"], [100, 121, "EMAIL_ADDRESS"], [124, 135, "US_SSN"]], "ms": 0.11}
+{"id": "ind-agent_tools-039", "spans": [[88, 100, "PERSON_NAME"], [103, 126, "EMAIL_ADDRESS"], [129, 140, "US_SSN"]], "ms": 0.1}
+{"id": "ind-insurance-000", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 47, "PERSON_NAME"], [53, 63, "DATE_OF_BIRTH"], [108, 121, "PERSON_NAME"], [134, 161, "IBAN"]], "ms": 0.15}
+{"id": "ind-insurance-001", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 45, "PERSON_NAME"], [51, 61, "DATE_OF_BIRTH"], [106, 117, "PERSON_NAME"], [130, 159, "IBAN"]], "ms": 0.17}
+{"id": "ind-insurance-002", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 45, "PERSON_NAME"], [51, 61, "DATE_OF_BIRTH"], [106, 119, "PERSON_NAME"], [132, 159, "IBAN"]], "ms": 0.12}
+{"id": "ind-insurance-003", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 43, "PERSON_NAME"], [49, 59, "DATE_OF_BIRTH"], [104, 114, "PERSON_NAME"], [127, 149, "IBAN"]], "ms": 0.13}
+{"id": "ind-insurance-004", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 47, "PERSON_NAME"], [53, 63, "DATE_OF_BIRTH"], [108, 121, "PERSON_NAME"], [134, 163, "IBAN"]], "ms": 0.14}
+{"id": "ind-insurance-005", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 45, "PERSON_NAME"], [51, 61, "DATE_OF_BIRTH"], [106, 122, "PERSON_NAME"], [135, 157, "IBAN"]], "ms": 0.11}
+{"id": "ind-insurance-006", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 47, "PERSON_NAME"], [53, 63, "DATE_OF_BIRTH"], [108, 120, "PERSON_NAME"], [133, 155, "IBAN"]], "ms": 0.11}
+{"id": "ind-insurance-007", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 45, "PERSON_NAME"], [51, 61, "DATE_OF_BIRTH"], [106, 116, "PERSON_NAME"], [129, 147, "IBAN"]], "ms": 0.1}
+{"id": "ind-insurance-008", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 44, "PERSON_NAME"], [50, 60, "DATE_OF_BIRTH"], [105, 121, "PERSON_NAME"], [134, 158, "IBAN"]], "ms": 0.11}
+{"id": "ind-insurance-009", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 47, "PERSON_NAME"], [53, 63, "DATE_OF_BIRTH"], [108, 120, "PERSON_NAME"], [133, 160, "IBAN"]], "ms": 0.11}
+{"id": "ind-insurance-010", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 44, "PERSON_NAME"], [50, 60, "DATE_OF_BIRTH"], [105, 116, "PERSON_NAME"], [129, 151, "IBAN"]], "ms": 0.12}
+{"id": "ind-insurance-011", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 43, "PERSON_NAME"], [49, 59, "DATE_OF_BIRTH"], [104, 118, "PERSON_NAME"], [131, 153, "IBAN"]], "ms": 0.11}
+{"id": "ind-insurance-012", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 46, "PERSON_NAME"], [52, 62, "DATE_OF_BIRTH"], [107, 118, "PERSON_NAME"], [131, 164, "IBAN"]], "ms": 0.14}
+{"id": "ind-insurance-013", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 45, "PERSON_NAME"], [51, 61, "DATE_OF_BIRTH"], [106, 118, "PERSON_NAME"], [131, 158, "IBAN"]], "ms": 0.12}
+{"id": "ind-insurance-014", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 46, "PERSON_NAME"], [52, 62, "DATE_OF_BIRTH"], [107, 122, "PERSON_NAME"], [135, 164, "IBAN"]], "ms": 0.12}
+{"id": "ind-insurance-015", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 45, "PERSON_NAME"], [51, 61, "DATE_OF_BIRTH"], [106, 123, "PERSON_NAME"], [136, 158, "IBAN"]], "ms": 0.11}
+{"id": "ind-insurance-016", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 50, "PERSON_NAME"], [56, 66, "DATE_OF_BIRTH"], [111, 123, "PERSON_NAME"], [136, 154, "IBAN"]], "ms": 0.11}
+{"id": "ind-insurance-017", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 45, "PERSON_NAME"], [51, 61, "DATE_OF_BIRTH"], [106, 121, "PERSON_NAME"], [134, 161, "IBAN"]], "ms": 0.14}
+{"id": "ind-insurance-018", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 48, "PERSON_NAME"], [54, 64, "DATE_OF_BIRTH"], [109, 119, "PERSON_NAME"], [132, 150, "IBAN"]], "ms": 0.12}
+{"id": "ind-insurance-019", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 47, "PERSON_NAME"], [53, 63, "DATE_OF_BIRTH"], [108, 121, "PERSON_NAME"], [134, 156, "IBAN"]], "ms": 0.11}
+{"id": "ind-insurance-020", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 46, "PERSON_NAME"], [52, 62, "DATE_OF_BIRTH"], [107, 117, "PERSON_NAME"], [130, 148, "IBAN"]], "ms": 0.1}
+{"id": "ind-insurance-021", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 45, "PERSON_NAME"], [51, 61, "DATE_OF_BIRTH"], [106, 116, "PERSON_NAME"], [129, 156, "IBAN"]], "ms": 0.12}
+{"id": "ind-insurance-022", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 44, "PERSON_NAME"], [50, 60, "DATE_OF_BIRTH"], [105, 119, "PERSON_NAME"], [132, 150, "IBAN"]], "ms": 0.11}
+{"id": "ind-insurance-023", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 45, "PERSON_NAME"], [51, 61, "DATE_OF_BIRTH"], [106, 115, "PERSON_NAME"], [128, 146, "IBAN"]], "ms": 0.11}
+{"id": "ind-insurance-024", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 44, "PERSON_NAME"], [50, 60, "DATE_OF_BIRTH"], [105, 118, "PERSON_NAME"], [131, 158, "IBAN"]], "ms": 0.11}
+{"id": "ind-insurance-025", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 44, "PERSON_NAME"], [50, 60, "DATE_OF_BIRTH"], [105, 117, "PERSON_NAME"], [130, 152, "IBAN"]], "ms": 0.1}
+{"id": "ind-insurance-026", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 47, "PERSON_NAME"], [53, 63, "DATE_OF_BIRTH"], [108, 118, "PERSON_NAME"], [131, 160, "IBAN"]], "ms": 0.16}
+{"id": "ind-insurance-027", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 48, "PERSON_NAME"], [54, 64, "DATE_OF_BIRTH"], [109, 124, "PERSON_NAME"], [137, 164, "IBAN"]], "ms": 0.12}
+{"id": "ind-insurance-028", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 46, "PERSON_NAME"], [52, 62, "DATE_OF_BIRTH"], [107, 119, "PERSON_NAME"], [132, 156, "IBAN"]], "ms": 0.13}
+{"id": "ind-insurance-029", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 46, "PERSON_NAME"], [52, 62, "DATE_OF_BIRTH"], [107, 117, "PERSON_NAME"], [130, 157, "IBAN"]], "ms": 0.12}
+{"id": "ind-insurance-030", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 50, "PERSON_NAME"], [56, 66, "DATE_OF_BIRTH"], [111, 122, "PERSON_NAME"], [135, 157, "IBAN"]], "ms": 0.12}
+{"id": "ind-insurance-031", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 46, "PERSON_NAME"], [52, 62, "DATE_OF_BIRTH"], [107, 118, "PERSON_NAME"], [131, 155, "IBAN"]], "ms": 0.11}
+{"id": "ind-insurance-032", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 42, "PERSON_NAME"], [48, 58, "DATE_OF_BIRTH"], [103, 113, "PERSON_NAME"], [126, 153, "IBAN"]], "ms": 0.15}
+{"id": "ind-insurance-033", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 46, "PERSON_NAME"], [52, 62, "DATE_OF_BIRTH"], [107, 120, "PERSON_NAME"], [133, 157, "IBAN"]], "ms": 0.12}
+{"id": "ind-insurance-034", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 47, "PERSON_NAME"], [53, 63, "DATE_OF_BIRTH"], [108, 120, "PERSON_NAME"], [133, 162, "IBAN"]], "ms": 0.13}
+{"id": "ind-insurance-035", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 48, "PERSON_NAME"], [54, 64, "DATE_OF_BIRTH"], [109, 123, "PERSON_NAME"], [136, 154, "IBAN"]], "ms": 0.11}
+{"id": "ind-insurance-036", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 42, "PERSON_NAME"], [48, 58, "DATE_OF_BIRTH"], [103, 118, "PERSON_NAME"], [131, 158, "IBAN"]], "ms": 0.12}
+{"id": "ind-insurance-037", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 47, "PERSON_NAME"], [53, 63, "DATE_OF_BIRTH"], [108, 121, "PERSON_NAME"], [134, 161, "IBAN"]], "ms": 0.14}
+{"id": "ind-insurance-038", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 45, "PERSON_NAME"], [51, 61, "DATE_OF_BIRTH"], [106, 119, "PERSON_NAME"], [132, 154, "IBAN"]], "ms": 0.12}
+{"id": "ind-insurance-039", "spans": [[6, 18, "REFERENCE_NUMBER"], [34, 45, "PERSON_NAME"], [51, 61, "DATE_OF_BIRTH"], [106, 123, "PERSON_NAME"], [136, 154, "IBAN"]], "ms": 0.11}
+{"id": "ind-global_saas-000", "spans": [[0, 9, "PERSON_NAME"], [15, 29, "PERSON_NAME"], [31, 35, "PERSON_NAME"], [36, 45, "SG_NRIC"], [65, 72, "USERNAME"], [82, 106, "EMAIL_ADDRESS"]], "ms": 0.11}
+{"id": "ind-global_saas-001", "spans": [[0, 9, "PERSON_NAME"], [19, 32, "PERSON_NAME"], [34, 37, "PERSON_NAME"], [38, 52, "BR_CPF"]], "ms": 0.11}
+{"id": "ind-global_saas-002", "spans": [[0, 8, "PERSON_NAME"], [19, 31, "PERSON_NAME"], [37, 48, "CA_SIN"], [56, 69, "PHONE_NUMBER"]], "ms": 0.09}
+{"id": "ind-global_saas-003", "spans": [[0, 8, "PERSON_NAME"], [19, 32, "PERSON_NAME"], [38, 49, "CA_SIN"], [57, 73, "PHONE_NUMBER"]], "ms": 0.09}
+{"id": "ind-global_saas-004", "spans": [[0, 9, "PERSON_NAME"], [15, 28, "PERSON_NAME"], [30, 34, "PERSON_NAME"], [35, 44, "SG_NRIC"], [64, 71, "USERNAME"], [81, 106, "EMAIL_ADDRESS"]], "ms": 0.09}
+{"id": "ind-global_saas-005", "spans": [[0, 8, "PERSON_NAME"], [19, 31, "PERSON_NAME"], [37, 48, "CA_SIN"], [56, 73, "PHONE_NUMBER"]], "ms": 0.1}
+{"id": "ind-global_saas-006", "spans": [[0, 9, "PERSON_NAME"], [19, 29, "PERSON_NAME"], [31, 34, "PERSON_NAME"], [35, 49, "BR_CPF"]], "ms": 0.11}
+{"id": "ind-global_saas-007", "spans": [[0, 9, "PERSON_NAME"], [15, 26, "PERSON_NAME"], [28, 32, "PERSON_NAME"], [33, 42, "SG_NRIC"], [62, 69, "USERNAME"], [79, 100, "EMAIL_ADDRESS"]], "ms": 0.09}
+{"id": "ind-global_saas-008", "spans": [[0, 8, "PERSON_NAME"], [19, 31, "PERSON_NAME"], [37, 48, "CA_SIN"], [56, 71, "PHONE_NUMBER"]], "ms": 0.08}
+{"id": "ind-global_saas-009", "spans": [[0, 7, "PERSON_NAME"], [19, 35, "PERSON_NAME"], [37, 40, "PERSON_NAME"], [41, 50, "ES_DNI"], [57, 81, "IBAN"]], "ms": 0.09}
+{"id": "ind-global_saas-010", "spans": [[0, 7, "PERSON_NAME"], [19, 30, "PERSON_NAME"], [32, 35, "PERSON_NAME"], [36, 45, "ES_DNI"], [52, 81, "IBAN"]], "ms": 0.11}
+{"id": "ind-global_saas-011", "spans": [[0, 7, "PERSON_NAME"], [19, 32, "PERSON_NAME"], [34, 37, "PERSON_NAME"], [38, 47, "ES_DNI"], [54, 83, "IBAN"]], "ms": 0.1}
+{"id": "ind-global_saas-012", "spans": [[0, 9, "PERSON_NAME"], [19, 30, "PERSON_NAME"], [32, 35, "PERSON_NAME"], [36, 50, "BR_CPF"]], "ms": 0.1}
+{"id": "ind-global_saas-013", "spans": [[0, 8, "PERSON_NAME"], [19, 35, "PERSON_NAME"], [41, 52, "CA_SIN"], [60, 76, "PHONE_NUMBER"]], "ms": 0.09}
+{"id": "ind-global_saas-014", "spans": [[0, 8, "PERSON_NAME"], [19, 33, "PERSON_NAME"], [39, 50, "CA_SIN"], [58, 71, "PHONE_NUMBER"]], "ms": 0.1}
+{"id": "ind-global_saas-015", "spans": [[0, 9, "PERSON_NAME"], [15, 27, "PERSON_NAME"], [29, 33, "PERSON_NAME"], [34, 43, "SG_NRIC"], [63, 70, "USERNAME"], [80, 102, "EMAIL_ADDRESS"]], "ms": 0.09}
+{"id": "ind-global_saas-016", "spans": [[0, 7, "PERSON_NAME"], [19, 30, "PERSON_NAME"], [32, 35, "PERSON_NAME"], [36, 45, "ES_DNI"], [52, 76, "IBAN"]], "ms": 0.09}
+{"id": "ind-global_saas-017", "spans": [[0, 7, "PERSON_NAME"], [19, 30, "PERSON_NAME"], [32, 35, "PERSON_NAME"], [36, 45, "ES_DNI"], [52, 81, "IBAN"]], "ms": 0.11}
+{"id": "ind-global_saas-018", "spans": [[0, 9, "PERSON_NAME"], [19, 31, "PERSON_NAME"], [33, 36, "PERSON_NAME"], [37, 51, "BR_CPF"]], "ms": 0.1}
+{"id": "ind-global_saas-019", "spans": [[0, 9, "PERSON_NAME"], [19, 30, "PERSON_NAME"], [32, 35, "PERSON_NAME"], [36, 50, "BR_CPF"]], "ms": 0.09}
+{"id": "ind-global_saas-020", "spans": [[0, 9, "PERSON_NAME"], [19, 31, "PERSON_NAME"], [33, 36, "PERSON_NAME"], [37, 51, "BR_CPF"]], "ms": 0.1}
+{"id": "ind-global_saas-021", "spans": [[0, 9, "PERSON_NAME"], [19, 32, "PERSON_NAME"], [34, 37, "PERSON_NAME"], [38, 52, "BR_CPF"]], "ms": 0.09}
+{"id": "ind-global_saas-022", "spans": [[0, 7, "PERSON_NAME"], [19, 30, "PERSON_NAME"], [32, 35, "PERSON_NAME"], [36, 45, "ES_DNI"], [52, 81, "IBAN"]], "ms": 0.11}
+{"id": "ind-global_saas-023", "spans": [[0, 8, "PERSON_NAME"], [19, 32, "PERSON_NAME"], [38, 49, "CA_SIN"], [57, 70, "PHONE_NUMBER"]], "ms": 0.09}
+{"id": "ind-global_saas-024", "spans": [[0, 8, "PERSON_NAME"], [19, 32, "PERSON_NAME"], [38, 49, "CA_SIN"], [57, 72, "PHONE_NUMBER"]], "ms": 0.09}
+{"id": "ind-global_saas-025", "spans": [[0, 8, "PERSON_NAME"], [19, 30, "PERSON_NAME"], [36, 47, "CA_SIN"], [55, 72, "PHONE_NUMBER"]], "ms": 0.09}
+{"id": "ind-global_saas-026", "spans": [[0, 7, "PERSON_NAME"], [19, 29, "PERSON_NAME"], [31, 34, "PERSON_NAME"], [35, 44, "ES_DNI"], [51, 75, "IBAN"]], "ms": 0.09}
+{"id": "ind-global_saas-027", "spans": [[0, 8, "PERSON_NAME"], [19, 31, "PERSON_NAME"], [37, 48, "CA_SIN"], [56, 73, "PHONE_NUMBER"]], "ms": 0.08}
+{"id": "ind-global_saas-028", "spans": [[0, 8, "PERSON_NAME"], [19, 31, "PERSON_NAME"], [37, 48, "CA_SIN"], [56, 73, "PHONE_NUMBER"]], "ms": 0.09}
+{"id": "ind-global_saas-029", "spans": [[0, 9, "PERSON_NAME"], [19, 28, "PERSON_NAME"], [30, 33, "PERSON_NAME"], [34, 48, "BR_CPF"]], "ms": 0.24}
+{"id": "ind-global_saas-030", "spans": [[0, 8, "PERSON_NAME"], [19, 29, "PERSON_NAME"], [35, 46, "CA_SIN"], [54, 69, "PHONE_NUMBER"]], "ms": 0.08}
+{"id": "ind-global_saas-031", "spans": [[0, 9, "PERSON_NAME"], [19, 30, "PERSON_NAME"], [32, 35, "PERSON_NAME"], [36, 50, "BR_CPF"]], "ms": 0.09}
+{"id": "ind-global_saas-032", "spans": [[0, 9, "PERSON_NAME"], [15, 25, "PERSON_NAME"], [27, 31, "PERSON_NAME"], [32, 41, "SG_NRIC"], [61, 68, "USERNAME"], [78, 100, "EMAIL_ADDRESS"]], "ms": 0.08}
+{"id": "ind-global_saas-033", "spans": [[0, 7, "PERSON_NAME"], [19, 29, "PERSON_NAME"], [31, 34, "PERSON_NAME"], [35, 44, "ES_DNI"], [51, 75, "IBAN"]], "ms": 0.08}
+{"id": "ind-global_saas-034", "spans": [[0, 7, "PERSON_NAME"], [19, 34, "PERSON_NAME"], [36, 39, "PERSON_NAME"], [40, 49, "ES_DNI"], [56, 85, "IBAN"]], "ms": 0.11}
+{"id": "ind-global_saas-035", "spans": [[0, 7, "PERSON_NAME"], [19, 31, "PERSON_NAME"], [33, 36, "PERSON_NAME"], [37, 46, "ES_DNI"], [53, 77, "IBAN"]], "ms": 0.08}
+{"id": "ind-global_saas-036", "spans": [[0, 7, "PERSON_NAME"], [19, 29, "PERSON_NAME"], [31, 34, "PERSON_NAME"], [35, 44, "ES_DNI"], [51, 75, "IBAN"]], "ms": 0.08}
+{"id": "ind-global_saas-037", "spans": [[0, 9, "PERSON_NAME"], [15, 27, "PERSON_NAME"], [29, 33, "PERSON_NAME"], [34, 43, "SG_NRIC"], [63, 70, "USERNAME"], [80, 102, "EMAIL_ADDRESS"]], "ms": 0.08}
+{"id": "ind-global_saas-038", "spans": [[0, 7, "PERSON_NAME"], [19, 31, "PERSON_NAME"], [33, 36, "PERSON_NAME"], [37, 46, "ES_DNI"], [53, 77, "IBAN"]], "ms": 0.1}
+{"id": "ind-global_saas-039", "spans": [[0, 9, "PERSON_NAME"], [15, 29, "PERSON_NAME"], [31, 35, "PERSON_NAME"], [36, 45, "SG_NRIC"], [65, 72, "USERNAME"], [82, 107, "EMAIL_ADDRESS"]], "ms": 0.09}

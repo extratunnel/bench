@@ -1,0 +1,25 @@
+{
+ "name": "Amazon Comprehend PII",
+ "version": "DetectPiiEntities, us-east-1, 24 Nov 2026",
+ "kind": "commercial API (the engine behind Bedrock Guardrails PII filters)",
+ "install_ok": true,
+ "notes": "Language set to en for every document. Documents were sent joined into 7 requests of up to 60 KB (blank lines between them) and offsets mapped back; that can change detection slightly at document edges. 3,985 billing units, about $0.40. Scored from a predictions file with bench/score_external.py.",
+ "runs": {
+  "gretel_finance_heldout": {
+   "docs": 150,
+   "ms_per_1k_chars": 15.6
+  },
+  "nemotron_pii_heldout": {
+   "docs": 150,
+   "ms_per_1k_chars": 15.6
+  },
+  "ai4privacy_500k_heldout": {
+   "docs": 150,
+   "ms_per_1k_chars": 15.6
+  },
+  "adversarial_heldout": {
+   "docs": 265,
+   "ms_per_1k_chars": 15.6
+  }
+ }
+}

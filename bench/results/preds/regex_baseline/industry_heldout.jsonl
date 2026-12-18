@@ -1,0 +1,360 @@
+{"id": "ind-hotel-000", "spans": [[91, 114, "EMAIL"], [123, 136, "PHONE"], [158, 175, "PHONE"], [231, 240, "PHONE"], [158, 176, "CARD"]], "ms": 0.05}
+{"id": "ind-hotel-001", "spans": [[51, 72, "EMAIL"], [164, 174, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-002", "spans": [[128, 145, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-003", "spans": [[54, 79, "EMAIL"], [171, 181, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-004", "spans": [[51, 74, "EMAIL"], [166, 176, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-005", "spans": [[131, 147, "PHONE"], [132, 148, "CARD"]], "ms": 0.03}
+{"id": "ind-hotel-006", "spans": [[93, 117, "EMAIL"], [126, 141, "PHONE"], [163, 182, "PHONE"], [238, 247, "PHONE"], [163, 183, "CARD"]], "ms": 0.05}
+{"id": "ind-hotel-007", "spans": [[92, 116, "EMAIL"], [125, 142, "PHONE"], [164, 181, "PHONE"], [237, 246, "PHONE"], [164, 182, "CARD"]], "ms": 0.05}
+{"id": "ind-hotel-008", "spans": [[52, 74, "EMAIL"], [166, 176, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-009", "spans": [[132, 145, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-010", "spans": [[136, 153, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-011", "spans": [[92, 114, "EMAIL"], [123, 140, "PHONE"], [162, 181, "PHONE"], [237, 246, "PHONE"], [162, 182, "CARD"]], "ms": 0.05}
+{"id": "ind-hotel-012", "spans": [[52, 74, "EMAIL"], [166, 176, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-013", "spans": [[133, 150, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-014", "spans": [[135, 151, "PHONE"], [136, 152, "CARD"]], "ms": 0.03}
+{"id": "ind-hotel-015", "spans": [[138, 151, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-016", "spans": [[132, 148, "PHONE"], [133, 149, "CARD"]], "ms": 0.03}
+{"id": "ind-hotel-017", "spans": [[131, 148, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-018", "spans": [[93, 117, "EMAIL"], [126, 143, "PHONE"], [165, 184, "PHONE"], [240, 249, "PHONE"], [165, 185, "CARD"]], "ms": 0.05}
+{"id": "ind-hotel-019", "spans": [[128, 141, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-020", "spans": [[53, 76, "EMAIL"], [168, 178, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-021", "spans": [[90, 112, "EMAIL"], [121, 134, "PHONE"], [156, 175, "PHONE"], [231, 240, "PHONE"], [156, 176, "CARD"]], "ms": 0.05}
+{"id": "ind-hotel-022", "spans": [[136, 153, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-023", "spans": [[54, 78, "EMAIL"], [170, 180, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-024", "spans": [[51, 72, "EMAIL"], [164, 174, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-025", "spans": [[91, 112, "EMAIL"], [121, 138, "PHONE"], [160, 179, "PHONE"], [235, 244, "PHONE"], [160, 180, "CARD"]], "ms": 0.05}
+{"id": "ind-hotel-026", "spans": [[54, 78, "EMAIL"], [170, 180, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-027", "spans": [[93, 116, "EMAIL"], [125, 140, "PHONE"], [162, 181, "PHONE"], [237, 246, "PHONE"], [162, 182, "CARD"]], "ms": 0.05}
+{"id": "ind-hotel-028", "spans": [[92, 114, "EMAIL"], [123, 139, "PHONE"], [161, 178, "PHONE"], [234, 243, "PHONE"], [124, 139, "CARD"], [161, 179, "CARD"]], "ms": 0.05}
+{"id": "ind-hotel-029", "spans": [[94, 120, "EMAIL"], [129, 144, "PHONE"], [166, 183, "PHONE"], [239, 248, "PHONE"], [166, 184, "CARD"]], "ms": 0.05}
+{"id": "ind-hotel-030", "spans": [[135, 148, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-031", "spans": [[129, 146, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-032", "spans": [[51, 74, "EMAIL"], [166, 176, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-033", "spans": [[49, 69, "EMAIL"], [161, 171, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-034", "spans": [[51, 72, "EMAIL"], [164, 174, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-035", "spans": [[132, 145, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-036", "spans": [[50, 72, "EMAIL"], [164, 174, "PHONE"]], "ms": 0.03}
+{"id": "ind-hotel-037", "spans": [[90, 112, "EMAIL"], [121, 138, "PHONE"], [160, 179, "PHONE"], [235, 244, "PHONE"], [160, 180, "CARD"]], "ms": 0.05}
+{"id": "ind-hotel-038", "spans": [[134, 150, "PHONE"], [135, 151, "CARD"]], "ms": 0.03}
+{"id": "ind-hotel-039", "spans": [[52, 74, "EMAIL"], [166, 176, "PHONE"]], "ms": 0.03}
+{"id": "ind-hospital-000", "spans": [[64, 74, "PHONE"], [83, 95, "PHONE"], [289, 306, "PHONE"]], "ms": 0.05}
+{"id": "ind-hospital-001", "spans": [[67, 77, "PHONE"], [86, 98, "PHONE"], [293, 309, "PHONE"], [294, 309, "CARD"]], "ms": 0.05}
+{"id": "ind-hospital-002", "spans": [], "ms": 0.02}
+{"id": "ind-hospital-003", "spans": [[240, 266, "EMAIL"], [64, 74, "PHONE"]], "ms": 0.04}
+{"id": "ind-hospital-004", "spans": [[63, 73, "PHONE"], [82, 92, "PHONE"], [283, 296, "PHONE"]], "ms": 0.05}
+{"id": "ind-hospital-005", "spans": [[239, 263, "EMAIL"], [60, 70, "PHONE"]], "ms": 0.04}
+{"id": "ind-hospital-006", "spans": [[240, 265, "EMAIL"], [63, 73, "PHONE"]], "ms": 0.04}
+{"id": "ind-hospital-007", "spans": [[237, 259, "EMAIL"], [59, 69, "PHONE"]], "ms": 0.04}
+{"id": "ind-hospital-008", "spans": [[231, 255, "EMAIL"], [60, 70, "PHONE"]], "ms": 0.04}
+{"id": "ind-hospital-009", "spans": [], "ms": 0.02}
+{"id": "ind-hospital-010", "spans": [[65, 75, "PHONE"], [84, 94, "PHONE"], [289, 305, "PHONE"], [290, 305, "CARD"]], "ms": 0.05}
+{"id": "ind-hospital-011", "spans": [[243, 267, "EMAIL"], [60, 70, "PHONE"]], "ms": 0.04}
+{"id": "ind-hospital-012", "spans": [[66, 76, "PHONE"], [85, 97, "PHONE"], [293, 308, "PHONE"]], "ms": 0.05}
+{"id": "ind-hospital-013", "spans": [], "ms": 0.02}
+{"id": "ind-hospital-014", "spans": [], "ms": 0.02}
+{"id": "ind-hospital-015", "spans": [[66, 76, "PHONE"], [85, 95, "PHONE"], [291, 304, "PHONE"]], "ms": 0.05}
+{"id": "ind-hospital-016", "spans": [[234, 257, "EMAIL"], [60, 70, "PHONE"]], "ms": 0.04}
+{"id": "ind-hospital-017", "spans": [[64, 74, "PHONE"], [83, 95, "PHONE"], [285, 302, "PHONE"]], "ms": 0.05}
+{"id": "ind-hospital-018", "spans": [], "ms": 0.02}
+{"id": "ind-hospital-019", "spans": [[63, 73, "PHONE"], [82, 94, "PHONE"], [286, 301, "PHONE"]], "ms": 0.05}
+{"id": "ind-hospital-020", "spans": [[235, 258, "EMAIL"], [61, 71, "PHONE"]], "ms": 0.04}
+{"id": "ind-hospital-021", "spans": [[245, 269, "EMAIL"], [61, 71, "PHONE"], [226, 235, "PHONE"]], "ms": 0.04}
+{"id": "ind-hospital-022", "spans": [], "ms": 0.02}
+{"id": "ind-hospital-023", "spans": [], "ms": 0.02}
+{"id": "ind-hospital-024", "spans": [], "ms": 0.02}
+{"id": "ind-hospital-025", "spans": [], "ms": 0.02}
+{"id": "ind-hospital-026", "spans": [[237, 262, "EMAIL"], [61, 71, "PHONE"]], "ms": 0.04}
+{"id": "ind-hospital-027", "spans": [[63, 73, "PHONE"], [82, 92, "PHONE"], [283, 300, "PHONE"]], "ms": 0.05}
+{"id": "ind-hospital-028", "spans": [[239, 262, "EMAIL"], [61, 71, "PHONE"]], "ms": 0.04}
+{"id": "ind-hospital-029", "spans": [[244, 270, "EMAIL"], [63, 73, "PHONE"]], "ms": 0.04}
+{"id": "ind-hospital-030", "spans": [[238, 260, "EMAIL"], [60, 70, "PHONE"]], "ms": 0.04}
+{"id": "ind-hospital-031", "spans": [[62, 72, "PHONE"], [81, 91, "PHONE"], [285, 302, "PHONE"]], "ms": 0.05}
+{"id": "ind-hospital-032", "spans": [[64, 74, "PHONE"], [83, 93, "PHONE"], [284, 300, "PHONE"], [285, 300, "CARD"]], "ms": 0.05}
+{"id": "ind-hospital-033", "spans": [[65, 75, "PHONE"], [84, 96, "PHONE"], [284, 299, "PHONE"]], "ms": 0.05}
+{"id": "ind-hospital-034", "spans": [[244, 268, "EMAIL"], [61, 71, "PHONE"]], "ms": 0.04}
+{"id": "ind-hospital-035", "spans": [[63, 73, "PHONE"], [82, 94, "PHONE"], [286, 299, "PHONE"]], "ms": 0.05}
+{"id": "ind-hospital-036", "spans": [[240, 264, "EMAIL"], [62, 72, "PHONE"]], "ms": 0.04}
+{"id": "ind-hospital-037", "spans": [[63, 73, "PHONE"], [82, 94, "PHONE"], [285, 300, "PHONE"]], "ms": 0.05}
+{"id": "ind-hospital-038", "spans": [], "ms": 0.02}
+{"id": "ind-hospital-039", "spans": [], "ms": 0.02}
+{"id": "ind-bank_kyc-000", "spans": [[112, 136, "EMAIL"], [31, 45, "PHONE"]], "ms": 0.03}
+{"id": "ind-bank_kyc-001", "spans": [[68, 78, "PHONE"], [84, 95, "PHONE"], [198, 207, "PHONE"], [217, 227, "PHONE"], [84, 95, "SSN"]], "ms": 0.05}
+{"id": "ind-bank_kyc-002", "spans": [[111, 132, "EMAIL"], [30, 44, "PHONE"]], "ms": 0.03}
+{"id": "ind-bank_kyc-003", "spans": [[100, 117, "PHONE"], [154, 174, "PHONE"], [100, 117, "CARD"], [90, 117, "IBAN"], [152, 174, "IBAN"]], "ms": 0.03}
+{"id": "ind-bank_kyc-004", "spans": [[112, 134, "EMAIL"], [31, 45, "PHONE"]], "ms": 0.03}
+{"id": "ind-bank_kyc-005", "spans": [[111, 132, "EMAIL"], [30, 44, "PHONE"]], "ms": 0.03}
+{"id": "ind-bank_kyc-006", "spans": [[105, 122, "PHONE"], [159, 184, "PHONE"], [105, 122, "CARD"], [162, 184, "CARD"], [95, 122, "IBAN"], [157, 184, "IBAN"]], "ms": 0.03}
+{"id": "ind-bank_kyc-007", "spans": [[106, 123, "PHONE"], [160, 185, "PHONE"], [106, 123, "CARD"], [163, 185, "CARD"], [96, 123, "IBAN"], [158, 185, "IBAN"]], "ms": 0.03}
+{"id": "ind-bank_kyc-008", "spans": [[101, 115, "PHONE"], [152, 172, "PHONE"], [93, 115, "IBAN"], [150, 172, "IBAN"]], "ms": 0.03}
+{"id": "ind-bank_kyc-009", "spans": [[68, 78, "PHONE"], [84, 95, "PHONE"], [189, 198, "PHONE"], [208, 218, "PHONE"], [84, 95, "SSN"]], "ms": 0.05}
+{"id": "ind-bank_kyc-010", "spans": [[70, 80, "PHONE"], [86, 97, "PHONE"], [193, 202, "PHONE"], [212, 222, "PHONE"], [86, 97, "SSN"]], "ms": 0.05}
+{"id": "ind-bank_kyc-011", "spans": [[70, 80, "PHONE"], [86, 97, "PHONE"], [191, 200, "PHONE"], [210, 220, "PHONE"], [86, 97, "SSN"]], "ms": 0.04}
+{"id": "ind-bank_kyc-012", "spans": [[67, 77, "PHONE"], [83, 94, "PHONE"], [190, 199, "PHONE"], [209, 219, "PHONE"], [83, 94, "SSN"]], "ms": 0.04}
+{"id": "ind-bank_kyc-013", "spans": [[113, 138, "EMAIL"], [32, 46, "PHONE"]], "ms": 0.03}
+{"id": "ind-bank_kyc-014", "spans": [[65, 75, "PHONE"], [81, 92, "PHONE"], [183, 192, "PHONE"], [202, 212, "PHONE"], [81, 92, "SSN"]], "ms": 0.04}
+{"id": "ind-bank_kyc-015", "spans": [[112, 135, "EMAIL"], [31, 45, "PHONE"]], "ms": 0.03}
+{"id": "ind-bank_kyc-016", "spans": [[67, 77, "PHONE"], [83, 94, "PHONE"], [190, 199, "PHONE"], [209, 219, "PHONE"], [83, 94, "SSN"]], "ms": 0.04}
+{"id": "ind-bank_kyc-017", "spans": [[65, 75, "PHONE"], [81, 92, "PHONE"], [190, 199, "PHONE"], [209, 219, "PHONE"], [81, 92, "SSN"]], "ms": 0.04}
+{"id": "ind-bank_kyc-018", "spans": [[97, 111, "PHONE"], [148, 173, "PHONE"], [151, 173, "CARD"], [89, 111, "IBAN"], [146, 173, "IBAN"]], "ms": 0.03}
+{"id": "ind-bank_kyc-019", "spans": [[66, 76, "PHONE"], [82, 93, "PHONE"], [193, 202, "PHONE"], [212, 222, "PHONE"], [82, 93, "SSN"]], "ms": 0.04}
+{"id": "ind-bank_kyc-020", "spans": [[114, 139, "EMAIL"], [33, 47, "PHONE"]], "ms": 0.03}
+{"id": "ind-bank_kyc-021", "spans": [[97, 111, "PHONE"], [148, 173, "PHONE"], [151, 173, "CARD"], [89, 111, "IBAN"], [146, 173, "IBAN"]], "ms": 0.03}
+{"id": "ind-bank_kyc-022", "spans": [[66, 76, "PHONE"], [82, 93, "PHONE"], [135, 144, "PHONE"], [203, 212, "PHONE"], [222, 232, "PHONE"], [82, 93, "SSN"]], "ms": 0.05}
+{"id": "ind-bank_kyc-023", "spans": [[112, 134, "EMAIL"], [31, 45, "PHONE"]], "ms": 0.03}
+{"id": "ind-bank_kyc-024", "spans": [[67, 77, "PHONE"], [83, 94, "PHONE"], [190, 199, "PHONE"], [209, 219, "PHONE"], [83, 94, "SSN"]], "ms": 0.04}
+{"id": "ind-bank_kyc-025", "spans": [[113, 136, "EMAIL"], [32, 46, "PHONE"]], "ms": 0.03}
+{"id": "ind-bank_kyc-026", "spans": [[101, 118, "PHONE"], [155, 180, "PHONE"], [101, 118, "CARD"], [158, 180, "CARD"], [91, 118, "IBAN"], [153, 180, "IBAN"]], "ms": 0.03}
+{"id": "ind-bank_kyc-027", "spans": [[111, 134, "EMAIL"], [30, 44, "PHONE"]], "ms": 0.03}
+{"id": "ind-bank_kyc-028", "spans": [[68, 78, "PHONE"], [84, 95, "PHONE"], [194, 203, "PHONE"], [213, 223, "PHONE"], [84, 95, "SSN"]], "ms": 0.04}
+{"id": "ind-bank_kyc-029", "spans": [[102, 116, "PHONE"], [153, 173, "PHONE"], [94, 116, "IBAN"], [151, 173, "IBAN"]], "ms": 0.03}
+{"id": "ind-bank_kyc-030", "spans": [[98, 115, "PHONE"], [152, 177, "PHONE"], [98, 115, "CARD"], [155, 177, "CARD"], [88, 115, "IBAN"], [150, 177, "IBAN"]], "ms": 0.03}
+{"id": "ind-bank_kyc-031", "spans": [[99, 116, "PHONE"], [153, 178, "PHONE"], [99, 116, "CARD"], [156, 178, "CARD"], [89, 116, "IBAN"], [151, 178, "IBAN"]], "ms": 0.03}
+{"id": "ind-bank_kyc-032", "spans": [[100, 117, "PHONE"], [154, 174, "PHONE"], [100, 117, "CARD"], [90, 117, "IBAN"], [152, 174, "IBAN"]], "ms": 0.03}
+{"id": "ind-bank_kyc-033", "spans": [[66, 76, "PHONE"], [82, 93, "PHONE"], [189, 198, "PHONE"], [208, 218, "PHONE"], [82, 93, "SSN"]], "ms": 0.04}
+{"id": "ind-bank_kyc-034", "spans": [[66, 76, "PHONE"], [82, 93, "PHONE"], [188, 197, "PHONE"], [207, 217, "PHONE"], [82, 93, "SSN"]], "ms": 0.04}
+{"id": "ind-bank_kyc-035", "spans": [[67, 77, "PHONE"], [83, 94, "PHONE"], [191, 200, "PHONE"], [210, 220, "PHONE"], [83, 94, "SSN"]], "ms": 0.04}
+{"id": "ind-bank_kyc-036", "spans": [[113, 137, "EMAIL"], [32, 46, "PHONE"]], "ms": 0.03}
+{"id": "ind-bank_kyc-037", "spans": [[113, 136, "EMAIL"], [32, 46, "PHONE"]], "ms": 0.03}
+{"id": "ind-bank_kyc-038", "spans": [[69, 79, "PHONE"], [85, 96, "PHONE"], [194, 203, "PHONE"], [213, 223, "PHONE"], [85, 96, "SSN"]], "ms": 0.04}
+{"id": "ind-bank_kyc-039", "spans": [[93, 107, "PHONE"], [144, 164, "PHONE"], [85, 107, "IBAN"], [142, 164, "IBAN"]], "ms": 0.03}
+{"id": "ind-payments-000", "spans": [[68, 91, "EMAIL"], [112, 128, "PHONE"], [163, 173, "PHONE"], [112, 128, "CARD"], [163, 173, "IP"]], "ms": 0.04}
+{"id": "ind-payments-001", "spans": [[127, 146, "PHONE"], [127, 146, "CARD"]], "ms": 0.03}
+{"id": "ind-payments-002", "spans": [[72, 98, "EMAIL"], [119, 135, "PHONE"], [170, 184, "PHONE"], [119, 135, "CARD"], [170, 184, "IP"]], "ms": 0.04}
+{"id": "ind-payments-003", "spans": [[130, 149, "PHONE"], [130, 149, "CARD"]], "ms": 0.03}
+{"id": "ind-payments-004", "spans": [[70, 95, "EMAIL"], [116, 131, "PHONE"], [166, 180, "PHONE"], [116, 131, "CARD"], [166, 180, "IP"]], "ms": 0.04}
+{"id": "ind-payments-005", "spans": [[69, 94, "EMAIL"], [115, 131, "PHONE"], [166, 180, "PHONE"], [115, 131, "CARD"], [166, 180, "IP"]], "ms": 0.04}
+{"id": "ind-payments-006", "spans": [[129, 148, "PHONE"], [129, 148, "CARD"]], "ms": 0.03}
+{"id": "ind-payments-007", "spans": [[132, 149, "PHONE"], [132, 149, "CARD"]], "ms": 0.03}
+{"id": "ind-payments-008", "spans": [[132, 149, "PHONE"], [132, 149, "CARD"]], "ms": 0.03}
+{"id": "ind-payments-009", "spans": [[68, 92, "EMAIL"], [113, 129, "PHONE"], [164, 177, "PHONE"], [113, 129, "CARD"], [164, 177, "IP"]], "ms": 0.04}
+{"id": "ind-payments-010", "spans": [[66, 86, "EMAIL"], [107, 123, "PHONE"], [158, 171, "PHONE"], [107, 123, "CARD"], [158, 171, "IP"]], "ms": 0.06}
+{"id": "ind-payments-011", "spans": [[132, 151, "PHONE"], [132, 151, "CARD"]], "ms": 0.04}
+{"id": "ind-payments-012", "spans": [[69, 93, "EMAIL"], [114, 130, "PHONE"], [165, 178, "PHONE"], [114, 130, "CARD"], [165, 178, "IP"]], "ms": 0.04}
+{"id": "ind-payments-013", "spans": [[128, 147, "PHONE"], [128, 147, "CARD"]], "ms": 0.03}
+{"id": "ind-payments-014", "spans": [[69, 92, "EMAIL"], [113, 129, "PHONE"], [164, 178, "PHONE"], [113, 129, "CARD"], [164, 178, "IP"]], "ms": 0.04}
+{"id": "ind-payments-015", "spans": [[67, 90, "EMAIL"], [111, 127, "PHONE"], [162, 174, "PHONE"], [111, 127, "CARD"], [162, 174, "IP"]], "ms": 0.04}
+{"id": "ind-payments-016", "spans": [[67, 90, "EMAIL"], [111, 126, "PHONE"], [161, 175, "PHONE"], [111, 126, "CARD"], [161, 175, "IP"]], "ms": 0.04}
+{"id": "ind-payments-017", "spans": [[129, 148, "PHONE"], [129, 148, "CARD"]], "ms": 0.03}
+{"id": "ind-payments-018", "spans": [[131, 150, "PHONE"], [131, 150, "CARD"]], "ms": 0.03}
+{"id": "ind-payments-019", "spans": [[69, 92, "EMAIL"], [113, 127, "PHONE"], [162, 173, "PHONE"], [113, 127, "CARD"], [162, 173, "IP"]], "ms": 0.04}
+{"id": "ind-payments-020", "spans": [[65, 86, "EMAIL"], [107, 123, "PHONE"], [158, 171, "PHONE"], [107, 123, "CARD"], [158, 171, "IP"]], "ms": 0.04}
+{"id": "ind-payments-021", "spans": [[136, 155, "PHONE"], [136, 155, "CARD"]], "ms": 0.03}
+{"id": "ind-payments-022", "spans": [[129, 148, "PHONE"], [129, 148, "CARD"]], "ms": 0.03}
+{"id": "ind-payments-023", "spans": [[129, 148, "PHONE"], [129, 148, "CARD"]], "ms": 0.03}
+{"id": "ind-payments-024", "spans": [[67, 89, "EMAIL"], [110, 126, "PHONE"], [161, 174, "PHONE"], [110, 126, "CARD"], [161, 174, "IP"]], "ms": 0.04}
+{"id": "ind-payments-025", "spans": [[132, 151, "PHONE"], [132, 151, "CARD"]], "ms": 0.03}
+{"id": "ind-payments-026", "spans": [[130, 147, "PHONE"], [130, 147, "CARD"]], "ms": 0.03}
+{"id": "ind-payments-027", "spans": [[68, 90, "EMAIL"], [111, 127, "PHONE"], [162, 177, "PHONE"], [111, 127, "CARD"], [162, 177, "IP"]], "ms": 0.04}
+{"id": "ind-payments-028", "spans": [[129, 148, "PHONE"], [129, 148, "CARD"]], "ms": 0.03}
+{"id": "ind-payments-029", "spans": [[64, 84, "EMAIL"], [105, 119, "PHONE"], [154, 167, "PHONE"], [105, 119, "CARD"], [154, 167, "IP"]], "ms": 0.04}
+{"id": "ind-payments-030", "spans": [[69, 92, "EMAIL"], [113, 129, "PHONE"], [164, 177, "PHONE"], [113, 129, "CARD"], [164, 177, "IP"]], "ms": 0.04}
+{"id": "ind-payments-031", "spans": [[130, 149, "PHONE"], [130, 149, "CARD"]], "ms": 0.03}
+{"id": "ind-payments-032", "spans": [[69, 92, "EMAIL"], [113, 127, "PHONE"], [162, 174, "PHONE"], [113, 127, "CARD"], [162, 174, "IP"]], "ms": 0.04}
+{"id": "ind-payments-033", "spans": [[69, 94, "EMAIL"], [115, 131, "PHONE"], [166, 179, "PHONE"], [115, 131, "CARD"], [166, 179, "IP"]], "ms": 0.04}
+{"id": "ind-payments-034", "spans": [[69, 93, "EMAIL"], [114, 130, "PHONE"], [165, 176, "PHONE"], [114, 130, "CARD"], [165, 176, "IP"]], "ms": 0.04}
+{"id": "ind-payments-035", "spans": [[71, 98, "EMAIL"], [119, 135, "PHONE"], [170, 183, "PHONE"], [119, 135, "CARD"], [170, 183, "IP"]], "ms": 0.04}
+{"id": "ind-payments-036", "spans": [[133, 150, "PHONE"], [133, 150, "CARD"]], "ms": 0.03}
+{"id": "ind-payments-037", "spans": [[132, 151, "PHONE"], [132, 151, "CARD"]], "ms": 0.03}
+{"id": "ind-payments-038", "spans": [[66, 88, "EMAIL"], [109, 125, "PHONE"], [160, 172, "PHONE"], [109, 125, "CARD"], [160, 172, "IP"]], "ms": 0.04}
+{"id": "ind-payments-039", "spans": [[66, 88, "EMAIL"], [109, 125, "PHONE"], [160, 174, "PHONE"], [109, 125, "CARD"], [160, 174, "IP"]], "ms": 0.04}
+{"id": "ind-support-000", "spans": [[105, 128, "EMAIL"], [67, 80, "PHONE"], [67, 80, "IP"]], "ms": 0.02}
+{"id": "ind-support-001", "spans": [[35, 60, "EMAIL"], [172, 189, "PHONE"]], "ms": 0.03}
+{"id": "ind-support-002", "spans": [[105, 133, "EMAIL"], [67, 80, "PHONE"], [67, 80, "IP"]], "ms": 0.02}
+{"id": "ind-support-003", "spans": [[33, 56, "EMAIL"], [174, 190, "PHONE"], [175, 191, "CARD"]], "ms": 0.03}
+{"id": "ind-support-004", "spans": [[108, 133, "EMAIL"], [70, 83, "PHONE"], [70, 83, "IP"]], "ms": 0.02}
+{"id": "ind-support-005", "spans": [[105, 127, "EMAIL"], [67, 80, "PHONE"], [67, 80, "IP"]], "ms": 0.02}
+{"id": "ind-support-006", "spans": [[72, 89, "PHONE"]], "ms": 0.02}
+{"id": "ind-support-007", "spans": [[105, 125, "EMAIL"], [66, 80, "PHONE"], [66, 80, "IP"]], "ms": 0.02}
+{"id": "ind-support-008", "spans": [[72, 89, "PHONE"]], "ms": 0.02}
+{"id": "ind-support-009", "spans": [[33, 56, "EMAIL"], [174, 191, "PHONE"]], "ms": 0.04}
+{"id": "ind-support-010", "spans": [[35, 59, "EMAIL"], [179, 195, "PHONE"], [180, 196, "CARD"]], "ms": 0.03}
+{"id": "ind-support-011", "spans": [[33, 54, "EMAIL"], [175, 190, "PHONE"]], "ms": 0.03}
+{"id": "ind-support-012", "spans": [[73, 89, "PHONE"], [74, 89, "CARD"]], "ms": 0.02}
+{"id": "ind-support-013", "spans": [[32, 54, "EMAIL"], [171, 186, "PHONE"]], "ms": 0.04}
+{"id": "ind-support-014", "spans": [[73, 89, "PHONE"], [74, 89, "CARD"]], "ms": 0.02}
+{"id": "ind-support-015", "spans": [[74, 89, "PHONE"]], "ms": 0.03}
+{"id": "ind-support-016", "spans": [[72, 85, "PHONE"]], "ms": 0.02}
+{"id": "ind-support-017", "spans": [[34, 56, "EMAIL"], [175, 191, "PHONE"], [176, 192, "CARD"]], "ms": 0.04}
+{"id": "ind-support-018", "spans": [[34, 58, "EMAIL"], [176, 191, "PHONE"]], "ms": 0.04}
+{"id": "ind-support-019", "spans": [[72, 85, "PHONE"]], "ms": 0.02}
+{"id": "ind-support-020", "spans": [[73, 86, "PHONE"]], "ms": 0.02}
+{"id": "ind-support-021", "spans": [[106, 129, "EMAIL"], [68, 81, "PHONE"], [68, 81, "IP"]], "ms": 0.02}
+{"id": "ind-support-022", "spans": [[108, 134, "EMAIL"], [69, 83, "PHONE"], [69, 83, "IP"]], "ms": 0.02}
+{"id": "ind-support-023", "spans": [[72, 89, "PHONE"]], "ms": 0.03}
+{"id": "ind-support-024", "spans": [[74, 91, "PHONE"]], "ms": 0.03}
+{"id": "ind-support-025", "spans": [[33, 55, "EMAIL"], [178, 195, "PHONE"]], "ms": 0.04}
+{"id": "ind-support-026", "spans": [[73, 89, "PHONE"], [74, 89, "CARD"]], "ms": 0.02}
+{"id": "ind-support-027", "spans": [[33, 55, "EMAIL"], [170, 186, "PHONE"], [171, 187, "CARD"]], "ms": 0.04}
+{"id": "ind-support-028", "spans": [[34, 56, "EMAIL"], [170, 183, "PHONE"]], "ms": 0.03}
+{"id": "ind-support-029", "spans": [[34, 58, "EMAIL"], [179, 196, "PHONE"]], "ms": 0.04}
+{"id": "ind-support-030", "spans": [[32, 53, "EMAIL"], [156, 165, "PHONE"], [178, 194, "PHONE"], [179, 195, "CARD"]], "ms": 0.04}
+{"id": "ind-support-031", "spans": [[107, 130, "EMAIL"], [68, 82, "PHONE"], [68, 82, "IP"]], "ms": 0.02}
+{"id": "ind-support-032", "spans": [[107, 132, "EMAIL"], [70, 82, "PHONE"], [70, 82, "IP"]], "ms": 0.02}
+{"id": "ind-support-033", "spans": [[107, 133, "EMAIL"], [69, 82, "PHONE"], [69, 82, "IP"]], "ms": 0.02}
+{"id": "ind-support-034", "spans": [[74, 90, "PHONE"], [75, 90, "CARD"]], "ms": 0.02}
+{"id": "ind-support-035", "spans": [[33, 54, "EMAIL"], [153, 162, "PHONE"], [175, 188, "PHONE"]], "ms": 0.04}
+{"id": "ind-support-036", "spans": [[103, 125, "EMAIL"], [66, 78, "PHONE"], [66, 78, "IP"]], "ms": 0.02}
+{"id": "ind-support-037", "spans": [[106, 130, "EMAIL"], [68, 81, "PHONE"], [68, 81, "IP"]], "ms": 0.02}
+{"id": "ind-support-038", "spans": [[33, 54, "EMAIL"], [171, 187, "PHONE"], [172, 188, "CARD"]], "ms": 0.03}
+{"id": "ind-support-039", "spans": [[74, 90, "PHONE"], [75, 90, "CARD"]], "ms": 0.02}
+{"id": "ind-code-000", "spans": [[69, 89, "KEY"]], "ms": 0.04}
+{"id": "ind-code-001", "spans": [[69, 89, "KEY"]], "ms": 0.04}
+{"id": "ind-code-002", "spans": [[69, 89, "KEY"]], "ms": 0.04}
+{"id": "ind-code-003", "spans": [[61, 81, "EMAIL"], [113, 145, "KEY"]], "ms": 0.03}
+{"id": "ind-code-004", "spans": [[61, 81, "EMAIL"], [113, 145, "KEY"]], "ms": 0.03}
+{"id": "ind-code-005", "spans": [[69, 89, "KEY"]], "ms": 0.04}
+{"id": "ind-code-006", "spans": [[58, 75, "EMAIL"], [107, 139, "KEY"]], "ms": 0.03}
+{"id": "ind-code-007", "spans": [[28, 54, "EMAIL"], [78, 118, "KEY"], [134, 190, "KEY"]], "ms": 0.05}
+{"id": "ind-code-008", "spans": [[28, 54, "EMAIL"], [78, 118, "KEY"], [134, 190, "KEY"]], "ms": 0.05}
+{"id": "ind-code-009", "spans": [[69, 89, "KEY"]], "ms": 0.03}
+{"id": "ind-code-010", "spans": [[65, 89, "EMAIL"], [121, 153, "KEY"]], "ms": 0.03}
+{"id": "ind-code-011", "spans": [[62, 83, "EMAIL"], [115, 147, "KEY"]], "ms": 0.03}
+{"id": "ind-code-012", "spans": [[28, 54, "EMAIL"], [78, 118, "KEY"], [134, 190, "KEY"]], "ms": 0.05}
+{"id": "ind-code-013", "spans": [[59, 77, "EMAIL"], [109, 141, "KEY"]], "ms": 0.03}
+{"id": "ind-code-014", "spans": [[69, 89, "KEY"]], "ms": 0.04}
+{"id": "ind-code-015", "spans": [[64, 87, "EMAIL"], [119, 151, "KEY"]], "ms": 0.03}
+{"id": "ind-code-016", "spans": [[66, 91, "EMAIL"], [123, 155, "KEY"]], "ms": 0.03}
+{"id": "ind-code-017", "spans": [[69, 89, "KEY"]], "ms": 0.04}
+{"id": "ind-code-018", "spans": [[69, 89, "KEY"]], "ms": 0.03}
+{"id": "ind-code-019", "spans": [[62, 83, "EMAIL"], [115, 147, "KEY"]], "ms": 0.03}
+{"id": "ind-code-020", "spans": [[69, 89, "KEY"]], "ms": 0.04}
+{"id": "ind-code-021", "spans": [[64, 87, "EMAIL"], [119, 151, "KEY"]], "ms": 0.03}
+{"id": "ind-code-022", "spans": [[69, 89, "KEY"]], "ms": 0.06}
+{"id": "ind-code-023", "spans": [[59, 77, "EMAIL"], [109, 141, "KEY"]], "ms": 0.03}
+{"id": "ind-code-024", "spans": [[28, 54, "EMAIL"], [78, 118, "KEY"], [134, 190, "KEY"]], "ms": 0.05}
+{"id": "ind-code-025", "spans": [[69, 89, "KEY"]], "ms": 0.04}
+{"id": "ind-code-026", "spans": [[28, 54, "EMAIL"], [78, 118, "KEY"], [134, 190, "KEY"]], "ms": 0.05}
+{"id": "ind-code-027", "spans": [[28, 54, "EMAIL"], [78, 118, "KEY"], [134, 190, "KEY"]], "ms": 0.05}
+{"id": "ind-code-028", "spans": [[69, 89, "KEY"]], "ms": 0.04}
+{"id": "ind-code-029", "spans": [[28, 54, "EMAIL"], [78, 118, "KEY"], [134, 190, "KEY"]], "ms": 0.05}
+{"id": "ind-code-030", "spans": [[28, 54, "EMAIL"], [78, 118, "KEY"], [134, 190, "KEY"]], "ms": 0.05}
+{"id": "ind-code-031", "spans": [[60, 79, "EMAIL"], [111, 143, "KEY"]], "ms": 0.03}
+{"id": "ind-code-032", "spans": [[62, 83, "EMAIL"], [115, 147, "KEY"]], "ms": 0.03}
+{"id": "ind-code-033", "spans": [[69, 89, "KEY"]], "ms": 0.04}
+{"id": "ind-code-034", "spans": [[28, 54, "EMAIL"], [78, 118, "KEY"], [134, 190, "KEY"]], "ms": 0.05}
+{"id": "ind-code-035", "spans": [[69, 89, "KEY"]], "ms": 0.04}
+{"id": "ind-code-036", "spans": [[28, 54, "EMAIL"], [78, 118, "KEY"], [134, 190, "KEY"]], "ms": 0.05}
+{"id": "ind-code-037", "spans": [[69, 89, "KEY"]], "ms": 0.04}
+{"id": "ind-code-038", "spans": [[69, 89, "KEY"]], "ms": 0.04}
+{"id": "ind-code-039", "spans": [[69, 89, "KEY"]], "ms": 0.03}
+{"id": "ind-agent_tools-000", "spans": [[103, 127, "EMAIL"], [130, 141, "PHONE"], [130, 141, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-001", "spans": [[104, 127, "EMAIL"], [130, 141, "PHONE"], [130, 141, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-002", "spans": [[102, 124, "EMAIL"], [127, 138, "PHONE"], [127, 138, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-003", "spans": [[100, 115, "PHONE"]], "ms": 0.03}
+{"id": "ind-agent_tools-004", "spans": [[105, 131, "EMAIL"], [134, 145, "PHONE"], [134, 145, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-005", "spans": [[100, 115, "PHONE"]], "ms": 0.03}
+{"id": "ind-agent_tools-006", "spans": [[100, 113, "PHONE"]], "ms": 0.03}
+{"id": "ind-agent_tools-007", "spans": [[99, 116, "PHONE"]], "ms": 0.03}
+{"id": "ind-agent_tools-008", "spans": [[100, 117, "PHONE"]], "ms": 0.03}
+{"id": "ind-agent_tools-009", "spans": [[99, 116, "PHONE"]], "ms": 0.03}
+{"id": "ind-agent_tools-010", "spans": [[100, 115, "PHONE"]], "ms": 0.03}
+{"id": "ind-agent_tools-011", "spans": [[102, 123, "EMAIL"], [126, 137, "PHONE"], [126, 137, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-012", "spans": [[108, 135, "EMAIL"], [138, 149, "PHONE"], [138, 149, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-013", "spans": [[99, 114, "PHONE"]], "ms": 0.03}
+{"id": "ind-agent_tools-014", "spans": [[100, 120, "EMAIL"], [123, 134, "PHONE"], [123, 134, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-015", "spans": [[104, 129, "EMAIL"], [132, 143, "PHONE"], [132, 143, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-016", "spans": [[103, 125, "EMAIL"], [128, 139, "PHONE"], [128, 139, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-017", "spans": [[105, 129, "EMAIL"], [132, 143, "PHONE"], [132, 143, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-018", "spans": [[103, 125, "EMAIL"], [128, 139, "PHONE"], [128, 139, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-019", "spans": [[102, 124, "EMAIL"], [127, 138, "PHONE"], [127, 138, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-020", "spans": [[103, 127, "EMAIL"], [130, 141, "PHONE"], [130, 141, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-021", "spans": [[103, 127, "EMAIL"], [130, 141, "PHONE"], [130, 141, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-022", "spans": [[101, 116, "PHONE"]], "ms": 0.04}
+{"id": "ind-agent_tools-023", "spans": [[100, 121, "EMAIL"], [124, 135, "PHONE"], [124, 135, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-024", "spans": [[104, 127, "EMAIL"], [130, 141, "PHONE"], [130, 141, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-025", "spans": [[99, 114, "PHONE"]], "ms": 0.03}
+{"id": "ind-agent_tools-026", "spans": [[100, 116, "PHONE"], [101, 116, "CARD"]], "ms": 0.03}
+{"id": "ind-agent_tools-027", "spans": [[101, 121, "EMAIL"], [124, 135, "PHONE"], [124, 135, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-028", "spans": [[97, 112, "PHONE"]], "ms": 0.04}
+{"id": "ind-agent_tools-029", "spans": [[102, 117, "PHONE"], [166, 175, "PHONE"]], "ms": 0.04}
+{"id": "ind-agent_tools-030", "spans": [[107, 135, "EMAIL"], [138, 149, "PHONE"], [138, 149, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-031", "spans": [[99, 115, "PHONE"], [100, 115, "CARD"]], "ms": 0.03}
+{"id": "ind-agent_tools-032", "spans": [[98, 111, "PHONE"]], "ms": 0.03}
+{"id": "ind-agent_tools-033", "spans": [[103, 127, "EMAIL"], [130, 141, "PHONE"], [130, 141, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-034", "spans": [[100, 117, "PHONE"]], "ms": 0.04}
+{"id": "ind-agent_tools-035", "spans": [[104, 127, "EMAIL"], [130, 141, "PHONE"], [130, 141, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-036", "spans": [[101, 123, "EMAIL"], [126, 137, "PHONE"], [126, 137, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-037", "spans": [[102, 123, "EMAIL"], [126, 137, "PHONE"], [126, 137, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-038", "spans": [[100, 121, "EMAIL"], [124, 135, "PHONE"], [124, 135, "SSN"]], "ms": 0.03}
+{"id": "ind-agent_tools-039", "spans": [[103, 126, "EMAIL"], [129, 140, "PHONE"], [129, 140, "SSN"]], "ms": 0.03}
+{"id": "ind-insurance-000", "spans": [[53, 63, "PHONE"], [144, 161, "PHONE"], [144, 161, "CARD"], [134, 161, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-001", "spans": [[51, 61, "PHONE"], [132, 159, "PHONE"], [135, 155, "CARD"], [130, 159, "IBAN"]], "ms": 0.04}
+{"id": "ind-insurance-002", "spans": [[51, 61, "PHONE"], [142, 159, "PHONE"], [142, 159, "CARD"], [132, 159, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-003", "spans": [[49, 59, "PHONE"], [135, 149, "PHONE"], [127, 149, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-004", "spans": [[53, 63, "PHONE"], [136, 163, "PHONE"], [139, 159, "CARD"], [134, 163, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-005", "spans": [[51, 61, "PHONE"], [143, 157, "PHONE"], [135, 157, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-006", "spans": [[53, 63, "PHONE"], [141, 155, "PHONE"], [133, 155, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-007", "spans": [[51, 61, "PHONE"], [137, 147, "PHONE"], [129, 147, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-008", "spans": [[50, 60, "PHONE"], [136, 158, "PHONE"], [134, 158, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-009", "spans": [[53, 63, "PHONE"], [135, 160, "PHONE"], [133, 160, "IBAN"]], "ms": 0.04}
+{"id": "ind-insurance-010", "spans": [[50, 60, "PHONE"], [139, 151, "PHONE"], [129, 151, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-011", "spans": [[49, 59, "PHONE"], [141, 153, "PHONE"], [131, 153, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-012", "spans": [[52, 62, "PHONE"], [133, 164, "PHONE"], [136, 156, "CARD"], [131, 164, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-013", "spans": [[51, 61, "PHONE"], [141, 158, "PHONE"], [141, 158, "CARD"], [131, 158, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-014", "spans": [[52, 62, "PHONE"], [137, 164, "PHONE"], [140, 160, "CARD"], [135, 164, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-015", "spans": [[51, 61, "PHONE"], [144, 158, "PHONE"], [136, 158, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-016", "spans": [[56, 66, "PHONE"], [144, 154, "PHONE"], [136, 154, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-017", "spans": [[51, 61, "PHONE"], [136, 161, "PHONE"], [134, 161, "IBAN"]], "ms": 0.04}
+{"id": "ind-insurance-018", "spans": [[54, 64, "PHONE"], [140, 150, "PHONE"], [132, 150, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-019", "spans": [[53, 63, "PHONE"], [142, 156, "PHONE"], [134, 156, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-020", "spans": [[52, 62, "PHONE"], [138, 148, "PHONE"], [130, 148, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-021", "spans": [[51, 61, "PHONE"], [139, 156, "PHONE"], [139, 156, "CARD"], [129, 156, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-022", "spans": [[50, 60, "PHONE"], [140, 150, "PHONE"], [132, 150, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-023", "spans": [[51, 61, "PHONE"], [136, 146, "PHONE"], [128, 146, "IBAN"]], "ms": 0.04}
+{"id": "ind-insurance-024", "spans": [[50, 60, "PHONE"], [133, 158, "PHONE"], [131, 158, "IBAN"]], "ms": 0.04}
+{"id": "ind-insurance-025", "spans": [[50, 60, "PHONE"], [138, 152, "PHONE"], [130, 152, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-026", "spans": [[53, 63, "PHONE"], [133, 160, "PHONE"], [136, 156, "CARD"], [131, 160, "IBAN"]], "ms": 0.04}
+{"id": "ind-insurance-027", "spans": [[54, 64, "PHONE"], [147, 164, "PHONE"], [147, 164, "CARD"], [137, 164, "IBAN"]], "ms": 0.04}
+{"id": "ind-insurance-028", "spans": [[52, 62, "PHONE"], [134, 156, "PHONE"], [132, 156, "IBAN"]], "ms": 0.04}
+{"id": "ind-insurance-029", "spans": [[52, 62, "PHONE"], [140, 157, "PHONE"], [140, 157, "CARD"], [130, 157, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-030", "spans": [[56, 66, "PHONE"], [143, 157, "PHONE"], [135, 157, "IBAN"]], "ms": 0.04}
+{"id": "ind-insurance-031", "spans": [[52, 62, "PHONE"], [133, 155, "PHONE"], [131, 155, "IBAN"]], "ms": 0.04}
+{"id": "ind-insurance-032", "spans": [[48, 58, "PHONE"], [128, 153, "PHONE"], [126, 153, "IBAN"]], "ms": 0.04}
+{"id": "ind-insurance-033", "spans": [[52, 62, "PHONE"], [135, 157, "PHONE"], [133, 157, "IBAN"]], "ms": 0.04}
+{"id": "ind-insurance-034", "spans": [[53, 63, "PHONE"], [135, 162, "PHONE"], [138, 158, "CARD"], [133, 162, "IBAN"]], "ms": 0.04}
+{"id": "ind-insurance-035", "spans": [[54, 64, "PHONE"], [144, 154, "PHONE"], [136, 154, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-036", "spans": [[48, 58, "PHONE"], [141, 158, "PHONE"], [141, 158, "CARD"], [131, 158, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-037", "spans": [[53, 63, "PHONE"], [144, 161, "PHONE"], [144, 161, "CARD"], [134, 161, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-038", "spans": [[51, 61, "PHONE"], [140, 154, "PHONE"], [132, 154, "IBAN"]], "ms": 0.03}
+{"id": "ind-insurance-039", "spans": [[51, 61, "PHONE"], [144, 154, "PHONE"], [136, 154, "IBAN"]], "ms": 0.03}
+{"id": "ind-global_saas-000", "spans": [[82, 107, "EMAIL"]], "ms": 0.02}
+{"id": "ind-global_saas-001", "spans": [[38, 52, "PHONE"]], "ms": 0.02}
+{"id": "ind-global_saas-002", "spans": [[37, 48, "PHONE"], [56, 69, "PHONE"]], "ms": 0.02}
+{"id": "ind-global_saas-003", "spans": [[38, 49, "PHONE"], [57, 73, "PHONE"], [58, 73, "CARD"]], "ms": 0.02}
+{"id": "ind-global_saas-004", "spans": [[81, 107, "EMAIL"]], "ms": 0.02}
+{"id": "ind-global_saas-005", "spans": [[37, 48, "PHONE"], [56, 73, "PHONE"]], "ms": 0.02}
+{"id": "ind-global_saas-006", "spans": [[35, 49, "PHONE"]], "ms": 0.02}
+{"id": "ind-global_saas-007", "spans": [[79, 101, "EMAIL"]], "ms": 0.01}
+{"id": "ind-global_saas-008", "spans": [[37, 48, "PHONE"], [56, 71, "PHONE"]], "ms": 0.02}
+{"id": "ind-global_saas-009", "spans": [[59, 81, "PHONE"], [57, 81, "IBAN"]], "ms": 0.02}
+{"id": "ind-global_saas-010", "spans": [[54, 81, "PHONE"], [57, 77, "CARD"], [52, 81, "IBAN"]], "ms": 0.02}
+{"id": "ind-global_saas-011", "spans": [[56, 83, "PHONE"], [59, 79, "CARD"], [54, 83, "IBAN"]], "ms": 0.02}
+{"id": "ind-global_saas-012", "spans": [[36, 50, "PHONE"]], "ms": 0.02}
+{"id": "ind-global_saas-013", "spans": [[41, 52, "PHONE"], [60, 76, "PHONE"], [61, 76, "CARD"]], "ms": 0.02}
+{"id": "ind-global_saas-014", "spans": [[39, 50, "PHONE"], [58, 71, "PHONE"]], "ms": 0.02}
+{"id": "ind-global_saas-015", "spans": [[80, 103, "EMAIL"]], "ms": 0.01}
+{"id": "ind-global_saas-016", "spans": [[54, 76, "PHONE"], [52, 76, "IBAN"]], "ms": 0.02}
+{"id": "ind-global_saas-017", "spans": [[54, 81, "PHONE"], [57, 77, "CARD"], [52, 81, "IBAN"]], "ms": 0.02}
+{"id": "ind-global_saas-018", "spans": [[37, 51, "PHONE"]], "ms": 0.02}
+{"id": "ind-global_saas-019", "spans": [[36, 50, "PHONE"]], "ms": 0.02}
+{"id": "ind-global_saas-020", "spans": [[37, 51, "PHONE"]], "ms": 0.02}
+{"id": "ind-global_saas-021", "spans": [[38, 52, "PHONE"]], "ms": 0.02}
+{"id": "ind-global_saas-022", "spans": [[54, 81, "PHONE"], [57, 77, "CARD"], [52, 81, "IBAN"]], "ms": 0.02}
+{"id": "ind-global_saas-023", "spans": [[38, 49, "PHONE"], [57, 70, "PHONE"]], "ms": 0.02}
+{"id": "ind-global_saas-024", "spans": [[38, 49, "PHONE"], [57, 72, "PHONE"]], "ms": 0.02}
+{"id": "ind-global_saas-025", "spans": [[36, 47, "PHONE"], [55, 72, "PHONE"]], "ms": 0.02}
+{"id": "ind-global_saas-026", "spans": [[53, 75, "PHONE"], [51, 75, "IBAN"]], "ms": 0.02}
+{"id": "ind-global_saas-027", "spans": [[37, 48, "PHONE"], [56, 73, "PHONE"]], "ms": 0.02}
+{"id": "ind-global_saas-028", "spans": [[37, 48, "PHONE"], [56, 73, "PHONE"]], "ms": 0.02}
+{"id": "ind-global_saas-029", "spans": [[34, 48, "PHONE"]], "ms": 0.02}
+{"id": "ind-global_saas-030", "spans": [[35, 46, "PHONE"], [54, 69, "PHONE"]], "ms": 0.02}
+{"id": "ind-global_saas-031", "spans": [[36, 50, "PHONE"]], "ms": 0.02}
+{"id": "ind-global_saas-032", "spans": [[78, 101, "EMAIL"]], "ms": 0.01}
+{"id": "ind-global_saas-033", "spans": [[53, 75, "PHONE"], [51, 75, "IBAN"]], "ms": 0.02}
+{"id": "ind-global_saas-034", "spans": [[58, 85, "PHONE"], [61, 81, "CARD"], [56, 85, "IBAN"]], "ms": 0.02}
+{"id": "ind-global_saas-035", "spans": [[55, 77, "PHONE"], [53, 77, "IBAN"]], "ms": 0.02}
+{"id": "ind-global_saas-036", "spans": [[53, 75, "PHONE"], [51, 75, "IBAN"]], "ms": 0.02}
+{"id": "ind-global_saas-037", "spans": [[80, 103, "EMAIL"]], "ms": 0.01}
+{"id": "ind-global_saas-038", "spans": [[55, 77, "PHONE"], [53, 77, "IBAN"]], "ms": 0.02}
+{"id": "ind-global_saas-039", "spans": [[82, 108, "EMAIL"]], "ms": 0.02}

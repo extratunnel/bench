@@ -1,0 +1,587 @@
+{
+ "generated": "2026-12-14T21:30:23.396Z",
+ "node": "v22.23.2",
+ "policy": "default policy, min confidence 0.6, detection smart",
+ "runs": {
+  "synthetic": {
+   "industry": {
+    "groups": {
+     "hotel": {
+      "docs": 40,
+      "values": 167,
+      "reach_model": 0,
+      "restore_exact": 40,
+      "restore_docs": 40,
+      "answer_values": 181,
+      "answer_restored": 181,
+      "reach_model_pct": 0,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 100,
+      "detect_ms": {
+       "p50": 0.116,
+       "p95": 0.194
+      },
+      "seal_ms": {
+       "p50": 0.2,
+       "p95": 0.444
+      }
+     },
+     "hospital": {
+      "docs": 40,
+      "values": 206,
+      "reach_model": 1,
+      "restore_exact": 40,
+      "restore_docs": 40,
+      "answer_values": 217,
+      "answer_restored": 217,
+      "reach_model_pct": 0.49,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 100,
+      "detect_ms": {
+       "p50": 0.166,
+       "p95": 0.281
+      },
+      "seal_ms": {
+       "p50": 0.26,
+       "p95": 0.577
+      }
+     },
+     "bank_kyc": {
+      "docs": 40,
+      "values": 208,
+      "reach_model": 0,
+      "restore_exact": 40,
+      "restore_docs": 40,
+      "answer_values": 208,
+      "answer_restored": 208,
+      "reach_model_pct": 0,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 100,
+      "detect_ms": {
+       "p50": 0.169,
+       "p95": 0.292
+      },
+      "seal_ms": {
+       "p50": 0.257,
+       "p95": 0.487
+      }
+     },
+     "payments": {
+      "docs": 40,
+      "values": 164,
+      "reach_model": 0,
+      "restore_exact": 40,
+      "restore_docs": 40,
+      "answer_values": 182,
+      "answer_restored": 182,
+      "reach_model_pct": 0,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 100,
+      "detect_ms": {
+       "p50": 0.122,
+       "p95": 0.305
+      },
+      "seal_ms": {
+       "p50": 0.204,
+       "p95": 0.325
+      }
+     },
+     "support": {
+      "docs": 40,
+      "values": 150,
+      "reach_model": 3,
+      "restore_exact": 40,
+      "restore_docs": 40,
+      "answer_values": 147,
+      "answer_restored": 147,
+      "reach_model_pct": 2,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 100,
+      "detect_ms": {
+       "p50": 0.084,
+       "p95": 0.135
+      },
+      "seal_ms": {
+       "p50": 0.142,
+       "p95": 0.364
+      }
+     },
+     "code": {
+      "docs": 40,
+      "values": 103,
+      "reach_model": 0,
+      "restore_exact": 40,
+      "restore_docs": 40,
+      "answer_values": 103,
+      "answer_restored": 103,
+      "reach_model_pct": 0,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 100,
+      "detect_ms": {
+       "p50": 0.158,
+       "p95": 1.099
+      },
+      "seal_ms": {
+       "p50": 0.213,
+       "p95": 0.71
+      }
+     },
+     "agent_tools": {
+      "docs": 40,
+      "values": 136,
+      "reach_model": 0,
+      "restore_exact": 40,
+      "restore_docs": 40,
+      "answer_values": 136,
+      "answer_restored": 136,
+      "reach_model_pct": 0,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 100,
+      "detect_ms": {
+       "p50": 0.117,
+       "p95": 0.31
+      },
+      "seal_ms": {
+       "p50": 0.183,
+       "p95": 0.464
+      }
+     },
+     "insurance": {
+      "docs": 40,
+      "values": 200,
+      "reach_model": 0,
+      "restore_exact": 40,
+      "restore_docs": 40,
+      "answer_values": 200,
+      "answer_restored": 200,
+      "reach_model_pct": 0,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 100,
+      "detect_ms": {
+       "p50": 0.121,
+       "p95": 0.328
+      },
+      "seal_ms": {
+       "p50": 0.25,
+       "p95": 1.588
+      }
+     },
+     "global_saas": {
+      "docs": 40,
+      "values": 111,
+      "reach_model": 0,
+      "restore_exact": 40,
+      "restore_docs": 40,
+      "answer_values": 118,
+      "answer_restored": 118,
+      "reach_model_pct": 0,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 100,
+      "detect_ms": {
+       "p50": 0.118,
+       "p95": 0.322
+      },
+      "seal_ms": {
+       "p50": 0.294,
+       "p95": 0.833
+      }
+     }
+    },
+    "detect_ms": {
+     "p50": 0.121,
+     "p95": 0.292,
+     "p99": 0.663
+    },
+    "seal_ms": {
+     "p50": 0.22,
+     "p95": 0.54,
+     "p99": 1.292
+    }
+   },
+   "heldout_sample": {
+    "groups": {
+     "gretel_finance": {
+      "docs": 150,
+      "values": 1090,
+      "reach_model": 556,
+      "restore_exact": 150,
+      "restore_docs": 150,
+      "answer_values": 708,
+      "answer_restored": 696,
+      "reach_model_pct": 51.01,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 98.31,
+      "detect_ms": {
+       "p50": 0.545,
+       "p95": 0.732
+      },
+      "seal_ms": {
+       "p50": 0.532,
+       "p95": 0.958
+      }
+     },
+     "nemotron_pii": {
+      "docs": 150,
+      "values": 1153,
+      "reach_model": 532,
+      "restore_exact": 150,
+      "restore_docs": 150,
+      "answer_values": 660,
+      "answer_restored": 659,
+      "reach_model_pct": 46.14,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 99.85,
+      "detect_ms": {
+       "p50": 0.275,
+       "p95": 0.636
+      },
+      "seal_ms": {
+       "p50": 0.298,
+       "p95": 0.702
+      }
+     },
+     "ai4privacy_500k": {
+      "docs": 150,
+      "values": 379,
+      "reach_model": 271,
+      "restore_exact": 150,
+      "restore_docs": 150,
+      "answer_values": 100,
+      "answer_restored": 100,
+      "reach_model_pct": 71.5,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 100,
+      "detect_ms": {
+       "p50": 0.052,
+       "p95": 0.088
+      },
+      "seal_ms": {
+       "p50": 0.048,
+       "p95": 0.107
+      }
+     },
+     "adversarial": {
+      "docs": 265,
+      "values": 539,
+      "reach_model": 153,
+      "restore_exact": 265,
+      "restore_docs": 265,
+      "answer_values": 418,
+      "answer_restored": 417,
+      "reach_model_pct": 28.39,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 99.76,
+      "detect_ms": {
+       "p50": 0.037,
+       "p95": 0.179
+      },
+      "seal_ms": {
+       "p50": 0.044,
+       "p95": 0.279
+      }
+     }
+    },
+    "detect_ms": {
+     "p50": 0.088,
+     "p95": 0.659,
+     "p99": 0.824
+    },
+    "seal_ms": {
+     "p50": 0.103,
+     "p95": 0.67,
+     "p99": 1.015
+    }
+   }
+  },
+  "token": {
+   "industry": {
+    "groups": {
+     "hotel": {
+      "docs": 40,
+      "values": 167,
+      "reach_model": 0,
+      "restore_exact": 40,
+      "restore_docs": 40,
+      "answer_values": 181,
+      "answer_restored": 181,
+      "reach_model_pct": 0,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 100,
+      "detect_ms": {
+       "p50": 0.09,
+       "p95": 0.159
+      },
+      "seal_ms": {
+       "p50": 0.131,
+       "p95": 0.256
+      }
+     },
+     "hospital": {
+      "docs": 40,
+      "values": 206,
+      "reach_model": 1,
+      "restore_exact": 40,
+      "restore_docs": 40,
+      "answer_values": 217,
+      "answer_restored": 217,
+      "reach_model_pct": 0.49,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 100,
+      "detect_ms": {
+       "p50": 0.104,
+       "p95": 0.14
+      },
+      "seal_ms": {
+       "p50": 0.164,
+       "p95": 0.235
+      }
+     },
+     "bank_kyc": {
+      "docs": 40,
+      "values": 208,
+      "reach_model": 0,
+      "restore_exact": 40,
+      "restore_docs": 40,
+      "answer_values": 208,
+      "answer_restored": 208,
+      "reach_model_pct": 0,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 100,
+      "detect_ms": {
+       "p50": 0.109,
+       "p95": 0.151
+      },
+      "seal_ms": {
+       "p50": 0.146,
+       "p95": 0.265
+      }
+     },
+     "payments": {
+      "docs": 40,
+      "values": 164,
+      "reach_model": 0,
+      "restore_exact": 40,
+      "restore_docs": 40,
+      "answer_values": 182,
+      "answer_restored": 182,
+      "reach_model_pct": 0,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 100,
+      "detect_ms": {
+       "p50": 0.084,
+       "p95": 0.131
+      },
+      "seal_ms": {
+       "p50": 0.147,
+       "p95": 0.191
+      }
+     },
+     "support": {
+      "docs": 40,
+      "values": 150,
+      "reach_model": 3,
+      "restore_exact": 40,
+      "restore_docs": 40,
+      "answer_values": 147,
+      "answer_restored": 147,
+      "reach_model_pct": 2,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 100,
+      "detect_ms": {
+       "p50": 0.065,
+       "p95": 0.095
+      },
+      "seal_ms": {
+       "p50": 0.098,
+       "p95": 0.188
+      }
+     },
+     "code": {
+      "docs": 40,
+      "values": 103,
+      "reach_model": 0,
+      "restore_exact": 40,
+      "restore_docs": 40,
+      "answer_values": 103,
+      "answer_restored": 103,
+      "reach_model_pct": 0,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 100,
+      "detect_ms": {
+       "p50": 0.074,
+       "p95": 0.13
+      },
+      "seal_ms": {
+       "p50": 0.103,
+       "p95": 0.141
+      }
+     },
+     "agent_tools": {
+      "docs": 40,
+      "values": 136,
+      "reach_model": 0,
+      "restore_exact": 40,
+      "restore_docs": 40,
+      "answer_values": 136,
+      "answer_restored": 136,
+      "reach_model_pct": 0,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 100,
+      "detect_ms": {
+       "p50": 0.071,
+       "p95": 0.101
+      },
+      "seal_ms": {
+       "p50": 0.109,
+       "p95": 0.152
+      }
+     },
+     "insurance": {
+      "docs": 40,
+      "values": 200,
+      "reach_model": 0,
+      "restore_exact": 40,
+      "restore_docs": 40,
+      "answer_values": 200,
+      "answer_restored": 200,
+      "reach_model_pct": 0,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 100,
+      "detect_ms": {
+       "p50": 0.072,
+       "p95": 0.113
+      },
+      "seal_ms": {
+       "p50": 0.137,
+       "p95": 0.168
+      }
+     },
+     "global_saas": {
+      "docs": 40,
+      "values": 111,
+      "reach_model": 0,
+      "restore_exact": 40,
+      "restore_docs": 40,
+      "answer_values": 118,
+      "answer_restored": 118,
+      "reach_model_pct": 0,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 100,
+      "detect_ms": {
+       "p50": 0.048,
+       "p95": 0.089
+      },
+      "seal_ms": {
+       "p50": 0.082,
+       "p95": 0.12
+      }
+     }
+    },
+    "detect_ms": {
+     "p50": 0.076,
+     "p95": 0.131,
+     "p99": 0.151
+    },
+    "seal_ms": {
+     "p50": 0.125,
+     "p95": 0.227,
+     "p99": 0.291
+    }
+   },
+   "heldout_sample": {
+    "groups": {
+     "gretel_finance": {
+      "docs": 150,
+      "values": 1090,
+      "reach_model": 556,
+      "restore_exact": 150,
+      "restore_docs": 150,
+      "answer_values": 708,
+      "answer_restored": 696,
+      "reach_model_pct": 51.01,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 98.31,
+      "detect_ms": {
+       "p50": 0.428,
+       "p95": 0.581
+      },
+      "seal_ms": {
+       "p50": 0.45,
+       "p95": 0.637
+      }
+     },
+     "nemotron_pii": {
+      "docs": 150,
+      "values": 1153,
+      "reach_model": 534,
+      "restore_exact": 150,
+      "restore_docs": 150,
+      "answer_values": 660,
+      "answer_restored": 659,
+      "reach_model_pct": 46.31,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 99.85,
+      "detect_ms": {
+       "p50": 0.218,
+       "p95": 0.497
+      },
+      "seal_ms": {
+       "p50": 0.254,
+       "p95": 0.539
+      }
+     },
+     "ai4privacy_500k": {
+      "docs": 150,
+      "values": 379,
+      "reach_model": 271,
+      "restore_exact": 150,
+      "restore_docs": 150,
+      "answer_values": 100,
+      "answer_restored": 100,
+      "reach_model_pct": 71.5,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 100,
+      "detect_ms": {
+       "p50": 0.039,
+       "p95": 0.065
+      },
+      "seal_ms": {
+       "p50": 0.039,
+       "p95": 0.081
+      }
+     },
+     "adversarial": {
+      "docs": 265,
+      "values": 539,
+      "reach_model": 153,
+      "restore_exact": 265,
+      "restore_docs": 265,
+      "answer_values": 418,
+      "answer_restored": 417,
+      "reach_model_pct": 28.39,
+      "restore_exact_pct": 100,
+      "answer_restored_pct": 99.76,
+      "detect_ms": {
+       "p50": 0.027,
+       "p95": 0.123
+      },
+      "seal_ms": {
+       "p50": 0.034,
+       "p95": 0.193
+      }
+     }
+    },
+    "detect_ms": {
+     "p50": 0.064,
+     "p95": 0.515,
+     "p99": 0.623
+    },
+    "seal_ms": {
+     "p50": 0.073,
+     "p95": 0.538,
+     "p99": 0.716
+    }
+   }
+  }
+ }
+}

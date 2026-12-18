@@ -1,0 +1,53 @@
+{
+ "name": "ExtraTunnel prototype (before this work)",
+ "version": "prototype/extratunnel at commit 703dbf5",
+ "kind": "privacy tunnel (this project, baseline)",
+ "install_ok": true,
+ "notes": "Strict mode, rules only. Run from prototype/ unchanged.",
+ "setup_seconds": 0.0,
+ "runs": {
+  "adversarial_heldout": {
+   "docs": 1525,
+   "chars": 143110,
+   "errors": 0,
+   "ms_per_1k_chars": 1.08,
+   "ms_per_doc": 0.1
+  },
+  "gretel_finance_heldout": {
+   "docs": 1000,
+   "chars": 1450262,
+   "errors": 0,
+   "ms_per_1k_chars": 1.02,
+   "ms_per_doc": 1.5
+  },
+  "nemotron_pii_heldout": {
+   "docs": 1000,
+   "chars": 895689,
+   "errors": 0,
+   "ms_per_1k_chars": 1.06,
+   "ms_per_doc": 1.0
+  },
+  "ai4privacy_500k_heldout": {
+   "docs": 939,
+   "chars": 107094,
+   "errors": 0,
+   "ms_per_1k_chars": 1.38,
+   "ms_per_doc": 0.2
+  },
+  "gretel_finance_multilingual_heldout": {
+   "docs": 720,
+   "chars": 865896,
+   "errors": 0,
+   "ms_per_1k_chars": 1.85,
+   "ms_per_doc": 2.2
+  },
+  "ai4privacy_500k_multilingual_heldout": {
+   "docs": 700,
+   "chars": 82529,
+   "errors": 0,
+   "ms_per_1k_chars": 1.43,
+   "ms_per_doc": 0.2
+  }
+ },
+ "peak_rss_mb": 77
+}

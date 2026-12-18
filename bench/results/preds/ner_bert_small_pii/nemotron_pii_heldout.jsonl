@@ -1,0 +1,150 @@
+{"id": "nemotron-28421c6a3ff0", "spans": [[103, 127, "TITLE"], [156, 160, "FINANCIAL"]], "ms": 6.95}
+{"id": "nemotron-c18b4ae5c7d4", "spans": [[76, 81, "PERSON"], [94, 102, "PERSON"], [119, 129, "DATE_TIME"], [138, 168, "EMAIL_ADDRESS"]], "ms": 14.78}
+{"id": "nemotron-b750573feb60", "spans": [[160, 180, "ORGANIZATION"], [231, 240, "US_BANK_NUMBER"], [258, 269, "FINANCIAL"]], "ms": 23.87}
+{"id": "nemotron-0a415c7b971d", "spans": [[5, 10, "ORGANIZATION"], [114, 122, "ORGANIZATION"], [537, 556, "DATE_TIME"], [1118, 1122, "LOCATION"]], "ms": 23.06}
+{"id": "nemotron-0e0b2612b967", "spans": [[63, 67, "PERSON"], [70, 74, "PERSON"], [92, 103, "PERSON"], [124, 134, "DATE_TIME"], [156, 170, "LOCATION"], [273, 274, "US_PASSPORT"], [469, 476, "PERSON"]], "ms": 29.14}
+{"id": "nemotron-386b429c7c10", "spans": [[84, 104, "COORDINATE"], [182, 221, "URL"]], "ms": 12.67}
+{"id": "nemotron-c3554fb5eeef", "spans": [[180, 191, "US_SSN"], [219, 242, "EMAIL_ADDRESS"], [677, 685, "FINANCIAL"]], "ms": 25.47}
+{"id": "nemotron-339d36592073", "spans": [[71, 79, "PERSON"], [97, 104, "PERSON"], [134, 147, "US_SSN"]], "ms": 10.8}
+{"id": "nemotron-3398749495e3", "spans": [[82, 101, "PERSON"], [111, 121, "DATE_TIME"], [511, 517, "DATE_TIME"], [586, 595, "NRP"]], "ms": 11.9}
+{"id": "nemotron-2aff10775aa2", "spans": [[0, 27, "ORGANIZATION"], [176, 229, "URL"], [598, 617, "CREDIT_CARD"]], "ms": 9.67}
+{"id": "nemotron-3d557ef60088", "spans": [[131, 133, "LOCATION"], [163, 173, "LOCATION"], [342, 388, "URL"], [431, 440, "NRP"]], "ms": 9.09}
+{"id": "nemotron-56d78a7582d4", "spans": [[46, 58, "PERSON"], [140, 142, "AGE"], [234, 246, "PERSON"]], "ms": 11.46}
+{"id": "nemotron-5d37092f19d2", "spans": [[3, 9, "PERSON"], [78, 89, "US_SSN"], [101, 120, "LOCATION"], [170, 180, "US_ITIN"]], "ms": 5.02}
+{"id": "nemotron-5800eeaf7657", "spans": [[50, 62, "PERSON"], [137, 149, "PHONE_NUMBER"], [166, 189, "EMAIL_ADDRESS"], [248, 258, "DATE_TIME"], [292, 305, "DATE_TIME"], [309, 311, "DATE_TIME"]], "ms": 10.65}
+{"id": "nemotron-92ef442a2992", "spans": [[3, 8, "DATE_TIME"], [34, 39, "TITLE"], [43, 59, "TITLE"], [106, 121, "ORGANIZATION"], [271, 303, "URL"], [311, 312, "URL"]], "ms": 10.65}
+{"id": "nemotron-658e8e9de3de", "spans": [[122, 130, "DATE_TIME"], [883, 919, "URL"], [1113, 1125, "PHONE_NUMBER"], [1142, 1163, "EMAIL_ADDRESS"], [1193, 1196, "LOCATION"]], "ms": 28.4}
+{"id": "nemotron-3018700efd38", "spans": [[2, 14, "LOCATION"], [28, 38, "DATE_TIME"], [160, 176, "PERSON"], [332, 348, "PERSON"]], "ms": 19.19}
+{"id": "nemotron-75e761101e56", "spans": [[114, 119, "US_LICENSE_PLATE"], [414, 431, "LOCATION"]], "ms": 10.58}
+{"id": "nemotron-21b6082cc65a", "spans": [[104, 120, "ORGANIZATION"], [159, 167, "PERSON"], [283, 299, "ORGANIZATION"], [493, 510, "URL"], [669, 686, "MAC_ADDRESS"], [698, 706, "PERSON"], [726, 742, "ORGANIZATION"], [743, 748, "DATE_TIME"]], "ms": 42.13}
+{"id": "nemotron-bff5f7faa971", "spans": [[64, 83, "LOCATION"], [90, 105, "LOCATION"], [135, 146, "PERSON"], [218, 229, "PERSON"], [552, 558, "FINANCIAL"]], "ms": 11.69}
+{"id": "nemotron-603abb27e875", "spans": [[77, 81, "PERSON"], [97, 107, "DATE_TIME"], [136, 166, "LOCATION"], [168, 173, "LOCATION"], [175, 178, "LOCATION"]], "ms": 5.49}
+{"id": "nemotron-e29e3e460a80", "spans": [[163, 183, "EMAIL_ADDRESS"], [195, 207, "PHONE_NUMBER"], [701, 721, "EMAIL_ADDRESS"], [725, 737, "PHONE_NUMBER"]], "ms": 25.87}
+{"id": "nemotron-8bb603671aac", "spans": [[76, 79, "PERSON"], [93, 99, "PERSON"], [117, 127, "DATE_TIME"], [137, 153, "EMAIL_ADDRESS"], [170, 182, "PHONE_NUMBER"], [263, 271, "NRP"]], "ms": 18.44}
+{"id": "nemotron-fc067d66ae51", "spans": [[109, 126, "PERSON"], [148, 158, "DATE_TIME"], [189, 200, "US_SSN"], [248, 264, "LOCATION"], [279, 288, "LOCATION"], [304, 312, "LOCATION"], [337, 354, "PERSON"], [549, 560, "US_SSN"], [577, 614, "LOCATION"], [691, 701, "DATE_TIME"]], "ms": 28.93}
+{"id": "nemotron-0716f7644789", "spans": [[11, 19, "ORGANIZATION"], [241, 248, "US_LICENSE_PLATE"], [389, 423, "URL"]], "ms": 17.23}
+{"id": "nemotron-95edd74a4f01", "spans": [[9, 17, "PERSON"], [54, 65, "PERSON"], [89, 102, "DATE_TIME"], [166, 170, "PERSON"], [176, 178, "AGE"], [225, 238, "DATE_TIME"], [428, 431, "DATE_TIME"], [1016, 1030, "PERSON"]], "ms": 21.0}
+{"id": "nemotron-c3066c6dd765", "spans": [[55, 67, "ORGANIZATION"], [76, 90, "ORGANIZATION"], [127, 133, "PERSON"], [198, 205, "US_LICENSE_PLATE"], [357, 369, "ORGANIZATION"], [408, 425, "CREDIT_CARD"], [553, 565, "ORGANIZATION"], [653, 667, "ORGANIZATION"], [779, 780, "PERSON"]], "ms": 23.2}
+{"id": "nemotron-3459d00910c6", "spans": [[73, 82, "TITLE"], [367, 370, "DATE_TIME"], [375, 381, "DATE_TIME"], [492, 501, "DATE_TIME"]], "ms": 35.14}
+{"id": "nemotron-23b7e26abec3", "spans": [[39, 63, "ORGANIZATION"], [75, 85, "DATE_TIME"], [97, 102, "DATE_TIME"], [211, 239, "EMAIL_ADDRESS"], [254, 266, "PHONE_NUMBER"], [576, 581, "DATE_TIME"], [664, 681, "CREDIT_CARD"]], "ms": 18.63}
+{"id": "nemotron-e05310f4193c", "spans": [[101, 126, "EMAIL_ADDRESS"], [196, 206, "PASSWORD"], [296, 337, "URL"], [420, 439, "CREDIT_CARD"], [482, 485, "FINANCIAL"]], "ms": 11.57}
+{"id": "nemotron-9a4e7e98daab", "spans": [[12, 22, "DATE_TIME"], [24, 37, "ORGANIZATION"], [230, 242, "IP_ADDRESS"]], "ms": 9.93}
+{"id": "nemotron-2429197e4c0d", "spans": [[72, 79, "PERSON"], [93, 114, "EMAIL_ADDRESS"], [531, 538, "PERSON"], [774, 781, "PERSON"], [1056, 1066, "DATE_TIME"]], "ms": 49.8}
+{"id": "nemotron-5a72a283aa35", "spans": [[3, 16, "DATE_TIME"], [21, 26, "DATE_TIME"], [28, 41, "PERSON"], [45, 47, "AGE"], [90, 102, "ORGANIZATION"], [225, 239, "IP_ADDRESS"], [264, 290, "EMAIL_ADDRESS"]], "ms": 14.61}
+{"id": "nemotron-0b7684c53c83", "spans": [[68, 73, "PERSON"], [91, 101, "DATE_TIME"], [118, 130, "PHONE_NUMBER"], [156, 165, "PHONE_NUMBER"], [175, 196, "EMAIL_ADDRESS"], [232, 253, "EMAIL_ADDRESS"], [270, 282, "PHONE_NUMBER"], [760, 773, "DATE_TIME"]], "ms": 30.0}
+{"id": "nemotron-8ae745a3eed6", "spans": [[100, 106, "PERSON"], [136, 155, "EMAIL_ADDRESS"], [171, 183, "PHONE_NUMBER"], [401, 407, "FINANCIAL"], [1126, 1132, "PERSON"]], "ms": 36.31}
+{"id": "nemotron-629d79041626", "spans": [[120, 126, "URL"], [128, 144, "URL"], [295, 320, "PASSWORD"], [432, 446, "IP_ADDRESS"], [754, 785, "PASSWORD"]], "ms": 25.84}
+{"id": "nemotron-0568d1b47211", "spans": [[66, 73, "PERSON"], [90, 112, "TITLE"], [132, 157, "EMAIL_ADDRESS"], [170, 180, "LOCATION"], [734, 737, "DATE_TIME"], [890, 909, "DATE_TIME"], [912, 920, "DATE_TIME"]], "ms": 39.07}
+{"id": "nemotron-410854a2e249", "spans": [[45, 75, "ORGANIZATION"], [423, 453, "ORGANIZATION"], [495, 518, "EMAIL_ADDRESS"], [527, 539, "PHONE_NUMBER"], [782, 792, "DATE_TIME"], [798, 806, "DATE_TIME"], [1130, 1140, "DATE_TIME"], [1182, 1192, "DATE_TIME"], [1260, 1263, "DATE_TIME"], [1265, 1270, "DATE_TIME"], [1328, 1338, "DATE_TIME"], [1344, 1352, "DATE_TIME"], [1764, 1794, "ORGANIZATION"], [1819, 1828, "US_BANK_NUMBER"]], "ms": 40.96}
+{"id": "nemotron-4b744d7e7b1a", "spans": [[89, 103, "PERSON"], [169, 193, "LOCATION"], [228, 245, "LOCATION"], [391, 399, "US_BANK_NUMBER"], [498, 517, "CREDIT_CARD"], [584, 590, "FINANCIAL"], [610, 618, "PASSWORD"]], "ms": 11.1}
+{"id": "nemotron-cef305b15774", "spans": [[2, 23, "ORGANIZATION"], [96, 109, "DATE_TIME"], [189, 210, "ORGANIZATION"], [592, 609, "PERSON"], [633, 658, "EMAIL_ADDRESS"], [877, 896, "DATE_TIME"], [928, 931, "DATE_TIME"], [1746, 1770, "URL"]], "ms": 51.7}
+{"id": "nemotron-b27fee6cea38", "spans": [[273, 283, "US_BANK_NUMBER"], [334, 344, "DATE_TIME"], [599, 601, "DATE_TIME"], [644, 663, "CREDIT_CARD"], [675, 684, "US_BANK_NUMBER"], [1118, 1123, "URL"], [1126, 1134, "URL"]], "ms": 38.74}
+{"id": "nemotron-b72ed61f7e3c", "spans": [[103, 111, "PERSON"], [128, 133, "PERSON"], [173, 197, "EMAIL_ADDRESS"], [385, 395, "DATE_TIME"]], "ms": 25.5}
+{"id": "nemotron-98d39c37575e", "spans": [[200, 210, "DATE_TIME"], [1024, 1034, "TITLE"], [1038, 1045, "TITLE"], [1139, 1140, "US_DRIVER_LICENSE"], [1442, 1472, "EMAIL_ADDRESS"], [1877, 1894, "MAC_ADDRESS"]], "ms": 45.0}
+{"id": "nemotron-ff8c6f36206d", "spans": [[100, 110, "DATE_TIME"], [124, 138, "PERSON"], [602, 619, "URL"], [1326, 1343, "URL"], [1449, 1452, "PHONE_NUMBER"], [1537, 1551, "PERSON"]], "ms": 26.47}
+{"id": "nemotron-d8e4345cc51b", "spans": [[2, 20, "ORGANIZATION"], [126, 136, "DATE_TIME"], [155, 172, "COORDINATE"], [177, 195, "ORGANIZATION"], [510, 528, "ORGANIZATION"], [806, 824, "ORGANIZATION"], [1036, 1054, "ORGANIZATION"], [1411, 1429, "ORGANIZATION"], [1602, 1620, "ORGANIZATION"], [1799, 1817, "ORGANIZATION"]], "ms": 40.81}
+{"id": "nemotron-1dc59a946673", "spans": [[129, 137, "US_LICENSE_PLATE"], [188, 191, "FINANCIAL"], [212, 223, "US_SSN"]], "ms": 5.36}
+{"id": "nemotron-c0a849e22435", "spans": [[5, 14, "PERSON"], [142, 161, "CREDIT_CARD"], [267, 270, "CREDIT_CARD"], [270, 271, "US_BANK_NUMBER"], [271, 280, "CREDIT_CARD"], [359, 369, "DATE_TIME"]], "ms": 8.44}
+{"id": "nemotron-499eff913ad7", "spans": [[71, 73, "AGE"], [148, 153, "DATE_TIME"], [503, 514, "FINANCIAL"]], "ms": 11.75}
+{"id": "nemotron-c3d571224a35", "spans": [[235, 241, "FINANCIAL"], [445, 455, "DATE_TIME"]], "ms": 40.47}
+{"id": "nemotron-6f2902e9454c", "spans": [[44, 48, "PERSON"], [60, 68, "PERSON"], [103, 113, "US_BANK_NUMBER"], [135, 144, "US_BANK_NUMBER"], [173, 189, "DATE_TIME"]], "ms": 8.65}
+{"id": "nemotron-84a4905314d1", "spans": [[52, 62, "DATE_TIME"], [110, 120, "LOCATION"]], "ms": 10.72}
+{"id": "nemotron-0e56f41bf260", "spans": [[34, 44, "PERSON"], [49, 59, "PERSON"], [253, 265, "IP_ADDRESS"], [326, 330, "FINANCIAL"], [507, 526, "EMAIL_ADDRESS"]], "ms": 19.05}
+{"id": "nemotron-88df5497c17f", "spans": [[337, 347, "PERSON"], [367, 378, "PASSWORD"], [414, 434, "DATE_TIME"], [479, 496, "MAC_ADDRESS"]], "ms": 20.69}
+{"id": "nemotron-2896042759ff", "spans": [[99, 106, "US_LICENSE_PLATE"], [140, 147, "DATE_TIME"], [159, 164, "DATE_TIME"], [197, 201, "PERSON"], [216, 237, "TITLE"]], "ms": 14.33}
+{"id": "nemotron-22882cd06adf", "spans": [[15, 35, "ORGANIZATION"], [57, 63, "PERSON"], [67, 78, "AGE"], [97, 153, "TITLE"], [329, 335, "PERSON"], [1139, 1165, "EMAIL_ADDRESS"]], "ms": 28.1}
+{"id": "nemotron-01b936f22b8d", "spans": [[3, 6, "DATE_TIME"], [56, 75, "PERSON"], [127, 137, "DATE_TIME"]], "ms": 6.74}
+{"id": "nemotron-5b95f75bdeeb", "spans": [[46, 67, "ORGANIZATION"], [94, 112, "LOCATION"], [229, 241, "PHONE_NUMBER"], [292, 315, "EMAIL_ADDRESS"], [377, 384, "NRP"], [412, 426, "LOCATION"]], "ms": 8.82}
+{"id": "nemotron-e7cee14f7a5a", "spans": [[68, 81, "CREDIT_CARD"], [109, 128, "CREDIT_CARD"], [135, 138, "FINANCIAL"], [272, 291, "CREDIT_CARD"], [443, 456, "CREDIT_CARD"], [497, 506, "US_BANK_NUMBER"], [653, 672, "CREDIT_CARD"], [750, 763, "CREDIT_CARD"]], "ms": 11.17}
+{"id": "nemotron-57836d16050a", "spans": [[43, 53, "DATE_TIME"], [123, 132, "US_BANK_NUMBER"], [647, 654, "US_BANK_NUMBER"], [771, 780, "US_BANK_NUMBER"], [842, 854, "PASSWORD"], [1093, 1102, "US_BANK_NUMBER"], [1106, 1112, "LOCATION"]], "ms": 25.02}
+{"id": "nemotron-06c31a0f1cb9", "spans": [[0, 5, "PERSON"], [83, 94, "US_SSN"], [112, 126, "LOCATION"], [147, 165, "TITLE"]], "ms": 2.41}
+{"id": "nemotron-54e0bacd12d0", "spans": [[69, 78, "PERSON"], [92, 98, "PERSON"], [108, 130, "EMAIL_ADDRESS"], [145, 163, "TITLE"], [195, 207, "LOCATION"], [253, 272, "CREDIT_CARD"], [283, 299, "LOCATION"]], "ms": 7.88}
+{"id": "nemotron-c71656a705e7", "spans": [[0, 16, "ORGANIZATION"], [145, 172, "URL"], [409, 423, "LOCATION"], [474, 484, "ORGANIZATION"]], "ms": 7.96}
+{"id": "nemotron-c552ac95e224", "spans": [], "ms": 21.64}
+{"id": "nemotron-0e12d9500886", "spans": [[251, 253, "DATE_TIME"], [257, 266, "DATE_TIME"], [386, 387, "US_BANK_NUMBER"], [419, 428, "US_BANK_NUMBER"], [476, 495, "CREDIT_CARD"], [921, 955, "URL"]], "ms": 29.68}
+{"id": "nemotron-375faf470975", "spans": [[88, 94, "PERSON"], [112, 117, "PERSON"], [140, 150, "US_BANK_NUMBER"], [195, 217, "EMAIL_ADDRESS"], [230, 240, "DATE_TIME"], [635, 643, "ORGANIZATION"], [1090, 1098, "ORGANIZATION"]], "ms": 68.76}
+{"id": "nemotron-74a8f73ec3d5", "spans": [[43, 46, "LOCATION"], [64, 76, "LOCATION"], [560, 612, "URL"], [630, 647, "MAC_ADDRESS"]], "ms": 12.2}
+{"id": "nemotron-e3f81af17b5a", "spans": [[84, 88, "PERSON"], [106, 116, "DATE_TIME"], [143, 154, "US_SSN"], [171, 183, "PHONE_NUMBER"], [193, 215, "EMAIL_ADDRESS"], [227, 230, "LOCATION"], [276, 288, "IP_ADDRESS"], [419, 428, "US_BANK_NUMBER"], [473, 489, "LOCATION"], [536, 540, "PERSON"]], "ms": 29.82}
+{"id": "nemotron-62fc67fd22d0", "spans": [[174, 181, "DATE_TIME"], [185, 190, "DATE_TIME"], [192, 204, "DATE_TIME"], [220, 234, "IP_ADDRESS"], [282, 284, "IP_ADDRESS"], [285, 299, "MAC_ADDRESS"], [366, 373, "DATE_TIME"], [377, 396, "DATE_TIME"], [412, 426, "IP_ADDRESS"], [474, 491, "MAC_ADDRESS"], [682, 709, "URL"]], "ms": 33.24}
+{"id": "nemotron-d32b00d60bcd", "spans": [[0, 16, "PERSON"], [43, 51, "DATE_TIME"], [76, 120, "LOCATION"], [184, 195, "US_SSN"], [224, 238, "US_BANK_NUMBER"]], "ms": 5.84}
+{"id": "nemotron-11b2db9919bc", "spans": [[15, 34, "DATE_TIME"], [85, 97, "PERSON"], [124, 136, "IP_ADDRESS"], [189, 214, "URL"]], "ms": 6.35}
+{"id": "nemotron-2ca0fba18b16", "spans": [[70, 90, "LOCATION"], [141, 160, "CREDIT_CARD"], [211, 214, "FINANCIAL"]], "ms": 7.24}
+{"id": "nemotron-e62227ad8fee", "spans": [[79, 83, "PERSON"], [99, 111, "PHONE_NUMBER"], [122, 139, "LOCATION"], [190, 209, "DATE_TIME"], [219, 222, "DATE_TIME"], [281, 300, "DATE_TIME"], [826, 831, "TITLE"]], "ms": 25.45}
+{"id": "nemotron-02ae2703957a", "spans": [[31, 48, "PERSON"], [58, 68, "DATE_TIME"], [170, 181, "US_SSN"]], "ms": 4.32}
+{"id": "nemotron-0f956989489b", "spans": [[2, 11, "ORGANIZATION"], [102, 121, "ORGANIZATION"], [139, 142, "US_BANK_NUMBER"], [142, 154, "CREDIT_CARD"], [192, 199, "PERSON"], [212, 221, "PERSON"], [230, 260, "EMAIL_ADDRESS"], [276, 288, "PHONE_NUMBER"], [296, 311, "LOCATION"], [334, 351, "PERSON"]], "ms": 33.41}
+{"id": "nemotron-e8fb534cd35b", "spans": [[86, 99, "LOCATION"], [112, 119, "LOCATION"], [133, 135, "LOCATION"], [152, 157, "LOCATION"], [196, 217, "COORDINATE"], [287, 290, "LOCATION"], [350, 371, "COORDINATE"], [624, 641, "MAC_ADDRESS"], [1396, 1403, "DATE_TIME"]], "ms": 35.17}
+{"id": "nemotron-0b3c14fe1728", "spans": [[92, 106, "CREDIT_CARD"], [128, 145, "CREDIT_CARD"], [274, 285, "US_SSN"], [296, 307, "US_ITIN"]], "ms": 12.22}
+{"id": "nemotron-bfaa763b1a8e", "spans": [[3, 13, "DATE_TIME"], [40, 52, "PHONE_NUMBER"], [54, 68, "PERSON"], [82, 95, "ORGANIZATION"], [239, 265, "EMAIL_ADDRESS"]], "ms": 8.68}
+{"id": "nemotron-c77a68f2eb43", "spans": [[0, 18, "ORGANIZATION"], [165, 172, "US_LICENSE_PLATE"], [266, 275, "US_BANK_NUMBER"], [328, 338, "DATE_TIME"], [452, 477, "URL"]], "ms": 17.55}
+{"id": "nemotron-665ce1522645", "spans": [[4, 11, "PERSON"], [64, 83, "TITLE"], [87, 99, "TITLE"], [486, 496, "DATE_TIME"], [660, 670, "DATE_TIME"], [1381, 1407, "EMAIL_ADDRESS"], [1457, 1479, "PASSWORD"]], "ms": 21.87}
+{"id": "nemotron-4e1beca30d8c", "spans": [[82, 92, "DATE_TIME"], [116, 158, "LOCATION"], [182, 186, "PERSON"], [228, 246, "LOCATION"], [257, 258, "LOCATION"], [290, 294, "PERSON"], [298, 308, "DATE_TIME"], [1128, 1133, "DATE_TIME"]], "ms": 32.95}
+{"id": "nemotron-974dfa6a7b84", "spans": [[48, 58, "DATE_TIME"], [158, 169, "URL"], [399, 425, "EMAIL_ADDRESS"], [559, 576, "MAC_ADDRESS"], [590, 594, "FINANCIAL"]], "ms": 9.71}
+{"id": "nemotron-55d3c36c2abb", "spans": [[180, 198, "ORGANIZATION"], [229, 240, "DATE_TIME"], [289, 296, "DATE_TIME"], [459, 467, "US_BANK_NUMBER"], [487, 496, "US_BANK_NUMBER"], [521, 561, "URL"]], "ms": 16.74}
+{"id": "nemotron-1c0c23de8205", "spans": [[82, 86, "PERSON"], [100, 108, "PERSON"], [126, 136, "DATE_TIME"], [224, 236, "PHONE_NUMBER"]], "ms": 13.21}
+{"id": "nemotron-586b9432a46c", "spans": [[45, 64, "DATE_TIME"], [75, 94, "PERSON"], [214, 227, "IP_ADDRESS"], [243, 274, "IP_ADDRESS"]], "ms": 11.37}
+{"id": "nemotron-79fbfb867216", "spans": [[84, 108, "PASSWORD"], [131, 150, "DATE_TIME"], [819, 828, "US_BANK_NUMBER"], [944, 962, "EMAIL_ADDRESS"]], "ms": 19.22}
+{"id": "nemotron-bea938ff3c6e", "spans": [[37, 55, "ORGANIZATION"], [96, 112, "DATE_TIME"], [170, 184, "IP_ADDRESS"], [354, 394, "PASSWORD"], [491, 499, "DATE_TIME"], [577, 602, "URL"]], "ms": 7.69}
+{"id": "nemotron-2c981c96c958", "spans": [[74, 79, "PERSON"], [92, 97, "PERSON"], [110, 117, "PERSON"], [135, 137, "US_DRIVER_LICENSE"], [706, 716, "DATE_TIME"]], "ms": 26.8}
+{"id": "nemotron-62a45c4ff2cd", "spans": [[60, 71, "PERSON"], [683, 688, "DATE_TIME"], [1301, 1312, "PERSON"]], "ms": 40.45}
+{"id": "nemotron-57266178ec67", "spans": [[194, 200, "PERSON"], [249, 256, "PERSON"], [304, 314, "DATE_TIME"], [575, 588, "DATE_TIME"], [630, 637, "DATE_TIME"], [828, 847, "DATE_TIME"]], "ms": 22.19}
+{"id": "nemotron-e4e924daab04", "spans": [[257, 267, "PASSWORD"], [424, 433, "US_BANK_NUMBER"], [434, 453, "CREDIT_CARD"], [617, 618, "PASSWORD"], [629, 640, "PASSWORD"], [659, 660, "PASSWORD"], [665, 667, "PASSWORD"]], "ms": 29.41}
+{"id": "nemotron-c90a0d923b8e", "spans": [[3, 22, "DATE_TIME"], [89, 108, "CREDIT_CARD"], [144, 158, "CREDIT_CARD"], [222, 237, "IP_ADDRESS"], [290, 293, "FINANCIAL"], [378, 397, "EMAIL_ADDRESS"], [433, 445, "PASSWORD"], [677, 688, "FINANCIAL"]], "ms": 18.44}
+{"id": "nemotron-167746ca6fc3", "spans": [[115, 140, "URL"], [141, 143, "FINANCIAL"], [188, 206, "EMAIL_ADDRESS"], [226, 238, "PHONE_NUMBER"], [307, 314, "PASSWORD"], [539, 642, "PASSWORD"], [730, 734, "FINANCIAL"]], "ms": 21.01}
+{"id": "nemotron-d951c738ebd8", "spans": [[223, 230, "PERSON"], [421, 431, "DATE_TIME"], [1204, 1218, "EMAIL_ADDRESS"], [1489, 1496, "PERSON"], [1687, 1697, "DATE_TIME"], [1911, 1933, "ORGANIZATION"], [2228, 2246, "ORGANIZATION"], [2470, 2484, "EMAIL_ADDRESS"]], "ms": 43.74}
+{"id": "nemotron-a6e360a5bd35", "spans": [[295, 300, "DATE_TIME"], [515, 538, "EMAIL_ADDRESS"], [1606, 1629, "EMAIL_ADDRESS"], [2176, 2199, "EMAIL_ADDRESS"]], "ms": 54.41}
+{"id": "nemotron-2e65cfc12b22", "spans": [[227, 259, "PASSWORD"], [603, 626, "URL"], [954, 963, "PASSWORD"], [1227, 1239, "IP_ADDRESS"], [1253, 1292, "IP_ADDRESS"], [1464, 1481, "MAC_ADDRESS"]], "ms": 35.14}
+{"id": "nemotron-d9bec91d55d3", "spans": [[177, 180, "CREDIT_CARD"], [182, 190, "CREDIT_CARD"], [503, 542, "PASSWORD"], [566, 578, "IP_ADDRESS"]], "ms": 30.38}
+{"id": "nemotron-2b17832a83e7", "spans": [[66, 84, "ORGANIZATION"], [98, 112, "PERSON"], [120, 146, "EMAIL_ADDRESS"], [161, 173, "PHONE_NUMBER"], [195, 201, "DATE_TIME"], [204, 205, "DATE_TIME"], [231, 235, "ORGANIZATION"], [361, 379, "ORGANIZATION"], [477, 486, "ORGANIZATION"], [546, 572, "EMAIL_ADDRESS"], [590, 602, "PHONE_NUMBER"], [733, 742, "US_BANK_NUMBER"], [1015, 1029, "PERSON"]], "ms": 33.81}
+{"id": "nemotron-5f86486e2d04", "spans": [[40, 46, "PERSON"], [60, 65, "PERSON"], [83, 93, "DATE_TIME"], [139, 165, "EMAIL_ADDRESS"], [182, 194, "PHONE_NUMBER"], [342, 352, "DATE_TIME"], [426, 436, "DATE_TIME"], [451, 461, "DATE_TIME"], [486, 490, "LOCATION"], [580, 590, "DATE_TIME"], [606, 620, "PERSON"], [683, 688, "DATE_TIME"], [790, 802, "PERSON"], [812, 822, "DATE_TIME"], [881, 891, "DATE_TIME"], [1038, 1050, "PHONE_NUMBER"], [1067, 1093, "EMAIL_ADDRESS"]], "ms": 24.8}
+{"id": "nemotron-089e5f5daa72", "spans": [[62, 72, "DATE_TIME"], [503, 513, "DATE_TIME"], [517, 525, "DATE_TIME"], [785, 800, "IP_ADDRESS"], [821, 860, "IP_ADDRESS"], [958, 994, "PASSWORD"], [996, 1001, "PASSWORD"], [1122, 1124, "DATE_TIME"], [1136, 1144, "DATE_TIME"], [1480, 1486, "FINANCIAL"]], "ms": 62.91}
+{"id": "nemotron-b5864c0e1627", "spans": [[3, 13, "DATE_TIME"], [15, 36, "ORGANIZATION"], [219, 247, "URL"], [259, 260, "URL"], [441, 460, "DATE_TIME"], [515, 538, "EMAIL_ADDRESS"]], "ms": 10.52}
+{"id": "nemotron-d76eaf9c4d5a", "spans": [[79, 80, "FINANCIAL"], [103, 113, "US_BANK_NUMBER"], [228, 235, "DATE_TIME"], [551, 557, "DATE_TIME"], [1210, 1220, "DATE_TIME"], [1228, 1236, "DATE_TIME"], [1252, 1271, "ORGANIZATION"], [1334, 1368, "URL"]], "ms": 27.38}
+{"id": "nemotron-a0ea217e0cac", "spans": [[83, 98, "ORGANIZATION"], [131, 153, "DATE_TIME"], [160, 165, "DATE_TIME"], [537, 564, "URL"], [675, 682, "US_BANK_NUMBER"], [683, 701, "CREDIT_CARD"], [742, 752, "DATE_TIME"], [1186, 1195, "US_BANK_NUMBER"], [1806, 1816, "DATE_TIME"]], "ms": 47.37}
+{"id": "nemotron-c69532ea1016", "spans": [[13, 28, "ORGANIZATION"], [114, 133, "CREDIT_CARD"], [147, 150, "FINANCIAL"]], "ms": 3.64}
+{"id": "nemotron-7dd75c438e4a", "spans": [[48, 58, "PERSON"], [83, 93, "DATE_TIME"], [124, 135, "US_SSN"]], "ms": 9.67}
+{"id": "nemotron-af858751a724", "spans": [[156, 161, "PERSON"], [173, 182, "PERSON"], [191, 218, "EMAIL_ADDRESS"], [234, 246, "PHONE_NUMBER"], [263, 273, "DATE_TIME"], [299, 310, "US_SSN"]], "ms": 10.66}
+{"id": "nemotron-178d9d7be5e9", "spans": [[95, 105, "DATE_TIME"], [117, 130, "LOCATION"], [153, 160, "NRP"]], "ms": 5.03}
+{"id": "nemotron-d8a05116d5a6", "spans": [[24, 34, "PERSON"], [44, 54, "DATE_TIME"]], "ms": 6.61}
+{"id": "nemotron-e15d94b418c3", "spans": [[67, 78, "PERSON"], [109, 120, "PERSON"], [138, 150, "PHONE_NUMBER"], [181, 198, "LOCATION"], [230, 250, "EMAIL_ADDRESS"]], "ms": 10.64}
+{"id": "nemotron-f6b8f786e45e", "spans": [[23, 33, "DATE_TIME"], [35, 49, "LOCATION"], [105, 126, "ORGANIZATION"]], "ms": 14.27}
+{"id": "nemotron-c1a6bba60a50", "spans": [[90, 107, "CREDIT_CARD"], [132, 138, "PERSON"], [179, 189, "DATE_TIME"], [292, 309, "MAC_ADDRESS"]], "ms": 10.71}
+{"id": "nemotron-15b4e4c42b03", "spans": [[67, 98, "ORGANIZATION"], [425, 436, "US_ITIN"]], "ms": 29.79}
+{"id": "nemotron-12df3c11c117", "spans": [[57, 66, "PERSON"], [83, 95, "LOCATION"]], "ms": 14.61}
+{"id": "nemotron-7c9d46deb2e2", "spans": [[133, 140, "US_LICENSE_PLATE"], [190, 202, "ORGANIZATION"], [301, 317, "URL"]], "ms": 10.52}
+{"id": "nemotron-c8eefe87fff4", "spans": [[34, 41, "ORGANIZATION"], [43, 47, "ORGANIZATION"], [141, 148, "ORGANIZATION"], [259, 269, "DATE_TIME"], [418, 422, "PERSON"], [638, 666, "URL"], [860, 889, "EMAIL_ADDRESS"]], "ms": 25.23}
+{"id": "nemotron-e466306b2a13", "spans": [[55, 58, "DATE_TIME"], [61, 65, "DATE_TIME"], [102, 110, "LOCATION"], [112, 114, "LOCATION"], [131, 138, "PERSON"], [517, 530, "LOCATION"], [576, 588, "PHONE_NUMBER"], [621, 627, "FINANCIAL"]], "ms": 11.83}
+{"id": "nemotron-cfb1525d333c", "spans": [[180, 229, "URL"], [232, 233, "DATE_TIME"], [291, 318, "ORGANIZATION"], [391, 410, "CREDIT_CARD"]], "ms": 7.26}
+{"id": "nemotron-57c82f701247", "spans": [[85, 92, "PERSON"], [110, 116, "PERSON"], [156, 160, "FINANCIAL"], [179, 219, "TITLE"], [223, 229, "TITLE"], [865, 884, "DATE_TIME"], [939, 953, "PERSON"]], "ms": 30.28}
+{"id": "nemotron-e2f9e924f834", "spans": [[84, 104, "ORGANIZATION"], [144, 151, "PERSON"], [161, 188, "EMAIL_ADDRESS"], [203, 241, "TITLE"], [287, 297, "DATE_TIME"], [373, 392, "CREDIT_CARD"]], "ms": 24.28}
+{"id": "nemotron-bd2e8940a6d8", "spans": [[307, 326, "CREDIT_CARD"], [350, 364, "CREDIT_CARD"]], "ms": 13.07}
+{"id": "nemotron-e494d5dfc87e", "spans": [[49, 64, "PERSON"], [287, 295, "FINANCIAL"]], "ms": 7.7}
+{"id": "nemotron-cbed1e08f87a", "spans": [[42, 48, "PERSON"], [140, 151, "US_SSN"], [174, 181, "TITLE"], [261, 297, "PASSWORD"], [399, 423, "EMAIL_ADDRESS"]], "ms": 15.54}
+{"id": "nemotron-8a03d58903b6", "spans": [[33, 56, "ORGANIZATION"], [79, 84, "URL"], [187, 206, "DATE_TIME"], [436, 449, "IP_ADDRESS"], [454, 498, "IP_ADDRESS"]], "ms": 12.4}
+{"id": "nemotron-d8ab3bb05f29", "spans": [[89, 92, "US_LICENSE_PLATE"], [321, 330, "US_LICENSE_PLATE"]], "ms": 9.33}
+{"id": "nemotron-8ad7726c8141", "spans": [[57, 63, "PERSON"], [114, 124, "DATE_TIME"], [155, 161, "PERSON"], [249, 254, "DATE_TIME"]], "ms": 13.8}
+{"id": "nemotron-7e62b9781be8", "spans": [[0, 23, "ORGANIZATION"], [309, 318, "PERSON"], [364, 373, "PERSON"], [378, 410, "TITLE"], [476, 496, "EMAIL_ADDRESS"], [607, 630, "ORGANIZATION"], [749, 763, "PASSWORD"]], "ms": 12.34}
+{"id": "nemotron-6b2298adae01", "spans": [[81, 97, "PERSON"], [450, 466, "PERSON"], [554, 570, "LOCATION"], [589, 606, "MAC_ADDRESS"]], "ms": 16.86}
+{"id": "nemotron-a9c5741ed046", "spans": [[56, 66, "DATE_TIME"], [70, 103, "ORGANIZATION"], [107, 123, "LOCATION"], [172, 191, "COORDINATE"], [516, 561, "URL"], [588, 594, "FINANCIAL"]], "ms": 9.98}
+{"id": "nemotron-eaa1a42b1076", "spans": [[172, 174, "AGE"], [214, 227, "LOCATION"], [318, 328, "DATE_TIME"], [668, 675, "AGE"], [1171, 1178, "AGE"], [1204, 1217, "LOCATION"], [1544, 1554, "DATE_TIME"], [2065, 2067, "AGE"]], "ms": 36.9}
+{"id": "nemotron-3f79cf977578", "spans": [[84, 110, "LOCATION"], [142, 148, "PERSON"], [163, 175, "PHONE_NUMBER"], [183, 203, "EMAIL_ADDRESS"], [469, 474, "LOCATION"]], "ms": 11.65}
+{"id": "nemotron-199a6e62b525", "spans": [[58, 76, "ORGANIZATION"], [216, 230, "LOCATION"]], "ms": 28.71}
+{"id": "nemotron-f2a71aa0945a", "spans": [[46, 65, "URL"], [217, 255, "COORDINATE"], [286, 305, "LOCATION"], [329, 343, "DATE_TIME"], [918, 937, "DATE_TIME"], [1186, 1188, "AGE"]], "ms": 33.66}
+{"id": "nemotron-8ac91683fb25", "spans": [[83, 94, "DATE_TIME"], [156, 161, "URL"], [164, 169, "URL"], [387, 403, "EMAIL_ADDRESS"], [431, 441, "DATE_TIME"]], "ms": 8.17}
+{"id": "nemotron-58d1756c4c87", "spans": [[25, 31, "DATE_TIME"], [140, 167, "URL"], [398, 407, "DATE_TIME"], [694, 704, "DATE_TIME"], [988, 991, "DATE_TIME"], [997, 1000, "DATE_TIME"], [1126, 1132, "FINANCIAL"]], "ms": 30.47}
+{"id": "nemotron-80ad2919ba48", "spans": [[23, 43, "DATE_TIME"], [75, 101, "ORGANIZATION"], [270, 291, "EMAIL_ADDRESS"], [336, 356, "NRP"], [464, 485, "PASSWORD"]], "ms": 10.25}
+{"id": "nemotron-984001b9e25b", "spans": [[23, 39, "ORGANIZATION"], [157, 169, "LOCATION"], [424, 456, "URL"], [496, 512, "ORGANIZATION"], [694, 700, "LOCATION"], [875, 891, "ORGANIZATION"]], "ms": 33.95}
+{"id": "nemotron-92f390a47220", "spans": [[28, 40, "PERSON"], [106, 108, "LOCATION"], [129, 143, "LOCATION"], [1123, 1126, "ORGANIZATION"], [1139, 1147, "ORGANIZATION"], [1439, 1453, "LOCATION"], [1751, 1763, "PHONE_NUMBER"]], "ms": 33.42}
+{"id": "nemotron-5645a68a0e4e", "spans": [[5, 13, "DATE_TIME"], [88, 96, "DATE_TIME"], [184, 194, "ORGANIZATION"], [223, 231, "DATE_TIME"], [476, 481, "DATE_TIME"], [575, 595, "ORGANIZATION"], [614, 616, "DATE_TIME"], [699, 718, "DATE_TIME"]], "ms": 17.85}
+{"id": "nemotron-e76d83afd563", "spans": [[3, 16, "PERSON"], [69, 79, "DATE_TIME"], [105, 116, "LOCATION"], [127, 136, "LOCATION"], [408, 410, "DATE_TIME"]], "ms": 8.08}
+{"id": "nemotron-7db8e635d312", "spans": [[108, 113, "PERSON"], [131, 136, "PERSON"], [150, 173, "EMAIL_ADDRESS"]], "ms": 9.51}
+{"id": "nemotron-e2869ae46831", "spans": [[47, 69, "ORGANIZATION"], [149, 171, "ORGANIZATION"], [531, 553, "ORGANIZATION"], [816, 838, "ORGANIZATION"], [1047, 1064, "DATE_TIME"], [1066, 1088, "ORGANIZATION"], [1772, 1794, "ORGANIZATION"]], "ms": 26.47}
+{"id": "nemotron-26d6ab0e702b", "spans": [[194, 196, "PHONE_NUMBER"], [439, 444, "DATE_TIME"], [891, 909, "EMAIL_ADDRESS"], [1190, 1210, "COORDINATE"], [1713, 1725, "PHONE_NUMBER"], [1752, 1770, "EMAIL_ADDRESS"], [1791, 1811, "COORDINATE"]], "ms": 39.51}
+{"id": "nemotron-f391a762f949", "spans": [[0, 30, "ORGANIZATION"], [216, 237, "URL"], [781, 803, "TITLE"], [1011, 1015, "FINANCIAL"]], "ms": 21.16}
+{"id": "nemotron-cc953a52f6c7", "spans": [[160, 170, "DATE_TIME"], [259, 266, "TITLE"], [312, 319, "NRP"], [2147, 2152, "URL"]], "ms": 51.39}
+{"id": "nemotron-b430a7cbec2b", "spans": [[91, 99, "PERSON"], [111, 117, "PERSON"], [125, 146, "EMAIL_ADDRESS"], [251, 259, "PERSON"], [510, 520, "DATE_TIME"], [554, 564, "DATE_TIME"], [595, 605, "DATE_TIME"]], "ms": 68.77}
+{"id": "nemotron-25dfce76b5eb", "spans": [[822, 849, "ORGANIZATION"], [853, 865, "PHONE_NUMBER"], [876, 893, "EMAIL_ADDRESS"], [906, 923, "LOCATION"], [941, 948, "NRP"]], "ms": 26.06}
+{"id": "nemotron-3566bd3b4cfc", "spans": [[141, 147, "PERSON"], [199, 216, "PERSON"], [251, 263, "IP_ADDRESS"], [356, 368, "PASSWORD"], [504, 579, "PASSWORD"]], "ms": 43.96}
+{"id": "nemotron-5845d006c9ba", "spans": [[150, 166, "COORDINATE"], [337, 355, "LOCATION"], [639, 649, "DATE_TIME"], [1137, 1173, "URL"], [1243, 1248, "DATE_TIME"]], "ms": 28.66}
+{"id": "nemotron-52428a7b35c0", "spans": [[66, 86, "ORGANIZATION"], [193, 251, "URL"], [378, 398, "EMAIL_ADDRESS"], [668, 680, "PHONE_NUMBER"], [902, 922, "ORGANIZATION"]], "ms": 19.02}
+{"id": "nemotron-76ed6bf640ff", "spans": [[0, 21, "ORGANIZATION"], [83, 88, "URL"], [92, 102, "URL"], [145, 160, "DATE_TIME"], [178, 186, "DATE_TIME"], [273, 293, "DATE_TIME"], [362, 387, "EMAIL_ADDRESS"], [455, 468, "CREDIT_CARD"], [594, 613, "DATE_TIME"]], "ms": 11.2}
+{"id": "nemotron-19ced186ba3b", "spans": [[977, 989, "PHONE_NUMBER"], [1733, 1739, "DATE_TIME"], [1760, 1787, "URL"]], "ms": 39.25}

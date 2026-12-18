@@ -1,0 +1,1000 @@
+{"id": "nemotron-ebd01589fd75", "spans": [], "ms": 0.27}
+{"id": "nemotron-db716ae2c78f", "spans": [], "ms": 0.14}
+{"id": "nemotron-bde4585a9dea", "spans": [], "ms": 0.13}
+{"id": "nemotron-55438376d6b0", "spans": [], "ms": 0.08}
+{"id": "nemotron-3e3f8e5a1e06", "spans": [[85, 104, "email"]], "ms": 0.21}
+{"id": "nemotron-9181f53eb3f3", "spans": [[104, 115, "social_security_number"]], "ms": 0.24}
+{"id": "nemotron-05744eeb0a08", "spans": [], "ms": 0.08}
+{"id": "nemotron-28421c6a3ff0", "spans": [[205, 215, "phone"]], "ms": 0.08}
+{"id": "nemotron-91060f2d1fab", "spans": [], "ms": 0.07}
+{"id": "nemotron-3d3e6147005c", "spans": [[159, 170, "social_security_number"], [252, 262, "phone"]], "ms": 0.1}
+{"id": "nemotron-db462f03d2a5", "spans": [], "ms": 0.17}
+{"id": "nemotron-c29847f3ea1f", "spans": [[207, 218, "social_security_number"]], "ms": 0.12}
+{"id": "nemotron-65ce4f25738f", "spans": [[104, 115, "social_security_number"], [213, 240, "email"]], "ms": 0.1}
+{"id": "nemotron-1214a8a775d7", "spans": [[385, 479, "url"]], "ms": 0.12}
+{"id": "nemotron-16c97912f841", "spans": [], "ms": 0.13}
+{"id": "nemotron-19c97a077969", "spans": [], "ms": 0.23}
+{"id": "nemotron-a66998681d81", "spans": [[358, 368, "phone"], [615, 625, "phone"]], "ms": 0.23}
+{"id": "nemotron-eb8733ff06d9", "spans": [[166, 178, "phone"], [188, 208, "email"], [295, 328, "url"]], "ms": 0.11}
+{"id": "nemotron-55e27db1144e", "spans": [], "ms": 0.1}
+{"id": "nemotron-412e61065c87", "spans": [[116, 174, "url"], [254, 266, "phone"], [274, 300, "email"]], "ms": 0.27}
+{"id": "nemotron-176ebbc41ad4", "spans": [[814, 825, "social_security_number"]], "ms": 0.27}
+{"id": "nemotron-8819a31fde2a", "spans": [[99, 146, "url"], [351, 363, "email"]], "ms": 0.14}
+{"id": "nemotron-d78b185b9aaa", "spans": [[176, 188, "phone"]], "ms": 0.09}
+{"id": "nemotron-c7a41c8ef41b", "spans": [[248, 259, "social_security_number"]], "ms": 0.12}
+{"id": "nemotron-182da25c0573", "spans": [], "ms": 0.2}
+{"id": "nemotron-1fc2b7f98c75", "spans": [], "ms": 0.09}
+{"id": "nemotron-71dfa7019c12", "spans": [], "ms": 0.09}
+{"id": "nemotron-309059894d13", "spans": [[636, 655, "email"]], "ms": 0.23}
+{"id": "nemotron-d9bb6eac69f2", "spans": [], "ms": 0.27}
+{"id": "nemotron-dd41dc0342dd", "spans": [], "ms": 0.08}
+{"id": "nemotron-17276297f353", "spans": [], "ms": 0.09}
+{"id": "nemotron-c18b4ae5c7d4", "spans": [[138, 168, "email"]], "ms": 0.11}
+{"id": "nemotron-81601f5b7013", "spans": [[664, 686, "email"], [785, 797, "phone"]], "ms": 0.17}
+{"id": "nemotron-7333a52ab6c6", "spans": [[245, 301, "url"]], "ms": 0.47}
+{"id": "nemotron-f23d1f9e2f62", "spans": [], "ms": 0.15}
+{"id": "nemotron-10c47784f85c", "spans": [[394, 436, "url"], [449, 461, "phone"]], "ms": 0.15}
+{"id": "nemotron-24ad19b70a0f", "spans": [], "ms": 0.39}
+{"id": "nemotron-b750573feb60", "spans": [], "ms": 0.16}
+{"id": "nemotron-96bd97e97690", "spans": [], "ms": 0.15}
+{"id": "nemotron-0f95188b0b26", "spans": [], "ms": 0.16}
+{"id": "nemotron-618e7ed00b7f", "spans": [[275, 380, "url"]], "ms": 0.1}
+{"id": "nemotron-bd532dffa4a0", "spans": [[304, 328, "email"], [347, 359, "phone"], [494, 512, "url"]], "ms": 0.35}
+{"id": "nemotron-65d858ec97a6", "spans": [], "ms": 0.14}
+{"id": "nemotron-11e50d5fe6c3", "spans": [], "ms": 0.15}
+{"id": "nemotron-0a415c7b971d", "spans": [], "ms": 0.21}
+{"id": "nemotron-c26cfb3e783a", "spans": [], "ms": 0.06}
+{"id": "nemotron-16e4a0fa6e32", "spans": [[678, 690, "phone"], [700, 715, "email"], [760, 772, "phone"], [786, 801, "email"]], "ms": 0.18}
+{"id": "nemotron-9179275a5615", "spans": [[113, 125, "phone"], [133, 157, "email"]], "ms": 0.19}
+{"id": "nemotron-7466237fe445", "spans": [[67, 78, "social_security_number"], [599, 611, "phone"]], "ms": 0.16}
+{"id": "nemotron-0e0b2612b967", "spans": [], "ms": 0.17}
+{"id": "nemotron-b3b547e4a200", "spans": [], "ms": 0.12}
+{"id": "nemotron-386b429c7c10", "spans": [[182, 232, "url"]], "ms": 0.22}
+{"id": "nemotron-dad74b72c01b", "spans": [], "ms": 0.18}
+{"id": "nemotron-c9d7039c458c", "spans": [], "ms": 0.36}
+{"id": "nemotron-880ad92f659d", "spans": [[355, 365, "phone"]], "ms": 0.22}
+{"id": "nemotron-d9771b676af3", "spans": [], "ms": 0.11}
+{"id": "nemotron-dfb4c16ed5a6", "spans": [[247, 269, "unknown"], [363, 401, "url"]], "ms": 0.18}
+{"id": "nemotron-e62dd241eb8b", "spans": [], "ms": 0.25}
+{"id": "nemotron-ea0aa01e00d2", "spans": [[75, 102, "email"]], "ms": 0.16}
+{"id": "nemotron-c2448b23edaa", "spans": [[119, 206, "url"], [883, 893, "phone"], [1181, 1200, "unknown"]], "ms": 0.22}
+{"id": "nemotron-181c5d1045a6", "spans": [], "ms": 0.1}
+{"id": "nemotron-96812e1ced13", "spans": [], "ms": 0.19}
+{"id": "nemotron-327e53134128", "spans": [], "ms": 0.32}
+{"id": "nemotron-4e579196447b", "spans": [[695, 745, "url"]], "ms": 0.12}
+{"id": "nemotron-0cd060eecc53", "spans": [], "ms": 0.33}
+{"id": "nemotron-c3554fb5eeef", "spans": [[180, 191, "social_security_number"], [219, 242, "email"]], "ms": 0.22}
+{"id": "nemotron-02287f050c43", "spans": [], "ms": 0.32}
+{"id": "nemotron-c8bb9418c598", "spans": [], "ms": 0.22}
+{"id": "nemotron-8a5283153594", "spans": [], "ms": 0.22}
+{"id": "nemotron-c89ce67aaf4e", "spans": [], "ms": 0.09}
+{"id": "nemotron-c9451199caed", "spans": [[261, 341, "url"], [767, 789, "email"]], "ms": 0.19}
+{"id": "nemotron-339d36592073", "spans": [], "ms": 0.11}
+{"id": "nemotron-3398749495e3", "spans": [], "ms": 0.15}
+{"id": "nemotron-255d4da2aa65", "spans": [[214, 242, "url"]], "ms": 0.22}
+{"id": "nemotron-3b72836091d4", "spans": [], "ms": 0.15}
+{"id": "nemotron-f006e16fe20f", "spans": [], "ms": 0.14}
+{"id": "nemotron-41f2f9f2de9e", "spans": [], "ms": 0.15}
+{"id": "nemotron-6eba0bf85fa3", "spans": [[205, 216, "social_security_number"]], "ms": 0.1}
+{"id": "nemotron-2aff10775aa2", "spans": [[176, 230, "url"]], "ms": 0.19}
+{"id": "nemotron-29d61889dcb9", "spans": [[36, 96, "url"]], "ms": 0.16}
+{"id": "nemotron-bb5afa55ecc9", "spans": [], "ms": 0.34}
+{"id": "nemotron-eab491119b71", "spans": [], "ms": 0.38}
+{"id": "nemotron-866a1b1ee4c8", "spans": [[94, 106, "phone"], [120, 148, "email"], [189, 241, "url"], [419, 431, "phone"]], "ms": 0.17}
+{"id": "nemotron-56e0c0ce6f36", "spans": [], "ms": 0.06}
+{"id": "nemotron-f135c3c8d94f", "spans": [[395, 423, "email"], [470, 482, "phone"]], "ms": 0.23}
+{"id": "nemotron-a43ab215c0cb", "spans": [[368, 382, "email"]], "ms": 0.19}
+{"id": "nemotron-89fb5fd372d6", "spans": [[518, 542, "email"], [561, 579, "unknown"]], "ms": 0.18}
+{"id": "nemotron-508654010c36", "spans": [[266, 294, "email"], [499, 510, "social_security_number"]], "ms": 0.11}
+{"id": "nemotron-b1d014b75aca", "spans": [[628, 722, "url"]], "ms": 0.33}
+{"id": "nemotron-e6029665cd4f", "spans": [[414, 439, "email"], [456, 477, "unknown"]], "ms": 0.2}
+{"id": "nemotron-12cb42ee18b4", "spans": [[194, 206, "phone"]], "ms": 0.28}
+{"id": "nemotron-b8a8cffb4ad5", "spans": [[356, 378, "email"]], "ms": 0.36}
+{"id": "nemotron-3d557ef60088", "spans": [[342, 389, "url"]], "ms": 0.1}
+{"id": "nemotron-56d78a7582d4", "spans": [], "ms": 0.14}
+{"id": "nemotron-fe657ea3637b", "spans": [[587, 646, "url"], [667, 679, "phone"], [696, 717, "email"]], "ms": 0.23}
+{"id": "nemotron-1dc91a0f6765", "spans": [[399, 411, "phone"], [428, 449, "email"]], "ms": 0.14}
+{"id": "nemotron-f55a0b603457", "spans": [[177, 189, "phone"], [214, 235, "email"]], "ms": 0.24}
+{"id": "nemotron-a6b1b1d5d768", "spans": [], "ms": 0.07}
+{"id": "nemotron-3e2e180ceae0", "spans": [], "ms": 0.35}
+{"id": "nemotron-26415ba38ddb", "spans": [], "ms": 0.73}
+{"id": "nemotron-3461a0d518e1", "spans": [[303, 347, "url"]], "ms": 0.38}
+{"id": "nemotron-a6d3b30f3a2f", "spans": [[66, 77, "social_security_number"]], "ms": 0.18}
+{"id": "nemotron-a8ab37b38a5f", "spans": [], "ms": 0.92}
+{"id": "nemotron-14820489e76a", "spans": [], "ms": 0.11}
+{"id": "nemotron-7d77541f17ef", "spans": [[163, 230, "url"], [296, 314, "email"]], "ms": 0.16}
+{"id": "nemotron-4114605c092f", "spans": [[107, 118, "social_security_number"]], "ms": 0.09}
+{"id": "nemotron-11ec139f7711", "spans": [], "ms": 0.08}
+{"id": "nemotron-5d37092f19d2", "spans": [[78, 89, "social_security_number"]], "ms": 0.13}
+{"id": "nemotron-7ef4c64451ed", "spans": [[211, 222, "social_security_number"]], "ms": 0.12}
+{"id": "nemotron-58d569192770", "spans": [[236, 274, "url"], [321, 337, "email"]], "ms": 0.19}
+{"id": "nemotron-7abe81cbd752", "spans": [[559, 630, "url"]], "ms": 0.14}
+{"id": "nemotron-5800eeaf7657", "spans": [[137, 149, "phone"], [157, 178, "email"]], "ms": 0.17}
+{"id": "nemotron-b49c156c81b4", "spans": [], "ms": 0.23}
+{"id": "nemotron-5aea2092a6e7", "spans": [[250, 274, "email"]], "ms": 0.13}
+{"id": "nemotron-5820688265b8", "spans": [], "ms": 0.08}
+{"id": "nemotron-7c90b4cb2cdd", "spans": [[139, 204, "url"]], "ms": 0.3}
+{"id": "nemotron-92ef442a2992", "spans": [[271, 372, "url"], [409, 419, "phone"]], "ms": 0.14}
+{"id": "nemotron-658e8e9de3de", "spans": [[883, 980, "url"], [1113, 1125, "phone"], [1142, 1163, "email"]], "ms": 0.32}
+{"id": "nemotron-3018700efd38", "spans": [], "ms": 0.05}
+{"id": "nemotron-711e717b78b8", "spans": [[140, 171, "email"]], "ms": 0.1}
+{"id": "nemotron-b23da0d38040", "spans": [[171, 190, "unknown"]], "ms": 0.16}
+{"id": "nemotron-12910aa433dc", "spans": [[300, 327, "email"]], "ms": 0.2}
+{"id": "nemotron-e1e95ae12f8d", "spans": [[21, 72, "url"], [293, 317, "email"]], "ms": 0.13}
+{"id": "nemotron-237a73a62667", "spans": [[183, 221, "url"], [312, 330, "email"]], "ms": 0.21}
+{"id": "nemotron-90b07ab34786", "spans": [[163, 181, "email"], [196, 208, "phone"]], "ms": 0.15}
+{"id": "nemotron-56774da50815", "spans": [[185, 233, "url"]], "ms": 0.11}
+{"id": "nemotron-ba991857bd17", "spans": [[131, 154, "email"]], "ms": 0.19}
+{"id": "nemotron-c3b16a974e5c", "spans": [[284, 295, "social_security_number"]], "ms": 0.2}
+{"id": "nemotron-3f578a45180f", "spans": [[184, 218, "url"]], "ms": 0.2}
+{"id": "nemotron-6fc849a1ec6f", "spans": [], "ms": 0.09}
+{"id": "nemotron-03d696a30dd3", "spans": [], "ms": 0.21}
+{"id": "nemotron-9328b235f621", "spans": [[193, 205, "phone"], [526, 538, "phone"]], "ms": 0.34}
+{"id": "nemotron-75e761101e56", "spans": [], "ms": 0.12}
+{"id": "nemotron-21b6082cc65a", "spans": [[493, 510, "url"]], "ms": 0.19}
+{"id": "nemotron-992069b34b6f", "spans": [], "ms": 0.09}
+{"id": "nemotron-1bcfd8e8025c", "spans": [[494, 513, "email"], [601, 611, "phone"]], "ms": 0.28}
+{"id": "nemotron-db8030031363", "spans": [[173, 193, "email"]], "ms": 0.17}
+{"id": "nemotron-8ff29ce04139", "spans": [], "ms": 0.16}
+{"id": "nemotron-ff1ed4ec68df", "spans": [[174, 192, "email"]], "ms": 0.12}
+{"id": "nemotron-04b5a9c07398", "spans": [[118, 159, "url"]], "ms": 0.18}
+{"id": "nemotron-09626756d82c", "spans": [], "ms": 0.09}
+{"id": "nemotron-bff5f7faa971", "spans": [], "ms": 0.17}
+{"id": "nemotron-603abb27e875", "spans": [], "ms": 0.11}
+{"id": "nemotron-c0493a4055e8", "spans": [], "ms": 0.34}
+{"id": "nemotron-065be0c86887", "spans": [[140, 152, "phone"]], "ms": 0.09}
+{"id": "nemotron-6c5413856e7d", "spans": [[165, 176, "social_security_number"], [886, 897, "social_security_number"]], "ms": 0.19}
+{"id": "nemotron-f4b61a575ad4", "spans": [], "ms": 0.26}
+{"id": "nemotron-3ec50a141bb8", "spans": [[297, 309, "phone"], [326, 349, "email"], [662, 711, "url"]], "ms": 0.19}
+{"id": "nemotron-7fb659eb8f8a", "spans": [[404, 425, "email"]], "ms": 0.14}
+{"id": "nemotron-dabba2b18595", "spans": [], "ms": 0.26}
+{"id": "nemotron-e29e3e460a80", "spans": [[163, 183, "email"], [195, 207, "phone"], [693, 709, "email"], [725, 737, "phone"]], "ms": 0.21}
+{"id": "nemotron-92d7dae844fc", "spans": [], "ms": 0.3}
+{"id": "nemotron-8bb603671aac", "spans": [[137, 153, "email"], [170, 182, "phone"]], "ms": 0.16}
+{"id": "nemotron-18d75a136dbf", "spans": [], "ms": 0.26}
+{"id": "nemotron-ea6dc0c5b243", "spans": [[487, 512, "email"]], "ms": 0.22}
+{"id": "nemotron-fc067d66ae51", "spans": [[189, 200, "social_security_number"], [549, 560, "social_security_number"]], "ms": 0.24}
+{"id": "nemotron-9290c4607931", "spans": [[170, 182, "phone"], [190, 213, "email"]], "ms": 0.14}
+{"id": "nemotron-280a930c860d", "spans": [[339, 359, "email"]], "ms": 0.13}
+{"id": "nemotron-a5193c101519", "spans": [[195, 211, "url"]], "ms": 0.12}
+{"id": "nemotron-c1d46e029000", "spans": [[103, 114, "social_security_number"], [131, 143, "phone"], [437, 447, "phone"]], "ms": 0.16}
+{"id": "nemotron-0716f7644789", "spans": [[389, 424, "url"]], "ms": 0.13}
+{"id": "nemotron-cc01806e9535", "spans": [[444, 456, "phone"]], "ms": 0.25}
+{"id": "nemotron-0b21ff081120", "spans": [[99, 111, "phone"], [164, 176, "phone"]], "ms": 0.91}
+{"id": "nemotron-fe6b98160960", "spans": [[230, 258, "email"]], "ms": 0.99}
+{"id": "nemotron-738bc5115907", "spans": [[206, 222, "url"]], "ms": 0.63}
+{"id": "nemotron-95edd74a4f01", "spans": [[837, 854, "email"]], "ms": 0.95}
+{"id": "nemotron-a828c14ce7d3", "spans": [[838, 860, "email"]], "ms": 1.85}
+{"id": "nemotron-88e4d6d19117", "spans": [[187, 199, "phone"]], "ms": 1.02}
+{"id": "nemotron-f4d97caed3db", "spans": [[201, 276, "url"], [492, 520, "email"]], "ms": 0.31}
+{"id": "nemotron-9128d50515c0", "spans": [[247, 258, "social_security_number"], [1015, 1027, "phone"]], "ms": 1.43}
+{"id": "nemotron-df0c538c66bb", "spans": [[357, 369, "phone"], [471, 482, "social_security_number"]], "ms": 0.72}
+{"id": "nemotron-f278e42694f0", "spans": [], "ms": 0.37}
+{"id": "nemotron-579ddf190159", "spans": [[478, 490, "phone"], [665, 677, "phone"]], "ms": 0.62}
+{"id": "nemotron-eb3a14e152d5", "spans": [[358, 388, "url"], [920, 945, "email"]], "ms": 0.2}
+{"id": "nemotron-5737a7ea21a5", "spans": [[109, 120, "social_security_number"], [154, 170, "email"], [185, 197, "phone"]], "ms": 0.25}
+{"id": "nemotron-27dd3de39e65", "spans": [], "ms": 2.18}
+{"id": "nemotron-42516e250390", "spans": [[779, 842, "url"]], "ms": 0.38}
+{"id": "nemotron-1edd8ffdd57f", "spans": [[224, 237, "phone"], [826, 839, "phone"]], "ms": 0.35}
+{"id": "nemotron-b94a58fcfb22", "spans": [], "ms": 1.53}
+{"id": "nemotron-006a250dfe7b", "spans": [], "ms": 0.41}
+{"id": "nemotron-66a9a2387c6b", "spans": [[292, 307, "url"]], "ms": 0.55}
+{"id": "nemotron-c3066c6dd765", "spans": [], "ms": 0.48}
+{"id": "nemotron-91733d9972ce", "spans": [[86, 108, "email"], [129, 141, "phone"], [247, 339, "url"], [531, 542, "social_security_number"]], "ms": 0.48}
+{"id": "nemotron-5977ed989269", "spans": [], "ms": 0.74}
+{"id": "nemotron-ee760864fb9b", "spans": [[550, 571, "email"]], "ms": 0.44}
+{"id": "nemotron-4da478b6fa91", "spans": [[574, 620, "url"], [1087, 1105, "email"]], "ms": 0.31}
+{"id": "nemotron-90912d07819b", "spans": [[270, 282, "phone"], [413, 439, "email"], [520, 532, "phone"]], "ms": 0.37}
+{"id": "nemotron-0cb06715560a", "spans": [[493, 505, "email"], [527, 543, "email"]], "ms": 0.19}
+{"id": "nemotron-f6233ed3ddcc", "spans": [[85, 96, "social_security_number"], [226, 238, "phone"]], "ms": 0.44}
+{"id": "nemotron-f7ffa7888d2d", "spans": [[817, 828, "social_security_number"]], "ms": 0.47}
+{"id": "nemotron-997aead7f98c", "spans": [], "ms": 0.18}
+{"id": "nemotron-28e8566286d2", "spans": [[169, 195, "email"]], "ms": 0.09}
+{"id": "nemotron-47261b197e48", "spans": [[143, 154, "social_security_number"], [287, 297, "phone"]], "ms": 0.18}
+{"id": "nemotron-26ba4c1235eb", "spans": [], "ms": 0.71}
+{"id": "nemotron-3db52abb5361", "spans": [], "ms": 0.27}
+{"id": "nemotron-3459d00910c6", "spans": [], "ms": 0.47}
+{"id": "nemotron-c8b2c2c00332", "spans": [[270, 304, "url"]], "ms": 0.75}
+{"id": "nemotron-00458b270914", "spans": [], "ms": 0.48}
+{"id": "nemotron-23b7e26abec3", "spans": [[211, 239, "email"], [254, 266, "phone"]], "ms": 0.53}
+{"id": "nemotron-9cd54625bc14", "spans": [], "ms": 0.1}
+{"id": "nemotron-dbf731e3412d", "spans": [[588, 616, "email"]], "ms": 0.28}
+{"id": "nemotron-1963e37cea50", "spans": [[270, 281, "social_security_number"], [436, 448, "phone"], [469, 497, "email"]], "ms": 0.56}
+{"id": "nemotron-f6859d42e100", "spans": [], "ms": 0.14}
+{"id": "nemotron-e827cfe92556", "spans": [[247, 268, "email"], [677, 688, "social_security_number"]], "ms": 0.27}
+{"id": "nemotron-fda2247e8d3b", "spans": [], "ms": 0.26}
+{"id": "nemotron-c458dae96cce", "spans": [[473, 543, "url"]], "ms": 0.19}
+{"id": "nemotron-a8c7f930f6dc", "spans": [], "ms": 0.07}
+{"id": "nemotron-5437e6de8cb9", "spans": [[163, 174, "social_security_number"], [378, 389, "social_security_number"]], "ms": 0.26}
+{"id": "nemotron-e05310f4193c", "spans": [[101, 126, "email"], [296, 338, "url"], [576, 588, "phone"]], "ms": 0.25}
+{"id": "nemotron-e88481c4b223", "spans": [], "ms": 0.14}
+{"id": "nemotron-18632692c45c", "spans": [[634, 653, "email"]], "ms": 0.19}
+{"id": "nemotron-9d88f533e3e1", "spans": [[543, 593, "url"], [774, 790, "email"]], "ms": 0.35}
+{"id": "nemotron-d48e584884bd", "spans": [[147, 203, "url"], [465, 492, "email"]], "ms": 0.57}
+{"id": "nemotron-9a4e7e98daab", "spans": [], "ms": 0.23}
+{"id": "nemotron-65bfb7501ac4", "spans": [[543, 571, "email"]], "ms": 0.5}
+{"id": "nemotron-ae2c2546886c", "spans": [[317, 366, "url"], [826, 851, "email"], [1374, 1385, "social_security_number"]], "ms": 0.27}
+{"id": "nemotron-ffdfb15aada0", "spans": [[666, 724, "url"]], "ms": 0.15}
+{"id": "nemotron-e99d44009497", "spans": [], "ms": 0.21}
+{"id": "nemotron-dcb9dbaefe60", "spans": [[170, 180, "phone"], [316, 326, "phone"], [467, 477, "phone"]], "ms": 0.45}
+{"id": "nemotron-d4ba70866217", "spans": [[462, 524, "url"], [1968, 1980, "phone"]], "ms": 0.54}
+{"id": "nemotron-891e7263e8eb", "spans": [[1096, 1118, "email"]], "ms": 0.41}
+{"id": "nemotron-26aae84f0d31", "spans": [], "ms": 0.31}
+{"id": "nemotron-2429197e4c0d", "spans": [[93, 114, "email"]], "ms": 0.27}
+{"id": "nemotron-3c57629357ad", "spans": [], "ms": 0.12}
+{"id": "nemotron-517bfdd7fb11", "spans": [[199, 211, "phone"], [259, 334, "url"]], "ms": 0.29}
+{"id": "nemotron-08bd1d1d3b70", "spans": [[222, 237, "email"]], "ms": 0.38}
+{"id": "nemotron-5f3cb1995f2b", "spans": [[2095, 2123, "url"], [2609, 2628, "email"]], "ms": 0.39}
+{"id": "nemotron-5a72a283aa35", "spans": [[225, 239, "phone"], [264, 290, "email"]], "ms": 0.37}
+{"id": "nemotron-7a1be15d4197", "spans": [[205, 230, "email"], [246, 258, "phone"], [272, 284, "phone"]], "ms": 0.16}
+{"id": "nemotron-497f1a18b416", "spans": [], "ms": 0.25}
+{"id": "nemotron-140e8adc94f4", "spans": [], "ms": 0.4}
+{"id": "nemotron-fe83ef3d9aaa", "spans": [], "ms": 0.41}
+{"id": "nemotron-0b7684c53c83", "spans": [[118, 130, "phone"], [175, 196, "email"], [232, 253, "email"], [270, 282, "phone"]], "ms": 0.22}
+{"id": "nemotron-d98ec0cf5f6b", "spans": [[397, 409, "phone"]], "ms": 0.34}
+{"id": "nemotron-46ea9e1e1b43", "spans": [], "ms": 0.96}
+{"id": "nemotron-bf3c1bdc012e", "spans": [[418, 518, "url"], [825, 835, "phone"]], "ms": 0.21}
+{"id": "nemotron-8ebcaba3e8c6", "spans": [[185, 202, "email"]], "ms": 0.34}
+{"id": "nemotron-3a8c9183c4b3", "spans": [[747, 769, "url"]], "ms": 0.3}
+{"id": "nemotron-991679e72fa3", "spans": [], "ms": 0.11}
+{"id": "nemotron-4b20520e1898", "spans": [[343, 355, "phone"]], "ms": 0.16}
+{"id": "nemotron-374b15085626", "spans": [[227, 293, "url"], [440, 454, "phone"], [1544, 1569, "email"]], "ms": 0.4}
+{"id": "nemotron-f8830680ed7b", "spans": [[624, 636, "phone"], [669, 812, "url"]], "ms": 0.43}
+{"id": "nemotron-af2058d7951d", "spans": [[145, 164, "url"], [396, 419, "email"], [451, 463, "phone"]], "ms": 0.12}
+{"id": "nemotron-348aaf1e9a47", "spans": [[81, 91, "phone"]], "ms": 0.39}
+{"id": "nemotron-da53969d164e", "spans": [[2642, 2654, "email"], [2687, 2699, "phone"]], "ms": 0.67}
+{"id": "nemotron-8ae745a3eed6", "spans": [[136, 155, "email"], [162, 183, "unknown"]], "ms": 0.25}
+{"id": "nemotron-eb64b7b05870", "spans": [[194, 279, "url"]], "ms": 0.35}
+{"id": "nemotron-0c0c2ca3d6d8", "spans": [[788, 800, "phone"], [817, 841, "email"]], "ms": 0.24}
+{"id": "nemotron-dde3b7f1a9c4", "spans": [], "ms": 0.69}
+{"id": "nemotron-f46a8d0f8ea9", "spans": [], "ms": 0.25}
+{"id": "nemotron-778c0ec00e04", "spans": [[1077, 1089, "phone"], [1099, 1116, "email"]], "ms": 1.7}
+{"id": "nemotron-629d79041626", "spans": [[120, 174, "url"], [432, 446, "phone"]], "ms": 0.17}
+{"id": "nemotron-5c2850221e47", "spans": [[164, 175, "social_security_number"], [189, 211, "email"], [232, 244, "phone"], [365, 376, "social_security_number"], [508, 530, "email"], [757, 768, "social_security_number"], [1015, 1027, "phone"], [1259, 1270, "social_security_number"]], "ms": 0.5}
+{"id": "nemotron-a286069e0f2e", "spans": [], "ms": 0.3}
+{"id": "nemotron-c33412c05dcb", "spans": [[129, 140, "phone"], [177, 201, "email"]], "ms": 0.38}
+{"id": "nemotron-0568d1b47211", "spans": [[132, 157, "email"]], "ms": 0.58}
+{"id": "nemotron-610d353dd0a4", "spans": [[388, 400, "phone"], [417, 435, "email"]], "ms": 0.2}
+{"id": "nemotron-49e9967e7152", "spans": [[924, 974, "url"]], "ms": 0.38}
+{"id": "nemotron-d81871bcb1fb", "spans": [[445, 456, "social_security_number"]], "ms": 0.39}
+{"id": "nemotron-966aebcfab26", "spans": [[301, 366, "url"]], "ms": 0.14}
+{"id": "nemotron-26351b956287", "spans": [[782, 798, "url"]], "ms": 0.26}
+{"id": "nemotron-3c17d16abca3", "spans": [[144, 234, "url"]], "ms": 0.15}
+{"id": "nemotron-9da41bf24df5", "spans": [[447, 470, "email"], [477, 498, "unknown"]], "ms": 0.31}
+{"id": "nemotron-5d400f71107d", "spans": [[1664, 1696, "url"], [1714, 1735, "email"], [1762, 1783, "unknown"]], "ms": 0.41}
+{"id": "nemotron-070a0bd4fe9f", "spans": [[121, 133, "phone"], [147, 168, "email"], [941, 953, "phone"], [964, 985, "email"]], "ms": 0.28}
+{"id": "nemotron-3714f89a4338", "spans": [[583, 595, "phone"], [603, 625, "email"]], "ms": 0.25}
+{"id": "nemotron-9191ae217e88", "spans": [], "ms": 0.43}
+{"id": "nemotron-fbca93ea3327", "spans": [[353, 377, "email"], [539, 608, "url"]], "ms": 0.45}
+{"id": "nemotron-f4a3529b950a", "spans": [[154, 180, "email"]], "ms": 0.3}
+{"id": "nemotron-9e41db159b2e", "spans": [[128, 191, "url"], [807, 819, "phone"]], "ms": 0.2}
+{"id": "nemotron-ba68171ab1b2", "spans": [], "ms": 0.12}
+{"id": "nemotron-8e762ee937de", "spans": [[285, 310, "email"]], "ms": 0.19}
+{"id": "nemotron-e6d32202c041", "spans": [[351, 369, "email"]], "ms": 0.42}
+{"id": "nemotron-3d5713559811", "spans": [], "ms": 0.33}
+{"id": "nemotron-d22298b4ac25", "spans": [[40, 51, "social_security_number"], [103, 115, "phone"], [133, 154, "email"]], "ms": 0.29}
+{"id": "nemotron-4fbb22818bb9", "spans": [[106, 118, "phone"]], "ms": 0.29}
+{"id": "nemotron-655c633b926f", "spans": [[254, 266, "phone"], [274, 292, "email"]], "ms": 0.2}
+{"id": "nemotron-57e66de8327d", "spans": [[922, 934, "phone"]], "ms": 0.22}
+{"id": "nemotron-d3c3edaa0e3e", "spans": [], "ms": 0.27}
+{"id": "nemotron-ee4aa0e2c090", "spans": [], "ms": 0.26}
+{"id": "nemotron-5a05564eb803", "spans": [[346, 386, "url"], [992, 1012, "email"], [2234, 2273, "url"], [2285, 2305, "email"]], "ms": 0.33}
+{"id": "nemotron-3f543b1b8100", "spans": [[273, 284, "social_security_number"]], "ms": 0.2}
+{"id": "nemotron-dc29903fe1a9", "spans": [], "ms": 0.5}
+{"id": "nemotron-07a30422a261", "spans": [[44, 67, "url"], [1017, 1035, "unknown"]], "ms": 0.17}
+{"id": "nemotron-edbd621e87ad", "spans": [[149, 161, "phone"], [169, 193, "email"]], "ms": 0.25}
+{"id": "nemotron-7da65ab1a84b", "spans": [[1894, 1906, "phone"]], "ms": 0.39}
+{"id": "nemotron-53a76c99c734", "spans": [[90, 102, "phone"], [116, 141, "email"], [375, 387, "phone"], [486, 511, "email"]], "ms": 0.21}
+{"id": "nemotron-be0d7a43f022", "spans": [[379, 451, "url"]], "ms": 0.07}
+{"id": "nemotron-146222f26006", "spans": [[690, 701, "social_security_number"]], "ms": 0.28}
+{"id": "nemotron-961d4e1ecd43", "spans": [[150, 161, "social_security_number"]], "ms": 0.27}
+{"id": "nemotron-8ad3f426875e", "spans": [[452, 472, "email"], [922, 933, "social_security_number"]], "ms": 0.2}
+{"id": "nemotron-d7260bbcbc08", "spans": [[201, 219, "email"], [471, 489, "email"], [799, 817, "email"]], "ms": 0.28}
+{"id": "nemotron-6034b9dd10a1", "spans": [], "ms": 0.33}
+{"id": "nemotron-c433e34674e5", "spans": [[347, 369, "email"], [629, 662, "url"], [2023, 2045, "email"], [2053, 2065, "phone"]], "ms": 0.29}
+{"id": "nemotron-3ff92ecf4345", "spans": [[278, 288, "phone"]], "ms": 0.22}
+{"id": "nemotron-dceb906d5ddc", "spans": [], "ms": 0.19}
+{"id": "nemotron-410854a2e249", "spans": [[495, 518, "email"], [527, 539, "phone"]], "ms": 0.37}
+{"id": "nemotron-db93d356e38e", "spans": [[125, 174, "url"], [328, 349, "email"], [356, 377, "unknown"]], "ms": 0.27}
+{"id": "nemotron-7bbbea191bbf", "spans": [], "ms": 0.2}
+{"id": "nemotron-abb09c0220fe", "spans": [[587, 649, "url"], [698, 709, "social_security_number"], [799, 820, "email"]], "ms": 0.41}
+{"id": "nemotron-f3cda5da6048", "spans": [[304, 314, "phone"], [1513, 1523, "phone"]], "ms": 0.54}
+{"id": "nemotron-e0af6172899d", "spans": [[241, 268, "email"], [1290, 1302, "phone"]], "ms": 0.4}
+{"id": "nemotron-8d31bc978db0", "spans": [], "ms": 0.27}
+{"id": "nemotron-4b744d7e7b1a", "spans": [], "ms": 0.28}
+{"id": "nemotron-7c24bee1d196", "spans": [[971, 1000, "url"]], "ms": 0.5}
+{"id": "nemotron-27b5145f3548", "spans": [], "ms": 0.24}
+{"id": "nemotron-1e9e5201c8d2", "spans": [[136, 242, "url"]], "ms": 0.38}
+{"id": "nemotron-722805910ff4", "spans": [], "ms": 0.26}
+{"id": "nemotron-8059b3a7dd9e", "spans": [[156, 186, "email"], [206, 218, "phone"]], "ms": 0.33}
+{"id": "nemotron-639252675815", "spans": [], "ms": 0.21}
+{"id": "nemotron-9be5dfe4e868", "spans": [], "ms": 0.28}
+{"id": "nemotron-fb7ae8e86d74", "spans": [], "ms": 0.24}
+{"id": "nemotron-3f340b3943b8", "spans": [[456, 480, "email"], [697, 709, "phone"]], "ms": 0.33}
+{"id": "nemotron-e48fe9ecade5", "spans": [[122, 194, "url"]], "ms": 0.47}
+{"id": "nemotron-602c63e27b0a", "spans": [[96, 118, "email"]], "ms": 0.35}
+{"id": "nemotron-d4ad70b31ee8", "spans": [], "ms": 0.49}
+{"id": "nemotron-4a6ce057fea3", "spans": [[219, 287, "url"], [537, 558, "email"]], "ms": 0.2}
+{"id": "nemotron-daa64f71334a", "spans": [[358, 409, "url"], [883, 935, "url"], [1632, 1683, "url"]], "ms": 0.54}
+{"id": "nemotron-8d36e1e65474", "spans": [[413, 437, "url"]], "ms": 0.22}
+{"id": "nemotron-4be9e0885ba5", "spans": [], "ms": 0.66}
+{"id": "nemotron-0fcdf79baeb1", "spans": [[944, 956, "phone"], [965, 985, "email"]], "ms": 0.89}
+{"id": "nemotron-ffa30e130055", "spans": [[159, 245, "url"], [333, 345, "phone"], [353, 379, "email"]], "ms": 0.19}
+{"id": "nemotron-6423e1efe62b", "spans": [[549, 561, "phone"], [1009, 1021, "phone"]], "ms": 0.26}
+{"id": "nemotron-cef305b15774", "spans": [[633, 658, "email"], [1746, 1796, "url"]], "ms": 0.42}
+{"id": "nemotron-b94e19764de3", "spans": [[123, 135, "phone"], [143, 162, "email"]], "ms": 0.12}
+{"id": "nemotron-ac799e8fdf34", "spans": [], "ms": 0.31}
+{"id": "nemotron-6fea7720b3ca", "spans": [[242, 273, "email"], [1039, 1070, "url"]], "ms": 0.33}
+{"id": "nemotron-e6d1995f543b", "spans": [[370, 390, "email"], [428, 507, "url"]], "ms": 0.35}
+{"id": "nemotron-b27fee6cea38", "spans": [[1118, 1139, "url"]], "ms": 0.54}
+{"id": "nemotron-268a08949632", "spans": [[116, 174, "url"], [673, 686, "credit_card"], [1102, 1116, "phone"], [1436, 1446, "email"]], "ms": 0.34}
+{"id": "nemotron-e2144b3021c9", "spans": [[248, 260, "phone"]], "ms": 0.23}
+{"id": "nemotron-e6f74e548294", "spans": [[299, 311, "phone"], [336, 364, "email"], [423, 460, "url"], [825, 837, "phone"], [853, 881, "email"]], "ms": 0.23}
+{"id": "nemotron-a9d0e82d09cb", "spans": [[1409, 1456, "url"]], "ms": 0.49}
+{"id": "nemotron-c3ebb0757d71", "spans": [], "ms": 0.69}
+{"id": "nemotron-88e04eb7b1d0", "spans": [], "ms": 0.21}
+{"id": "nemotron-e3e9b9b1fdf7", "spans": [], "ms": 0.38}
+{"id": "nemotron-0cece405fd17", "spans": [[719, 751, "url"], [1488, 1520, "url"]], "ms": 0.37}
+{"id": "nemotron-753043000260", "spans": [[92, 102, "phone"], [376, 414, "url"], [666, 676, "phone"], [855, 894, "url"], [1023, 1033, "phone"]], "ms": 0.41}
+{"id": "nemotron-0c8c9941385a", "spans": [[547, 621, "url"], [974, 999, "email"]], "ms": 0.38}
+{"id": "nemotron-810758a694e4", "spans": [[582, 609, "email"], [1797, 1809, "phone"]], "ms": 0.48}
+{"id": "nemotron-be9ad33d08cd", "spans": [[2788, 2837, "url"], [2978, 3028, "url"]], "ms": 0.71}
+{"id": "nemotron-81289070e36d", "spans": [[532, 628, "url"], [1501, 1597, "url"], [2548, 2644, "url"], [3615, 3711, "url"]], "ms": 0.97}
+{"id": "nemotron-b73c441c9fdd", "spans": [[139, 165, "email"]], "ms": 0.35}
+{"id": "nemotron-4be527ecf50e", "spans": [[1348, 1424, "url"], [1677, 1695, "email"]], "ms": 0.66}
+{"id": "nemotron-99cb15275716", "spans": [[427, 519, "url"], [1134, 1156, "email"], [1432, 1442, "phone"]], "ms": 0.42}
+{"id": "nemotron-b72ed61f7e3c", "spans": [[173, 197, "email"]], "ms": 0.28}
+{"id": "nemotron-98d39c37575e", "spans": [[1442, 1472, "email"]], "ms": 0.34}
+{"id": "nemotron-ff8c6f36206d", "spans": [[602, 656, "url"], [1326, 1380, "url"], [1449, 1461, "phone"], [1579, 1591, "phone"]], "ms": 0.31}
+{"id": "nemotron-d58bfb8dd2d4", "spans": [[1824, 1917, "url"]], "ms": 0.45}
+{"id": "nemotron-53e10857a656", "spans": [[697, 709, "phone"], [720, 754, "email"], [1443, 1528, "url"], [1974, 2008, "email"], [2040, 2052, "phone"]], "ms": 0.54}
+{"id": "nemotron-da4312cecf02", "spans": [], "ms": 0.22}
+{"id": "nemotron-3f5d8c92da93", "spans": [[232, 290, "url"], [2369, 2427, "url"]], "ms": 0.37}
+{"id": "nemotron-b4871f39607c", "spans": [], "ms": 0.41}
+{"id": "nemotron-69f6b4d882eb", "spans": [[2018, 2044, "url"], [2112, 2135, "email"], [2625, 2651, "url"]], "ms": 0.38}
+{"id": "nemotron-6305a4e1c2b4", "spans": [[269, 285, "email"], [311, 356, "url"], [725, 770, "url"], [990, 1036, "url"], [2484, 2529, "url"]], "ms": 0.4}
+{"id": "nemotron-187dd6228993", "spans": [], "ms": 0.33}
+{"id": "nemotron-e7d36e25e8ab", "spans": [[1996, 2041, "url"]], "ms": 0.25}
+{"id": "nemotron-90679221d1af", "spans": [], "ms": 0.34}
+{"id": "nemotron-43782b58644f", "spans": [], "ms": 0.32}
+{"id": "nemotron-d49812be2ab9", "spans": [[711, 729, "email"], [2517, 2527, "phone"]], "ms": 0.7}
+{"id": "nemotron-921eb1aa462b", "spans": [[307, 375, "url"], [2187, 2214, "unknown"]], "ms": 0.58}
+{"id": "nemotron-fd99dd2cb956", "spans": [[785, 795, "phone"], [1820, 1840, "email"], [1890, 1902, "phone"]], "ms": 0.43}
+{"id": "nemotron-50f13ef611fc", "spans": [[2025, 2092, "url"], [2155, 2182, "email"]], "ms": 0.35}
+{"id": "nemotron-e7bfe43c6bf0", "spans": [], "ms": 0.56}
+{"id": "nemotron-8c345d0a33f7", "spans": [[128, 146, "email"], [350, 360, "phone"]], "ms": 0.44}
+{"id": "nemotron-2ddd8cf9b214", "spans": [[1072, 1091, "url"], [1103, 1121, "unknown"]], "ms": 0.43}
+{"id": "nemotron-d732b8f3e101", "spans": [[2651, 2673, "email"]], "ms": 0.87}
+{"id": "nemotron-236bc126b931", "spans": [[673, 693, "url"], [1141, 1153, "phone"]], "ms": 0.58}
+{"id": "nemotron-d8e4345cc51b", "spans": [], "ms": 0.49}
+{"id": "nemotron-b9d23234b337", "spans": [[968, 996, "url"], [1794, 1817, "email"]], "ms": 0.37}
+{"id": "nemotron-4aa3c01b25e1", "spans": [[327, 348, "email"]], "ms": 0.67}
+{"id": "nemotron-05ef44c9d24e", "spans": [[626, 644, "email"], [751, 763, "phone"]], "ms": 0.31}
+{"id": "nemotron-38aca0ab3e78", "spans": [], "ms": 0.07}
+{"id": "nemotron-97954793816a", "spans": [], "ms": 0.09}
+{"id": "nemotron-cb47bcb8c567", "spans": [], "ms": 0.07}
+{"id": "nemotron-c168cc25431c", "spans": [[99, 110, "social_security_number"]], "ms": 0.12}
+{"id": "nemotron-1dc59a946673", "spans": [[212, 223, "social_security_number"]], "ms": 0.12}
+{"id": "nemotron-655e9a5c4430", "spans": [[109, 120, "social_security_number"]], "ms": 0.14}
+{"id": "nemotron-d6568cceaa96", "spans": [[71, 83, "phone"]], "ms": 0.13}
+{"id": "nemotron-7cade7f7725d", "spans": [], "ms": 0.1}
+{"id": "nemotron-3fce5c4e7a15", "spans": [], "ms": 0.11}
+{"id": "nemotron-d7f58fc28fd1", "spans": [[136, 147, "social_security_number"]], "ms": 0.09}
+{"id": "nemotron-461b9864574a", "spans": [], "ms": 0.08}
+{"id": "nemotron-4fbffab05879", "spans": [[357, 461, "url"]], "ms": 0.26}
+{"id": "nemotron-0d2be9c72231", "spans": [[333, 343, "phone"]], "ms": 0.09}
+{"id": "nemotron-579b6241bb6c", "spans": [], "ms": 0.17}
+{"id": "nemotron-87a6b213b338", "spans": [[151, 163, "phone"], [175, 202, "email"]], "ms": 0.24}
+{"id": "nemotron-c0a849e22435", "spans": [], "ms": 0.23}
+{"id": "nemotron-499eff913ad7", "spans": [], "ms": 0.11}
+{"id": "nemotron-907640105c35", "spans": [], "ms": 0.15}
+{"id": "nemotron-e67eec9fcd9b", "spans": [], "ms": 0.13}
+{"id": "nemotron-0e5bef501206", "spans": [], "ms": 0.09}
+{"id": "nemotron-4e0bb8835489", "spans": [[128, 139, "social_security_number"], [275, 296, "email"]], "ms": 0.11}
+{"id": "nemotron-3b9493e6f537", "spans": [], "ms": 0.1}
+{"id": "nemotron-ac3be546d6d3", "spans": [], "ms": 0.06}
+{"id": "nemotron-aa2a694c0e3b", "spans": [], "ms": 0.08}
+{"id": "nemotron-c3d571224a35", "spans": [], "ms": 0.11}
+{"id": "nemotron-b9e3be60b7a6", "spans": [], "ms": 0.13}
+{"id": "nemotron-ce6e6ed7d25e", "spans": [[240, 250, "phone"]], "ms": 0.25}
+{"id": "nemotron-ecabde95c380", "spans": [], "ms": 0.11}
+{"id": "nemotron-3687f677580f", "spans": [[85, 97, "phone"], [114, 134, "email"], [165, 176, "social_security_number"]], "ms": 0.16}
+{"id": "nemotron-4d6783d78d86", "spans": [[87, 123, "email"], [147, 159, "phone"]], "ms": 0.14}
+{"id": "nemotron-1d2e2491916a", "spans": [[112, 123, "social_security_number"]], "ms": 0.14}
+{"id": "nemotron-4c4fe2c3219a", "spans": [[271, 282, "social_security_number"]], "ms": 0.11}
+{"id": "nemotron-f1d6e2215ded", "spans": [[131, 151, "email"]], "ms": 0.13}
+{"id": "nemotron-f7ae1906ab83", "spans": [[368, 380, "phone"]], "ms": 0.11}
+{"id": "nemotron-7f27e46f4533", "spans": [], "ms": 0.15}
+{"id": "nemotron-ff4858462ff9", "spans": [[359, 371, "phone"]], "ms": 0.1}
+{"id": "nemotron-8b043bb3de47", "spans": [[66, 77, "social_security_number"]], "ms": 0.23}
+{"id": "nemotron-5ab7e73effca", "spans": [[314, 345, "url"]], "ms": 0.13}
+{"id": "nemotron-2acf60f23b53", "spans": [[270, 282, "phone"]], "ms": 0.13}
+{"id": "nemotron-d7fa4d186f77", "spans": [[234, 275, "url"]], "ms": 0.16}
+{"id": "nemotron-b395819b052a", "spans": [], "ms": 0.07}
+{"id": "nemotron-6f2902e9454c", "spans": [], "ms": 0.16}
+{"id": "nemotron-74b465217770", "spans": [], "ms": 0.24}
+{"id": "nemotron-6240340d781e", "spans": [[558, 577, "email"]], "ms": 0.3}
+{"id": "nemotron-87c727d1fc4c", "spans": [], "ms": 0.27}
+{"id": "nemotron-00ab0da35239", "spans": [[445, 468, "email"], [539, 562, "email"], [736, 756, "email"]], "ms": 0.33}
+{"id": "nemotron-84a4905314d1", "spans": [], "ms": 0.16}
+{"id": "nemotron-081454bd986b", "spans": [], "ms": 0.17}
+{"id": "nemotron-221d2719bb8e", "spans": [[222, 232, "phone"], [449, 461, "phone"], [478, 508, "email"]], "ms": 0.2}
+{"id": "nemotron-0374f8a4af5f", "spans": [[240, 261, "url"], [401, 420, "email"], [666, 677, "social_security_number"], [883, 895, "phone"]], "ms": 0.22}
+{"id": "nemotron-de24d248011e", "spans": [[443, 455, "phone"], [770, 791, "email"]], "ms": 0.23}
+{"id": "nemotron-22f986e7a36c", "spans": [[44, 55, "social_security_number"]], "ms": 0.13}
+{"id": "nemotron-9f95acbb0236", "spans": [[148, 159, "social_security_number"]], "ms": 0.24}
+{"id": "nemotron-72eb6acadbeb", "spans": [], "ms": 0.33}
+{"id": "nemotron-6bd158f3ae08", "spans": [[326, 345, "email"], [369, 381, "phone"]], "ms": 0.21}
+{"id": "nemotron-4d0b40372b27", "spans": [], "ms": 0.2}
+{"id": "nemotron-49b0a5152571", "spans": [], "ms": 0.19}
+{"id": "nemotron-bedbbe80a8e3", "spans": [[930, 957, "url"]], "ms": 0.13}
+{"id": "nemotron-804665dabbf0", "spans": [], "ms": 0.2}
+{"id": "nemotron-0e56f41bf260", "spans": [[507, 526, "email"]], "ms": 0.21}
+{"id": "nemotron-39792b3e9374", "spans": [], "ms": 0.3}
+{"id": "nemotron-e3a73bd2d2a7", "spans": [], "ms": 0.11}
+{"id": "nemotron-68fc93f6c08c", "spans": [[223, 250, "email"]], "ms": 0.07}
+{"id": "nemotron-6de77dc87c92", "spans": [[228, 240, "phone"]], "ms": 0.09}
+{"id": "nemotron-07461020d248", "spans": [], "ms": 0.35}
+{"id": "nemotron-88df5497c17f", "spans": [], "ms": 0.15}
+{"id": "nemotron-2896042759ff", "spans": [], "ms": 0.16}
+{"id": "nemotron-1180406687be", "spans": [], "ms": 0.49}
+{"id": "nemotron-2253c42c59a1", "spans": [[208, 267, "url"]], "ms": 0.19}
+{"id": "nemotron-bab42b5e9ff5", "spans": [], "ms": 0.13}
+{"id": "nemotron-f6e8e96e41cc", "spans": [[130, 147, "email"]], "ms": 0.18}
+{"id": "nemotron-1a75e1624494", "spans": [], "ms": 0.22}
+{"id": "nemotron-4c6e9a1c488d", "spans": [], "ms": 0.23}
+{"id": "nemotron-698b5a36910e", "spans": [[659, 669, "phone"]], "ms": 0.2}
+{"id": "nemotron-d0531f0b3538", "spans": [], "ms": 0.11}
+{"id": "nemotron-eec3a2aba14f", "spans": [], "ms": 0.15}
+{"id": "nemotron-2656aa312cbb", "spans": [[454, 466, "phone"]], "ms": 0.36}
+{"id": "nemotron-152708427e17", "spans": [[392, 453, "url"], [690, 708, "email"]], "ms": 0.21}
+{"id": "nemotron-28ce278733fb", "spans": [], "ms": 0.29}
+{"id": "nemotron-2cb968b14ac4", "spans": [[367, 383, "email"]], "ms": 0.15}
+{"id": "nemotron-22882cd06adf", "spans": [[1139, 1165, "email"]], "ms": 0.18}
+{"id": "nemotron-01b936f22b8d", "spans": [[208, 218, "phone"]], "ms": 0.14}
+{"id": "nemotron-ea7c73f2a9ab", "spans": [], "ms": 0.08}
+{"id": "nemotron-b4223279305d", "spans": [[84, 102, "email"], [118, 130, "phone"]], "ms": 0.18}
+{"id": "nemotron-7dc570c68680", "spans": [], "ms": 0.29}
+{"id": "nemotron-5ae338b2adee", "spans": [[283, 309, "email"], [395, 406, "social_security_number"]], "ms": 0.2}
+{"id": "nemotron-394db601fb0e", "spans": [[261, 273, "phone"]], "ms": 0.09}
+{"id": "nemotron-c7ea41caa591", "spans": [], "ms": 0.37}
+{"id": "nemotron-b3ff3b9ba8c2", "spans": [], "ms": 0.18}
+{"id": "nemotron-3c9cc3140801", "spans": [], "ms": 0.2}
+{"id": "nemotron-5b95f75bdeeb", "spans": [[229, 241, "phone"], [292, 315, "email"]], "ms": 0.13}
+{"id": "nemotron-5d7e3791aad0", "spans": [[109, 144, "url"]], "ms": 0.12}
+{"id": "nemotron-b2da0d94680a", "spans": [[131, 143, "phone"], [145, 171, "email"]], "ms": 0.12}
+{"id": "nemotron-8cdee196e784", "spans": [[165, 247, "url"], [586, 610, "email"]], "ms": 0.2}
+{"id": "nemotron-ad04d1695add", "spans": [[102, 124, "email"], [140, 152, "phone"]], "ms": 0.09}
+{"id": "nemotron-858a699c8bf8", "spans": [], "ms": 0.3}
+{"id": "nemotron-e91c19fd2a8f", "spans": [], "ms": 0.2}
+{"id": "nemotron-8ba3f089ba3b", "spans": [], "ms": 0.13}
+{"id": "nemotron-7e3e10a449eb", "spans": [[191, 259, "url"]], "ms": 0.31}
+{"id": "nemotron-010701d79bd3", "spans": [], "ms": 0.27}
+{"id": "nemotron-da3dd7868536", "spans": [[219, 269, "url"]], "ms": 0.17}
+{"id": "nemotron-f97a708a0153", "spans": [[427, 454, "email"], [482, 494, "phone"]], "ms": 0.31}
+{"id": "nemotron-73620364fe88", "spans": [[69, 80, "social_security_number"], [217, 229, "phone"], [244, 263, "email"]], "ms": 0.26}
+{"id": "nemotron-78b709d11bb9", "spans": [[110, 121, "social_security_number"], [194, 217, "unknown"]], "ms": 0.18}
+{"id": "nemotron-6ef34c3eb531", "spans": [[164, 181, "email"], [202, 214, "phone"], [380, 426, "url"]], "ms": 0.15}
+{"id": "nemotron-e7cee14f7a5a", "spans": [], "ms": 0.51}
+{"id": "nemotron-e67c85d4a428", "spans": [[204, 216, "phone"], [243, 269, "email"]], "ms": 0.14}
+{"id": "nemotron-019f42348394", "spans": [[135, 146, "social_security_number"]], "ms": 0.14}
+{"id": "nemotron-914a815202bf", "spans": [], "ms": 0.13}
+{"id": "nemotron-f7e8d3df6379", "spans": [[204, 216, "phone"], [226, 243, "email"], [283, 369, "url"]], "ms": 0.11}
+{"id": "nemotron-1e24e216ee15", "spans": [], "ms": 0.14}
+{"id": "nemotron-652afeceeb7c", "spans": [], "ms": 0.29}
+{"id": "nemotron-bec30c668893", "spans": [[243, 255, "phone"], [367, 394, "email"], [423, 435, "phone"]], "ms": 0.19}
+{"id": "nemotron-57836d16050a", "spans": [], "ms": 0.22}
+{"id": "nemotron-7962c3bcef50", "spans": [[26, 58, "url"]], "ms": 0.18}
+{"id": "nemotron-0f695fac2a8e", "spans": [], "ms": 0.43}
+{"id": "nemotron-a9236c1fa79f", "spans": [[138, 188, "url"], [209, 228, "email"]], "ms": 0.2}
+{"id": "nemotron-9fe93bb9b82b", "spans": [[299, 323, "email"], [330, 351, "unknown"]], "ms": 0.11}
+{"id": "nemotron-a30513f78411", "spans": [[430, 466, "url"]], "ms": 0.3}
+{"id": "nemotron-590cf1067bcc", "spans": [[281, 291, "phone"]], "ms": 0.19}
+{"id": "nemotron-063271841233", "spans": [[219, 285, "url"], [301, 319, "email"]], "ms": 0.15}
+{"id": "nemotron-d2d0d6d88bc8", "spans": [[362, 378, "url"]], "ms": 0.23}
+{"id": "nemotron-7894eb89578f", "spans": [], "ms": 0.09}
+{"id": "nemotron-bb4bd6f1d34a", "spans": [[208, 230, "email"], [251, 263, "phone"]], "ms": 0.25}
+{"id": "nemotron-06c31a0f1cb9", "spans": [[83, 94, "social_security_number"]], "ms": 0.09}
+{"id": "nemotron-29fd925e18b7", "spans": [[167, 180, "credit_card"]], "ms": 0.32}
+{"id": "nemotron-7c83aacf509c", "spans": [], "ms": 0.17}
+{"id": "nemotron-88fd25b3e4f5", "spans": [], "ms": 0.25}
+{"id": "nemotron-089c9db0fff8", "spans": [[144, 165, "email"]], "ms": 0.11}
+{"id": "nemotron-4fb97195be42", "spans": [[427, 439, "phone"], [444, 468, "email"]], "ms": 0.26}
+{"id": "nemotron-45a960e68bc1", "spans": [[276, 340, "url"], [1481, 1545, "url"]], "ms": 0.35}
+{"id": "nemotron-efee3aa511da", "spans": [[108, 119, "social_security_number"], [154, 172, "unknown"]], "ms": 0.15}
+{"id": "nemotron-97b3a28da7a5", "spans": [], "ms": 0.11}
+{"id": "nemotron-b86ad9e80e74", "spans": [[367, 382, "email"]], "ms": 0.16}
+{"id": "nemotron-b45126a05483", "spans": [], "ms": 0.14}
+{"id": "nemotron-8cde873377f5", "spans": [[645, 708, "url"]], "ms": 0.16}
+{"id": "nemotron-ce7a91216919", "spans": [[169, 179, "phone"], [588, 627, "email"], [645, 657, "phone"]], "ms": 0.25}
+{"id": "nemotron-2f6430773140", "spans": [], "ms": 0.42}
+{"id": "nemotron-d637e23a5e4b", "spans": [[391, 403, "phone"], [466, 582, "url"]], "ms": 0.25}
+{"id": "nemotron-3bdd9ee35666", "spans": [[305, 357, "url"]], "ms": 0.2}
+{"id": "nemotron-ecf8b536d844", "spans": [[146, 158, "phone"]], "ms": 0.15}
+{"id": "nemotron-15ba26563a4b", "spans": [[697, 717, "email"], [814, 824, "phone"]], "ms": 0.24}
+{"id": "nemotron-e60bdecb2dda", "spans": [[1072, 1084, "phone"], [1187, 1237, "url"]], "ms": 0.3}
+{"id": "nemotron-54e0bacd12d0", "spans": [[108, 130, "email"]], "ms": 0.24}
+{"id": "nemotron-9fdcaf8a3a92", "spans": [[289, 309, "email"], [316, 337, "unknown"], [462, 524, "url"]], "ms": 0.21}
+{"id": "nemotron-004c81fab26e", "spans": [[84, 112, "email"], [129, 141, "phone"]], "ms": 0.15}
+{"id": "nemotron-c71656a705e7", "spans": [[145, 229, "url"]], "ms": 0.15}
+{"id": "nemotron-c552ac95e224", "spans": [], "ms": 0.2}
+{"id": "nemotron-598e82fba949", "spans": [[172, 184, "phone"], [194, 216, "email"]], "ms": 0.13}
+{"id": "nemotron-3d7ade781747", "spans": [], "ms": 0.19}
+{"id": "nemotron-0d34fafa9193", "spans": [[373, 385, "phone"], [614, 636, "url"]], "ms": 0.42}
+{"id": "nemotron-ad811b03fd78", "spans": [], "ms": 0.18}
+{"id": "nemotron-b99ce28501a2", "spans": [[168, 179, "social_security_number"]], "ms": 0.12}
+{"id": "nemotron-0e12d9500886", "spans": [[921, 984, "url"]], "ms": 0.4}
+{"id": "nemotron-54d0ff775740", "spans": [], "ms": 0.23}
+{"id": "nemotron-e335ac95e077", "spans": [[346, 358, "phone"], [375, 404, "email"]], "ms": 0.18}
+{"id": "nemotron-8a6bdf4800c5", "spans": [[730, 752, "email"]], "ms": 0.16}
+{"id": "nemotron-375faf470975", "spans": [[195, 217, "email"]], "ms": 0.65}
+{"id": "nemotron-59e6c4a32c42", "spans": [[152, 178, "url"], [317, 337, "email"]], "ms": 0.2}
+{"id": "nemotron-6467689c5d18", "spans": [], "ms": 0.09}
+{"id": "nemotron-74a8f73ec3d5", "spans": [[560, 613, "url"]], "ms": 0.16}
+{"id": "nemotron-5c7d71be3961", "spans": [], "ms": 0.19}
+{"id": "nemotron-0ffaa983d2fd", "spans": [[311, 340, "email"]], "ms": 0.12}
+{"id": "nemotron-4a23155ea556", "spans": [[1354, 1384, "url"]], "ms": 0.33}
+{"id": "nemotron-0fc030ffb5ff", "spans": [[181, 204, "unknown"], [396, 426, "email"]], "ms": 0.26}
+{"id": "nemotron-8a4bf231bbd7", "spans": [[87, 107, "email"]], "ms": 0.07}
+{"id": "nemotron-6b3fcbaa1ff5", "spans": [[680, 701, "email"], [746, 780, "url"]], "ms": 0.42}
+{"id": "nemotron-e3f81af17b5a", "spans": [[143, 154, "social_security_number"], [171, 183, "phone"], [193, 215, "email"]], "ms": 0.37}
+{"id": "nemotron-a7cd3fa1ce8f", "spans": [[354, 412, "url"], [460, 480, "email"], [489, 501, "phone"]], "ms": 0.21}
+{"id": "nemotron-d9ae8d2b2926", "spans": [], "ms": 0.12}
+{"id": "nemotron-ec615b84781f", "spans": [[99, 111, "phone"]], "ms": 0.33}
+{"id": "nemotron-cd5e05eddaa6", "spans": [], "ms": 0.09}
+{"id": "nemotron-8a742cd1f0fd", "spans": [], "ms": 0.07}
+{"id": "nemotron-62fc67fd22d0", "spans": [[330, 340, "phone"], [522, 532, "phone"], [682, 751, "url"]], "ms": 0.73}
+{"id": "nemotron-39dfd42ed921", "spans": [[458, 483, "email"]], "ms": 0.17}
+{"id": "nemotron-d32b00d60bcd", "spans": [[184, 195, "social_security_number"]], "ms": 0.19}
+{"id": "nemotron-11b2db9919bc", "spans": [[189, 225, "url"]], "ms": 0.23}
+{"id": "nemotron-1107dcea496c", "spans": [], "ms": 0.32}
+{"id": "nemotron-0d24972bed93", "spans": [[131, 143, "phone"]], "ms": 0.13}
+{"id": "nemotron-7ce90609eaee", "spans": [[171, 197, "email"]], "ms": 0.09}
+{"id": "nemotron-b20048ee7162", "spans": [], "ms": 0.19}
+{"id": "nemotron-797ceb4bc1b7", "spans": [], "ms": 0.42}
+{"id": "nemotron-b009163ca072", "spans": [[237, 255, "email"], [925, 936, "social_security_number"]], "ms": 0.16}
+{"id": "nemotron-43a32789b235", "spans": [], "ms": 0.22}
+{"id": "nemotron-ef69a68d551a", "spans": [], "ms": 0.05}
+{"id": "nemotron-e0d36671ad5f", "spans": [[122, 140, "email"]], "ms": 0.21}
+{"id": "nemotron-beee13a75a5a", "spans": [[290, 314, "email"], [510, 529, "url"], [734, 746, "phone"]], "ms": 0.18}
+{"id": "nemotron-955a350c1752", "spans": [[151, 173, "email"], [555, 607, "url"]], "ms": 0.11}
+{"id": "nemotron-2e23c2eb7005", "spans": [[165, 177, "phone"], [264, 286, "email"], [434, 456, "email"], [605, 617, "phone"], [1071, 1093, "email"], [1115, 1127, "phone"]], "ms": 0.27}
+{"id": "nemotron-2ca0fba18b16", "spans": [], "ms": 0.18}
+{"id": "nemotron-8f7eb0ad1ce2", "spans": [[143, 162, "email"], [169, 190, "unknown"]], "ms": 0.11}
+{"id": "nemotron-3861ffb0722d", "spans": [[640, 652, "phone"]], "ms": 0.19}
+{"id": "nemotron-5a68f677959a", "spans": [[128, 152, "email"]], "ms": 0.14}
+{"id": "nemotron-6c932601c626", "spans": [], "ms": 0.17}
+{"id": "nemotron-e62227ad8fee", "spans": [[99, 111, "phone"]], "ms": 0.31}
+{"id": "nemotron-7fc0436cb3a5", "spans": [[158, 208, "url"]], "ms": 0.31}
+{"id": "nemotron-220fb853e0df", "spans": [[455, 473, "url"], [776, 798, "email"]], "ms": 0.3}
+{"id": "nemotron-df27349412ad", "spans": [[1022, 1089, "url"]], "ms": 0.35}
+{"id": "nemotron-02ae2703957a", "spans": [[170, 181, "social_security_number"]], "ms": 0.12}
+{"id": "nemotron-32ec9a0de17c", "spans": [[853, 871, "url"]], "ms": 0.18}
+{"id": "nemotron-0f956989489b", "spans": [[230, 260, "email"], [276, 288, "phone"]], "ms": 0.13}
+{"id": "nemotron-6ac72d7e4c36", "spans": [[1002, 1057, "url"]], "ms": 0.31}
+{"id": "nemotron-36b8f21de7eb", "spans": [[432, 457, "email"]], "ms": 0.19}
+{"id": "nemotron-8a052dd83d35", "spans": [], "ms": 0.11}
+{"id": "nemotron-b89c3986b5da", "spans": [[895, 920, "email"], [929, 947, "unknown"], [1295, 1312, "url"]], "ms": 0.27}
+{"id": "nemotron-e8fb534cd35b", "spans": [], "ms": 0.7}
+{"id": "nemotron-8168bc24a835", "spans": [], "ms": 0.15}
+{"id": "nemotron-fbc71e5a3fd1", "spans": [[616, 677, "url"]], "ms": 0.28}
+{"id": "nemotron-2b5f62cb66ef", "spans": [[1095, 1147, "url"]], "ms": 0.23}
+{"id": "nemotron-7734b16b851d", "spans": [[355, 444, "url"], [1458, 1469, "social_security_number"]], "ms": 0.37}
+{"id": "nemotron-f833218452d9", "spans": [[224, 249, "email"]], "ms": 0.28}
+{"id": "nemotron-992333584b64", "spans": [[308, 331, "email"], [338, 359, "unknown"]], "ms": 0.16}
+{"id": "nemotron-0b3c14fe1728", "spans": [[274, 285, "social_security_number"], [296, 307, "social_security_number"]], "ms": 0.29}
+{"id": "nemotron-f4ec101719ee", "spans": [[507, 608, "url"]], "ms": 0.97}
+{"id": "nemotron-eb3c029033e3", "spans": [], "ms": 0.18}
+{"id": "nemotron-caa00440ce57", "spans": [[48, 60, "unknown"]], "ms": 0.14}
+{"id": "nemotron-400289371464", "spans": [[321, 341, "unknown"], [411, 435, "email"]], "ms": 0.21}
+{"id": "nemotron-bfaa763b1a8e", "spans": [[40, 52, "phone"], [239, 265, "email"]], "ms": 0.11}
+{"id": "nemotron-aacbee166f04", "spans": [[401, 427, "email"]], "ms": 0.17}
+{"id": "nemotron-aad384029aeb", "spans": [[99, 120, "email"], [143, 170, "email"]], "ms": 0.24}
+{"id": "nemotron-4639440ae8c2", "spans": [[710, 722, "phone"], [730, 755, "email"], [801, 834, "url"]], "ms": 0.55}
+{"id": "nemotron-e427673793f8", "spans": [[120, 146, "url"], [274, 290, "email"]], "ms": 0.19}
+{"id": "nemotron-68744e8e6c2f", "spans": [[177, 187, "phone"]], "ms": 0.28}
+{"id": "nemotron-c77a68f2eb43", "spans": [[452, 470, "url"]], "ms": 0.12}
+{"id": "nemotron-665ce1522645", "spans": [[1381, 1407, "email"]], "ms": 0.45}
+{"id": "nemotron-a4c47bb493a6", "spans": [[147, 180, "url"]], "ms": 0.21}
+{"id": "nemotron-4e1beca30d8c", "spans": [], "ms": 0.3}
+{"id": "nemotron-4322e23e0193", "spans": [[489, 615, "url"]], "ms": 0.18}
+{"id": "nemotron-1114d8339f87", "spans": [], "ms": 0.15}
+{"id": "nemotron-01678152ffdc", "spans": [[377, 400, "email"]], "ms": 0.23}
+{"id": "nemotron-1a995358eae1", "spans": [[355, 383, "url"], [750, 778, "url"]], "ms": 0.25}
+{"id": "nemotron-d45170705f58", "spans": [[515, 557, "url"], [739, 781, "url"]], "ms": 0.38}
+{"id": "nemotron-fb7d73001c42", "spans": [[205, 288, "url"], [404, 432, "email"]], "ms": 0.13}
+{"id": "nemotron-d24f95887f61", "spans": [], "ms": 0.26}
+{"id": "nemotron-ac7f51f953de", "spans": [], "ms": 0.3}
+{"id": "nemotron-9a880cdf0859", "spans": [[92, 102, "phone"], [463, 557, "url"], [590, 602, "phone"]], "ms": 0.58}
+{"id": "nemotron-f148ab064fd5", "spans": [], "ms": 0.32}
+{"id": "nemotron-2612f0573d2f", "spans": [[326, 345, "email"]], "ms": 0.3}
+{"id": "nemotron-01b52fd72c06", "spans": [[533, 551, "email"], [672, 690, "unknown"], [886, 904, "email"]], "ms": 0.55}
+{"id": "nemotron-74a285171c5d", "spans": [[273, 301, "email"], [428, 440, "phone"]], "ms": 0.29}
+{"id": "nemotron-b8bbeecc72c2", "spans": [], "ms": 0.18}
+{"id": "nemotron-1115be7fc351", "spans": [[154, 165, "social_security_number"]], "ms": 0.2}
+{"id": "nemotron-704131a378de", "spans": [[233, 245, "phone"]], "ms": 0.3}
+{"id": "nemotron-c3dee0763f2f", "spans": [[230, 241, "social_security_number"], [295, 314, "email"]], "ms": 0.19}
+{"id": "nemotron-61b351b2157a", "spans": [[426, 444, "email"], [628, 646, "email"]], "ms": 0.3}
+{"id": "nemotron-dcb947130b36", "spans": [], "ms": 0.16}
+{"id": "nemotron-31475ad784df", "spans": [], "ms": 0.1}
+{"id": "nemotron-fa34d65c4bc1", "spans": [], "ms": 0.38}
+{"id": "nemotron-34b19a360c52", "spans": [[137, 209, "url"]], "ms": 0.46}
+{"id": "nemotron-49ca8e75568b", "spans": [[350, 459, "url"]], "ms": 0.22}
+{"id": "nemotron-84cf3ffda362", "spans": [[200, 225, "email"], [245, 257, "phone"]], "ms": 0.28}
+{"id": "nemotron-ea1dc69f92ab", "spans": [[337, 348, "social_security_number"]], "ms": 0.12}
+{"id": "nemotron-1652b4ae6dde", "spans": [[544, 565, "email"]], "ms": 0.35}
+{"id": "nemotron-974dfa6a7b84", "spans": [[158, 212, "url"], [399, 425, "email"]], "ms": 0.17}
+{"id": "nemotron-99aa2676332d", "spans": [[111, 127, "email"]], "ms": 0.15}
+{"id": "nemotron-55d3c36c2abb", "spans": [[521, 591, "url"]], "ms": 0.26}
+{"id": "nemotron-1c0c23de8205", "spans": [[224, 236, "phone"]], "ms": 0.15}
+{"id": "nemotron-586b9432a46c", "spans": [], "ms": 0.34}
+{"id": "nemotron-e236dda9c823", "spans": [[350, 379, "email"], [395, 407, "phone"]], "ms": 0.37}
+{"id": "nemotron-cc52350884b4", "spans": [], "ms": 0.2}
+{"id": "nemotron-61f7e38faceb", "spans": [[266, 278, "phone"]], "ms": 0.41}
+{"id": "nemotron-deda6d66ea74", "spans": [], "ms": 0.33}
+{"id": "nemotron-79fbfb867216", "spans": [[944, 962, "email"]], "ms": 0.24}
+{"id": "nemotron-11772c29cf88", "spans": [[163, 179, "email"], [1227, 1243, "email"]], "ms": 0.36}
+{"id": "nemotron-bea938ff3c6e", "spans": [[170, 184, "phone"], [577, 603, "url"]], "ms": 0.22}
+{"id": "nemotron-5ff4b4e60d96", "spans": [[262, 318, "url"], [471, 486, "email"], [507, 519, "phone"]], "ms": 0.27}
+{"id": "nemotron-5898f5635259", "spans": [[630, 641, "social_security_number"]], "ms": 0.29}
+{"id": "nemotron-86c1121093a0", "spans": [[768, 857, "url"]], "ms": 0.3}
+{"id": "nemotron-ca93ea83cdb7", "spans": [], "ms": 0.44}
+{"id": "nemotron-c3b84589cca1", "spans": [], "ms": 0.18}
+{"id": "nemotron-eaf9f2e19f57", "spans": [[1794, 1805, "social_security_number"]], "ms": 0.51}
+{"id": "nemotron-ceaf7e880c89", "spans": [[853, 881, "email"]], "ms": 0.59}
+{"id": "nemotron-891f9f7d8c70", "spans": [[393, 457, "url"], [2099, 2163, "url"]], "ms": 0.89}
+{"id": "nemotron-6c9d2a4774ca", "spans": [[385, 401, "email"], [675, 687, "phone"], [1124, 1140, "email"], [1157, 1169, "phone"], [1532, 1550, "url"]], "ms": 0.35}
+{"id": "nemotron-2c981c96c958", "spans": [], "ms": 0.1}
+{"id": "nemotron-9a46e88150da", "spans": [[743, 755, "phone"]], "ms": 0.49}
+{"id": "nemotron-21dc7e2557b7", "spans": [[95, 118, "email"], [135, 147, "phone"]], "ms": 0.14}
+{"id": "nemotron-a2dd553cda0c", "spans": [[532, 592, "url"], [921, 948, "email"]], "ms": 0.26}
+{"id": "nemotron-a9c7bb5b39b9", "spans": [], "ms": 0.21}
+{"id": "nemotron-884a8bee8109", "spans": [[35, 60, "email"], [1149, 1169, "email"]], "ms": 0.24}
+{"id": "nemotron-7e9923bbac1f", "spans": [[107, 118, "social_security_number"]], "ms": 0.27}
+{"id": "nemotron-ae857fb15afb", "spans": [], "ms": 0.29}
+{"id": "nemotron-1026edb33d21", "spans": [[660, 670, "phone"], [1275, 1285, "phone"]], "ms": 0.48}
+{"id": "nemotron-dababe1b6a97", "spans": [[349, 361, "phone"], [795, 807, "phone"]], "ms": 0.42}
+{"id": "nemotron-62a45c4ff2cd", "spans": [], "ms": 0.31}
+{"id": "nemotron-57266178ec67", "spans": [], "ms": 0.28}
+{"id": "nemotron-4665311f8037", "spans": [], "ms": 0.42}
+{"id": "nemotron-6dd96f8ccb1f", "spans": [], "ms": 0.28}
+{"id": "nemotron-e4e924daab04", "spans": [], "ms": 0.35}
+{"id": "nemotron-c90a0d923b8e", "spans": [[378, 397, "email"]], "ms": 0.45}
+{"id": "nemotron-2352e9f9ac7d", "spans": [[248, 270, "email"]], "ms": 0.48}
+{"id": "nemotron-167746ca6fc3", "spans": [[115, 158, "url"], [188, 206, "email"], [226, 238, "phone"]], "ms": 0.21}
+{"id": "nemotron-3b1eaec8a3c3", "spans": [[449, 461, "phone"]], "ms": 0.51}
+{"id": "nemotron-bc8cb7418913", "spans": [], "ms": 0.33}
+{"id": "nemotron-abd01890b7de", "spans": [[333, 350, "email"], [376, 420, "url"]], "ms": 0.64}
+{"id": "nemotron-96212938ba77", "spans": [[116, 140, "email"], [155, 167, "phone"]], "ms": 0.22}
+{"id": "nemotron-78f98d6c693f", "spans": [[711, 777, "url"], [865, 877, "phone"], [1025, 1037, "phone"]], "ms": 0.29}
+{"id": "nemotron-572f569234f2", "spans": [[379, 462, "url"], [784, 801, "email"], [810, 822, "phone"]], "ms": 0.3}
+{"id": "nemotron-d951c738ebd8", "spans": [[1204, 1218, "email"], [2470, 2484, "email"]], "ms": 0.54}
+{"id": "nemotron-f193fd86c0e0", "spans": [[210, 233, "email"], [295, 318, "email"], [387, 410, "email"], [478, 501, "email"], [519, 590, "url"]], "ms": 0.27}
+{"id": "nemotron-7c7aeadc9ccf", "spans": [[418, 458, "url"]], "ms": 0.55}
+{"id": "nemotron-5c4c8bc22e1b", "spans": [[343, 369, "email"], [388, 400, "phone"]], "ms": 0.39}
+{"id": "nemotron-1d6f3783047b", "spans": [[93, 120, "url"]], "ms": 0.3}
+{"id": "nemotron-43768a267b8f", "spans": [[375, 411, "url"], [546, 563, "email"], [2308, 2343, "url"]], "ms": 0.27}
+{"id": "nemotron-52565e4fdb80", "spans": [[763, 786, "email"], [845, 875, "url"]], "ms": 0.21}
+{"id": "nemotron-cdae0c7643ef", "spans": [], "ms": 0.24}
+{"id": "nemotron-a6e360a5bd35", "spans": [[515, 538, "email"], [606, 624, "url"], [1606, 1629, "email"], [2176, 2199, "email"]], "ms": 0.46}
+{"id": "nemotron-3f1d394e1740", "spans": [[467, 488, "email"], [1418, 1439, "email"], [1795, 1816, "email"]], "ms": 0.54}
+{"id": "nemotron-2e65cfc12b22", "spans": [], "ms": 0.38}
+{"id": "nemotron-8e0fc26f7f86", "spans": [[257, 303, "url"]], "ms": 0.43}
+{"id": "nemotron-d9bec91d55d3", "spans": [], "ms": 0.36}
+{"id": "nemotron-2b17832a83e7", "spans": [[120, 146, "email"], [161, 173, "phone"], [546, 572, "email"], [590, 602, "phone"]], "ms": 0.28}
+{"id": "nemotron-5f86486e2d04", "spans": [[139, 165, "email"], [182, 194, "phone"], [1038, 1050, "phone"], [1058, 1081, "email"]], "ms": 0.44}
+{"id": "nemotron-089e5f5daa72", "spans": [[132, 183, "url"], [893, 903, "phone"], [2511, 2562, "url"]], "ms": 0.95}
+{"id": "nemotron-a9f58e6047d4", "spans": [], "ms": 0.35}
+{"id": "nemotron-b5864c0e1627", "spans": [[219, 268, "url"], [500, 528, "email"]], "ms": 0.18}
+{"id": "nemotron-3d31d805cf0b", "spans": [[809, 857, "url"]], "ms": 0.43}
+{"id": "nemotron-bbe0bb1d99d6", "spans": [[557, 569, "phone"], [578, 601, "email"], [748, 760, "phone"], [769, 792, "email"], [947, 959, "phone"], [968, 991, "email"], [1139, 1151, "phone"], [1160, 1183, "email"], [1334, 1346, "phone"], [1355, 1378, "email"], [1434, 1481, "url"], [1621, 1633, "phone"], [1643, 1666, "email"]], "ms": 0.51}
+{"id": "nemotron-7ebc647f1fb3", "spans": [[178, 188, "phone"], [313, 339, "email"], [481, 507, "email"], [835, 858, "email"], [1053, 1063, "phone"], [1258, 1284, "email"], [1326, 1386, "url"], [1571, 1581, "phone"]], "ms": 0.4}
+{"id": "nemotron-abb260091e10", "spans": [[267, 313, "url"]], "ms": 0.47}
+{"id": "nemotron-f3abf65108fb", "spans": [[162, 215, "url"]], "ms": 0.77}
+{"id": "nemotron-b8c3bafe731b", "spans": [[1153, 1210, "url"]], "ms": 0.87}
+{"id": "nemotron-d76eaf9c4d5a", "spans": [[1334, 1409, "url"]], "ms": 0.26}
+{"id": "nemotron-8e080a5abd5b", "spans": [[28, 49, "email"], [113, 134, "email"], [248, 294, "url"]], "ms": 1.61}
+{"id": "nemotron-46ec20fb95b9", "spans": [[211, 308, "url"], [1584, 1595, "social_security_number"], [2191, 2288, "url"]], "ms": 0.64}
+{"id": "nemotron-c1973e09e140", "spans": [], "ms": 1.32}
+{"id": "nemotron-898c62ae4362", "spans": [[262, 275, "credit_card"], [448, 531, "url"], [956, 969, "credit_card"], [1666, 1749, "url"]], "ms": 1.05}
+{"id": "nemotron-693790a56d5a", "spans": [[1943, 1996, "url"]], "ms": 0.53}
+{"id": "nemotron-a0ea217e0cac", "spans": [[537, 590, "url"]], "ms": 0.52}
+{"id": "nemotron-6aeebab4b940", "spans": [], "ms": 0.26}
+{"id": "nemotron-fd54b9b2579b", "spans": [[819, 874, "url"]], "ms": 0.48}
+{"id": "nemotron-11ecc37de668", "spans": [[805, 836, "url"], [1004, 1016, "phone"], [1052, 1084, "url"], [1119, 1145, "url"], [1307, 1332, "email"]], "ms": 0.49}
+{"id": "nemotron-6982f16a1b1e", "spans": [], "ms": 0.83}
+{"id": "nemotron-f9ce518826ff", "spans": [[126, 153, "email"], [174, 186, "phone"], [1103, 1188, "url"]], "ms": 0.34}
+{"id": "nemotron-e42866984508", "spans": [[311, 323, "phone"], [1403, 1415, "phone"], [1425, 1449, "email"], [1622, 1634, "phone"], [1646, 1658, "phone"]], "ms": 0.63}
+{"id": "nemotron-fe074a0aabf9", "spans": [[424, 471, "url"], [1337, 1352, "email"], [1364, 1376, "phone"], [1864, 1911, "url"], [1994, 2009, "email"], [2013, 2025, "phone"]], "ms": 0.42}
+{"id": "nemotron-2e2746dabf34", "spans": [[657, 671, "phone"], [1741, 1755, "phone"]], "ms": 0.9}
+{"id": "nemotron-7ac570be54f0", "spans": [[216, 237, "url"], [835, 853, "email"]], "ms": 0.78}
+{"id": "nemotron-f4448367e1a0", "spans": [[600, 615, "url"]], "ms": 0.45}
+{"id": "nemotron-036aae65037b", "spans": [[791, 818, "url"]], "ms": 0.45}
+{"id": "nemotron-7556d7234c67", "spans": [], "ms": 0.68}
+{"id": "nemotron-733ab3f6a4f7", "spans": [[2347, 2358, "social_security_number"]], "ms": 0.41}
+{"id": "nemotron-2fcea3828841", "spans": [[80, 128, "url"]], "ms": 0.46}
+{"id": "nemotron-a852dc0f5a71", "spans": [[1514, 1578, "url"], [1747, 1757, "phone"]], "ms": 1.14}
+{"id": "nemotron-48fd561f9e61", "spans": [], "ms": 0.58}
+{"id": "nemotron-2b505e99f2f2", "spans": [[513, 532, "email"], [1912, 1941, "url"], [2071, 2090, "email"]], "ms": 0.36}
+{"id": "nemotron-cc417894b064", "spans": [[3097, 3109, "phone"]], "ms": 0.8}
+{"id": "nemotron-68be1dd8a382", "spans": [[896, 945, "url"]], "ms": 0.51}
+{"id": "nemotron-4f8e56021609", "spans": [[267, 299, "url"]], "ms": 0.63}
+{"id": "nemotron-895d89347355", "spans": [[406, 432, "unknown"], [936, 978, "url"], [1527, 1541, "email"], [2313, 2332, "email"], [2537, 2563, "unknown"]], "ms": 0.57}
+{"id": "nemotron-808c32dc7179", "spans": [[316, 339, "url"], [351, 369, "unknown"], [847, 867, "email"], [1827, 1851, "url"], [1889, 1909, "email"], [1916, 1937, "unknown"]], "ms": 0.36}
+{"id": "nemotron-6de652c9d0bb", "spans": [[503, 527, "url"], [3808, 3832, "url"]], "ms": 1.12}
+{"id": "nemotron-5329cb838ecf", "spans": [[652, 740, "url"], [4076, 4109, "email"]], "ms": 1.13}
+{"id": "nemotron-96e7c98bb56b", "spans": [[670, 740, "url"], [2065, 2135, "url"]], "ms": 0.82}
+{"id": "nemotron-29b5febfa445", "spans": [[1668, 1740, "url"], [5143, 5215, "url"], [5657, 5677, "email"]], "ms": 0.65}
+{"id": "nemotron-c69532ea1016", "spans": [], "ms": 0.16}
+{"id": "nemotron-604d35196158", "spans": [[211, 229, "unknown"], [254, 266, "phone"], [346, 374, "email"]], "ms": 0.17}
+{"id": "nemotron-9e3f39704cbd", "spans": [[112, 124, "phone"], [132, 151, "email"]], "ms": 0.11}
+{"id": "nemotron-11307cc39222", "spans": [], "ms": 0.11}
+{"id": "nemotron-512ed4e90852", "spans": [[200, 211, "social_security_number"]], "ms": 0.16}
+{"id": "nemotron-7dd75c438e4a", "spans": [[124, 135, "social_security_number"]], "ms": 0.13}
+{"id": "nemotron-67408216609f", "spans": [], "ms": 0.07}
+{"id": "nemotron-c2d1f39e5b34", "spans": [[174, 185, "social_security_number"]], "ms": 0.09}
+{"id": "nemotron-1c3adfa52b14", "spans": [], "ms": 0.29}
+{"id": "nemotron-af858751a724", "spans": [[191, 218, "email"], [234, 246, "phone"], [299, 310, "social_security_number"]], "ms": 0.2}
+{"id": "nemotron-33412c33e0b8", "spans": [], "ms": 0.07}
+{"id": "nemotron-3a205e409e84", "spans": [[149, 161, "phone"], [175, 200, "email"], [245, 275, "url"]], "ms": 0.1}
+{"id": "nemotron-9869e43cd90e", "spans": [], "ms": 0.16}
+{"id": "nemotron-29daa3354969", "spans": [], "ms": 0.22}
+{"id": "nemotron-2d0930609243", "spans": [], "ms": 0.11}
+{"id": "nemotron-2c7f39eaf65f", "spans": [], "ms": 0.03}
+{"id": "nemotron-e525baebe14f", "spans": [], "ms": 0.18}
+{"id": "nemotron-933c0a08d376", "spans": [], "ms": 0.11}
+{"id": "nemotron-858bd794ff51", "spans": [[197, 207, "phone"]], "ms": 0.14}
+{"id": "nemotron-2b77f4916695", "spans": [], "ms": 0.1}
+{"id": "nemotron-456bac5994ce", "spans": [[505, 517, "phone"]], "ms": 0.1}
+{"id": "nemotron-99bcce893b48", "spans": [[71, 97, "email"]], "ms": 0.1}
+{"id": "nemotron-1f1f0a2bcda1", "spans": [], "ms": 0.07}
+{"id": "nemotron-0c66ac675e70", "spans": [], "ms": 0.07}
+{"id": "nemotron-21fc1ce1a794", "spans": [], "ms": 0.07}
+{"id": "nemotron-178d9d7be5e9", "spans": [], "ms": 0.07}
+{"id": "nemotron-d8a05116d5a6", "spans": [], "ms": 0.04}
+{"id": "nemotron-7f7bd521e522", "spans": [[129, 150, "email"]], "ms": 0.09}
+{"id": "nemotron-5231db85889c", "spans": [[242, 263, "email"], [281, 293, "phone"]], "ms": 0.13}
+{"id": "nemotron-b2adf0242be4", "spans": [[198, 243, "url"], [355, 369, "email"]], "ms": 0.13}
+{"id": "nemotron-9300a1918b7b", "spans": [[200, 226, "email"]], "ms": 0.09}
+{"id": "nemotron-e8bae1f7842d", "spans": [[172, 182, "phone"]], "ms": 0.13}
+{"id": "nemotron-8bfe668535dd", "spans": [], "ms": 0.11}
+{"id": "nemotron-db865a2173f9", "spans": [], "ms": 0.09}
+{"id": "nemotron-0443779376ac", "spans": [], "ms": 0.33}
+{"id": "nemotron-88bfebd2a05c", "spans": [], "ms": 0.06}
+{"id": "nemotron-e15d94b418c3", "spans": [[138, 150, "phone"], [230, 250, "email"]], "ms": 0.18}
+{"id": "nemotron-f6b8f786e45e", "spans": [[407, 419, "phone"]], "ms": 0.21}
+{"id": "nemotron-37c71f1945ab", "spans": [[630, 685, "url"]], "ms": 0.29}
+{"id": "nemotron-9c1bcd84bac4", "spans": [[263, 286, "email"], [302, 314, "phone"], [482, 492, "phone"]], "ms": 0.2}
+{"id": "nemotron-c1a6bba60a50", "spans": [], "ms": 0.16}
+{"id": "nemotron-3553a0a350e5", "spans": [], "ms": 0.09}
+{"id": "nemotron-15b4e4c42b03", "spans": [[425, 436, "social_security_number"]], "ms": 0.19}
+{"id": "nemotron-344a1ec6c876", "spans": [[170, 180, "phone"]], "ms": 0.2}
+{"id": "nemotron-9f2eaf16203a", "spans": [], "ms": 0.11}
+{"id": "nemotron-35ec18e9bb9a", "spans": [], "ms": 0.21}
+{"id": "nemotron-deeed0817427", "spans": [], "ms": 0.12}
+{"id": "nemotron-f0a9d0d153a6", "spans": [[394, 410, "url"]], "ms": 0.13}
+{"id": "nemotron-afa36b65b448", "spans": [[409, 421, "phone"]], "ms": 0.17}
+{"id": "nemotron-74e37a36aa1a", "spans": [], "ms": 0.11}
+{"id": "nemotron-b390221de03c", "spans": [[122, 146, "email"]], "ms": 0.12}
+{"id": "nemotron-e9be1b96311c", "spans": [[355, 367, "phone"]], "ms": 0.15}
+{"id": "nemotron-3aba27bbc513", "spans": [], "ms": 0.24}
+{"id": "nemotron-a768539d706d", "spans": [[96, 107, "social_security_number"]], "ms": 0.27}
+{"id": "nemotron-b617aa92c790", "spans": [[345, 357, "phone"]], "ms": 0.1}
+{"id": "nemotron-a8057b306753", "spans": [[191, 269, "url"]], "ms": 0.1}
+{"id": "nemotron-1b04fa55e1d8", "spans": [], "ms": 0.08}
+{"id": "nemotron-7115e98b8731", "spans": [[34, 57, "url"], [180, 198, "email"], [517, 529, "phone"]], "ms": 0.12}
+{"id": "nemotron-f37a3bbead97", "spans": [[104, 164, "url"], [412, 422, "phone"]], "ms": 0.18}
+{"id": "nemotron-1e039f2d4fe6", "spans": [[125, 148, "email"]], "ms": 0.16}
+{"id": "nemotron-18e2368a7cd4", "spans": [], "ms": 0.05}
+{"id": "nemotron-601e766d968e", "spans": [[180, 213, "url"], [450, 471, "email"]], "ms": 0.16}
+{"id": "nemotron-12df3c11c117", "spans": [], "ms": 0.06}
+{"id": "nemotron-de95869ab8df", "spans": [[62, 80, "email"]], "ms": 0.09}
+{"id": "nemotron-a25c6e80c8ab", "spans": [], "ms": 0.09}
+{"id": "nemotron-53d2e85e171e", "spans": [[127, 174, "url"]], "ms": 0.09}
+{"id": "nemotron-7c9d46deb2e2", "spans": [[301, 317, "url"]], "ms": 0.08}
+{"id": "nemotron-8c0dc6fe2633", "spans": [[371, 383, "phone"]], "ms": 0.16}
+{"id": "nemotron-316a0478c029", "spans": [[177, 211, "url"], [457, 476, "email"], [484, 503, "unknown"]], "ms": 0.18}
+{"id": "nemotron-a61c0cad3fcd", "spans": [], "ms": 0.17}
+{"id": "nemotron-c8eefe87fff4", "spans": [[638, 689, "url"], [854, 874, "email"]], "ms": 0.17}
+{"id": "nemotron-e466306b2a13", "spans": [[576, 588, "phone"]], "ms": 0.14}
+{"id": "nemotron-e120a153d053", "spans": [[134, 165, "url"], [241, 268, "email"], [590, 602, "phone"]], "ms": 0.12}
+{"id": "nemotron-294d4aefc79c", "spans": [], "ms": 0.29}
+{"id": "nemotron-916fb7c0bf26", "spans": [], "ms": 0.07}
+{"id": "nemotron-a9532444b8da", "spans": [[353, 365, "phone"]], "ms": 0.1}
+{"id": "nemotron-d47598bb5583", "spans": [[541, 551, "phone"]], "ms": 0.2}
+{"id": "nemotron-bd02378f8cb6", "spans": [], "ms": 0.16}
+{"id": "nemotron-a48c7b54db6a", "spans": [], "ms": 0.23}
+{"id": "nemotron-33158d21464a", "spans": [[566, 578, "phone"]], "ms": 0.21}
+{"id": "nemotron-cfb1525d333c", "spans": [], "ms": 0.18}
+{"id": "nemotron-ef382ee3ecb8", "spans": [], "ms": 0.11}
+{"id": "nemotron-fecb405805c9", "spans": [[121, 145, "email"]], "ms": 0.12}
+{"id": "nemotron-462cb7e80a00", "spans": [[773, 809, "url"], [900, 929, "email"]], "ms": 0.22}
+{"id": "nemotron-45472158eeb7", "spans": [], "ms": 0.05}
+{"id": "nemotron-4d22cd4e6297", "spans": [], "ms": 0.16}
+{"id": "nemotron-57c82f701247", "spans": [], "ms": 0.17}
+{"id": "nemotron-9f10b77fd078", "spans": [[210, 265, "url"]], "ms": 0.21}
+{"id": "nemotron-e2f9e924f834", "spans": [[161, 188, "email"], [500, 510, "phone"]], "ms": 0.27}
+{"id": "nemotron-2f98c9850f8e", "spans": [], "ms": 0.19}
+{"id": "nemotron-39f32acc6fc6", "spans": [[108, 119, "social_security_number"]], "ms": 0.12}
+{"id": "nemotron-f9ee34c38849", "spans": [], "ms": 0.08}
+{"id": "nemotron-690b8b447329", "spans": [[283, 293, "phone"]], "ms": 0.22}
+{"id": "nemotron-bd2e8940a6d8", "spans": [], "ms": 0.44}
+{"id": "nemotron-e1a3c5ee9002", "spans": [[85, 108, "email"], [112, 124, "phone"], [157, 202, "url"]], "ms": 0.16}
+{"id": "nemotron-73a13a83afd2", "spans": [[48, 102, "url"]], "ms": 0.38}
+{"id": "nemotron-19f9fadb5d40", "spans": [[330, 359, "email"]], "ms": 0.16}
+{"id": "nemotron-82e9b7bab8a8", "spans": [[759, 785, "email"], [911, 1020, "url"]], "ms": 0.25}
+{"id": "nemotron-e494d5dfc87e", "spans": [], "ms": 0.1}
+{"id": "nemotron-f34a49c896c6", "spans": [], "ms": 0.14}
+{"id": "nemotron-6bf08ecdcc4d", "spans": [], "ms": 0.14}
+{"id": "nemotron-32b8a9cbefaa", "spans": [], "ms": 0.12}
+{"id": "nemotron-934467f9a19a", "spans": [[425, 437, "phone"], [456, 478, "email"]], "ms": 0.11}
+{"id": "nemotron-cbed1e08f87a", "spans": [[140, 151, "social_security_number"], [399, 423, "email"]], "ms": 0.16}
+{"id": "nemotron-00597fec2883", "spans": [[448, 542, "url"]], "ms": 0.17}
+{"id": "nemotron-8a03d58903b6", "spans": [[79, 118, "url"]], "ms": 0.21}
+{"id": "nemotron-16082ebbed47", "spans": [[138, 149, "social_security_number"], [218, 239, "email"]], "ms": 0.08}
+{"id": "nemotron-31ee012b522a", "spans": [[121, 185, "url"]], "ms": 0.27}
+{"id": "nemotron-a2023d58a045", "spans": [[128, 208, "url"]], "ms": 0.13}
+{"id": "nemotron-210c74d740e4", "spans": [], "ms": 0.12}
+{"id": "nemotron-90a19031b344", "spans": [], "ms": 0.14}
+{"id": "nemotron-d8ab3bb05f29", "spans": [], "ms": 0.08}
+{"id": "nemotron-0a777e061203", "spans": [[74, 143, "url"], [697, 709, "phone"]], "ms": 0.16}
+{"id": "nemotron-8ad7726c8141", "spans": [[754, 766, "phone"]], "ms": 0.17}
+{"id": "nemotron-ce1e6aa9b333", "spans": [], "ms": 0.09}
+{"id": "nemotron-7e62b9781be8", "spans": [[476, 496, "email"], [749, 763, "email"]], "ms": 0.16}
+{"id": "nemotron-79683f804742", "spans": [[50, 110, "url"]], "ms": 0.17}
+{"id": "nemotron-cf5b3b838ea0", "spans": [[205, 216, "social_security_number"], [290, 308, "email"]], "ms": 0.14}
+{"id": "nemotron-f94e18919d15", "spans": [], "ms": 0.09}
+{"id": "nemotron-c216377baa31", "spans": [], "ms": 0.11}
+{"id": "nemotron-27448310f04b", "spans": [], "ms": 0.09}
+{"id": "nemotron-22744349da63", "spans": [[280, 307, "url"], [1010, 1037, "email"]], "ms": 0.24}
+{"id": "nemotron-732d6b16b175", "spans": [], "ms": 0.34}
+{"id": "nemotron-6b2298adae01", "spans": [], "ms": 0.09}
+{"id": "nemotron-a1a0bf1d7f9d", "spans": [[145, 157, "phone"], [174, 202, "email"], [314, 325, "social_security_number"]], "ms": 0.19}
+{"id": "nemotron-0f1d16225a29", "spans": [[507, 540, "url"]], "ms": 0.1}
+{"id": "nemotron-46b3df43002f", "spans": [[470, 488, "url"], [624, 647, "email"], [762, 780, "url"], [782, 805, "email"]], "ms": 0.12}
+{"id": "nemotron-252268dd8c33", "spans": [], "ms": 0.16}
+{"id": "nemotron-d5f302a8ffbf", "spans": [], "ms": 0.18}
+{"id": "nemotron-24d2d6b7f26b", "spans": [[154, 169, "email"], [270, 281, "social_security_number"]], "ms": 0.08}
+{"id": "nemotron-2425e8f6474e", "spans": [[150, 200, "url"]], "ms": 0.13}
+{"id": "nemotron-fa181f4ed852", "spans": [], "ms": 0.21}
+{"id": "nemotron-3d6d2038e9f7", "spans": [], "ms": 0.1}
+{"id": "nemotron-6a363a7406d6", "spans": [[317, 329, "phone"], [373, 398, "email"], [1383, 1428, "url"]], "ms": 0.22}
+{"id": "nemotron-2aa20aebda4b", "spans": [[517, 545, "email"], [655, 667, "phone"]], "ms": 0.14}
+{"id": "nemotron-a9c5741ed046", "spans": [[516, 562, "url"]], "ms": 0.28}
+{"id": "nemotron-8feed72f9249", "spans": [[317, 339, "email"]], "ms": 0.15}
+{"id": "nemotron-70c8d036965c", "spans": [[488, 499, "social_security_number"]], "ms": 0.14}
+{"id": "nemotron-eaa1a42b1076", "spans": [], "ms": 0.34}
+{"id": "nemotron-efa3386077f9", "spans": [[254, 266, "phone"]], "ms": 0.17}
+{"id": "nemotron-4ca78dd5ec47", "spans": [[865, 877, "phone"], [887, 908, "email"]], "ms": 0.21}
+{"id": "nemotron-fabdb8d90922", "spans": [[332, 342, "phone"]], "ms": 0.12}
+{"id": "nemotron-3f9cac4ebd22", "spans": [[1007, 1031, "email"]], "ms": 0.23}
+{"id": "nemotron-41fa7f4d22d0", "spans": [[481, 493, "phone"]], "ms": 0.1}
+{"id": "nemotron-e3d2425e68e4", "spans": [[136, 164, "email"], [184, 196, "phone"]], "ms": 0.43}
+{"id": "nemotron-fdd3918008b3", "spans": [[172, 197, "url"]], "ms": 0.35}
+{"id": "nemotron-52cfafd5069e", "spans": [], "ms": 0.26}
+{"id": "nemotron-2178779e6740", "spans": [[98, 123, "email"], [144, 156, "phone"]], "ms": 0.17}
+{"id": "nemotron-d7711ee2f1ec", "spans": [], "ms": 0.07}
+{"id": "nemotron-3f79cf977578", "spans": [[163, 175, "phone"], [183, 203, "email"]], "ms": 0.26}
+{"id": "nemotron-3e7ba5d7f721", "spans": [[339, 362, "email"], [547, 570, "email"]], "ms": 0.27}
+{"id": "nemotron-199a6e62b525", "spans": [], "ms": 0.3}
+{"id": "nemotron-95504c24052d", "spans": [[185, 197, "phone"], [211, 236, "email"]], "ms": 0.1}
+{"id": "nemotron-cbc190df8092", "spans": [], "ms": 0.1}
+{"id": "nemotron-da3975a7de5d", "spans": [[940, 952, "phone"]], "ms": 0.27}
+{"id": "nemotron-d8cf630449c1", "spans": [], "ms": 0.35}
+{"id": "nemotron-c91fa415d479", "spans": [], "ms": 0.14}
+{"id": "nemotron-fd1b3c25c852", "spans": [[166, 192, "email"]], "ms": 0.15}
+{"id": "nemotron-945aef928eea", "spans": [], "ms": 0.14}
+{"id": "nemotron-839bddb7804e", "spans": [], "ms": 0.1}
+{"id": "nemotron-75290af9ce7c", "spans": [], "ms": 0.11}
+{"id": "nemotron-6260e0136dbc", "spans": [[133, 145, "phone"], [155, 173, "email"], [215, 226, "social_security_number"]], "ms": 0.19}
+{"id": "nemotron-4ffb9fa6b758", "spans": [[331, 393, "url"]], "ms": 0.17}
+{"id": "nemotron-d2ff45b359b5", "spans": [[434, 459, "email"], [784, 809, "email"]], "ms": 0.19}
+{"id": "nemotron-ac66b7a00eae", "spans": [[112, 123, "social_security_number"]], "ms": 0.11}
+{"id": "nemotron-0deb4de77317", "spans": [[94, 117, "email"], [402, 428, "unknown"]], "ms": 0.12}
+{"id": "nemotron-f8881e3616d3", "spans": [], "ms": 0.08}
+{"id": "nemotron-c501a3acc54b", "spans": [[84, 94, "phone"]], "ms": 0.15}
+{"id": "nemotron-f2a71aa0945a", "spans": [[46, 85, "url"]], "ms": 0.43}
+{"id": "nemotron-7efd5917a556", "spans": [[99, 125, "email"]], "ms": 0.36}
+{"id": "nemotron-e2a46ac19285", "spans": [], "ms": 0.18}
+{"id": "nemotron-8ac91683fb25", "spans": [[156, 241, "url"], [387, 403, "email"]], "ms": 0.14}
+{"id": "nemotron-12aba9c7fe7a", "spans": [[124, 136, "phone"], [144, 160, "email"]], "ms": 0.23}
+{"id": "nemotron-ced2da97a0c3", "spans": [], "ms": 0.15}
+{"id": "nemotron-58d1756c4c87", "spans": [[140, 203, "url"], [245, 260, "email"]], "ms": 0.48}
+{"id": "nemotron-80ad2919ba48", "spans": [[270, 291, "email"]], "ms": 0.08}
+{"id": "nemotron-cab6a26e94fc", "spans": [[120, 142, "email"], [164, 176, "phone"]], "ms": 0.13}
+{"id": "nemotron-b334ab9a0df4", "spans": [], "ms": 0.1}
+{"id": "nemotron-b966d8f23d5f", "spans": [[262, 274, "phone"], [291, 312, "email"], [511, 532, "email"]], "ms": 0.14}
+{"id": "nemotron-63f39ce507e5", "spans": [[501, 554, "url"], [636, 667, "email"], [675, 693, "unknown"]], "ms": 0.15}
+{"id": "nemotron-eb079a4797f8", "spans": [[1151, 1227, "url"]], "ms": 0.22}
+{"id": "nemotron-a41fd1d57bd4", "spans": [[145, 170, "email"]], "ms": 0.23}
+{"id": "nemotron-a8ddd3e82314", "spans": [[251, 290, "url"], [359, 390, "email"], [399, 411, "phone"]], "ms": 0.33}
+{"id": "nemotron-a9d068e1876a", "spans": [[227, 250, "email"], [312, 323, "social_security_number"]], "ms": 0.17}
+{"id": "nemotron-4d5e617f5a6d", "spans": [], "ms": 0.28}
+{"id": "nemotron-daf97d7604f2", "spans": [], "ms": 0.24}
+{"id": "nemotron-2c9024a53041", "spans": [], "ms": 0.09}
+{"id": "nemotron-193e1380cafb", "spans": [], "ms": 0.26}
+{"id": "nemotron-93f467d66557", "spans": [], "ms": 0.2}
+{"id": "nemotron-556828b53ce0", "spans": [[534, 545, "social_security_number"]], "ms": 0.25}
+{"id": "nemotron-b44f567c552d", "spans": [[199, 228, "email"], [271, 284, "phone"]], "ms": 0.28}
+{"id": "nemotron-984001b9e25b", "spans": [[424, 476, "url"]], "ms": 0.14}
+{"id": "nemotron-f4336c71b8ea", "spans": [], "ms": 0.11}
+{"id": "nemotron-ab5cfd547a81", "spans": [], "ms": 0.09}
+{"id": "nemotron-92f390a47220", "spans": [[1751, 1763, "phone"]], "ms": 0.21}
+{"id": "nemotron-6a5c6b0dcae5", "spans": [[97, 194, "url"]], "ms": 0.16}
+{"id": "nemotron-ac631900ac67", "spans": [[1084, 1106, "email"]], "ms": 0.2}
+{"id": "nemotron-5b1499cbea6e", "spans": [[120, 131, "social_security_number"]], "ms": 0.21}
+{"id": "nemotron-5645a68a0e4e", "spans": [], "ms": 0.36}
+{"id": "nemotron-273417a90cbc", "spans": [[98, 109, "social_security_number"], [445, 476, "email"], [494, 506, "phone"]], "ms": 0.17}
+{"id": "nemotron-2d8817fab008", "spans": [[563, 648, "url"]], "ms": 0.23}
+{"id": "nemotron-6de029fa6e9f", "spans": [[185, 205, "email"], [226, 238, "phone"]], "ms": 0.16}
+{"id": "nemotron-04ada091b8d0", "spans": [[138, 149, "social_security_number"], [158, 185, "email"]], "ms": 0.32}
+{"id": "nemotron-f9c87861db76", "spans": [[851, 930, "url"]], "ms": 0.3}
+{"id": "nemotron-47f5e70bfc5b", "spans": [[109, 126, "email"], [133, 154, "unknown"]], "ms": 0.14}
+{"id": "nemotron-2aa86e5ce628", "spans": [[527, 571, "url"], [697, 721, "email"]], "ms": 0.19}
+{"id": "nemotron-b07d5b996756", "spans": [[49, 59, "phone"], [77, 144, "url"]], "ms": 0.15}
+{"id": "nemotron-11f4e5333b4a", "spans": [], "ms": 0.17}
+{"id": "nemotron-b8193d02e09e", "spans": [[918, 965, "url"]], "ms": 0.34}
+{"id": "nemotron-e76d83afd563", "spans": [], "ms": 0.12}
+{"id": "nemotron-7db8e635d312", "spans": [[150, 173, "email"]], "ms": 0.15}
+{"id": "nemotron-0588bbcd303f", "spans": [[134, 203, "url"], [1545, 1614, "url"]], "ms": 0.38}
+{"id": "nemotron-14a81c7ff6b1", "spans": [], "ms": 0.07}
+{"id": "nemotron-15e518003cde", "spans": [[1039, 1057, "email"], [1566, 1625, "url"]], "ms": 0.25}
+{"id": "nemotron-d43597349b9b", "spans": [[194, 206, "phone"], [223, 243, "email"], [309, 350, "url"]], "ms": 0.19}
+{"id": "nemotron-fa750a3c23d3", "spans": [[2401, 2413, "phone"]], "ms": 0.41}
+{"id": "nemotron-f7ef33a27b88", "spans": [[35, 56, "url"]], "ms": 0.36}
+{"id": "nemotron-e2869ae46831", "spans": [], "ms": 0.22}
+{"id": "nemotron-fb34a3648f89", "spans": [], "ms": 0.12}
+{"id": "nemotron-bfa21c33a1bd", "spans": [[677, 763, "url"]], "ms": 0.22}
+{"id": "nemotron-a92ba3ae5d41", "spans": [[369, 422, "url"]], "ms": 0.26}
+{"id": "nemotron-d1aa08609b1e", "spans": [[183, 201, "url"]], "ms": 0.24}
+{"id": "nemotron-eaffe101c36f", "spans": [[483, 502, "email"], [520, 543, "unknown"], [1463, 1570, "url"]], "ms": 0.62}
+{"id": "nemotron-af7249514c5a", "spans": [[86, 108, "email"]], "ms": 0.18}
+{"id": "nemotron-6c0c97b9a165", "spans": [[70, 80, "phone"], [215, 242, "email"], [288, 339, "url"]], "ms": 0.17}
+{"id": "nemotron-26d6ab0e702b", "spans": [[194, 206, "phone"], [891, 909, "email"], [1713, 1725, "phone"], [1752, 1770, "email"]], "ms": 0.59}
+{"id": "nemotron-345b51dfa900", "spans": [[120, 140, "email"]], "ms": 0.17}
+{"id": "nemotron-d807db090c1a", "spans": [], "ms": 0.21}
+{"id": "nemotron-397194d8cc7a", "spans": [[254, 264, "phone"], [512, 540, "url"], [741, 762, "email"]], "ms": 0.52}
+{"id": "nemotron-9e11754e93f4", "spans": [[114, 136, "email"]], "ms": 0.28}
+{"id": "nemotron-f391a762f949", "spans": [[216, 327, "url"]], "ms": 0.2}
+{"id": "nemotron-aa4fdd3a44ac", "spans": [[121, 139, "email"], [146, 167, "unknown"]], "ms": 0.18}
+{"id": "nemotron-3a91b7c2bf48", "spans": [], "ms": 0.2}
+{"id": "nemotron-02b3fc460774", "spans": [[437, 461, "email"]], "ms": 0.3}
+{"id": "nemotron-9de44b8705af", "spans": [], "ms": 0.19}
+{"id": "nemotron-b0ac50377b50", "spans": [[157, 168, "social_security_number"], [210, 221, "social_security_number"]], "ms": 0.16}
+{"id": "nemotron-77bc2f0f3534", "spans": [[1232, 1244, "phone"], [1254, 1281, "email"], [1293, 1316, "url"]], "ms": 0.26}
+{"id": "nemotron-730765d9f394", "spans": [], "ms": 0.27}
+{"id": "nemotron-e3a87d0fbcad", "spans": [[159, 183, "email"]], "ms": 0.15}
+{"id": "nemotron-88e9a4d1352f", "spans": [[658, 684, "email"]], "ms": 0.21}
+{"id": "nemotron-05b532108379", "spans": [[409, 422, "credit_card"]], "ms": 0.23}
+{"id": "nemotron-1d4b92bf5c66", "spans": [[169, 180, "social_security_number"]], "ms": 0.16}
+{"id": "nemotron-cc953a52f6c7", "spans": [[2147, 2190, "url"]], "ms": 0.27}
+{"id": "nemotron-b430a7cbec2b", "spans": [[125, 146, "email"]], "ms": 0.84}
+{"id": "nemotron-0bd48bdbdc54", "spans": [[108, 119, "social_security_number"], [133, 157, "email"], [1273, 1297, "email"]], "ms": 0.45}
+{"id": "nemotron-fb1394bfe7a4", "spans": [[201, 213, "phone"], [232, 262, "email"], [472, 513, "url"]], "ms": 0.14}
+{"id": "nemotron-fcc39e7c961a", "spans": [], "ms": 0.14}
+{"id": "nemotron-25dfce76b5eb", "spans": [[374, 412, "url"], [839, 865, "unknown"], [876, 893, "email"]], "ms": 0.25}
+{"id": "nemotron-da6ef687b711", "spans": [[121, 132, "social_security_number"], [185, 197, "phone"], [207, 234, "email"], [597, 609, "phone"]], "ms": 0.25}
+{"id": "nemotron-858802ed1dd7", "spans": [[177, 189, "phone"], [268, 308, "email"], [343, 370, "url"]], "ms": 0.23}
+{"id": "nemotron-3566bd3b4cfc", "spans": [], "ms": 0.21}
+{"id": "nemotron-e15ca9c5f6fb", "spans": [], "ms": 0.1}
+{"id": "nemotron-f898be035500", "spans": [[180, 192, "phone"]], "ms": 0.12}
+{"id": "nemotron-5845d006c9ba", "spans": [[1137, 1174, "url"]], "ms": 0.45}
+{"id": "nemotron-3e50ebd6fc8d", "spans": [], "ms": 0.43}
+{"id": "nemotron-672a4d2f4c99", "spans": [[436, 448, "phone"], [479, 501, "email"], [645, 726, "url"]], "ms": 0.19}
+{"id": "nemotron-fccb487946c4", "spans": [[178, 190, "phone"], [207, 240, "email"], [327, 339, "phone"]], "ms": 0.14}
+{"id": "nemotron-94d3e91ced2a", "spans": [[363, 385, "email"]], "ms": 0.15}
+{"id": "nemotron-1315605091be", "spans": [], "ms": 0.35}
+{"id": "nemotron-3a28e3b31fd3", "spans": [[2224, 2242, "email"], [2243, 2261, "unknown"]], "ms": 0.5}
+{"id": "nemotron-2501fd22f13d", "spans": [[205, 215, "phone"], [615, 648, "url"]], "ms": 0.24}
+{"id": "nemotron-92b004af30d2", "spans": [[139, 220, "url"], [548, 560, "phone"], [568, 587, "unknown"], [655, 676, "email"]], "ms": 0.17}
+{"id": "nemotron-677c14f05b43", "spans": [[427, 485, "url"], [590, 602, "phone"], [612, 630, "email"]], "ms": 0.28}
+{"id": "nemotron-f52a867b7418", "spans": [[70, 118, "url"]], "ms": 0.3}
+{"id": "nemotron-e11a6a5693a6", "spans": [[738, 799, "url"]], "ms": 0.4}
+{"id": "nemotron-fe395feebef4", "spans": [[529, 554, "email"], [626, 652, "unknown"]], "ms": 0.15}
+{"id": "nemotron-52428a7b35c0", "spans": [[193, 251, "url"], [378, 398, "email"], [668, 680, "phone"]], "ms": 0.2}
+{"id": "nemotron-76ed6bf640ff", "spans": [[83, 126, "url"], [354, 376, "email"]], "ms": 0.26}
+{"id": "nemotron-19ced186ba3b", "spans": [[977, 989, "phone"]], "ms": 0.31}
+{"id": "nemotron-058035940188", "spans": [], "ms": 0.19}
+{"id": "nemotron-621f9a0a7c04", "spans": [[205, 230, "email"]], "ms": 0.27}
+{"id": "nemotron-99b35f429db8", "spans": [[515, 534, "email"], [570, 628, "url"]], "ms": 0.28}
+{"id": "nemotron-6feed3cc9423", "spans": [[750, 761, "social_security_number"]], "ms": 0.22}

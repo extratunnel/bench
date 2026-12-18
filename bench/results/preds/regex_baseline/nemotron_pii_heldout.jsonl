@@ -1,0 +1,1000 @@
+{"id": "nemotron-ebd01589fd75", "spans": [[15, 25, "PHONE"], [167, 176, "PHONE"], [200, 219, "PHONE"], [200, 219, "CARD"]], "ms": 0.04}
+{"id": "nemotron-db716ae2c78f", "spans": [[186, 203, "PHONE"], [186, 203, "CARD"]], "ms": 0.03}
+{"id": "nemotron-bde4585a9dea", "spans": [], "ms": 0.06}
+{"id": "nemotron-55438376d6b0", "spans": [[108, 118, "PHONE"]], "ms": 0.03}
+{"id": "nemotron-3e3f8e5a1e06", "spans": [[85, 104, "EMAIL"]], "ms": 0.08}
+{"id": "nemotron-9181f53eb3f3", "spans": [[104, 115, "PHONE"], [196, 209, "PHONE"], [104, 115, "SSN"]], "ms": 0.1}
+{"id": "nemotron-05744eeb0a08", "spans": [[66, 76, "PHONE"], [99, 109, "PHONE"]], "ms": 0.02}
+{"id": "nemotron-28421c6a3ff0", "spans": [[205, 215, "PHONE"]], "ms": 0.04}
+{"id": "nemotron-91060f2d1fab", "spans": [[66, 75, "PHONE"], [335, 346, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-3d3e6147005c", "spans": [[159, 170, "PHONE"], [252, 262, "PHONE"], [159, 170, "SSN"]], "ms": 0.05}
+{"id": "nemotron-db462f03d2a5", "spans": [[484, 493, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-c29847f3ea1f", "spans": [[207, 218, "PHONE"], [207, 218, "SSN"]], "ms": 0.07}
+{"id": "nemotron-65ce4f25738f", "spans": [[213, 241, "EMAIL"], [104, 115, "PHONE"], [104, 115, "SSN"]], "ms": 0.04}
+{"id": "nemotron-1214a8a775d7", "spans": [[385, 479, "URL"]], "ms": 0.07}
+{"id": "nemotron-16c97912f841", "spans": [[518, 532, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-19c97a077969", "spans": [[81, 91, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-a66998681d81", "spans": [[258, 268, "PHONE"], [296, 305, "PHONE"], [358, 368, "PHONE"], [418, 427, "PHONE"], [577, 586, "PHONE"], [615, 625, "PHONE"], [676, 685, "PHONE"]], "ms": 0.11}
+{"id": "nemotron-eb8733ff06d9", "spans": [[188, 209, "EMAIL"], [102, 112, "PHONE"], [166, 178, "PHONE"], [295, 328, "URL"]], "ms": 0.05}
+{"id": "nemotron-55e27db1144e", "spans": [[55, 68, "PHONE"], [321, 330, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-412e61065c87", "spans": [[283, 311, "EMAIL"], [254, 266, "PHONE"], [340, 350, "PHONE"], [696, 707, "PHONE"], [116, 174, "URL"]], "ms": 0.1}
+{"id": "nemotron-176ebbc41ad4", "spans": [[673, 683, "PHONE"], [814, 825, "PHONE"], [814, 825, "SSN"]], "ms": 0.15}
+{"id": "nemotron-8819a31fde2a", "spans": [[235, 245, "PHONE"], [99, 146, "URL"]], "ms": 0.05}
+{"id": "nemotron-d78b185b9aaa", "spans": [[176, 188, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-c7a41c8ef41b", "spans": [[248, 259, "PHONE"], [248, 259, "SSN"]], "ms": 0.05}
+{"id": "nemotron-182da25c0573", "spans": [[132, 142, "PHONE"], [351, 363, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-1fc2b7f98c75", "spans": [], "ms": 0.06}
+{"id": "nemotron-71dfa7019c12", "spans": [[174, 184, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-309059894d13", "spans": [[636, 656, "EMAIL"], [147, 157, "PHONE"], [369, 379, "PHONE"]], "ms": 0.12}
+{"id": "nemotron-d9bb6eac69f2", "spans": [[58, 72, "PHONE"], [133, 150, "PHONE"], [186, 196, "PHONE"], [58, 73, "CARD"], [133, 151, "CARD"]], "ms": 0.05}
+{"id": "nemotron-dd41dc0342dd", "spans": [[3, 13, "PHONE"], [64, 74, "PHONE"]], "ms": 0.03}
+{"id": "nemotron-17276297f353", "spans": [[155, 165, "PHONE"], [314, 323, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-c18b4ae5c7d4", "spans": [[138, 168, "EMAIL"], [119, 129, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-81601f5b7013", "spans": [[664, 686, "EMAIL"], [785, 797, "PHONE"]], "ms": 0.14}
+{"id": "nemotron-7333a52ab6c6", "spans": [[65, 75, "PHONE"], [111, 121, "PHONE"], [145, 159, "PHONE"], [411, 421, "PHONE"], [556, 566, "PHONE"], [145, 159, "IP"], [245, 303, "URL"]], "ms": 0.11}
+{"id": "nemotron-f23d1f9e2f62", "spans": [[72, 91, "PHONE"], [72, 91, "CARD"]], "ms": 0.03}
+{"id": "nemotron-10c47784f85c", "spans": [[62, 73, "PHONE"], [449, 461, "PHONE"], [394, 436, "URL"]], "ms": 0.07}
+{"id": "nemotron-24ad19b70a0f", "spans": [[241, 260, "PHONE"], [724, 743, "PHONE"], [241, 260, "CARD"], [724, 743, "CARD"]], "ms": 0.11}
+{"id": "nemotron-b750573feb60", "spans": [], "ms": 0.1}
+{"id": "nemotron-96bd97e97690", "spans": [[6, 16, "PHONE"], [194, 211, "PHONE"], [194, 211, "CARD"]], "ms": 0.05}
+{"id": "nemotron-0f95188b0b26", "spans": [[33, 47, "PHONE"], [357, 366, "PHONE"], [433, 444, "PHONE"], [33, 47, "CARD"]], "ms": 0.07}
+{"id": "nemotron-618e7ed00b7f", "spans": [[354, 363, "PHONE"], [369, 379, "PHONE"], [275, 380, "URL"]], "ms": 0.06}
+{"id": "nemotron-bd532dffa4a0", "spans": [[310, 338, "EMAIL"], [347, 359, "PHONE"], [418, 428, "PHONE"], [742, 751, "PHONE"], [843, 862, "PHONE"], [843, 863, "CARD"], [494, 512, "URL"]], "ms": 0.12}
+{"id": "nemotron-65d858ec97a6", "spans": [[40, 50, "PHONE"], [87, 97, "PHONE"]], "ms": 0.04}
+{"id": "nemotron-11e50d5fe6c3", "spans": [[28, 38, "PHONE"], [215, 224, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-0a415c7b971d", "spans": [[546, 556, "PHONE"]], "ms": 0.16}
+{"id": "nemotron-c26cfb3e783a", "spans": [], "ms": 0.09}
+{"id": "nemotron-16e4a0fa6e32", "spans": [[700, 716, "EMAIL"], [786, 801, "EMAIL"], [678, 690, "PHONE"], [760, 772, "PHONE"]], "ms": 0.13}
+{"id": "nemotron-9179275a5615", "spans": [[142, 168, "EMAIL"], [113, 125, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-7466237fe445", "spans": [[67, 78, "PHONE"], [100, 110, "PHONE"], [202, 211, "PHONE"], [599, 611, "PHONE"], [67, 78, "SSN"]], "ms": 0.08}
+{"id": "nemotron-0e0b2612b967", "spans": [[124, 134, "PHONE"], [509, 542, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-b3b547e4a200", "spans": [[117, 127, "PHONE"], [417, 427, "PHONE"], [552, 563, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-386b429c7c10", "spans": [[182, 233, "URL"]], "ms": 0.08}
+{"id": "nemotron-dad74b72c01b", "spans": [[134, 144, "PHONE"], [185, 197, "PHONE"], [236, 248, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-c9d7039c458c", "spans": [[3, 13, "PHONE"], [274, 284, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-880ad92f659d", "spans": [[80, 90, "PHONE"], [151, 160, "PHONE"], [280, 297, "PHONE"], [355, 365, "PHONE"], [280, 298, "CARD"]], "ms": 0.06}
+{"id": "nemotron-d9771b676af3", "spans": [], "ms": 0.06}
+{"id": "nemotron-dfb4c16ed5a6", "spans": [[257, 269, "PHONE"], [363, 401, "URL"]], "ms": 0.07}
+{"id": "nemotron-e62dd241eb8b", "spans": [[24, 34, "PHONE"], [67, 77, "PHONE"], [101, 113, "PHONE"], [146, 155, "PHONE"], [227, 246, "PHONE"], [227, 247, "CARD"]], "ms": 0.05}
+{"id": "nemotron-ea0aa01e00d2", "spans": [[89, 113, "EMAIL"], [3, 13, "PHONE"]], "ms": 0.12}
+{"id": "nemotron-c2448b23edaa", "spans": [[883, 893, "PHONE"], [1188, 1200, "PHONE"], [119, 206, "URL"]], "ms": 0.16}
+{"id": "nemotron-181c5d1045a6", "spans": [[28, 38, "PHONE"], [295, 304, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-96812e1ced13", "spans": [[71, 81, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-327e53134128", "spans": [[64, 74, "PHONE"], [153, 162, "PHONE"], [199, 208, "PHONE"], [349, 359, "PHONE"], [456, 466, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-4e579196447b", "spans": [[695, 745, "URL"]], "ms": 0.1}
+{"id": "nemotron-0cd060eecc53", "spans": [[141, 150, "PHONE"], [196, 206, "PHONE"], [305, 315, "PHONE"], [489, 499, "PHONE"], [546, 555, "PHONE"], [670, 680, "PHONE"], [737, 746, "PHONE"], [865, 875, "PHONE"], [1055, 1065, "PHONE"]], "ms": 0.18}
+{"id": "nemotron-c3554fb5eeef", "spans": [[219, 242, "EMAIL"], [180, 191, "PHONE"], [180, 191, "SSN"]], "ms": 0.1}
+{"id": "nemotron-02287f050c43", "spans": [[47, 56, "PHONE"], [58, 67, "PHONE"], [95, 105, "PHONE"]], "ms": 0.04}
+{"id": "nemotron-c8bb9418c598", "spans": [[427, 446, "PHONE"], [427, 447, "CARD"]], "ms": 0.07}
+{"id": "nemotron-8a5283153594", "spans": [[6, 16, "PHONE"], [217, 227, "PHONE"]], "ms": 0.11}
+{"id": "nemotron-c89ce67aaf4e", "spans": [], "ms": 0.11}
+{"id": "nemotron-c9451199caed", "spans": [[776, 799, "EMAIL"], [624, 634, "PHONE"], [261, 341, "URL"]], "ms": 0.14}
+{"id": "nemotron-339d36592073", "spans": [[134, 147, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-3398749495e3", "spans": [[54, 64, "PHONE"], [111, 121, "PHONE"], [192, 202, "PHONE"], [507, 517, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-255d4da2aa65", "spans": [[314, 333, "PHONE"], [314, 334, "CARD"], [214, 242, "URL"]], "ms": 0.06}
+{"id": "nemotron-3b72836091d4", "spans": [[122, 131, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-f006e16fe20f", "spans": [[107, 117, "PHONE"], [143, 152, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-41f2f9f2de9e", "spans": [], "ms": 0.12}
+{"id": "nemotron-6eba0bf85fa3", "spans": [[205, 216, "PHONE"], [205, 216, "SSN"]], "ms": 0.08}
+{"id": "nemotron-2aff10775aa2", "spans": [[598, 617, "PHONE"], [598, 617, "CARD"], [176, 230, "URL"]], "ms": 0.1}
+{"id": "nemotron-29d61889dcb9", "spans": [[36, 97, "URL"]], "ms": 0.12}
+{"id": "nemotron-bb5afa55ecc9", "spans": [[360, 370, "PHONE"], [747, 757, "PHONE"], [833, 843, "PHONE"], [920, 930, "PHONE"], [983, 993, "PHONE"], [995, 1005, "PHONE"], [1007, 1017, "PHONE"], [1019, 1029, "PHONE"], [1031, 1041, "PHONE"]], "ms": 0.16}
+{"id": "nemotron-eab491119b71", "spans": [[75, 84, "PHONE"], [175, 194, "PHONE"], [281, 291, "PHONE"], [456, 466, "PHONE"], [581, 600, "PHONE"], [672, 681, "PHONE"], [175, 194, "CARD"], [581, 600, "CARD"]], "ms": 0.1}
+{"id": "nemotron-866a1b1ee4c8", "spans": [[120, 148, "EMAIL"], [94, 106, "PHONE"], [419, 431, "PHONE"], [189, 241, "URL"]], "ms": 0.08}
+{"id": "nemotron-56e0c0ce6f36", "spans": [], "ms": 0.04}
+{"id": "nemotron-f135c3c8d94f", "spans": [[395, 423, "EMAIL"], [470, 482, "PHONE"]], "ms": 0.19}
+{"id": "nemotron-a43ab215c0cb", "spans": [], "ms": 0.09}
+{"id": "nemotron-89fb5fd372d6", "spans": [[524, 553, "EMAIL"], [567, 579, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-508654010c36", "spans": [[281, 304, "EMAIL"], [499, 510, "PHONE"], [499, 510, "SSN"]], "ms": 0.07}
+{"id": "nemotron-b1d014b75aca", "spans": [[330, 340, "PHONE"], [343, 353, "PHONE"], [432, 442, "PHONE"], [519, 529, "PHONE"], [557, 566, "PHONE"], [592, 608, "PHONE"], [592, 608, "CARD"], [628, 722, "URL"]], "ms": 0.12}
+{"id": "nemotron-e6029665cd4f", "spans": [[425, 449, "EMAIL"], [465, 477, "PHONE"]], "ms": 0.11}
+{"id": "nemotron-12cb42ee18b4", "spans": [[194, 206, "PHONE"]], "ms": 0.11}
+{"id": "nemotron-b8a8cffb4ad5", "spans": [[365, 389, "EMAIL"], [128, 140, "PHONE"], [206, 215, "PHONE"], [245, 255, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-3d557ef60088", "spans": [[473, 483, "PHONE"], [342, 389, "URL"]], "ms": 0.08}
+{"id": "nemotron-56d78a7582d4", "spans": [[108, 118, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-fe657ea3637b", "spans": [[696, 718, "EMAIL"], [667, 679, "PHONE"], [587, 646, "URL"]], "ms": 0.15}
+{"id": "nemotron-1dc91a0f6765", "spans": [[428, 449, "EMAIL"], [235, 245, "PHONE"], [399, 411, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-f55a0b603457", "spans": [[214, 236, "EMAIL"], [177, 189, "PHONE"], [399, 418, "PHONE"], [399, 418, "CARD"]], "ms": 0.07}
+{"id": "nemotron-a6b1b1d5d768", "spans": [[147, 157, "PHONE"]], "ms": 0.02}
+{"id": "nemotron-3e2e180ceae0", "spans": [[540, 557, "PHONE"], [540, 558, "CARD"]], "ms": 0.1}
+{"id": "nemotron-26415ba38ddb", "spans": [[93, 106, "PHONE"], [319, 329, "PHONE"], [904, 914, "PHONE"], [1074, 1087, "PHONE"], [93, 106, "IP"], [1074, 1087, "IP"], [86, 150, "URL"], [1067, 1131, "URL"]], "ms": 0.21}
+{"id": "nemotron-3461a0d518e1", "spans": [[113, 123, "PHONE"], [875, 884, "PHONE"], [303, 347, "URL"]], "ms": 0.14}
+{"id": "nemotron-a6d3b30f3a2f", "spans": [[26, 36, "PHONE"], [66, 77, "PHONE"], [171, 180, "PHONE"], [66, 77, "SSN"]], "ms": 0.04}
+{"id": "nemotron-a8ab37b38a5f", "spans": [], "ms": 0.09}
+{"id": "nemotron-14820489e76a", "spans": [], "ms": 0.08}
+{"id": "nemotron-7d77541f17ef", "spans": [[296, 314, "EMAIL"], [323, 336, "PHONE"], [465, 475, "PHONE"], [163, 230, "URL"]], "ms": 0.07}
+{"id": "nemotron-4114605c092f", "spans": [[107, 118, "PHONE"], [107, 118, "SSN"]], "ms": 0.04}
+{"id": "nemotron-11ec139f7711", "spans": [], "ms": 0.03}
+{"id": "nemotron-5d37092f19d2", "spans": [[78, 89, "PHONE"], [170, 180, "PHONE"], [78, 89, "SSN"]], "ms": 0.03}
+{"id": "nemotron-7ef4c64451ed", "spans": [[211, 222, "PHONE"], [330, 341, "PHONE"], [211, 222, "SSN"], [330, 341, "SSN"]], "ms": 0.05}
+{"id": "nemotron-58d569192770", "spans": [[321, 338, "EMAIL"], [44, 54, "PHONE"], [236, 274, "URL"]], "ms": 0.05}
+{"id": "nemotron-7abe81cbd752", "spans": [[113, 124, "PHONE"], [559, 630, "URL"]], "ms": 0.12}
+{"id": "nemotron-5800eeaf7657", "spans": [[166, 190, "EMAIL"], [95, 104, "PHONE"], [137, 149, "PHONE"], [248, 258, "PHONE"], [292, 302, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-b49c156c81b4", "spans": [[51, 62, "PHONE"], [91, 100, "PHONE"]], "ms": 0.12}
+{"id": "nemotron-5aea2092a6e7", "spans": [[250, 274, "EMAIL"], [176, 190, "PHONE"], [193, 203, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-5820688265b8", "spans": [], "ms": 0.07}
+{"id": "nemotron-7c90b4cb2cdd", "spans": [[578, 597, "PHONE"], [578, 598, "CARD"], [139, 204, "URL"]], "ms": 0.11}
+{"id": "nemotron-92ef442a2992", "spans": [[409, 419, "PHONE"], [271, 372, "URL"]], "ms": 0.07}
+{"id": "nemotron-658e8e9de3de", "spans": [[1142, 1164, "EMAIL"], [88, 98, "PHONE"], [1113, 1125, "PHONE"], [883, 980, "URL"]], "ms": 0.19}
+{"id": "nemotron-3018700efd38", "spans": [], "ms": 0.08}
+{"id": "nemotron-711e717b78b8", "spans": [[153, 182, "EMAIL"], [298, 307, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-b23da0d38040", "spans": [[111, 121, "PHONE"], [145, 155, "PHONE"], [178, 190, "PHONE"]], "ms": 0.03}
+{"id": "nemotron-12910aa433dc", "spans": [[300, 327, "EMAIL"], [3, 13, "PHONE"], [600, 617, "PHONE"], [600, 617, "CARD"]], "ms": 0.1}
+{"id": "nemotron-e1e95ae12f8d", "spans": [[293, 317, "EMAIL"], [21, 73, "URL"]], "ms": 0.1}
+{"id": "nemotron-237a73a62667", "spans": [[312, 331, "EMAIL"], [491, 510, "PHONE"], [491, 510, "CARD"], [183, 221, "URL"]], "ms": 0.09}
+{"id": "nemotron-90b07ab34786", "spans": [[163, 181, "EMAIL"], [196, 208, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-56774da50815", "spans": [[185, 233, "URL"]], "ms": 0.08}
+{"id": "nemotron-ba991857bd17", "spans": [[131, 154, "EMAIL"], [265, 275, "PHONE"]], "ms": 0.13}
+{"id": "nemotron-c3b16a974e5c", "spans": [[102, 112, "PHONE"], [284, 295, "PHONE"], [284, 295, "SSN"]], "ms": 0.06}
+{"id": "nemotron-3f578a45180f", "spans": [[241, 251, "PHONE"], [184, 219, "URL"]], "ms": 0.12}
+{"id": "nemotron-6fc849a1ec6f", "spans": [], "ms": 0.05}
+{"id": "nemotron-03d696a30dd3", "spans": [[1202, 1211, "PHONE"]], "ms": 0.16}
+{"id": "nemotron-9328b235f621", "spans": [[83, 93, "PHONE"], [193, 208, "PHONE"], [248, 258, "PHONE"], [526, 538, "PHONE"]], "ms": 0.13}
+{"id": "nemotron-75e761101e56", "spans": [], "ms": 0.08}
+{"id": "nemotron-21b6082cc65a", "spans": [[380, 389, "PHONE"], [493, 510, "URL"]], "ms": 0.14}
+{"id": "nemotron-992069b34b6f", "spans": [[64, 78, "PHONE"], [202, 216, "PHONE"], [64, 78, "CARD"], [202, 216, "CARD"]], "ms": 0.04}
+{"id": "nemotron-1bcfd8e8025c", "spans": [[494, 513, "EMAIL"], [344, 363, "PHONE"], [601, 611, "PHONE"], [714, 723, "PHONE"], [344, 363, "CARD"]], "ms": 0.12}
+{"id": "nemotron-db8030031363", "spans": [[173, 194, "EMAIL"]], "ms": 0.07}
+{"id": "nemotron-8ff29ce04139", "spans": [[15, 25, "PHONE"], [281, 290, "PHONE"]], "ms": 0.04}
+{"id": "nemotron-ff1ed4ec68df", "spans": [[174, 193, "EMAIL"], [134, 143, "PHONE"], [398, 408, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-04b5a9c07398", "spans": [[118, 159, "URL"]], "ms": 0.19}
+{"id": "nemotron-09626756d82c", "spans": [], "ms": 0.1}
+{"id": "nemotron-bff5f7faa971", "spans": [[442, 453, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-603abb27e875", "spans": [[97, 107, "PHONE"]], "ms": 0.03}
+{"id": "nemotron-c0493a4055e8", "spans": [], "ms": 0.18}
+{"id": "nemotron-065be0c86887", "spans": [[140, 152, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-6c5413856e7d", "spans": [[128, 138, "PHONE"], [165, 176, "PHONE"], [886, 897, "PHONE"], [165, 176, "SSN"], [886, 897, "SSN"]], "ms": 0.21}
+{"id": "nemotron-f4b61a575ad4", "spans": [[105, 115, "PHONE"], [159, 176, "PHONE"], [227, 240, "PHONE"], [159, 176, "CARD"], [227, 240, "IP"]], "ms": 0.05}
+{"id": "nemotron-3ec50a141bb8", "spans": [[326, 350, "EMAIL"], [297, 309, "PHONE"], [417, 427, "PHONE"], [446, 456, "PHONE"], [662, 711, "URL"]], "ms": 0.16}
+{"id": "nemotron-7fb659eb8f8a", "spans": [[404, 425, "EMAIL"]], "ms": 0.11}
+{"id": "nemotron-dabba2b18595", "spans": [[91, 101, "PHONE"], [544, 554, "PHONE"], [743, 753, "PHONE"]], "ms": 0.11}
+{"id": "nemotron-e29e3e460a80", "spans": [[163, 183, "EMAIL"], [701, 721, "EMAIL"], [195, 207, "PHONE"], [725, 737, "PHONE"]], "ms": 0.13}
+{"id": "nemotron-92d7dae844fc", "spans": [[328, 345, "PHONE"], [749, 766, "PHONE"], [823, 832, "PHONE"], [328, 345, "CARD"], [749, 767, "CARD"]], "ms": 0.13}
+{"id": "nemotron-8bb603671aac", "spans": [[137, 153, "EMAIL"], [117, 127, "PHONE"], [170, 182, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-18d75a136dbf", "spans": [], "ms": 0.17}
+{"id": "nemotron-ea6dc0c5b243", "spans": [[487, 512, "EMAIL"], [3, 13, "PHONE"], [123, 134, "PHONE"], [295, 305, "PHONE"], [123, 134, "IP"], [116, 148, "URL"]], "ms": 0.08}
+{"id": "nemotron-fc067d66ae51", "spans": [[148, 158, "PHONE"], [189, 200, "PHONE"], [549, 560, "PHONE"], [691, 701, "PHONE"], [189, 200, "SSN"], [549, 560, "SSN"]], "ms": 0.11}
+{"id": "nemotron-9290c4607931", "spans": [[199, 226, "EMAIL"], [170, 182, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-280a930c860d", "spans": [[339, 359, "EMAIL"], [642, 651, "PHONE"]], "ms": 0.12}
+{"id": "nemotron-a5193c101519", "spans": [[195, 211, "URL"]], "ms": 0.04}
+{"id": "nemotron-c1d46e029000", "spans": [[66, 76, "PHONE"], [103, 114, "PHONE"], [131, 143, "PHONE"], [207, 216, "PHONE"], [437, 447, "PHONE"], [103, 114, "SSN"]], "ms": 0.1}
+{"id": "nemotron-0716f7644789", "spans": [[389, 424, "URL"]], "ms": 0.1}
+{"id": "nemotron-cc01806e9535", "spans": [[112, 126, "PHONE"], [444, 456, "PHONE"], [112, 126, "IP"]], "ms": 0.07}
+{"id": "nemotron-0b21ff081120", "spans": [[99, 111, "PHONE"], [164, 176, "PHONE"], [692, 702, "PHONE"]], "ms": 0.14}
+{"id": "nemotron-fe6b98160960", "spans": [[230, 258, "EMAIL"], [179, 189, "PHONE"]], "ms": 0.17}
+{"id": "nemotron-738bc5115907", "spans": [[600, 619, "PHONE"], [600, 620, "CARD"], [206, 222, "URL"]], "ms": 0.11}
+{"id": "nemotron-95edd74a4f01", "spans": [[89, 102, "PHONE"]], "ms": 0.14}
+{"id": "nemotron-a828c14ce7d3", "spans": [[113, 122, "PHONE"], [125, 134, "PHONE"], [851, 860, "PHONE"], [863, 872, "PHONE"]], "ms": 0.15}
+{"id": "nemotron-88e4d6d19117", "spans": [[102, 111, "PHONE"], [187, 199, "PHONE"], [416, 435, "PHONE"], [484, 494, "PHONE"], [552, 561, "PHONE"], [416, 435, "CARD"]], "ms": 0.09}
+{"id": "nemotron-f4d97caed3db", "spans": [[492, 520, "EMAIL"], [340, 349, "PHONE"], [201, 276, "URL"]], "ms": 0.13}
+{"id": "nemotron-9128d50515c0", "spans": [[247, 258, "PHONE"], [315, 324, "PHONE"], [374, 393, "PHONE"], [985, 995, "PHONE"], [1015, 1027, "PHONE"], [374, 393, "CARD"], [247, 258, "SSN"]], "ms": 0.18}
+{"id": "nemotron-df0c538c66bb", "spans": [[357, 369, "PHONE"], [471, 482, "PHONE"], [471, 482, "SSN"]], "ms": 0.1}
+{"id": "nemotron-f278e42694f0", "spans": [[325, 334, "PHONE"], [354, 364, "PHONE"]], "ms": 0.25}
+{"id": "nemotron-579ddf190159", "spans": [[80, 94, "PHONE"], [148, 157, "PHONE"], [210, 229, "PHONE"], [381, 400, "PHONE"], [478, 490, "PHONE"], [665, 677, "PHONE"], [721, 740, "PHONE"], [210, 229, "CARD"], [381, 401, "CARD"], [721, 741, "CARD"]], "ms": 0.11}
+{"id": "nemotron-eb3a14e152d5", "spans": [[920, 946, "EMAIL"], [210, 220, "PHONE"], [358, 388, "URL"]], "ms": 0.13}
+{"id": "nemotron-5737a7ea21a5", "spans": [[154, 170, "EMAIL"], [109, 120, "PHONE"], [136, 146, "PHONE"], [185, 197, "PHONE"], [267, 277, "PHONE"], [109, 120, "SSN"]], "ms": 0.05}
+{"id": "nemotron-27dd3de39e65", "spans": [[88, 98, "PHONE"], [130, 139, "PHONE"], [250, 260, "PHONE"], [304, 314, "PHONE"], [343, 352, "PHONE"], [377, 388, "PHONE"], [408, 419, "PHONE"], [434, 443, "PHONE"]], "ms": 0.12}
+{"id": "nemotron-42516e250390", "spans": [[997, 1016, "PHONE"], [997, 1017, "CARD"], [779, 842, "URL"]], "ms": 0.19}
+{"id": "nemotron-1edd8ffdd57f", "spans": [[224, 237, "PHONE"], [605, 616, "PHONE"], [826, 839, "PHONE"]], "ms": 0.15}
+{"id": "nemotron-b94a58fcfb22", "spans": [[96, 110, "PHONE"], [152, 162, "PHONE"], [179, 189, "PHONE"], [295, 305, "PHONE"], [336, 346, "PHONE"], [379, 389, "PHONE"], [423, 433, "PHONE"], [490, 499, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-006a250dfe7b", "spans": [[527, 537, "PHONE"], [579, 589, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-66a9a2387c6b", "spans": [[292, 308, "URL"]], "ms": 0.15}
+{"id": "nemotron-c3066c6dd765", "spans": [[408, 425, "PHONE"], [408, 425, "CARD"]], "ms": 0.11}
+{"id": "nemotron-91733d9972ce", "spans": [[86, 108, "EMAIL"], [129, 141, "PHONE"], [474, 491, "PHONE"], [531, 542, "PHONE"], [474, 491, "CARD"], [531, 542, "SSN"], [247, 339, "URL"]], "ms": 0.09}
+{"id": "nemotron-5977ed989269", "spans": [[26, 36, "PHONE"], [287, 297, "PHONE"], [360, 379, "PHONE"], [395, 409, "PHONE"], [360, 379, "CARD"], [395, 409, "IP"]], "ms": 0.08}
+{"id": "nemotron-ee760864fb9b", "spans": [[550, 571, "EMAIL"]], "ms": 0.11}
+{"id": "nemotron-4da478b6fa91", "spans": [[1087, 1105, "EMAIL"], [508, 518, "PHONE"], [574, 620, "URL"]], "ms": 0.16}
+{"id": "nemotron-90912d07819b", "spans": [[413, 439, "EMAIL"], [133, 143, "PHONE"], [270, 282, "PHONE"], [520, 532, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-0cb06715560a", "spans": [[527, 543, "EMAIL"]], "ms": 0.08}
+{"id": "nemotron-f6233ed3ddcc", "spans": [[85, 96, "PHONE"], [226, 238, "PHONE"], [85, 96, "SSN"]], "ms": 0.04}
+{"id": "nemotron-f7ffa7888d2d", "spans": [[817, 828, "PHONE"], [817, 828, "SSN"]], "ms": 0.14}
+{"id": "nemotron-997aead7f98c", "spans": [], "ms": 0.07}
+{"id": "nemotron-28e8566286d2", "spans": [[169, 195, "EMAIL"], [149, 159, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-47261b197e48", "spans": [[102, 112, "PHONE"], [143, 154, "PHONE"], [287, 297, "PHONE"], [143, 154, "SSN"]], "ms": 0.05}
+{"id": "nemotron-26ba4c1235eb", "spans": [[28, 37, "PHONE"], [40, 49, "PHONE"], [163, 173, "PHONE"], [419, 432, "PHONE"], [419, 432, "IP"], [412, 463, "URL"]], "ms": 0.07}
+{"id": "nemotron-3db52abb5361", "spans": [], "ms": 0.14}
+{"id": "nemotron-3459d00910c6", "spans": [], "ms": 0.13}
+{"id": "nemotron-c8b2c2c00332", "spans": [[30, 40, "PHONE"], [199, 210, "PHONE"], [337, 349, "PHONE"], [270, 304, "URL"]], "ms": 0.1}
+{"id": "nemotron-00458b270914", "spans": [[39, 48, "PHONE"], [89, 98, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-23b7e26abec3", "spans": [[211, 239, "EMAIL"], [254, 266, "PHONE"], [664, 681, "PHONE"], [664, 681, "CARD"]], "ms": 0.11}
+{"id": "nemotron-9cd54625bc14", "spans": [], "ms": 0.05}
+{"id": "nemotron-dbf731e3412d", "spans": [[588, 616, "EMAIL"], [43, 53, "PHONE"]], "ms": 0.13}
+{"id": "nemotron-1963e37cea50", "spans": [[469, 497, "EMAIL"], [223, 233, "PHONE"], [270, 281, "PHONE"], [436, 448, "PHONE"], [270, 281, "SSN"]], "ms": 0.09}
+{"id": "nemotron-f6859d42e100", "spans": [[3, 13, "PHONE"], [216, 226, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-e827cfe92556", "spans": [[247, 269, "EMAIL"], [455, 465, "PHONE"], [677, 688, "PHONE"], [677, 688, "SSN"]], "ms": 0.13}
+{"id": "nemotron-fda2247e8d3b", "spans": [[126, 138, "PHONE"], [126, 138, "IP"]], "ms": 0.06}
+{"id": "nemotron-c458dae96cce", "spans": [[473, 543, "URL"]], "ms": 0.1}
+{"id": "nemotron-a8c7f930f6dc", "spans": [], "ms": 0.09}
+{"id": "nemotron-5437e6de8cb9", "spans": [[61, 71, "PHONE"], [162, 174, "PHONE"], [377, 389, "PHONE"]], "ms": 0.15}
+{"id": "nemotron-e05310f4193c", "spans": [[101, 126, "EMAIL"], [420, 439, "PHONE"], [576, 588, "PHONE"], [420, 439, "CARD"], [296, 338, "URL"]], "ms": 0.08}
+{"id": "nemotron-e88481c4b223", "spans": [[333, 343, "PHONE"], [443, 452, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-18632692c45c", "spans": [[634, 654, "EMAIL"], [216, 226, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-9d88f533e3e1", "spans": [[774, 790, "EMAIL"], [543, 596, "URL"]], "ms": 0.26}
+{"id": "nemotron-d48e584884bd", "spans": [[465, 493, "EMAIL"], [88, 98, "PHONE"], [726, 739, "PHONE"], [1064, 1076, "PHONE"], [1064, 1076, "IP"], [147, 204, "URL"]], "ms": 0.25}
+{"id": "nemotron-9a4e7e98daab", "spans": [[12, 22, "PHONE"], [230, 242, "PHONE"], [230, 242, "IP"], [223, 273, "URL"]], "ms": 0.1}
+{"id": "nemotron-65bfb7501ac4", "spans": [[543, 571, "EMAIL"], [95, 105, "PHONE"], [109, 119, "PHONE"], [516, 526, "PHONE"], [820, 830, "PHONE"]], "ms": 0.12}
+{"id": "nemotron-ae2c2546886c", "spans": [[826, 852, "EMAIL"], [1374, 1385, "PHONE"], [1374, 1385, "SSN"], [317, 366, "URL"]], "ms": 0.19}
+{"id": "nemotron-ffdfb15aada0", "spans": [[666, 724, "URL"]], "ms": 0.12}
+{"id": "nemotron-e99d44009497", "spans": [], "ms": 0.13}
+{"id": "nemotron-dcb9dbaefe60", "spans": [[170, 180, "PHONE"], [316, 326, "PHONE"], [467, 477, "PHONE"]], "ms": 0.11}
+{"id": "nemotron-d4ba70866217", "spans": [[796, 815, "PHONE"], [1968, 1980, "PHONE"], [796, 815, "CARD"], [462, 524, "URL"]], "ms": 0.26}
+{"id": "nemotron-891e7263e8eb", "spans": [[1096, 1118, "EMAIL"], [74, 84, "PHONE"], [578, 587, "PHONE"], [578, 587, "IP"], [571, 609, "URL"]], "ms": 0.15}
+{"id": "nemotron-26aae84f0d31", "spans": [[125, 135, "PHONE"], [726, 745, "PHONE"], [868, 877, "PHONE"], [726, 745, "CARD"]], "ms": 0.14}
+{"id": "nemotron-2429197e4c0d", "spans": [[93, 114, "EMAIL"], [1056, 1066, "PHONE"]], "ms": 0.2}
+{"id": "nemotron-3c57629357ad", "spans": [], "ms": 0.11}
+{"id": "nemotron-517bfdd7fb11", "spans": [[84, 94, "PHONE"], [139, 149, "PHONE"], [199, 211, "PHONE"], [323, 333, "PHONE"], [259, 334, "URL"]], "ms": 0.05}
+{"id": "nemotron-08bd1d1d3b70", "spans": [[21, 31, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-5f3cb1995f2b", "spans": [[2609, 2628, "EMAIL"], [2095, 2123, "URL"]], "ms": 0.36}
+{"id": "nemotron-5a72a283aa35", "spans": [[264, 290, "EMAIL"], [154, 167, "PHONE"], [225, 239, "PHONE"], [154, 167, "IP"], [225, 239, "IP"], [147, 202, "URL"]], "ms": 0.14}
+{"id": "nemotron-7a1be15d4197", "spans": [[205, 230, "EMAIL"], [246, 258, "PHONE"], [272, 284, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-497f1a18b416", "spans": [[40, 49, "PHONE"], [52, 62, "PHONE"], [129, 139, "PHONE"]], "ms": 0.04}
+{"id": "nemotron-140e8adc94f4", "spans": [[3, 13, "PHONE"], [74, 83, "PHONE"], [86, 96, "PHONE"], [207, 217, "PHONE"], [316, 335, "PHONE"], [316, 336, "CARD"]], "ms": 0.1}
+{"id": "nemotron-fe83ef3d9aaa", "spans": [[296, 305, "PHONE"], [338, 357, "PHONE"], [411, 421, "PHONE"], [490, 500, "PHONE"], [573, 583, "PHONE"], [338, 357, "CARD"]], "ms": 0.14}
+{"id": "nemotron-0b7684c53c83", "spans": [[175, 196, "EMAIL"], [232, 253, "EMAIL"], [91, 101, "PHONE"], [118, 130, "PHONE"], [156, 165, "PHONE"], [270, 282, "PHONE"]], "ms": 0.12}
+{"id": "nemotron-d98ec0cf5f6b", "spans": [[188, 207, "PHONE"], [397, 409, "PHONE"], [188, 207, "CARD"]], "ms": 0.07}
+{"id": "nemotron-46ea9e1e1b43", "spans": [], "ms": 0.28}
+{"id": "nemotron-bf3c1bdc012e", "spans": [[234, 244, "PHONE"], [825, 835, "PHONE"], [418, 518, "URL"]], "ms": 0.15}
+{"id": "nemotron-8ebcaba3e8c6", "spans": [[185, 202, "EMAIL"], [166, 176, "PHONE"], [578, 590, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-3a8c9183c4b3", "spans": [[436, 455, "PHONE"], [436, 455, "CARD"], [747, 769, "URL"]], "ms": 0.13}
+{"id": "nemotron-991679e72fa3", "spans": [[118, 128, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-4b20520e1898", "spans": [[3, 13, "PHONE"], [343, 355, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-374b15085626", "spans": [[1544, 1569, "EMAIL"], [440, 454, "PHONE"], [440, 454, "IP"], [227, 293, "URL"]], "ms": 0.23}
+{"id": "nemotron-f8830680ed7b", "spans": [[624, 636, "PHONE"], [669, 812, "URL"]], "ms": 0.22}
+{"id": "nemotron-af2058d7951d", "spans": [[396, 419, "EMAIL"], [451, 463, "PHONE"], [145, 165, "URL"]], "ms": 0.08}
+{"id": "nemotron-348aaf1e9a47", "spans": [[81, 91, "PHONE"]], "ms": 0.12}
+{"id": "nemotron-da53969d164e", "spans": [[2077, 2093, "PHONE"], [2334, 2343, "PHONE"], [2687, 2699, "PHONE"], [2077, 2093, "CARD"]], "ms": 0.31}
+{"id": "nemotron-8ae745a3eed6", "spans": [[136, 155, "EMAIL"], [171, 183, "PHONE"]], "ms": 0.28}
+{"id": "nemotron-eb64b7b05870", "spans": [[453, 463, "PHONE"], [194, 279, "URL"]], "ms": 0.15}
+{"id": "nemotron-0c0c2ca3d6d8", "spans": [[817, 842, "EMAIL"], [788, 800, "PHONE"]], "ms": 0.14}
+{"id": "nemotron-dde3b7f1a9c4", "spans": [], "ms": 0.24}
+{"id": "nemotron-f46a8d0f8ea9", "spans": [[60, 72, "PHONE"], [155, 165, "PHONE"], [60, 72, "IP"], [53, 116, "URL"]], "ms": 0.09}
+{"id": "nemotron-778c0ec00e04", "spans": [[1099, 1116, "EMAIL"], [151, 161, "PHONE"], [1077, 1089, "PHONE"]], "ms": 0.19}
+{"id": "nemotron-629d79041626", "spans": [[432, 446, "PHONE"], [432, 446, "IP"], [120, 174, "URL"]], "ms": 0.12}
+{"id": "nemotron-5c2850221e47", "spans": [[189, 211, "EMAIL"], [508, 530, "EMAIL"], [123, 133, "PHONE"], [164, 175, "PHONE"], [232, 244, "PHONE"], [274, 284, "PHONE"], [365, 376, "PHONE"], [399, 409, "PHONE"], [613, 623, "PHONE"], [757, 768, "PHONE"], [1015, 1027, "PHONE"], [1150, 1160, "PHONE"], [1259, 1270, "PHONE"], [164, 175, "SSN"], [365, 376, "SSN"], [757, 768, "SSN"], [1259, 1270, "SSN"]], "ms": 0.22}
+{"id": "nemotron-a286069e0f2e", "spans": [], "ms": 0.19}
+{"id": "nemotron-c33412c05dcb", "spans": [[177, 202, "EMAIL"], [38, 48, "PHONE"], [86, 96, "PHONE"], [129, 140, "PHONE"], [1811, 1821, "PHONE"]], "ms": 0.27}
+{"id": "nemotron-0568d1b47211", "spans": [[132, 157, "EMAIL"], [890, 900, "PHONE"]], "ms": 0.15}
+{"id": "nemotron-610d353dd0a4", "spans": [[417, 435, "EMAIL"], [44, 54, "PHONE"], [340, 350, "PHONE"], [388, 400, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-49e9967e7152", "spans": [[325, 342, "PHONE"], [1183, 1192, "PHONE"], [924, 974, "URL"]], "ms": 0.19}
+{"id": "nemotron-d81871bcb1fb", "spans": [[235, 245, "PHONE"], [445, 456, "PHONE"], [445, 456, "SSN"]], "ms": 0.18}
+{"id": "nemotron-966aebcfab26", "spans": [[301, 366, "URL"]], "ms": 0.08}
+{"id": "nemotron-26351b956287", "spans": [[782, 798, "URL"]], "ms": 0.13}
+{"id": "nemotron-3c17d16abca3", "spans": [[424, 434, "PHONE"], [144, 234, "URL"]], "ms": 0.07}
+{"id": "nemotron-9da41bf24df5", "spans": [[447, 470, "EMAIL"], [486, 498, "PHONE"], [567, 579, "PHONE"], [567, 579, "IP"], [560, 598, "URL"]], "ms": 0.15}
+{"id": "nemotron-5d400f71107d", "spans": [[1714, 1736, "EMAIL"], [1771, 1783, "PHONE"], [2431, 2442, "PHONE"], [1664, 1696, "URL"]], "ms": 0.41}
+{"id": "nemotron-070a0bd4fe9f", "spans": [[147, 168, "EMAIL"], [964, 985, "EMAIL"], [121, 133, "PHONE"], [209, 219, "PHONE"], [941, 953, "PHONE"]], "ms": 0.18}
+{"id": "nemotron-3714f89a4338", "spans": [[612, 636, "EMAIL"], [231, 244, "PHONE"], [486, 496, "PHONE"], [583, 595, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-9191ae217e88", "spans": [[171, 190, "PHONE"], [171, 190, "CARD"]], "ms": 0.11}
+{"id": "nemotron-fbca93ea3327", "spans": [[353, 377, "EMAIL"], [39, 49, "PHONE"], [141, 167, "PHONE"], [225, 244, "PHONE"], [324, 333, "PHONE"], [649, 659, "PHONE"], [144, 167, "CARD"], [225, 244, "CARD"], [139, 167, "IBAN"], [539, 608, "URL"]], "ms": 0.1}
+{"id": "nemotron-f4a3529b950a", "spans": [[154, 180, "EMAIL"], [65, 75, "PHONE"], [214, 223, "PHONE"]], "ms": 0.13}
+{"id": "nemotron-9e41db159b2e", "spans": [[807, 819, "PHONE"], [128, 192, "URL"]], "ms": 0.15}
+{"id": "nemotron-ba68171ab1b2", "spans": [[84, 94, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-8e762ee937de", "spans": [[285, 310, "EMAIL"]], "ms": 0.1}
+{"id": "nemotron-e6d32202c041", "spans": [[351, 370, "EMAIL"], [85, 95, "PHONE"]], "ms": 0.16}
+{"id": "nemotron-3d5713559811", "spans": [[177, 190, "PHONE"], [319, 338, "PHONE"], [319, 338, "CARD"], [177, 190, "IP"], [170, 226, "URL"]], "ms": 0.09}
+{"id": "nemotron-d22298b4ac25", "spans": [[133, 155, "EMAIL"], [15, 25, "PHONE"], [40, 51, "PHONE"], [103, 115, "PHONE"], [185, 195, "PHONE"], [241, 250, "PHONE"], [280, 290, "PHONE"], [40, 51, "SSN"]], "ms": 0.11}
+{"id": "nemotron-4fbb22818bb9", "spans": [[106, 118, "PHONE"], [247, 266, "PHONE"], [247, 266, "CARD"]], "ms": 0.13}
+{"id": "nemotron-655c633b926f", "spans": [[283, 302, "EMAIL"], [254, 266, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-57e66de8327d", "spans": [[922, 934, "PHONE"]], "ms": 0.14}
+{"id": "nemotron-d3c3edaa0e3e", "spans": [[291, 301, "PHONE"], [348, 358, "PHONE"], [519, 528, "PHONE"], [891, 901, "PHONE"], [1101, 1111, "PHONE"]], "ms": 0.18}
+{"id": "nemotron-ee4aa0e2c090", "spans": [[447, 458, "PHONE"], [520, 532, "PHONE"], [520, 532, "IP"], [513, 560, "URL"]], "ms": 0.13}
+{"id": "nemotron-5a05564eb803", "spans": [[992, 1013, "EMAIL"], [2285, 2306, "EMAIL"], [346, 386, "URL"], [2234, 2273, "URL"]], "ms": 0.31}
+{"id": "nemotron-3f543b1b8100", "spans": [[273, 284, "PHONE"], [273, 284, "SSN"]], "ms": 0.08}
+{"id": "nemotron-dc29903fe1a9", "spans": [[234, 243, "PHONE"]], "ms": 0.3}
+{"id": "nemotron-07a30422a261", "spans": [[1023, 1035, "PHONE"], [44, 67, "URL"]], "ms": 0.14}
+{"id": "nemotron-edbd621e87ad", "spans": [[178, 204, "EMAIL"], [149, 161, "PHONE"], [600, 619, "PHONE"], [600, 620, "CARD"]], "ms": 0.1}
+{"id": "nemotron-7da65ab1a84b", "spans": [[121, 131, "PHONE"], [1894, 1906, "PHONE"]], "ms": 0.25}
+{"id": "nemotron-53a76c99c734", "spans": [[116, 141, "EMAIL"], [486, 511, "EMAIL"], [90, 102, "PHONE"], [223, 233, "PHONE"], [375, 387, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-be0d7a43f022", "spans": [[379, 451, "URL"]], "ms": 0.09}
+{"id": "nemotron-146222f26006", "spans": [[161, 170, "PHONE"], [532, 541, "PHONE"], [690, 701, "PHONE"], [690, 701, "SSN"]], "ms": 0.11}
+{"id": "nemotron-961d4e1ecd43", "spans": [[113, 123, "PHONE"], [150, 161, "PHONE"], [231, 240, "PHONE"], [745, 754, "PHONE"], [150, 161, "SSN"]], "ms": 0.14}
+{"id": "nemotron-8ad3f426875e", "spans": [[452, 473, "EMAIL"], [922, 933, "PHONE"], [922, 933, "SSN"]], "ms": 0.14}
+{"id": "nemotron-d7260bbcbc08", "spans": [[201, 219, "EMAIL"], [471, 490, "EMAIL"], [799, 818, "EMAIL"], [81, 91, "PHONE"], [385, 395, "PHONE"], [846, 856, "PHONE"]], "ms": 0.16}
+{"id": "nemotron-6034b9dd10a1", "spans": [], "ms": 0.24}
+{"id": "nemotron-c433e34674e5", "spans": [[347, 370, "EMAIL"], [2023, 2045, "EMAIL"], [2053, 2065, "PHONE"], [629, 662, "URL"]], "ms": 0.31}
+{"id": "nemotron-3ff92ecf4345", "spans": [[278, 288, "PHONE"], [455, 465, "PHONE"]], "ms": 0.14}
+{"id": "nemotron-dceb906d5ddc", "spans": [], "ms": 0.24}
+{"id": "nemotron-410854a2e249", "spans": [[495, 518, "EMAIL"], [527, 539, "PHONE"], [1819, 1828, "PHONE"]], "ms": 0.29}
+{"id": "nemotron-db93d356e38e", "spans": [[328, 349, "EMAIL"], [365, 377, "PHONE"], [623, 642, "PHONE"], [708, 719, "PHONE"], [623, 642, "CARD"], [125, 175, "URL"]], "ms": 0.1}
+{"id": "nemotron-7bbbea191bbf", "spans": [[50, 60, "PHONE"]], "ms": 0.13}
+{"id": "nemotron-abb09c0220fe", "spans": [[799, 821, "EMAIL"], [133, 147, "PHONE"], [282, 291, "PHONE"], [347, 366, "PHONE"], [698, 709, "PHONE"], [347, 367, "CARD"], [698, 709, "SSN"], [587, 649, "URL"]], "ms": 0.12}
+{"id": "nemotron-f3cda5da6048", "spans": [[304, 314, "PHONE"], [383, 392, "PHONE"], [1027, 1046, "PHONE"], [1513, 1523, "PHONE"], [2050, 2060, "PHONE"], [1027, 1047, "CARD"]], "ms": 0.33}
+{"id": "nemotron-e0af6172899d", "spans": [[241, 269, "EMAIL"], [1290, 1302, "PHONE"]], "ms": 0.19}
+{"id": "nemotron-8d31bc978db0", "spans": [[538, 551, "PHONE"], [538, 551, "IP"], [531, 591, "URL"]], "ms": 0.13}
+{"id": "nemotron-4b744d7e7b1a", "spans": [[498, 517, "PHONE"], [498, 517, "CARD"]], "ms": 0.09}
+{"id": "nemotron-7c24bee1d196", "spans": [[305, 316, "PHONE"], [730, 745, "PHONE"], [732, 745, "IP"], [971, 1000, "URL"]], "ms": 0.17}
+{"id": "nemotron-27b5145f3548", "spans": [[500, 522, "PHONE"]], "ms": 0.17}
+{"id": "nemotron-1e9e5201c8d2", "spans": [[566, 580, "PHONE"], [566, 580, "IP"], [136, 242, "URL"]], "ms": 0.11}
+{"id": "nemotron-722805910ff4", "spans": [[145, 154, "PHONE"], [199, 218, "PHONE"], [199, 218, "CARD"]], "ms": 0.06}
+{"id": "nemotron-8059b3a7dd9e", "spans": [[156, 186, "EMAIL"], [206, 218, "PHONE"], [420, 429, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-639252675815", "spans": [[170, 180, "PHONE"], [214, 223, "PHONE"]], "ms": 0.14}
+{"id": "nemotron-9be5dfe4e868", "spans": [], "ms": 0.12}
+{"id": "nemotron-fb7ae8e86d74", "spans": [[820, 829, "PHONE"]], "ms": 0.14}
+{"id": "nemotron-3f340b3943b8", "spans": [[456, 481, "EMAIL"], [697, 709, "PHONE"], [742, 755, "PHONE"], [811, 821, "PHONE"], [742, 755, "IP"], [735, 793, "URL"]], "ms": 0.12}
+{"id": "nemotron-e48fe9ecade5", "spans": [[346, 356, "PHONE"], [425, 435, "PHONE"], [486, 496, "PHONE"], [122, 195, "URL"]], "ms": 0.09}
+{"id": "nemotron-602c63e27b0a", "spans": [[96, 118, "EMAIL"], [171, 196, "PHONE"], [848, 873, "PHONE"], [971, 980, "PHONE"], [174, 196, "CARD"], [851, 873, "CARD"]], "ms": 0.17}
+{"id": "nemotron-d4ad70b31ee8", "spans": [[85, 95, "PHONE"], [234, 244, "PHONE"], [1203, 1212, "PHONE"]], "ms": 0.22}
+{"id": "nemotron-4a6ce057fea3", "spans": [[545, 569, "EMAIL"], [603, 613, "PHONE"], [219, 287, "URL"]], "ms": 0.12}
+{"id": "nemotron-daa64f71334a", "spans": [[623, 638, "PHONE"], [623, 639, "CARD"], [358, 409, "URL"], [883, 935, "URL"], [1632, 1683, "URL"]], "ms": 0.25}
+{"id": "nemotron-8d36e1e65474", "spans": [[413, 437, "URL"]], "ms": 0.06}
+{"id": "nemotron-4be9e0885ba5", "spans": [[56, 66, "PHONE"]], "ms": 0.4}
+{"id": "nemotron-0fcdf79baeb1", "spans": [[965, 985, "EMAIL"], [536, 545, "PHONE"], [548, 558, "PHONE"], [606, 615, "PHONE"], [618, 628, "PHONE"], [676, 685, "PHONE"], [688, 698, "PHONE"], [917, 932, "PHONE"], [944, 956, "PHONE"], [917, 932, "CARD"]], "ms": 0.2}
+{"id": "nemotron-ffa30e130055", "spans": [[362, 390, "EMAIL"], [333, 345, "PHONE"], [159, 246, "URL"]], "ms": 0.15}
+{"id": "nemotron-6423e1efe62b", "spans": [[549, 561, "PHONE"], [830, 849, "PHONE"], [1009, 1021, "PHONE"], [830, 849, "CARD"]], "ms": 0.15}
+{"id": "nemotron-cef305b15774", "spans": [[633, 658, "EMAIL"], [877, 887, "PHONE"], [1746, 1797, "URL"]], "ms": 0.36}
+{"id": "nemotron-b94e19764de3", "spans": [[143, 162, "EMAIL"], [85, 95, "PHONE"], [123, 135, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-ac799e8fdf34", "spans": [[24, 33, "PHONE"], [93, 107, "PHONE"], [235, 245, "PHONE"], [93, 107, "IP"]], "ms": 0.18}
+{"id": "nemotron-6fea7720b3ca", "spans": [[242, 273, "EMAIL"], [297, 306, "PHONE"], [334, 343, "PHONE"], [1039, 1070, "URL"]], "ms": 0.15}
+{"id": "nemotron-e6d1995f543b", "spans": [[370, 390, "EMAIL"], [290, 300, "PHONE"], [523, 536, "PHONE"], [523, 536, "IP"], [428, 509, "URL"]], "ms": 0.21}
+{"id": "nemotron-b27fee6cea38", "spans": [[274, 283, "PHONE"], [644, 663, "PHONE"], [675, 684, "PHONE"], [644, 663, "CARD"], [1118, 1139, "URL"]], "ms": 0.16}
+{"id": "nemotron-268a08949632", "spans": [[673, 688, "PHONE"], [1102, 1116, "PHONE"], [673, 688, "CARD"], [1102, 1116, "IP"], [116, 174, "URL"]], "ms": 0.3}
+{"id": "nemotron-e2144b3021c9", "spans": [[125, 135, "PHONE"], [248, 260, "PHONE"]], "ms": 0.17}
+{"id": "nemotron-e6f74e548294", "spans": [[336, 365, "EMAIL"], [853, 882, "EMAIL"], [299, 311, "PHONE"], [825, 837, "PHONE"], [423, 460, "URL"]], "ms": 0.16}
+{"id": "nemotron-a9d0e82d09cb", "spans": [[1288, 1301, "PHONE"], [1409, 1456, "URL"]], "ms": 0.2}
+{"id": "nemotron-c3ebb0757d71", "spans": [[144, 154, "PHONE"], [217, 230, "PHONE"]], "ms": 0.28}
+{"id": "nemotron-88e04eb7b1d0", "spans": [], "ms": 0.27}
+{"id": "nemotron-e3e9b9b1fdf7", "spans": [], "ms": 0.29}
+{"id": "nemotron-0cece405fd17", "spans": [[475, 485, "PHONE"], [719, 751, "URL"], [1488, 1520, "URL"]], "ms": 0.21}
+{"id": "nemotron-753043000260", "spans": [[92, 102, "PHONE"], [128, 144, "PHONE"], [198, 217, "PHONE"], [248, 257, "PHONE"], [536, 549, "PHONE"], [666, 676, "PHONE"], [1023, 1033, "PHONE"], [198, 217, "CARD"], [376, 414, "URL"], [855, 894, "URL"]], "ms": 0.15}
+{"id": "nemotron-0c8c9941385a", "spans": [[974, 999, "EMAIL"], [77, 90, "PHONE"], [280, 293, "PHONE"], [280, 293, "IP"], [547, 621, "URL"]], "ms": 0.27}
+{"id": "nemotron-810758a694e4", "spans": [[582, 609, "EMAIL"], [1797, 1809, "PHONE"], [1919, 1949, "PHONE"], [1922, 1942, "CARD"], [1917, 1950, "IBAN"]], "ms": 0.3}
+{"id": "nemotron-be9ad33d08cd", "spans": [[126, 136, "PHONE"], [206, 216, "PHONE"], [991, 1000, "PHONE"], [1375, 1385, "PHONE"], [2788, 2837, "URL"], [2978, 3028, "URL"]], "ms": 0.42}
+{"id": "nemotron-81289070e36d", "spans": [[532, 628, "URL"], [1501, 1597, "URL"], [2548, 2644, "URL"], [3615, 3711, "URL"]], "ms": 0.55}
+{"id": "nemotron-b73c441c9fdd", "spans": [[139, 165, "EMAIL"], [94, 104, "PHONE"], [223, 233, "PHONE"], [2106, 2116, "PHONE"]], "ms": 0.3}
+{"id": "nemotron-4be527ecf50e", "spans": [[1677, 1695, "EMAIL"], [1916, 1926, "PHONE"], [1348, 1424, "URL"]], "ms": 0.28}
+{"id": "nemotron-99cb15275716", "spans": [[1145, 1167, "EMAIL"], [1432, 1442, "PHONE"], [427, 519, "URL"]], "ms": 0.29}
+{"id": "nemotron-b72ed61f7e3c", "spans": [[173, 197, "EMAIL"], [350, 362, "PHONE"], [385, 395, "PHONE"]], "ms": 0.13}
+{"id": "nemotron-98d39c37575e", "spans": [[1442, 1472, "EMAIL"]], "ms": 0.3}
+{"id": "nemotron-ff8c6f36206d", "spans": [[100, 110, "PHONE"], [1449, 1461, "PHONE"], [1579, 1591, "PHONE"], [602, 656, "URL"], [1326, 1380, "URL"]], "ms": 0.24}
+{"id": "nemotron-d58bfb8dd2d4", "spans": [[385, 403, "PHONE"], [526, 535, "PHONE"], [1295, 1307, "PHONE"], [1824, 1917, "URL"]], "ms": 0.27}
+{"id": "nemotron-53e10857a656", "spans": [[720, 755, "EMAIL"], [1974, 2008, "EMAIL"], [697, 709, "PHONE"], [2040, 2052, "PHONE"], [1443, 1528, "URL"]], "ms": 0.42}
+{"id": "nemotron-da4312cecf02", "spans": [], "ms": 0.28}
+{"id": "nemotron-3f5d8c92da93", "spans": [[232, 290, "URL"], [2369, 2427, "URL"]], "ms": 0.33}
+{"id": "nemotron-b4871f39607c", "spans": [[304, 326, "PHONE"], [591, 610, "PHONE"], [846, 855, "PHONE"], [307, 326, "CARD"], [591, 610, "CARD"]], "ms": 0.3}
+{"id": "nemotron-69f6b4d882eb", "spans": [[2112, 2136, "EMAIL"], [2018, 2044, "URL"], [2625, 2651, "URL"]], "ms": 0.36}
+{"id": "nemotron-6305a4e1c2b4", "spans": [[311, 356, "URL"], [725, 771, "URL"], [990, 1036, "URL"], [2484, 2529, "URL"]], "ms": 0.35}
+{"id": "nemotron-187dd6228993", "spans": [[336, 346, "PHONE"], [838, 857, "PHONE"], [838, 857, "CARD"]], "ms": 0.22}
+{"id": "nemotron-e7d36e25e8ab", "spans": [[148, 158, "PHONE"], [1996, 2041, "URL"]], "ms": 0.29}
+{"id": "nemotron-90679221d1af", "spans": [[649, 658, "PHONE"], [1072, 1081, "PHONE"], [1380, 1389, "PHONE"], [1867, 1876, "PHONE"]], "ms": 0.32}
+{"id": "nemotron-43782b58644f", "spans": [], "ms": 0.43}
+{"id": "nemotron-d49812be2ab9", "spans": [[711, 730, "EMAIL"], [2517, 2527, "PHONE"]], "ms": 0.35}
+{"id": "nemotron-921eb1aa462b", "spans": [[1503, 1512, "PHONE"], [1582, 1591, "PHONE"], [1636, 1645, "PHONE"], [2061, 2080, "PHONE"], [2202, 2214, "PHONE"], [2061, 2081, "CARD"], [307, 375, "URL"]], "ms": 0.3}
+{"id": "nemotron-fd99dd2cb956", "spans": [[1820, 1840, "EMAIL"], [114, 124, "PHONE"], [785, 795, "PHONE"], [1890, 1902, "PHONE"]], "ms": 0.27}
+{"id": "nemotron-50f13ef611fc", "spans": [[2155, 2182, "EMAIL"], [2025, 2092, "URL"]], "ms": 0.34}
+{"id": "nemotron-e7bfe43c6bf0", "spans": [[609, 618, "PHONE"], [941, 950, "PHONE"], [1271, 1280, "PHONE"]], "ms": 0.29}
+{"id": "nemotron-8c345d0a33f7", "spans": [[128, 146, "EMAIL"], [350, 360, "PHONE"]], "ms": 0.23}
+{"id": "nemotron-2ddd8cf9b214", "spans": [[903, 912, "PHONE"], [1109, 1121, "PHONE"], [1072, 1091, "URL"]], "ms": 0.41}
+{"id": "nemotron-d732b8f3e101", "spans": [[2651, 2673, "EMAIL"], [744, 757, "PHONE"], [3094, 3107, "PHONE"], [744, 757, "IP"], [3094, 3107, "IP"], [737, 790, "URL"], [3087, 3140, "URL"]], "ms": 0.44}
+{"id": "nemotron-236bc126b931", "spans": [[1141, 1153, "PHONE"], [3238, 3250, "PHONE"], [673, 694, "URL"]], "ms": 0.49}
+{"id": "nemotron-d8e4345cc51b", "spans": [[348, 361, "PHONE"], [348, 361, "IP"], [341, 421, "URL"]], "ms": 0.29}
+{"id": "nemotron-b9d23234b337", "spans": [[698, 711, "PHONE"], [968, 996, "URL"]], "ms": 0.35}
+{"id": "nemotron-4aa3c01b25e1", "spans": [[327, 348, "EMAIL"]], "ms": 0.3}
+{"id": "nemotron-05ef44c9d24e", "spans": [[626, 644, "EMAIL"], [204, 214, "PHONE"], [305, 315, "PHONE"], [409, 419, "PHONE"], [423, 433, "PHONE"], [525, 535, "PHONE"], [648, 658, "PHONE"], [751, 763, "PHONE"]], "ms": 0.12}
+{"id": "nemotron-38aca0ab3e78", "spans": [[103, 113, "PHONE"]], "ms": 0.02}
+{"id": "nemotron-97954793816a", "spans": [[32, 42, "PHONE"], [102, 112, "PHONE"]], "ms": 0.02}
+{"id": "nemotron-cb47bcb8c567", "spans": [], "ms": 0.07}
+{"id": "nemotron-c168cc25431c", "spans": [[55, 65, "PHONE"], [99, 110, "PHONE"], [260, 269, "PHONE"], [99, 110, "SSN"]], "ms": 0.06}
+{"id": "nemotron-1dc59a946673", "spans": [[212, 223, "PHONE"], [212, 223, "SSN"]], "ms": 0.04}
+{"id": "nemotron-655e9a5c4430", "spans": [[55, 65, "PHONE"], [109, 120, "PHONE"], [109, 120, "SSN"]], "ms": 0.06}
+{"id": "nemotron-d6568cceaa96", "spans": [[71, 83, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-7cade7f7725d", "spans": [[223, 233, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-3fce5c4e7a15", "spans": [[184, 195, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-d7f58fc28fd1", "spans": [[136, 147, "PHONE"], [136, 147, "SSN"]], "ms": 0.03}
+{"id": "nemotron-461b9864574a", "spans": [[57, 67, "PHONE"], [107, 117, "PHONE"]], "ms": 0.04}
+{"id": "nemotron-4fbffab05879", "spans": [[105, 116, "PHONE"], [436, 446, "PHONE"], [450, 460, "PHONE"], [357, 461, "URL"]], "ms": 0.08}
+{"id": "nemotron-0d2be9c72231", "spans": [[333, 343, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-579b6241bb6c", "spans": [[52, 62, "PHONE"]], "ms": 0.12}
+{"id": "nemotron-87a6b213b338", "spans": [[175, 202, "EMAIL"], [151, 163, "PHONE"], [394, 413, "PHONE"], [394, 413, "CARD"]], "ms": 0.08}
+{"id": "nemotron-c0a849e22435", "spans": [[142, 161, "PHONE"], [267, 280, "PHONE"], [305, 315, "PHONE"], [142, 161, "CARD"]], "ms": 0.08}
+{"id": "nemotron-499eff913ad7", "spans": [], "ms": 0.07}
+{"id": "nemotron-907640105c35", "spans": [[173, 183, "PHONE"], [434, 444, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-e67eec9fcd9b", "spans": [], "ms": 0.12}
+{"id": "nemotron-0e5bef501206", "spans": [[121, 131, "PHONE"]], "ms": 0.03}
+{"id": "nemotron-4e0bb8835489", "spans": [[275, 296, "EMAIL"], [128, 139, "PHONE"], [128, 139, "SSN"]], "ms": 0.07}
+{"id": "nemotron-3b9493e6f537", "spans": [[147, 158, "PHONE"], [211, 220, "PHONE"]], "ms": 0.11}
+{"id": "nemotron-ac3be546d6d3", "spans": [[95, 105, "PHONE"]], "ms": 0.04}
+{"id": "nemotron-aa2a694c0e3b", "spans": [[79, 93, "PHONE"], [231, 240, "PHONE"], [79, 94, "CARD"]], "ms": 0.04}
+{"id": "nemotron-c3d571224a35", "spans": [[445, 455, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-b9e3be60b7a6", "spans": [[94, 119, "PHONE"], [97, 119, "CARD"]], "ms": 0.19}
+{"id": "nemotron-ce6e6ed7d25e", "spans": [[3, 13, "PHONE"], [240, 250, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-ecabde95c380", "spans": [[85, 95, "PHONE"], [150, 160, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-3687f677580f", "spans": [[114, 135, "EMAIL"], [85, 97, "PHONE"], [165, 176, "PHONE"], [192, 202, "PHONE"], [165, 176, "SSN"]], "ms": 0.05}
+{"id": "nemotron-4d6783d78d86", "spans": [[87, 123, "EMAIL"], [147, 159, "PHONE"], [258, 268, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-1d2e2491916a", "spans": [[112, 123, "PHONE"], [173, 183, "PHONE"], [112, 123, "SSN"]], "ms": 0.16}
+{"id": "nemotron-4c4fe2c3219a", "spans": [[271, 282, "PHONE"], [271, 282, "SSN"]], "ms": 0.05}
+{"id": "nemotron-f1d6e2215ded", "spans": [[131, 151, "EMAIL"], [85, 95, "PHONE"]], "ms": 0.04}
+{"id": "nemotron-f7ae1906ab83", "spans": [[368, 380, "PHONE"], [456, 467, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-7f27e46f4533", "spans": [[496, 505, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-ff4858462ff9", "spans": [[359, 371, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-8b043bb3de47", "spans": [[66, 77, "PHONE"], [284, 303, "PHONE"], [415, 428, "PHONE"], [284, 303, "CARD"], [66, 77, "SSN"]], "ms": 0.11}
+{"id": "nemotron-5ab7e73effca", "spans": [[22, 32, "PHONE"], [314, 345, "URL"]], "ms": 0.07}
+{"id": "nemotron-2acf60f23b53", "spans": [[96, 106, "PHONE"], [124, 134, "PHONE"], [270, 282, "PHONE"], [331, 342, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-d7fa4d186f77", "spans": [[173, 183, "PHONE"], [264, 274, "PHONE"], [234, 275, "URL"]], "ms": 0.06}
+{"id": "nemotron-b395819b052a", "spans": [[149, 158, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-6f2902e9454c", "spans": [[103, 113, "PHONE"], [135, 144, "PHONE"]], "ms": 0.04}
+{"id": "nemotron-74b465217770", "spans": [[215, 224, "PHONE"], [371, 390, "PHONE"], [432, 442, "PHONE"], [371, 390, "CARD"]], "ms": 0.08}
+{"id": "nemotron-6240340d781e", "spans": [[558, 577, "EMAIL"], [853, 870, "PHONE"], [853, 870, "CARD"]], "ms": 0.15}
+{"id": "nemotron-87c727d1fc4c", "spans": [[64, 73, "PHONE"], [126, 135, "PHONE"], [279, 298, "PHONE"], [279, 298, "CARD"]], "ms": 0.09}
+{"id": "nemotron-00ab0da35239", "spans": [[445, 468, "EMAIL"], [539, 562, "EMAIL"], [112, 122, "PHONE"], [149, 159, "PHONE"], [286, 296, "PHONE"], [390, 399, "PHONE"], [418, 427, "PHONE"], [744, 756, "PHONE"]], "ms": 0.11}
+{"id": "nemotron-84a4905314d1", "spans": [[52, 62, "PHONE"], [266, 276, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-081454bd986b", "spans": [[251, 265, "PHONE"], [302, 311, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-221d2719bb8e", "spans": [[478, 509, "EMAIL"], [222, 232, "PHONE"], [449, 461, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-0374f8a4af5f", "spans": [[401, 420, "EMAIL"], [666, 677, "PHONE"], [883, 895, "PHONE"], [666, 677, "SSN"], [240, 261, "URL"]], "ms": 0.15}
+{"id": "nemotron-de24d248011e", "spans": [[770, 791, "EMAIL"], [443, 459, "PHONE"]], "ms": 0.15}
+{"id": "nemotron-22f986e7a36c", "spans": [[44, 55, "PHONE"], [44, 55, "SSN"]], "ms": 0.05}
+{"id": "nemotron-9f95acbb0236", "spans": [[148, 159, "PHONE"], [181, 191, "PHONE"], [208, 218, "PHONE"], [148, 159, "SSN"]], "ms": 0.07}
+{"id": "nemotron-72eb6acadbeb", "spans": [[333, 342, "PHONE"], [347, 357, "PHONE"], [430, 449, "PHONE"], [430, 449, "CARD"]], "ms": 0.08}
+{"id": "nemotron-6bd158f3ae08", "spans": [[326, 345, "EMAIL"], [31, 41, "PHONE"], [369, 381, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-4d0b40372b27", "spans": [[243, 253, "PHONE"]], "ms": 0.13}
+{"id": "nemotron-49b0a5152571", "spans": [[181, 190, "PHONE"], [253, 270, "PHONE"], [253, 270, "CARD"]], "ms": 0.05}
+{"id": "nemotron-bedbbe80a8e3", "spans": [[1160, 1171, "PHONE"], [930, 957, "URL"]], "ms": 0.15}
+{"id": "nemotron-804665dabbf0", "spans": [[138, 148, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-0e56f41bf260", "spans": [[507, 527, "EMAIL"], [253, 265, "PHONE"], [253, 265, "IP"], [246, 287, "URL"]], "ms": 0.08}
+{"id": "nemotron-39792b3e9374", "spans": [[236, 248, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-e3a73bd2d2a7", "spans": [[206, 217, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-68fc93f6c08c", "spans": [[223, 251, "EMAIL"]], "ms": 0.04}
+{"id": "nemotron-6de77dc87c92", "spans": [[228, 240, "PHONE"]], "ms": 0.03}
+{"id": "nemotron-07461020d248", "spans": [[39, 49, "PHONE"]], "ms": 0.12}
+{"id": "nemotron-88df5497c17f", "spans": [[300, 310, "PHONE"], [414, 424, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-2896042759ff", "spans": [[140, 150, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-1180406687be", "spans": [[75, 85, "PHONE"], [497, 506, "PHONE"], [591, 600, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-2253c42c59a1", "spans": [[208, 268, "URL"]], "ms": 0.12}
+{"id": "nemotron-bab42b5e9ff5", "spans": [[103, 113, "PHONE"]], "ms": 0.12}
+{"id": "nemotron-f6e8e96e41cc", "spans": [[130, 147, "EMAIL"], [661, 671, "PHONE"]], "ms": 0.12}
+{"id": "nemotron-1a75e1624494", "spans": [[687, 697, "PHONE"]], "ms": 0.12}
+{"id": "nemotron-4c6e9a1c488d", "spans": [[363, 382, "PHONE"], [363, 382, "CARD"]], "ms": 0.09}
+{"id": "nemotron-698b5a36910e", "spans": [[106, 116, "PHONE"], [659, 669, "PHONE"]], "ms": 0.15}
+{"id": "nemotron-d0531f0b3538", "spans": [], "ms": 0.04}
+{"id": "nemotron-eec3a2aba14f", "spans": [[239, 249, "PHONE"], [300, 310, "PHONE"]], "ms": 0.21}
+{"id": "nemotron-2656aa312cbb", "spans": [[3, 13, "PHONE"], [137, 150, "PHONE"], [398, 408, "PHONE"], [454, 466, "PHONE"], [137, 150, "IP"]], "ms": 0.11}
+{"id": "nemotron-152708427e17", "spans": [[690, 708, "EMAIL"], [392, 453, "URL"]], "ms": 0.13}
+{"id": "nemotron-28ce278733fb", "spans": [], "ms": 0.14}
+{"id": "nemotron-2cb968b14ac4", "spans": [[367, 384, "EMAIL"], [454, 466, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-22882cd06adf", "spans": [[1139, 1166, "EMAIL"]], "ms": 0.17}
+{"id": "nemotron-01b936f22b8d", "spans": [[108, 117, "PHONE"], [127, 137, "PHONE"], [208, 218, "PHONE"], [302, 313, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-ea7c73f2a9ab", "spans": [], "ms": 0.05}
+{"id": "nemotron-b4223279305d", "spans": [[84, 102, "EMAIL"], [118, 130, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-7dc570c68680", "spans": [], "ms": 0.17}
+{"id": "nemotron-5ae338b2adee", "spans": [[283, 309, "EMAIL"], [229, 248, "PHONE"], [395, 406, "PHONE"], [229, 248, "CARD"], [395, 406, "SSN"]], "ms": 0.06}
+{"id": "nemotron-394db601fb0e", "spans": [[261, 273, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-c7ea41caa591", "spans": [[65, 75, "PHONE"], [472, 482, "PHONE"], [528, 545, "PHONE"], [569, 579, "PHONE"], [528, 545, "CARD"]], "ms": 0.1}
+{"id": "nemotron-b3ff3b9ba8c2", "spans": [], "ms": 0.05}
+{"id": "nemotron-3c9cc3140801", "spans": [[110, 121, "PHONE"], [201, 220, "PHONE"], [201, 220, "CARD"]], "ms": 0.08}
+{"id": "nemotron-5b95f75bdeeb", "spans": [[292, 315, "EMAIL"], [229, 241, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-5d7e3791aad0", "spans": [[109, 145, "URL"]], "ms": 0.1}
+{"id": "nemotron-b2da0d94680a", "spans": [[145, 171, "EMAIL"], [131, 143, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-8cdee196e784", "spans": [[586, 610, "EMAIL"], [452, 462, "PHONE"], [165, 248, "URL"]], "ms": 0.11}
+{"id": "nemotron-ad04d1695add", "spans": [[102, 124, "EMAIL"], [140, 152, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-858a699c8bf8", "spans": [[3, 13, "PHONE"], [553, 563, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-e91c19fd2a8f", "spans": [[526, 535, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-8ba3f089ba3b", "spans": [], "ms": 0.17}
+{"id": "nemotron-7e3e10a449eb", "spans": [[191, 259, "URL"]], "ms": 0.16}
+{"id": "nemotron-010701d79bd3", "spans": [[442, 452, "PHONE"], [643, 653, "PHONE"], [780, 789, "PHONE"]], "ms": 0.12}
+{"id": "nemotron-da3dd7868536", "spans": [[219, 270, "URL"]], "ms": 0.1}
+{"id": "nemotron-f97a708a0153", "spans": [[438, 466, "EMAIL"], [223, 242, "PHONE"], [482, 494, "PHONE"], [572, 581, "PHONE"], [223, 242, "CARD"]], "ms": 0.14}
+{"id": "nemotron-73620364fe88", "spans": [[244, 264, "EMAIL"], [69, 80, "PHONE"], [116, 135, "PHONE"], [217, 229, "PHONE"], [116, 135, "CARD"], [69, 80, "SSN"]], "ms": 0.08}
+{"id": "nemotron-78b709d11bb9", "spans": [[68, 78, "PHONE"], [110, 121, "PHONE"], [205, 217, "PHONE"], [260, 269, "PHONE"], [110, 121, "SSN"]], "ms": 0.05}
+{"id": "nemotron-6ef34c3eb531", "spans": [[164, 181, "EMAIL"], [202, 214, "PHONE"], [380, 426, "URL"]], "ms": 0.09}
+{"id": "nemotron-e7cee14f7a5a", "spans": [[68, 81, "PHONE"], [109, 128, "PHONE"], [272, 291, "PHONE"], [443, 456, "PHONE"], [497, 506, "PHONE"], [653, 672, "PHONE"], [750, 763, "PHONE"], [109, 128, "CARD"], [272, 292, "CARD"], [653, 673, "CARD"]], "ms": 0.11}
+{"id": "nemotron-e67c85d4a428", "spans": [[243, 270, "EMAIL"], [105, 115, "PHONE"], [142, 152, "PHONE"], [204, 216, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-019f42348394", "spans": [[112, 122, "PHONE"], [135, 146, "PHONE"], [135, 146, "SSN"]], "ms": 0.07}
+{"id": "nemotron-914a815202bf", "spans": [[69, 79, "PHONE"]], "ms": 0.15}
+{"id": "nemotron-f7e8d3df6379", "spans": [[226, 244, "EMAIL"], [204, 216, "PHONE"], [283, 369, "URL"]], "ms": 0.05}
+{"id": "nemotron-1e24e216ee15", "spans": [], "ms": 0.14}
+{"id": "nemotron-652afeceeb7c", "spans": [[192, 204, "PHONE"], [192, 204, "IP"], [185, 240, "URL"]], "ms": 0.17}
+{"id": "nemotron-bec30c668893", "spans": [[367, 394, "EMAIL"], [53, 63, "PHONE"], [243, 255, "PHONE"], [312, 321, "PHONE"], [423, 435, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-57836d16050a", "spans": [[43, 53, "PHONE"]], "ms": 0.16}
+{"id": "nemotron-7962c3bcef50", "spans": [[71, 81, "PHONE"], [26, 58, "URL"]], "ms": 0.1}
+{"id": "nemotron-0f695fac2a8e", "spans": [[130, 142, "PHONE"], [256, 269, "PHONE"], [476, 489, "PHONE"]], "ms": 0.14}
+{"id": "nemotron-a9236c1fa79f", "spans": [[209, 229, "EMAIL"], [400, 412, "PHONE"], [138, 189, "URL"]], "ms": 0.06}
+{"id": "nemotron-9fe93bb9b82b", "spans": [[299, 323, "EMAIL"], [339, 351, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-a30513f78411", "spans": [[430, 466, "URL"]], "ms": 0.19}
+{"id": "nemotron-590cf1067bcc", "spans": [[281, 291, "PHONE"], [354, 364, "PHONE"], [477, 486, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-063271841233", "spans": [[301, 319, "EMAIL"], [420, 430, "PHONE"], [219, 285, "URL"]], "ms": 0.07}
+{"id": "nemotron-d2d0d6d88bc8", "spans": [[210, 220, "PHONE"], [362, 378, "URL"]], "ms": 0.12}
+{"id": "nemotron-7894eb89578f", "spans": [], "ms": 0.08}
+{"id": "nemotron-bb4bd6f1d34a", "spans": [[208, 230, "EMAIL"], [251, 263, "PHONE"], [448, 467, "PHONE"], [448, 468, "CARD"]], "ms": 0.1}
+{"id": "nemotron-06c31a0f1cb9", "spans": [[83, 94, "PHONE"], [83, 94, "SSN"]], "ms": 0.03}
+{"id": "nemotron-29fd925e18b7", "spans": [[3, 13, "PHONE"], [128, 140, "PHONE"], [167, 182, "PHONE"], [167, 182, "CARD"], [128, 140, "IP"]], "ms": 0.06}
+{"id": "nemotron-7c83aacf509c", "spans": [], "ms": 0.16}
+{"id": "nemotron-88fd25b3e4f5", "spans": [[366, 380, "PHONE"], [398, 407, "PHONE"], [409, 418, "PHONE"], [366, 380, "CARD"]], "ms": 0.07}
+{"id": "nemotron-089c9db0fff8", "spans": [[144, 166, "EMAIL"]], "ms": 0.05}
+{"id": "nemotron-4fb97195be42", "spans": [[444, 468, "EMAIL"], [427, 439, "PHONE"], [749, 758, "PHONE"]], "ms": 0.17}
+{"id": "nemotron-45a960e68bc1", "spans": [[276, 340, "URL"], [1481, 1545, "URL"]], "ms": 0.21}
+{"id": "nemotron-efee3aa511da", "spans": [[108, 119, "PHONE"], [160, 172, "PHONE"], [108, 119, "SSN"]], "ms": 0.03}
+{"id": "nemotron-97b3a28da7a5", "spans": [[112, 122, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-b86ad9e80e74", "spans": [[367, 382, "EMAIL"]], "ms": 0.13}
+{"id": "nemotron-b45126a05483", "spans": [[106, 116, "PHONE"], [234, 243, "PHONE"]], "ms": 0.04}
+{"id": "nemotron-8cde873377f5", "spans": [[645, 708, "URL"]], "ms": 0.12}
+{"id": "nemotron-ce7a91216919", "spans": [[588, 627, "EMAIL"], [169, 179, "PHONE"], [645, 657, "PHONE"]], "ms": 0.11}
+{"id": "nemotron-2f6430773140", "spans": [[108, 123, "PHONE"], [147, 156, "PHONE"]], "ms": 0.11}
+{"id": "nemotron-d637e23a5e4b", "spans": [[391, 403, "PHONE"], [466, 582, "URL"]], "ms": 0.12}
+{"id": "nemotron-3bdd9ee35666", "spans": [[848, 858, "PHONE"], [305, 357, "URL"]], "ms": 0.13}
+{"id": "nemotron-ecf8b536d844", "spans": [[146, 158, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-15ba26563a4b", "spans": [[697, 717, "EMAIL"], [814, 824, "PHONE"], [902, 913, "PHONE"]], "ms": 0.13}
+{"id": "nemotron-e60bdecb2dda", "spans": [[775, 785, "PHONE"], [1072, 1084, "PHONE"], [1187, 1237, "URL"]], "ms": 0.24}
+{"id": "nemotron-54e0bacd12d0", "spans": [[108, 130, "EMAIL"], [253, 272, "PHONE"], [253, 272, "CARD"]], "ms": 0.08}
+{"id": "nemotron-9fdcaf8a3a92", "spans": [[289, 309, "EMAIL"], [203, 213, "PHONE"], [325, 337, "PHONE"], [462, 524, "URL"]], "ms": 0.09}
+{"id": "nemotron-004c81fab26e", "spans": [[84, 112, "EMAIL"], [129, 141, "PHONE"], [370, 380, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-c71656a705e7", "spans": [[145, 230, "URL"]], "ms": 0.1}
+{"id": "nemotron-c552ac95e224", "spans": [[167, 178, "PHONE"], [216, 226, "PHONE"]], "ms": 0.13}
+{"id": "nemotron-598e82fba949", "spans": [[194, 217, "EMAIL"], [18, 28, "PHONE"], [172, 184, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-3d7ade781747", "spans": [[105, 115, "PHONE"], [182, 193, "PHONE"], [304, 314, "PHONE"]], "ms": 0.13}
+{"id": "nemotron-0d34fafa9193", "spans": [[373, 385, "PHONE"], [614, 636, "URL"]], "ms": 0.13}
+{"id": "nemotron-ad811b03fd78", "spans": [], "ms": 0.12}
+{"id": "nemotron-b99ce28501a2", "spans": [[124, 134, "PHONE"], [168, 179, "PHONE"], [168, 179, "SSN"]], "ms": 0.04}
+{"id": "nemotron-0e12d9500886", "spans": [[419, 428, "PHONE"], [476, 495, "PHONE"], [476, 495, "CARD"], [921, 984, "URL"]], "ms": 0.14}
+{"id": "nemotron-54d0ff775740", "spans": [[103, 113, "PHONE"], [279, 288, "PHONE"], [291, 300, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-e335ac95e077", "spans": [[375, 405, "EMAIL"], [346, 358, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-8a6bdf4800c5", "spans": [[730, 753, "EMAIL"]], "ms": 0.11}
+{"id": "nemotron-375faf470975", "spans": [[195, 217, "EMAIL"], [140, 150, "PHONE"], [230, 240, "PHONE"], [502, 512, "PHONE"], [582, 592, "PHONE"], [662, 672, "PHONE"], [948, 958, "PHONE"], [967, 977, "PHONE"], [1036, 1046, "PHONE"], [1055, 1065, "PHONE"], [1124, 1134, "PHONE"], [1143, 1153, "PHONE"]], "ms": 0.18}
+{"id": "nemotron-59e6c4a32c42", "spans": [[323, 348, "EMAIL"], [62, 72, "PHONE"], [152, 178, "URL"]], "ms": 0.06}
+{"id": "nemotron-6467689c5d18", "spans": [], "ms": 0.12}
+{"id": "nemotron-74a8f73ec3d5", "spans": [[560, 613, "URL"]], "ms": 0.1}
+{"id": "nemotron-5c7d71be3961", "spans": [[485, 495, "PHONE"], [915, 926, "PHONE"]], "ms": 0.15}
+{"id": "nemotron-0ffaa983d2fd", "spans": [[311, 340, "EMAIL"], [3, 13, "PHONE"], [171, 183, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-4a23155ea556", "spans": [[590, 601, "PHONE"], [1354, 1384, "URL"]], "ms": 0.23}
+{"id": "nemotron-0fc030ffb5ff", "spans": [[396, 426, "EMAIL"], [192, 204, "PHONE"], [291, 304, "PHONE"], [291, 304, "IP"], [284, 337, "URL"]], "ms": 0.1}
+{"id": "nemotron-8a4bf231bbd7", "spans": [[87, 108, "EMAIL"]], "ms": 0.06}
+{"id": "nemotron-6b3fcbaa1ff5", "spans": [[680, 701, "EMAIL"], [930, 943, "PHONE"], [948, 958, "PHONE"], [1045, 1064, "PHONE"], [1045, 1065, "CARD"], [930, 943, "IP"], [746, 780, "URL"]], "ms": 0.21}
+{"id": "nemotron-e3f81af17b5a", "spans": [[193, 215, "EMAIL"], [106, 116, "PHONE"], [143, 154, "PHONE"], [171, 183, "PHONE"], [276, 288, "PHONE"], [314, 325, "PHONE"], [357, 367, "PHONE"], [419, 428, "PHONE"], [143, 154, "SSN"], [276, 288, "IP"]], "ms": 0.12}
+{"id": "nemotron-a7cd3fa1ce8f", "spans": [[460, 480, "EMAIL"], [161, 171, "PHONE"], [489, 501, "PHONE"], [354, 412, "URL"]], "ms": 0.09}
+{"id": "nemotron-d9ae8d2b2926", "spans": [], "ms": 0.08}
+{"id": "nemotron-ec615b84781f", "spans": [[99, 111, "PHONE"], [152, 171, "PHONE"], [561, 580, "PHONE"], [152, 171, "CARD"], [561, 580, "CARD"]], "ms": 0.1}
+{"id": "nemotron-cd5e05eddaa6", "spans": [[22, 32, "PHONE"]], "ms": 0.02}
+{"id": "nemotron-8a742cd1f0fd", "spans": [[67, 77, "PHONE"]], "ms": 0.03}
+{"id": "nemotron-62fc67fd22d0", "spans": [[185, 195, "PHONE"], [220, 234, "PHONE"], [252, 262, "PHONE"], [330, 340, "PHONE"], [377, 387, "PHONE"], [412, 426, "PHONE"], [444, 454, "PHONE"], [522, 532, "PHONE"], [220, 234, "IP"], [412, 426, "IP"], [682, 751, "URL"]], "ms": 0.14}
+{"id": "nemotron-39dfd42ed921", "spans": [[458, 483, "EMAIL"], [23, 35, "PHONE"], [191, 201, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-d32b00d60bcd", "spans": [[184, 195, "PHONE"], [224, 238, "PHONE"], [224, 238, "CARD"], [184, 195, "SSN"]], "ms": 0.04}
+{"id": "nemotron-11b2db9919bc", "spans": [[15, 25, "PHONE"], [124, 136, "PHONE"], [124, 136, "IP"], [189, 225, "URL"]], "ms": 0.05}
+{"id": "nemotron-1107dcea496c", "spans": [[86, 105, "PHONE"], [159, 169, "PHONE"], [356, 369, "PHONE"], [86, 105, "CARD"], [356, 369, "IP"], [349, 411, "URL"]], "ms": 0.06}
+{"id": "nemotron-0d24972bed93", "spans": [[131, 143, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-7ce90609eaee", "spans": [[171, 198, "EMAIL"], [24, 34, "PHONE"], [134, 143, "PHONE"]], "ms": 0.03}
+{"id": "nemotron-b20048ee7162", "spans": [[160, 169, "PHONE"], [202, 221, "PHONE"], [202, 221, "CARD"]], "ms": 0.07}
+{"id": "nemotron-797ceb4bc1b7", "spans": [[84, 101, "PHONE"], [429, 446, "PHONE"], [596, 608, "PHONE"], [696, 708, "PHONE"], [84, 101, "CARD"], [429, 447, "CARD"], [696, 708, "IP"], [689, 744, "URL"]], "ms": 0.11}
+{"id": "nemotron-b009163ca072", "spans": [[237, 255, "EMAIL"], [925, 936, "PHONE"], [925, 936, "SSN"]], "ms": 0.13}
+{"id": "nemotron-43a32789b235", "spans": [], "ms": 0.27}
+{"id": "nemotron-ef69a68d551a", "spans": [], "ms": 0.06}
+{"id": "nemotron-e0d36671ad5f", "spans": [[122, 140, "EMAIL"], [221, 231, "PHONE"], [454, 464, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-beee13a75a5a", "spans": [[290, 314, "EMAIL"], [734, 746, "PHONE"], [510, 529, "URL"]], "ms": 0.13}
+{"id": "nemotron-955a350c1752", "spans": [[151, 173, "EMAIL"], [555, 607, "URL"]], "ms": 0.09}
+{"id": "nemotron-2e23c2eb7005", "spans": [[264, 286, "EMAIL"], [434, 456, "EMAIL"], [1071, 1093, "EMAIL"], [165, 177, "PHONE"], [605, 617, "PHONE"], [733, 742, "PHONE"], [993, 1002, "PHONE"], [1115, 1127, "PHONE"]], "ms": 0.15}
+{"id": "nemotron-2ca0fba18b16", "spans": [[141, 160, "PHONE"], [184, 194, "PHONE"], [141, 160, "CARD"]], "ms": 0.03}
+{"id": "nemotron-8f7eb0ad1ce2", "spans": [[143, 162, "EMAIL"], [112, 121, "PHONE"], [178, 190, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-3861ffb0722d", "spans": [[640, 652, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-5a68f677959a", "spans": [[128, 152, "EMAIL"]], "ms": 0.12}
+{"id": "nemotron-6c932601c626", "spans": [[345, 356, "PHONE"]], "ms": 0.19}
+{"id": "nemotron-e62227ad8fee", "spans": [[99, 111, "PHONE"], [190, 200, "PHONE"], [281, 291, "PHONE"]], "ms": 0.14}
+{"id": "nemotron-7fc0436cb3a5", "spans": [[15, 25, "PHONE"], [371, 384, "PHONE"], [416, 426, "PHONE"], [494, 504, "PHONE"], [158, 208, "URL"]], "ms": 0.14}
+{"id": "nemotron-220fb853e0df", "spans": [[776, 799, "EMAIL"], [584, 594, "PHONE"], [455, 473, "URL"]], "ms": 0.2}
+{"id": "nemotron-df27349412ad", "spans": [[1022, 1089, "URL"]], "ms": 0.16}
+{"id": "nemotron-02ae2703957a", "spans": [[58, 68, "PHONE"], [170, 181, "PHONE"], [224, 233, "PHONE"], [170, 181, "SSN"]], "ms": 0.04}
+{"id": "nemotron-32ec9a0de17c", "spans": [[340, 351, "PHONE"], [502, 513, "PHONE"], [853, 871, "URL"]], "ms": 0.18}
+{"id": "nemotron-0f956989489b", "spans": [[230, 260, "EMAIL"], [139, 154, "PHONE"], [276, 288, "PHONE"], [139, 154, "CARD"]], "ms": 0.09}
+{"id": "nemotron-6ac72d7e4c36", "spans": [[345, 356, "PHONE"], [1002, 1057, "URL"]], "ms": 0.24}
+{"id": "nemotron-36b8f21de7eb", "spans": [[432, 457, "EMAIL"], [168, 178, "PHONE"]], "ms": 0.17}
+{"id": "nemotron-8a052dd83d35", "spans": [], "ms": 0.06}
+{"id": "nemotron-b89c3986b5da", "spans": [[895, 920, "EMAIL"], [935, 947, "PHONE"], [1295, 1312, "URL"]], "ms": 0.18}
+{"id": "nemotron-e8fb534cd35b", "spans": [[196, 205, "PHONE"], [208, 217, "PHONE"], [350, 359, "PHONE"], [362, 371, "PHONE"]], "ms": 0.23}
+{"id": "nemotron-8168bc24a835", "spans": [], "ms": 0.15}
+{"id": "nemotron-fbc71e5a3fd1", "spans": [[1024, 1043, "PHONE"], [1024, 1044, "CARD"], [616, 677, "URL"]], "ms": 0.17}
+{"id": "nemotron-2b5f62cb66ef", "spans": [[1095, 1147, "URL"]], "ms": 0.19}
+{"id": "nemotron-7734b16b851d", "spans": [[1458, 1469, "PHONE"], [1458, 1469, "SSN"], [355, 444, "URL"]], "ms": 0.3}
+{"id": "nemotron-f833218452d9", "spans": [[224, 249, "EMAIL"], [87, 97, "PHONE"], [132, 142, "PHONE"], [263, 277, "PHONE"], [263, 277, "IP"]], "ms": 0.07}
+{"id": "nemotron-992333584b64", "spans": [[308, 331, "EMAIL"], [347, 359, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-0b3c14fe1728", "spans": [[92, 106, "PHONE"], [128, 145, "PHONE"], [274, 285, "PHONE"], [296, 307, "PHONE"], [128, 145, "CARD"], [274, 285, "SSN"], [296, 307, "SSN"]], "ms": 0.08}
+{"id": "nemotron-f4ec101719ee", "spans": [[50, 60, "PHONE"], [144, 157, "PHONE"], [316, 326, "PHONE"], [410, 423, "PHONE"], [578, 588, "PHONE"], [598, 608, "PHONE"], [638, 648, "PHONE"], [732, 745, "PHONE"], [848, 867, "PHONE"], [848, 867, "CARD"], [144, 157, "IP"], [410, 423, "IP"], [732, 745, "IP"], [507, 609, "URL"]], "ms": 0.13}
+{"id": "nemotron-eb3c029033e3", "spans": [[120, 130, "PHONE"], [232, 242, "PHONE"], [354, 364, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-caa00440ce57", "spans": [[48, 60, "PHONE"], [109, 119, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-400289371464", "spans": [[411, 436, "EMAIL"], [329, 341, "PHONE"], [465, 475, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-bfaa763b1a8e", "spans": [[239, 265, "EMAIL"], [3, 13, "PHONE"], [40, 52, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-aacbee166f04", "spans": [[412, 437, "EMAIL"]], "ms": 0.09}
+{"id": "nemotron-aad384029aeb", "spans": [[99, 120, "EMAIL"], [143, 170, "EMAIL"], [623, 636, "PHONE"], [623, 636, "IP"], [616, 673, "URL"]], "ms": 0.16}
+{"id": "nemotron-4639440ae8c2", "spans": [[739, 766, "EMAIL"], [710, 722, "PHONE"], [801, 834, "URL"]], "ms": 0.42}
+{"id": "nemotron-e427673793f8", "spans": [[274, 290, "EMAIL"], [12, 22, "PHONE"], [120, 146, "URL"]], "ms": 0.09}
+{"id": "nemotron-68744e8e6c2f", "spans": [[177, 187, "PHONE"], [440, 449, "PHONE"], [505, 515, "PHONE"], [440, 449, "IP"], [433, 477, "URL"]], "ms": 0.22}
+{"id": "nemotron-c77a68f2eb43", "spans": [[328, 338, "PHONE"], [452, 470, "URL"]], "ms": 0.09}
+{"id": "nemotron-665ce1522645", "spans": [[1381, 1408, "EMAIL"], [168, 180, "PHONE"]], "ms": 0.22}
+{"id": "nemotron-a4c47bb493a6", "spans": [[98, 108, "PHONE"], [184, 194, "PHONE"], [147, 180, "URL"]], "ms": 0.11}
+{"id": "nemotron-4e1beca30d8c", "spans": [], "ms": 0.2}
+{"id": "nemotron-4322e23e0193", "spans": [[489, 615, "URL"]], "ms": 0.11}
+{"id": "nemotron-1114d8339f87", "spans": [[33, 43, "PHONE"], [201, 211, "PHONE"]], "ms": 0.13}
+{"id": "nemotron-01678152ffdc", "spans": [[377, 400, "EMAIL"]], "ms": 0.2}
+{"id": "nemotron-1a995358eae1", "spans": [[103, 113, "PHONE"], [355, 383, "URL"], [750, 778, "URL"]], "ms": 0.13}
+{"id": "nemotron-d45170705f58", "spans": [[74, 88, "PHONE"], [115, 134, "PHONE"], [229, 239, "PHONE"], [933, 942, "PHONE"], [74, 88, "CARD"], [115, 134, "CARD"], [515, 557, "URL"], [739, 781, "URL"]], "ms": 0.14}
+{"id": "nemotron-fb7d73001c42", "spans": [[404, 432, "EMAIL"], [205, 288, "URL"]], "ms": 0.09}
+{"id": "nemotron-d24f95887f61", "spans": [], "ms": 0.09}
+{"id": "nemotron-ac7f51f953de", "spans": [[807, 826, "PHONE"], [807, 826, "CARD"]], "ms": 0.11}
+{"id": "nemotron-9a880cdf0859", "spans": [[92, 102, "PHONE"], [163, 173, "PHONE"], [375, 398, "PHONE"], [590, 602, "PHONE"], [463, 557, "URL"]], "ms": 0.09}
+{"id": "nemotron-f148ab064fd5", "spans": [], "ms": 0.13}
+{"id": "nemotron-2612f0573d2f", "spans": [[326, 345, "EMAIL"], [385, 395, "PHONE"]], "ms": 0.22}
+{"id": "nemotron-01b52fd72c06", "spans": [[533, 552, "EMAIL"], [886, 905, "EMAIL"], [59, 69, "PHONE"], [123, 137, "PHONE"], [343, 353, "PHONE"], [678, 690, "PHONE"], [1011, 1020, "PHONE"], [1094, 1113, "PHONE"], [123, 137, "CARD"], [1094, 1113, "CARD"]], "ms": 0.19}
+{"id": "nemotron-74a285171c5d", "spans": [[273, 301, "EMAIL"], [428, 440, "PHONE"], [672, 683, "PHONE"], [807, 816, "PHONE"], [832, 842, "PHONE"]], "ms": 0.24}
+{"id": "nemotron-b8bbeecc72c2", "spans": [], "ms": 0.11}
+{"id": "nemotron-1115be7fc351", "spans": [[117, 127, "PHONE"], [154, 165, "PHONE"], [154, 165, "SSN"]], "ms": 0.08}
+{"id": "nemotron-704131a378de", "spans": [[233, 245, "PHONE"], [676, 686, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-c3dee0763f2f", "spans": [[295, 315, "EMAIL"], [183, 197, "PHONE"], [230, 241, "PHONE"], [344, 353, "PHONE"], [230, 241, "SSN"]], "ms": 0.06}
+{"id": "nemotron-61b351b2157a", "spans": [[426, 444, "EMAIL"], [628, 646, "EMAIL"]], "ms": 0.12}
+{"id": "nemotron-dcb947130b36", "spans": [[125, 135, "PHONE"]], "ms": 0.15}
+{"id": "nemotron-31475ad784df", "spans": [], "ms": 0.09}
+{"id": "nemotron-fa34d65c4bc1", "spans": [], "ms": 0.21}
+{"id": "nemotron-34b19a360c52", "spans": [[470, 495, "PHONE"], [587, 606, "PHONE"], [473, 495, "CARD"], [587, 606, "CARD"], [468, 495, "IBAN"], [137, 209, "URL"]], "ms": 0.14}
+{"id": "nemotron-49ca8e75568b", "spans": [[420, 429, "PHONE"], [350, 459, "URL"]], "ms": 0.1}
+{"id": "nemotron-84cf3ffda362", "spans": [[200, 225, "EMAIL"], [64, 74, "PHONE"], [245, 257, "PHONE"], [439, 450, "PHONE"], [439, 450, "IP"], [432, 483, "URL"]], "ms": 0.1}
+{"id": "nemotron-ea1dc69f92ab", "spans": [[166, 175, "PHONE"], [337, 348, "PHONE"], [337, 348, "SSN"]], "ms": 0.09}
+{"id": "nemotron-1652b4ae6dde", "spans": [[552, 578, "EMAIL"], [216, 235, "PHONE"], [383, 405, "PHONE"], [216, 235, "CARD"], [383, 402, "CARD"]], "ms": 0.09}
+{"id": "nemotron-974dfa6a7b84", "spans": [[399, 426, "EMAIL"], [158, 213, "URL"]], "ms": 0.09}
+{"id": "nemotron-99aa2676332d", "spans": [[111, 127, "EMAIL"], [227, 237, "PHONE"], [860, 870, "PHONE"]], "ms": 0.12}
+{"id": "nemotron-55d3c36c2abb", "spans": [[487, 496, "PHONE"], [521, 591, "URL"]], "ms": 0.14}
+{"id": "nemotron-1c0c23de8205", "spans": [[126, 136, "PHONE"], [224, 236, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-586b9432a46c", "spans": [[45, 55, "PHONE"], [188, 198, "PHONE"], [214, 227, "PHONE"], [214, 227, "IP"]], "ms": 0.07}
+{"id": "nemotron-e236dda9c823", "spans": [[350, 379, "EMAIL"], [395, 407, "PHONE"], [859, 869, "PHONE"], [1708, 1717, "PHONE"]], "ms": 0.31}
+{"id": "nemotron-cc52350884b4", "spans": [[167, 176, "PHONE"], [178, 187, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-61f7e38faceb", "spans": [[266, 278, "PHONE"]], "ms": 0.23}
+{"id": "nemotron-deda6d66ea74", "spans": [[129, 148, "PHONE"], [293, 305, "PHONE"], [575, 585, "PHONE"], [129, 148, "CARD"]], "ms": 0.17}
+{"id": "nemotron-79fbfb867216", "spans": [[944, 963, "EMAIL"], [131, 141, "PHONE"]], "ms": 0.14}
+{"id": "nemotron-11772c29cf88", "spans": [[163, 179, "EMAIL"], [1227, 1244, "EMAIL"], [118, 128, "PHONE"], [1385, 1394, "PHONE"]], "ms": 0.21}
+{"id": "nemotron-bea938ff3c6e", "spans": [[170, 184, "PHONE"], [170, 184, "IP"], [577, 603, "URL"]], "ms": 0.09}
+{"id": "nemotron-5ff4b4e60d96", "spans": [[471, 486, "EMAIL"], [56, 66, "PHONE"], [377, 386, "PHONE"], [507, 519, "PHONE"], [262, 318, "URL"]], "ms": 0.12}
+{"id": "nemotron-5898f5635259", "spans": [[630, 641, "PHONE"], [630, 641, "SSN"]], "ms": 0.18}
+{"id": "nemotron-86c1121093a0", "spans": [[61, 71, "PHONE"], [768, 857, "URL"]], "ms": 0.16}
+{"id": "nemotron-ca93ea83cdb7", "spans": [[217, 236, "PHONE"], [297, 306, "PHONE"], [325, 341, "PHONE"], [1040, 1053, "PHONE"], [217, 236, "CARD"], [325, 341, "CARD"], [1040, 1053, "IP"], [1033, 1087, "URL"]], "ms": 0.15}
+{"id": "nemotron-c3b84589cca1", "spans": [[144, 154, "PHONE"]], "ms": 0.13}
+{"id": "nemotron-eaf9f2e19f57", "spans": [[294, 359, "PHONE"], [1794, 1805, "PHONE"], [1794, 1805, "SSN"]], "ms": 0.25}
+{"id": "nemotron-ceaf7e880c89", "spans": [[853, 881, "EMAIL"]], "ms": 0.23}
+{"id": "nemotron-891f9f7d8c70", "spans": [[150, 159, "PHONE"], [162, 172, "PHONE"], [781, 790, "PHONE"], [793, 803, "PHONE"], [1047, 1056, "PHONE"], [1059, 1069, "PHONE"], [1504, 1513, "PHONE"], [1516, 1526, "PHONE"], [1949, 1958, "PHONE"], [1961, 1971, "PHONE"], [393, 457, "URL"], [2099, 2163, "URL"]], "ms": 0.34}
+{"id": "nemotron-6c9d2a4774ca", "spans": [[385, 402, "EMAIL"], [1124, 1140, "EMAIL"], [675, 687, "PHONE"], [1157, 1169, "PHONE"], [1532, 1550, "URL"]], "ms": 0.32}
+{"id": "nemotron-2c981c96c958", "spans": [[137, 162, "PHONE"], [140, 162, "CARD"]], "ms": 0.15}
+{"id": "nemotron-9a46e88150da", "spans": [[124, 133, "PHONE"], [337, 346, "PHONE"], [565, 584, "PHONE"], [743, 755, "PHONE"], [565, 584, "CARD"]], "ms": 0.14}
+{"id": "nemotron-21dc7e2557b7", "spans": [[95, 118, "EMAIL"], [135, 147, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-a2dd553cda0c", "spans": [[921, 948, "EMAIL"], [1190, 1209, "PHONE"], [1190, 1209, "CARD"], [532, 592, "URL"]], "ms": 0.17}
+{"id": "nemotron-a9c7bb5b39b9", "spans": [[887, 896, "PHONE"]], "ms": 0.17}
+{"id": "nemotron-884a8bee8109", "spans": [[35, 60, "EMAIL"], [1155, 1181, "EMAIL"]], "ms": 0.17}
+{"id": "nemotron-7e9923bbac1f", "spans": [[107, 118, "PHONE"], [137, 149, "PHONE"], [107, 118, "SSN"]], "ms": 0.1}
+{"id": "nemotron-ae857fb15afb", "spans": [[52, 62, "PHONE"], [145, 155, "PHONE"], [490, 500, "PHONE"], [854, 864, "PHONE"], [1387, 1397, "PHONE"]], "ms": 0.2}
+{"id": "nemotron-1026edb33d21", "spans": [[61, 71, "PHONE"], [95, 105, "PHONE"], [370, 389, "PHONE"], [660, 670, "PHONE"], [1086, 1105, "PHONE"], [1275, 1285, "PHONE"], [370, 389, "CARD"], [1086, 1105, "CARD"]], "ms": 0.2}
+{"id": "nemotron-dababe1b6a97", "spans": [[150, 169, "PHONE"], [349, 361, "PHONE"], [554, 565, "PHONE"], [617, 639, "PHONE"], [795, 807, "PHONE"], [150, 169, "CARD"], [617, 636, "CARD"]], "ms": 0.12}
+{"id": "nemotron-62a45c4ff2cd", "spans": [[101, 110, "PHONE"], [1281, 1290, "PHONE"]], "ms": 0.19}
+{"id": "nemotron-57266178ec67", "spans": [[304, 314, "PHONE"], [828, 838, "PHONE"]], "ms": 0.16}
+{"id": "nemotron-4665311f8037", "spans": [[83, 93, "PHONE"], [118, 134, "PHONE"]], "ms": 0.11}
+{"id": "nemotron-6dd96f8ccb1f", "spans": [[554, 565, "PHONE"]], "ms": 0.24}
+{"id": "nemotron-e4e924daab04", "spans": [[290, 299, "PHONE"], [426, 461, "PHONE"], [429, 449, "CARD"], [424, 456, "IBAN"]], "ms": 0.22}
+{"id": "nemotron-c90a0d923b8e", "spans": [[378, 397, "EMAIL"], [3, 13, "PHONE"], [89, 108, "PHONE"], [144, 158, "PHONE"], [222, 237, "PHONE"], [89, 109, "CARD"], [222, 237, "IP"]], "ms": 0.13}
+{"id": "nemotron-2352e9f9ac7d", "spans": [[83, 93, "PHONE"], [121, 130, "PHONE"], [260, 270, "PHONE"], [320, 330, "PHONE"], [623, 633, "PHONE"], [727, 736, "PHONE"]], "ms": 0.14}
+{"id": "nemotron-167746ca6fc3", "spans": [[188, 206, "EMAIL"], [226, 238, "PHONE"], [115, 158, "URL"]], "ms": 0.24}
+{"id": "nemotron-3b1eaec8a3c3", "spans": [[449, 461, "PHONE"], [1272, 1283, "PHONE"], [1661, 1671, "PHONE"]], "ms": 0.27}
+{"id": "nemotron-bc8cb7418913", "spans": [[316, 326, "PHONE"], [565, 574, "PHONE"], [986, 997, "PHONE"], [1768, 1778, "PHONE"], [2165, 2175, "PHONE"], [2289, 2298, "PHONE"]], "ms": 0.34}
+{"id": "nemotron-abd01890b7de", "spans": [[333, 351, "EMAIL"], [308, 318, "PHONE"], [376, 420, "URL"]], "ms": 0.41}
+{"id": "nemotron-96212938ba77", "spans": [[116, 140, "EMAIL"], [155, 167, "PHONE"]], "ms": 0.13}
+{"id": "nemotron-78f98d6c693f", "spans": [[627, 637, "PHONE"], [865, 877, "PHONE"], [1025, 1037, "PHONE"], [711, 777, "URL"]], "ms": 0.15}
+{"id": "nemotron-572f569234f2", "spans": [[784, 801, "EMAIL"], [810, 822, "PHONE"], [379, 462, "URL"]], "ms": 0.17}
+{"id": "nemotron-d951c738ebd8", "spans": [[1204, 1218, "EMAIL"], [2470, 2484, "EMAIL"], [421, 431, "PHONE"], [1687, 1697, "PHONE"]], "ms": 0.35}
+{"id": "nemotron-f193fd86c0e0", "spans": [[210, 233, "EMAIL"], [295, 318, "EMAIL"], [387, 410, "EMAIL"], [478, 501, "EMAIL"], [519, 590, "URL"]], "ms": 0.08}
+{"id": "nemotron-7c7aeadc9ccf", "spans": [[133, 143, "PHONE"], [2379, 2389, "PHONE"], [418, 458, "URL"]], "ms": 0.36}
+{"id": "nemotron-5c4c8bc22e1b", "spans": [[352, 379, "EMAIL"], [388, 400, "PHONE"]], "ms": 0.29}
+{"id": "nemotron-1d6f3783047b", "spans": [[3, 13, "PHONE"], [223, 236, "PHONE"], [487, 497, "PHONE"], [223, 236, "IP"], [93, 120, "URL"]], "ms": 0.1}
+{"id": "nemotron-43768a267b8f", "spans": [[375, 411, "URL"], [2308, 2343, "URL"]], "ms": 0.32}
+{"id": "nemotron-52565e4fdb80", "spans": [[763, 787, "EMAIL"], [845, 875, "URL"]], "ms": 0.34}
+{"id": "nemotron-cdae0c7643ef", "spans": [], "ms": 0.18}
+{"id": "nemotron-a6e360a5bd35", "spans": [[515, 539, "EMAIL"], [1606, 1629, "EMAIL"], [2176, 2199, "EMAIL"], [606, 624, "URL"]], "ms": 0.33}
+{"id": "nemotron-3f1d394e1740", "spans": [[467, 488, "EMAIL"], [1418, 1439, "EMAIL"], [1795, 1817, "EMAIL"], [208, 219, "PHONE"], [600, 613, "PHONE"], [1459, 1472, "PHONE"], [208, 219, "IP"], [600, 613, "IP"], [1459, 1472, "IP"], [201, 240, "URL"]], "ms": 0.24}
+{"id": "nemotron-2e65cfc12b22", "spans": [[1227, 1239, "PHONE"], [1227, 1239, "IP"]], "ms": 0.23}
+{"id": "nemotron-8e0fc26f7f86", "spans": [[1269, 1279, "PHONE"], [257, 303, "URL"]], "ms": 0.31}
+{"id": "nemotron-d9bec91d55d3", "spans": [[177, 190, "PHONE"], [566, 578, "PHONE"], [566, 578, "IP"]], "ms": 0.18}
+{"id": "nemotron-2b17832a83e7", "spans": [[120, 146, "EMAIL"], [546, 572, "EMAIL"], [161, 173, "PHONE"], [590, 602, "PHONE"], [733, 742, "PHONE"]], "ms": 0.16}
+{"id": "nemotron-5f86486e2d04", "spans": [[139, 165, "EMAIL"], [1067, 1093, "EMAIL"], [83, 93, "PHONE"], [119, 129, "PHONE"], [182, 194, "PHONE"], [230, 240, "PHONE"], [342, 352, "PHONE"], [426, 436, "PHONE"], [451, 461, "PHONE"], [580, 590, "PHONE"], [812, 822, "PHONE"], [881, 891, "PHONE"], [1038, 1050, "PHONE"], [1159, 1169, "PHONE"]], "ms": 0.17}
+{"id": "nemotron-089e5f5daa72", "spans": [[785, 800, "PHONE"], [893, 903, "PHONE"], [1480, 1489, "PHONE"], [785, 800, "IP"], [132, 184, "URL"], [2511, 2564, "URL"]], "ms": 0.36}
+{"id": "nemotron-a9f58e6047d4", "spans": [[140, 154, "PHONE"], [157, 167, "PHONE"], [326, 336, "PHONE"], [140, 154, "CARD"]], "ms": 0.16}
+{"id": "nemotron-b5864c0e1627", "spans": [[515, 539, "EMAIL"], [441, 451, "PHONE"], [219, 269, "URL"]], "ms": 0.08}
+{"id": "nemotron-3d31d805cf0b", "spans": [[75, 85, "PHONE"], [152, 162, "PHONE"], [187, 204, "PHONE"], [187, 204, "CARD"], [809, 857, "URL"]], "ms": 0.13}
+{"id": "nemotron-bbe0bb1d99d6", "spans": [[578, 601, "EMAIL"], [769, 792, "EMAIL"], [968, 991, "EMAIL"], [1160, 1183, "EMAIL"], [1355, 1378, "EMAIL"], [1643, 1667, "EMAIL"], [557, 569, "PHONE"], [748, 760, "PHONE"], [947, 959, "PHONE"], [1139, 1151, "PHONE"], [1334, 1346, "PHONE"], [1524, 1533, "PHONE"], [1621, 1633, "PHONE"], [1434, 1481, "URL"]], "ms": 0.25}
+{"id": "nemotron-7ebc647f1fb3", "spans": [[313, 340, "EMAIL"], [481, 507, "EMAIL"], [844, 871, "EMAIL"], [1258, 1285, "EMAIL"], [178, 188, "PHONE"], [1053, 1063, "PHONE"], [1571, 1581, "PHONE"], [1326, 1386, "URL"]], "ms": 0.25}
+{"id": "nemotron-abb260091e10", "spans": [[267, 313, "URL"]], "ms": 0.12}
+{"id": "nemotron-f3abf65108fb", "spans": [[162, 215, "URL"]], "ms": 0.23}
+{"id": "nemotron-b8c3bafe731b", "spans": [[113, 123, "PHONE"], [1245, 1259, "PHONE"], [1245, 1259, "IP"], [1153, 1210, "URL"]], "ms": 0.21}
+{"id": "nemotron-d76eaf9c4d5a", "spans": [[104, 113, "PHONE"], [1210, 1220, "PHONE"], [1334, 1409, "URL"]], "ms": 0.22}
+{"id": "nemotron-8e080a5abd5b", "spans": [[28, 49, "EMAIL"], [113, 134, "EMAIL"], [248, 294, "URL"]], "ms": 0.54}
+{"id": "nemotron-46ec20fb95b9", "spans": [[533, 543, "PHONE"], [1584, 1595, "PHONE"], [1584, 1595, "SSN"], [211, 308, "URL"], [2191, 2288, "URL"]], "ms": 0.34}
+{"id": "nemotron-c1973e09e140", "spans": [[3688, 3707, "PHONE"], [3688, 3708, "CARD"]], "ms": 0.62}
+{"id": "nemotron-898c62ae4362", "spans": [[172, 186, "PHONE"], [262, 277, "PHONE"], [371, 387, "PHONE"], [887, 903, "PHONE"], [956, 971, "PHONE"], [1005, 1019, "PHONE"], [262, 277, "CARD"], [956, 972, "CARD"], [172, 186, "IP"], [1005, 1019, "IP"], [448, 531, "URL"], [1666, 1749, "URL"]], "ms": 0.26}
+{"id": "nemotron-693790a56d5a", "spans": [[1943, 1996, "URL"]], "ms": 0.48}
+{"id": "nemotron-a0ea217e0cac", "spans": [[143, 153, "PHONE"], [157, 167, "PHONE"], [231, 241, "PHONE"], [675, 701, "PHONE"], [742, 752, "PHONE"], [1186, 1195, "PHONE"], [1467, 1477, "PHONE"], [1806, 1816, "PHONE"], [678, 702, "CARD"], [673, 702, "IBAN"], [537, 590, "URL"]], "ms": 0.3}
+{"id": "nemotron-6aeebab4b940", "spans": [], "ms": 0.38}
+{"id": "nemotron-fd54b9b2579b", "spans": [[228, 238, "PHONE"], [260, 270, "PHONE"], [623, 632, "PHONE"], [658, 677, "PHONE"], [697, 707, "PHONE"], [658, 677, "CARD"], [819, 874, "URL"]], "ms": 0.24}
+{"id": "nemotron-11ecc37de668", "spans": [[1307, 1332, "EMAIL"], [1004, 1016, "PHONE"], [805, 836, "URL"], [1052, 1084, "URL"], [1119, 1145, "URL"]], "ms": 0.28}
+{"id": "nemotron-6982f16a1b1e", "spans": [], "ms": 0.3}
+{"id": "nemotron-f9ce518826ff", "spans": [[126, 153, "EMAIL"], [174, 186, "PHONE"], [242, 267, "PHONE"], [1040, 1049, "PHONE"], [245, 267, "CARD"], [1103, 1188, "URL"]], "ms": 0.17}
+{"id": "nemotron-e42866984508", "spans": [[1425, 1450, "EMAIL"], [311, 323, "PHONE"], [1403, 1415, "PHONE"], [1509, 1519, "PHONE"], [1622, 1634, "PHONE"], [1646, 1658, "PHONE"]], "ms": 0.24}
+{"id": "nemotron-fe074a0aabf9", "spans": [[1337, 1352, "EMAIL"], [1994, 2009, "EMAIL"], [1364, 1376, "PHONE"], [2013, 2025, "PHONE"], [2455, 2465, "PHONE"], [424, 471, "URL"], [1864, 1911, "URL"]], "ms": 0.33}
+{"id": "nemotron-2e2746dabf34", "spans": [[657, 671, "PHONE"], [773, 783, "PHONE"], [858, 871, "PHONE"], [1524, 1537, "PHONE"], [1741, 1755, "PHONE"], [657, 671, "IP"], [858, 871, "IP"], [1524, 1537, "IP"], [1741, 1755, "IP"], [851, 898, "URL"], [1517, 1564, "URL"]], "ms": 0.28}
+{"id": "nemotron-7ac570be54f0", "spans": [[835, 853, "EMAIL"], [769, 779, "PHONE"], [1278, 1288, "PHONE"], [1366, 1376, "PHONE"], [1454, 1464, "PHONE"], [1971, 1981, "PHONE"], [2036, 2046, "PHONE"], [2101, 2111, "PHONE"], [2166, 2176, "PHONE"], [2231, 2241, "PHONE"], [2578, 2594, "PHONE"], [2578, 2595, "CARD"], [216, 238, "URL"]], "ms": 0.37}
+{"id": "nemotron-f4448367e1a0", "spans": [[1312, 1321, "PHONE"], [1409, 1418, "PHONE"], [1501, 1510, "PHONE"], [600, 616, "URL"]], "ms": 0.33}
+{"id": "nemotron-036aae65037b", "spans": [[791, 818, "URL"]], "ms": 0.28}
+{"id": "nemotron-7556d7234c67", "spans": [[246, 256, "PHONE"], [571, 584, "PHONE"], [2086, 2099, "PHONE"], [571, 584, "IP"], [2086, 2099, "IP"], [564, 632, "URL"], [2079, 2147, "URL"]], "ms": 0.3}
+{"id": "nemotron-733ab3f6a4f7", "spans": [[86, 96, "PHONE"], [2347, 2358, "PHONE"], [2347, 2358, "SSN"]], "ms": 0.33}
+{"id": "nemotron-2fcea3828841", "spans": [[24, 33, "PHONE"], [80, 128, "URL"]], "ms": 0.38}
+{"id": "nemotron-a852dc0f5a71", "spans": [[1747, 1757, "PHONE"], [1514, 1578, "URL"]], "ms": 0.3}
+{"id": "nemotron-48fd561f9e61", "spans": [[1183, 1195, "PHONE"], [1183, 1195, "IP"]], "ms": 0.38}
+{"id": "nemotron-2b505e99f2f2", "spans": [[513, 532, "EMAIL"], [2071, 2091, "EMAIL"], [1912, 1941, "URL"]], "ms": 0.28}
+{"id": "nemotron-cc417894b064", "spans": [[656, 665, "PHONE"], [2311, 2320, "PHONE"], [2415, 2424, "PHONE"], [2529, 2538, "PHONE"], [3097, 3109, "PHONE"]], "ms": 0.44}
+{"id": "nemotron-68be1dd8a382", "spans": [[1743, 1753, "PHONE"], [1966, 1976, "PHONE"], [2164, 2174, "PHONE"], [896, 946, "URL"]], "ms": 0.42}
+{"id": "nemotron-4f8e56021609", "spans": [[925, 944, "PHONE"], [1715, 1728, "PHONE"], [1805, 1824, "PHONE"], [925, 944, "CARD"], [1805, 1824, "CARD"], [1715, 1728, "IP"], [267, 301, "URL"]], "ms": 0.47}
+{"id": "nemotron-895d89347355", "spans": [[420, 432, "PHONE"], [574, 593, "PHONE"], [2019, 2038, "PHONE"], [2551, 2563, "PHONE"], [574, 593, "CARD"], [2019, 2038, "CARD"], [936, 978, "URL"]], "ms": 0.34}
+{"id": "nemotron-808c32dc7179", "spans": [[847, 868, "EMAIL"], [1889, 1909, "EMAIL"], [357, 369, "PHONE"], [548, 559, "PHONE"], [1925, 1937, "PHONE"], [1975, 1986, "PHONE"], [316, 339, "URL"], [1827, 1851, "URL"]], "ms": 0.27}
+{"id": "nemotron-6de652c9d0bb", "spans": [[503, 527, "URL"], [3808, 3832, "URL"]], "ms": 0.53}
+{"id": "nemotron-5329cb838ecf", "spans": [[4076, 4109, "EMAIL"], [652, 740, "URL"]], "ms": 0.65}
+{"id": "nemotron-96e7c98bb56b", "spans": [[251, 261, "PHONE"], [556, 566, "PHONE"], [1168, 1178, "PHONE"], [1632, 1642, "PHONE"], [2023, 2033, "PHONE"], [670, 740, "URL"], [2065, 2135, "URL"]], "ms": 0.31}
+{"id": "nemotron-29b5febfa445", "spans": [[5657, 5678, "EMAIL"], [1668, 1740, "URL"], [5143, 5215, "URL"]], "ms": 0.74}
+{"id": "nemotron-c69532ea1016", "spans": [[114, 133, "PHONE"], [114, 133, "CARD"]], "ms": 0.02}
+{"id": "nemotron-604d35196158", "spans": [[346, 375, "EMAIL"], [217, 229, "PHONE"], [254, 266, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-9e3f39704cbd", "spans": [[141, 164, "EMAIL"], [20, 30, "PHONE"], [112, 124, "PHONE"]], "ms": 0.03}
+{"id": "nemotron-11307cc39222", "spans": [], "ms": 0.06}
+{"id": "nemotron-512ed4e90852", "spans": [[153, 165, "PHONE"], [200, 211, "PHONE"], [200, 211, "SSN"]], "ms": 0.04}
+{"id": "nemotron-7dd75c438e4a", "spans": [[83, 93, "PHONE"], [124, 135, "PHONE"], [124, 135, "SSN"]], "ms": 0.07}
+{"id": "nemotron-67408216609f", "spans": [], "ms": 0.09}
+{"id": "nemotron-c2d1f39e5b34", "spans": [[174, 185, "PHONE"], [174, 185, "SSN"]], "ms": 0.04}
+{"id": "nemotron-1c3adfa52b14", "spans": [[70, 80, "PHONE"], [97, 107, "PHONE"], [171, 182, "PHONE"], [315, 326, "PHONE"]], "ms": 0.13}
+{"id": "nemotron-af858751a724", "spans": [[191, 218, "EMAIL"], [234, 246, "PHONE"], [263, 273, "PHONE"], [299, 310, "PHONE"], [299, 310, "SSN"]], "ms": 0.07}
+{"id": "nemotron-33412c33e0b8", "spans": [[41, 51, "PHONE"], [77, 88, "PHONE"]], "ms": 0.03}
+{"id": "nemotron-3a205e409e84", "spans": [[175, 200, "EMAIL"], [149, 161, "PHONE"], [245, 275, "URL"]], "ms": 0.08}
+{"id": "nemotron-9869e43cd90e", "spans": [[111, 121, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-29daa3354969", "spans": [[285, 295, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-2d0930609243", "spans": [[31, 41, "PHONE"], [48, 58, "PHONE"], [82, 92, "PHONE"]], "ms": 0.02}
+{"id": "nemotron-2c7f39eaf65f", "spans": [], "ms": 0.03}
+{"id": "nemotron-e525baebe14f", "spans": [[80, 90, "PHONE"], [159, 178, "PHONE"], [159, 178, "CARD"]], "ms": 0.04}
+{"id": "nemotron-933c0a08d376", "spans": [[140, 150, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-858bd794ff51", "spans": [[114, 124, "PHONE"], [197, 207, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-2b77f4916695", "spans": [[23, 33, "PHONE"], [166, 176, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-456bac5994ce", "spans": [[505, 517, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-99bcce893b48", "spans": [[71, 98, "EMAIL"]], "ms": 0.04}
+{"id": "nemotron-1f1f0a2bcda1", "spans": [], "ms": 0.06}
+{"id": "nemotron-0c66ac675e70", "spans": [[60, 70, "PHONE"]], "ms": 0.02}
+{"id": "nemotron-21fc1ce1a794", "spans": [[78, 88, "PHONE"]], "ms": 0.04}
+{"id": "nemotron-178d9d7be5e9", "spans": [[70, 79, "PHONE"], [95, 105, "PHONE"]], "ms": 0.03}
+{"id": "nemotron-d8a05116d5a6", "spans": [[44, 54, "PHONE"]], "ms": 0.01}
+{"id": "nemotron-7f7bd521e522", "spans": [[129, 151, "EMAIL"], [89, 99, "PHONE"], [234, 245, "PHONE"]], "ms": 0.04}
+{"id": "nemotron-5231db85889c", "spans": [[242, 263, "EMAIL"], [281, 293, "PHONE"], [335, 344, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-b2adf0242be4", "spans": [[355, 370, "EMAIL"], [288, 298, "PHONE"], [198, 243, "URL"]], "ms": 0.05}
+{"id": "nemotron-9300a1918b7b", "spans": [[200, 226, "EMAIL"], [98, 109, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-e8bae1f7842d", "spans": [[172, 182, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-8bfe668535dd", "spans": [[98, 110, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-db865a2173f9", "spans": [[125, 144, "PHONE"], [196, 206, "PHONE"], [125, 144, "CARD"]], "ms": 0.04}
+{"id": "nemotron-0443779376ac", "spans": [[160, 179, "PHONE"], [280, 299, "PHONE"], [160, 179, "CARD"], [280, 299, "CARD"]], "ms": 0.09}
+{"id": "nemotron-88bfebd2a05c", "spans": [], "ms": 0.06}
+{"id": "nemotron-e15d94b418c3", "spans": [[230, 250, "EMAIL"], [138, 150, "PHONE"]], "ms": 0.04}
+{"id": "nemotron-f6b8f786e45e", "spans": [[23, 33, "PHONE"], [407, 419, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-37c71f1945ab", "spans": [[471, 484, "PHONE"], [630, 685, "URL"]], "ms": 0.1}
+{"id": "nemotron-9c1bcd84bac4", "spans": [[263, 286, "EMAIL"], [115, 126, "PHONE"], [302, 314, "PHONE"], [482, 492, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-c1a6bba60a50", "spans": [[90, 107, "PHONE"], [90, 107, "CARD"]], "ms": 0.06}
+{"id": "nemotron-3553a0a350e5", "spans": [[76, 86, "PHONE"], [112, 123, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-15b4e4c42b03", "spans": [[48, 58, "PHONE"], [425, 436, "PHONE"], [425, 436, "SSN"]], "ms": 0.08}
+{"id": "nemotron-344a1ec6c876", "spans": [[122, 141, "PHONE"], [170, 180, "PHONE"], [122, 141, "CARD"]], "ms": 0.07}
+{"id": "nemotron-9f2eaf16203a", "spans": [[171, 181, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-35ec18e9bb9a", "spans": [[120, 139, "PHONE"], [120, 139, "CARD"]], "ms": 0.11}
+{"id": "nemotron-deeed0817427", "spans": [[63, 72, "PHONE"], [110, 120, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-f0a9d0d153a6", "spans": [[394, 410, "URL"]], "ms": 0.09}
+{"id": "nemotron-afa36b65b448", "spans": [[409, 421, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-74e37a36aa1a", "spans": [], "ms": 0.07}
+{"id": "nemotron-b390221de03c", "spans": [[122, 146, "EMAIL"], [213, 223, "PHONE"]], "ms": 0.03}
+{"id": "nemotron-e9be1b96311c", "spans": [[139, 149, "PHONE"], [355, 367, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-3aba27bbc513", "spans": [[308, 318, "PHONE"], [355, 374, "PHONE"], [355, 374, "CARD"]], "ms": 0.06}
+{"id": "nemotron-a768539d706d", "spans": [[96, 107, "PHONE"], [180, 199, "PHONE"], [180, 199, "CARD"], [96, 107, "SSN"]], "ms": 0.08}
+{"id": "nemotron-b617aa92c790", "spans": [[345, 357, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-a8057b306753", "spans": [[191, 269, "URL"]], "ms": 0.06}
+{"id": "nemotron-1b04fa55e1d8", "spans": [], "ms": 0.05}
+{"id": "nemotron-7115e98b8731", "spans": [[180, 198, "EMAIL"], [316, 326, "PHONE"], [517, 529, "PHONE"], [34, 57, "URL"]], "ms": 0.08}
+{"id": "nemotron-f37a3bbead97", "spans": [[412, 422, "PHONE"], [599, 611, "PHONE"], [104, 164, "URL"]], "ms": 0.12}
+{"id": "nemotron-1e039f2d4fe6", "spans": [[125, 148, "EMAIL"], [106, 116, "PHONE"], [173, 183, "PHONE"], [218, 227, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-18e2368a7cd4", "spans": [], "ms": 0.07}
+{"id": "nemotron-601e766d968e", "spans": [[450, 472, "EMAIL"], [180, 213, "URL"]], "ms": 0.08}
+{"id": "nemotron-12df3c11c117", "spans": [[163, 174, "PHONE"]], "ms": 0.03}
+{"id": "nemotron-de95869ab8df", "spans": [[62, 80, "EMAIL"], [128, 137, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-a25c6e80c8ab", "spans": [], "ms": 0.03}
+{"id": "nemotron-53d2e85e171e", "spans": [[61, 72, "PHONE"], [91, 101, "PHONE"], [127, 174, "URL"]], "ms": 0.06}
+{"id": "nemotron-7c9d46deb2e2", "spans": [[301, 317, "URL"]], "ms": 0.07}
+{"id": "nemotron-8c0dc6fe2633", "spans": [[153, 170, "PHONE"], [371, 383, "PHONE"], [153, 170, "CARD"]], "ms": 0.06}
+{"id": "nemotron-316a0478c029", "spans": [[457, 476, "EMAIL"], [491, 503, "PHONE"], [177, 211, "URL"]], "ms": 0.11}
+{"id": "nemotron-a61c0cad3fcd", "spans": [[77, 87, "PHONE"]], "ms": 0.04}
+{"id": "nemotron-c8eefe87fff4", "spans": [[860, 890, "EMAIL"], [259, 269, "PHONE"], [638, 689, "URL"]], "ms": 0.13}
+{"id": "nemotron-e466306b2a13", "spans": [[576, 588, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-e120a153d053", "spans": [[241, 269, "EMAIL"], [590, 602, "PHONE"], [134, 165, "URL"]], "ms": 0.09}
+{"id": "nemotron-294d4aefc79c", "spans": [[68, 78, "PHONE"], [103, 112, "PHONE"], [146, 158, "PHONE"], [358, 370, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-916fb7c0bf26", "spans": [[97, 113, "PHONE"], [97, 113, "CARD"]], "ms": 0.03}
+{"id": "nemotron-a9532444b8da", "spans": [[353, 365, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-d47598bb5583", "spans": [[172, 183, "PHONE"], [541, 551, "PHONE"]], "ms": 0.13}
+{"id": "nemotron-bd02378f8cb6", "spans": [[87, 97, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-a48c7b54db6a", "spans": [], "ms": 0.1}
+{"id": "nemotron-33158d21464a", "spans": [[175, 184, "PHONE"], [285, 294, "PHONE"], [350, 359, "PHONE"], [475, 484, "PHONE"], [566, 578, "PHONE"], [670, 680, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-cfb1525d333c", "spans": [[391, 410, "PHONE"], [391, 410, "CARD"]], "ms": 0.09}
+{"id": "nemotron-ef382ee3ecb8", "spans": [], "ms": 0.1}
+{"id": "nemotron-fecb405805c9", "spans": [[130, 155, "EMAIL"], [431, 440, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-462cb7e80a00", "spans": [[900, 930, "EMAIL"], [773, 809, "URL"]], "ms": 0.16}
+{"id": "nemotron-45472158eeb7", "spans": [], "ms": 0.04}
+{"id": "nemotron-4d22cd4e6297", "spans": [], "ms": 0.12}
+{"id": "nemotron-57c82f701247", "spans": [[299, 308, "PHONE"]], "ms": 0.15}
+{"id": "nemotron-9f10b77fd078", "spans": [[81, 91, "PHONE"], [210, 265, "URL"]], "ms": 0.07}
+{"id": "nemotron-e2f9e924f834", "spans": [[161, 188, "EMAIL"], [287, 297, "PHONE"], [373, 392, "PHONE"], [500, 510, "PHONE"], [373, 392, "CARD"]], "ms": 0.13}
+{"id": "nemotron-2f98c9850f8e", "spans": [[1028, 1039, "PHONE"]], "ms": 0.16}
+{"id": "nemotron-39f32acc6fc6", "spans": [[108, 119, "PHONE"], [427, 437, "PHONE"], [108, 119, "SSN"]], "ms": 0.07}
+{"id": "nemotron-f9ee34c38849", "spans": [], "ms": 0.07}
+{"id": "nemotron-690b8b447329", "spans": [[169, 181, "PHONE"], [283, 293, "PHONE"], [169, 181, "IP"]], "ms": 0.1}
+{"id": "nemotron-bd2e8940a6d8", "spans": [[307, 326, "PHONE"], [350, 364, "PHONE"], [307, 326, "CARD"], [350, 364, "CARD"]], "ms": 0.08}
+{"id": "nemotron-e1a3c5ee9002", "spans": [[85, 108, "EMAIL"], [112, 124, "PHONE"], [157, 202, "URL"]], "ms": 0.09}
+{"id": "nemotron-73a13a83afd2", "spans": [[298, 307, "PHONE"], [335, 345, "PHONE"], [414, 433, "PHONE"], [414, 434, "CARD"], [48, 103, "URL"]], "ms": 0.09}
+{"id": "nemotron-19f9fadb5d40", "spans": [[330, 360, "EMAIL"], [221, 246, "PHONE"], [417, 426, "PHONE"], [224, 246, "CARD"]], "ms": 0.07}
+{"id": "nemotron-82e9b7bab8a8", "spans": [[759, 785, "EMAIL"], [911, 1020, "URL"]], "ms": 0.14}
+{"id": "nemotron-e494d5dfc87e", "spans": [], "ms": 0.05}
+{"id": "nemotron-f34a49c896c6", "spans": [[131, 141, "PHONE"], [219, 228, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-6bf08ecdcc4d", "spans": [], "ms": 0.12}
+{"id": "nemotron-32b8a9cbefaa", "spans": [], "ms": 0.12}
+{"id": "nemotron-934467f9a19a", "spans": [[456, 478, "EMAIL"], [425, 437, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-cbed1e08f87a", "spans": [[399, 424, "EMAIL"], [140, 151, "PHONE"], [140, 151, "SSN"]], "ms": 0.09}
+{"id": "nemotron-00597fec2883", "spans": [[753, 767, "PHONE"], [753, 768, "CARD"], [448, 542, "URL"]], "ms": 0.15}
+{"id": "nemotron-8a03d58903b6", "spans": [[434, 449, "PHONE"], [436, 449, "IP"], [79, 119, "URL"]], "ms": 0.11}
+{"id": "nemotron-16082ebbed47", "spans": [[218, 239, "EMAIL"], [138, 149, "PHONE"], [138, 149, "SSN"]], "ms": 0.04}
+{"id": "nemotron-31ee012b522a", "spans": [[121, 185, "URL"]], "ms": 0.13}
+{"id": "nemotron-a2023d58a045", "spans": [[128, 208, "URL"]], "ms": 0.11}
+{"id": "nemotron-210c74d740e4", "spans": [[240, 250, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-90a19031b344", "spans": [[575, 585, "PHONE"], [800, 810, "PHONE"]], "ms": 0.12}
+{"id": "nemotron-d8ab3bb05f29", "spans": [], "ms": 0.05}
+{"id": "nemotron-0a777e061203", "spans": [[697, 709, "PHONE"], [74, 144, "URL"]], "ms": 0.1}
+{"id": "nemotron-8ad7726c8141", "spans": [[83, 92, "PHONE"], [114, 124, "PHONE"], [246, 256, "PHONE"], [754, 766, "PHONE"]], "ms": 0.11}
+{"id": "nemotron-ce1e6aa9b333", "spans": [], "ms": 0.03}
+{"id": "nemotron-7e62b9781be8", "spans": [[476, 496, "EMAIL"]], "ms": 0.12}
+{"id": "nemotron-79683f804742", "spans": [[481, 500, "PHONE"], [481, 500, "CARD"], [50, 110, "URL"]], "ms": 0.08}
+{"id": "nemotron-cf5b3b838ea0", "spans": [[290, 309, "EMAIL"], [44, 54, "PHONE"], [205, 216, "PHONE"], [205, 216, "SSN"]], "ms": 0.05}
+{"id": "nemotron-f94e18919d15", "spans": [[199, 208, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-c216377baa31", "spans": [[77, 87, "PHONE"], [374, 384, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-27448310f04b", "spans": [], "ms": 0.08}
+{"id": "nemotron-22744349da63", "spans": [[1010, 1037, "EMAIL"], [790, 800, "PHONE"], [280, 308, "URL"]], "ms": 0.19}
+{"id": "nemotron-732d6b16b175", "spans": [[696, 706, "PHONE"]], "ms": 0.13}
+{"id": "nemotron-6b2298adae01", "spans": [], "ms": 0.09}
+{"id": "nemotron-a1a0bf1d7f9d", "spans": [[174, 203, "EMAIL"], [110, 119, "PHONE"], [145, 157, "PHONE"], [314, 325, "PHONE"], [368, 379, "PHONE"], [314, 325, "SSN"]], "ms": 0.09}
+{"id": "nemotron-0f1d16225a29", "spans": [[507, 540, "URL"]], "ms": 0.09}
+{"id": "nemotron-46b3df43002f", "spans": [[624, 648, "EMAIL"], [782, 805, "EMAIL"], [470, 488, "URL"], [762, 781, "URL"]], "ms": 0.11}
+{"id": "nemotron-252268dd8c33", "spans": [[96, 106, "PHONE"], [134, 143, "PHONE"]], "ms": 0.11}
+{"id": "nemotron-d5f302a8ffbf", "spans": [], "ms": 0.1}
+{"id": "nemotron-24d2d6b7f26b", "spans": [[154, 170, "EMAIL"], [270, 281, "PHONE"], [270, 281, "SSN"]], "ms": 0.04}
+{"id": "nemotron-2425e8f6474e", "spans": [[150, 201, "URL"]], "ms": 0.1}
+{"id": "nemotron-fa181f4ed852", "spans": [[310, 320, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-3d6d2038e9f7", "spans": [[139, 149, "PHONE"], [240, 249, "PHONE"]], "ms": 0.04}
+{"id": "nemotron-6a363a7406d6", "spans": [[373, 399, "EMAIL"], [317, 329, "PHONE"], [1383, 1428, "URL"]], "ms": 0.21}
+{"id": "nemotron-2aa20aebda4b", "spans": [[517, 545, "EMAIL"], [655, 667, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-a9c5741ed046", "spans": [[56, 66, "PHONE"], [516, 562, "URL"]], "ms": 0.09}
+{"id": "nemotron-8feed72f9249", "spans": [[317, 339, "EMAIL"], [178, 189, "PHONE"], [805, 814, "PHONE"]], "ms": 0.12}
+{"id": "nemotron-70c8d036965c", "spans": [[488, 499, "PHONE"], [526, 535, "PHONE"], [488, 499, "SSN"]], "ms": 0.08}
+{"id": "nemotron-eaa1a42b1076", "spans": [[318, 328, "PHONE"], [1544, 1554, "PHONE"]], "ms": 0.3}
+{"id": "nemotron-efa3386077f9", "spans": [[254, 266, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-4ca78dd5ec47", "spans": [[887, 908, "EMAIL"], [865, 877, "PHONE"]], "ms": 0.13}
+{"id": "nemotron-fabdb8d90922", "spans": [[332, 342, "PHONE"], [465, 475, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-3f9cac4ebd22", "spans": [[1007, 1031, "EMAIL"], [1281, 1290, "PHONE"]], "ms": 0.21}
+{"id": "nemotron-41fa7f4d22d0", "spans": [[481, 493, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-e3d2425e68e4", "spans": [[136, 164, "EMAIL"], [184, 196, "PHONE"], [374, 386, "PHONE"], [426, 436, "PHONE"], [374, 386, "IP"], [367, 409, "URL"]], "ms": 0.07}
+{"id": "nemotron-fdd3918008b3", "spans": [[172, 197, "URL"]], "ms": 0.15}
+{"id": "nemotron-52cfafd5069e", "spans": [[98, 115, "PHONE"], [264, 283, "PHONE"], [332, 341, "PHONE"], [395, 404, "PHONE"], [98, 115, "CARD"], [264, 283, "CARD"]], "ms": 0.09}
+{"id": "nemotron-2178779e6740", "spans": [[98, 123, "EMAIL"], [144, 156, "PHONE"], [337, 346, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-d7711ee2f1ec", "spans": [], "ms": 0.06}
+{"id": "nemotron-3f79cf977578", "spans": [[183, 203, "EMAIL"], [163, 175, "PHONE"], [513, 523, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-3e7ba5d7f721", "spans": [[339, 362, "EMAIL"], [547, 570, "EMAIL"], [309, 323, "PHONE"], [517, 531, "PHONE"], [309, 323, "CARD"], [517, 531, "CARD"]], "ms": 0.1}
+{"id": "nemotron-199a6e62b525", "spans": [[363, 373, "PHONE"]], "ms": 0.19}
+{"id": "nemotron-95504c24052d", "spans": [[211, 236, "EMAIL"], [185, 197, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-cbc190df8092", "spans": [[16, 26, "PHONE"], [82, 91, "PHONE"], [178, 187, "PHONE"]], "ms": 0.03}
+{"id": "nemotron-da3975a7de5d", "spans": [[218, 229, "PHONE"], [940, 952, "PHONE"]], "ms": 0.2}
+{"id": "nemotron-d8cf630449c1", "spans": [[78, 95, "PHONE"], [140, 150, "PHONE"], [192, 202, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-c91fa415d479", "spans": [], "ms": 0.13}
+{"id": "nemotron-fd1b3c25c852", "spans": [[166, 192, "EMAIL"], [122, 132, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-945aef928eea", "spans": [], "ms": 0.06}
+{"id": "nemotron-839bddb7804e", "spans": [[143, 153, "PHONE"]], "ms": 0.04}
+{"id": "nemotron-75290af9ce7c", "spans": [], "ms": 0.06}
+{"id": "nemotron-6260e0136dbc", "spans": [[155, 173, "EMAIL"], [106, 116, "PHONE"], [133, 145, "PHONE"], [215, 226, "PHONE"], [215, 226, "SSN"]], "ms": 0.09}
+{"id": "nemotron-4ffb9fa6b758", "spans": [[331, 393, "URL"]], "ms": 0.06}
+{"id": "nemotron-d2ff45b359b5", "spans": [[434, 459, "EMAIL"], [784, 809, "EMAIL"]], "ms": 0.13}
+{"id": "nemotron-ac66b7a00eae", "spans": [[31, 41, "PHONE"], [112, 123, "PHONE"], [147, 157, "PHONE"], [112, 123, "SSN"]], "ms": 0.04}
+{"id": "nemotron-0deb4de77317", "spans": [[94, 117, "EMAIL"], [416, 428, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-f8881e3616d3", "spans": [[79, 89, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-c501a3acc54b", "spans": [[84, 94, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-f2a71aa0945a", "spans": [[918, 928, "PHONE"], [1487, 1497, "PHONE"], [46, 86, "URL"]], "ms": 0.21}
+{"id": "nemotron-7efd5917a556", "spans": [[99, 126, "EMAIL"], [168, 180, "PHONE"], [224, 237, "PHONE"], [168, 180, "IP"], [224, 237, "IP"], [161, 203, "URL"]], "ms": 0.12}
+{"id": "nemotron-e2a46ac19285", "spans": [[657, 670, "PHONE"]], "ms": 0.12}
+{"id": "nemotron-8ac91683fb25", "spans": [[387, 403, "EMAIL"], [431, 441, "PHONE"], [156, 241, "URL"]], "ms": 0.08}
+{"id": "nemotron-12aba9c7fe7a", "spans": [[144, 160, "EMAIL"], [99, 109, "PHONE"], [124, 136, "PHONE"]], "ms": 0.14}
+{"id": "nemotron-ced2da97a0c3", "spans": [[229, 239, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-58d1756c4c87", "spans": [[140, 203, "URL"]], "ms": 0.18}
+{"id": "nemotron-80ad2919ba48", "spans": [[270, 291, "EMAIL"]], "ms": 0.08}
+{"id": "nemotron-cab6a26e94fc", "spans": [[120, 142, "EMAIL"], [164, 176, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-b334ab9a0df4", "spans": [[108, 123, "PHONE"], [152, 161, "PHONE"], [108, 124, "CARD"]], "ms": 0.03}
+{"id": "nemotron-b966d8f23d5f", "spans": [[291, 313, "EMAIL"], [511, 533, "EMAIL"], [262, 274, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-63f39ce507e5", "spans": [[636, 667, "EMAIL"], [681, 693, "PHONE"], [501, 554, "URL"]], "ms": 0.12}
+{"id": "nemotron-eb079a4797f8", "spans": [[1217, 1227, "PHONE"], [1151, 1227, "URL"]], "ms": 0.18}
+{"id": "nemotron-a41fd1d57bd4", "spans": [[145, 170, "EMAIL"], [125, 135, "PHONE"]], "ms": 0.16}
+{"id": "nemotron-a8ddd3e82314", "spans": [[359, 390, "EMAIL"], [399, 411, "PHONE"], [559, 576, "PHONE"], [251, 290, "URL"]], "ms": 0.12}
+{"id": "nemotron-a9d068e1876a", "spans": [[236, 266, "EMAIL"], [312, 323, "PHONE"], [312, 323, "SSN"]], "ms": 0.07}
+{"id": "nemotron-4d5e617f5a6d", "spans": [], "ms": 0.14}
+{"id": "nemotron-daf97d7604f2", "spans": [[116, 126, "PHONE"], [156, 167, "PHONE"]], "ms": 0.23}
+{"id": "nemotron-2c9024a53041", "spans": [], "ms": 0.08}
+{"id": "nemotron-193e1380cafb", "spans": [[3, 13, "PHONE"], [484, 497, "PHONE"], [484, 497, "IP"], [477, 522, "URL"]], "ms": 0.08}
+{"id": "nemotron-93f467d66557", "spans": [], "ms": 0.18}
+{"id": "nemotron-556828b53ce0", "spans": [[183, 193, "PHONE"], [269, 279, "PHONE"], [407, 416, "PHONE"], [534, 545, "PHONE"], [647, 657, "PHONE"], [534, 545, "SSN"]], "ms": 0.1}
+{"id": "nemotron-b44f567c552d", "spans": [[199, 228, "EMAIL"], [101, 116, "PHONE"], [134, 144, "PHONE"], [271, 284, "PHONE"], [669, 684, "PHONE"], [101, 116, "CARD"], [669, 685, "CARD"], [271, 284, "IP"]], "ms": 0.11}
+{"id": "nemotron-984001b9e25b", "spans": [[424, 476, "URL"]], "ms": 0.21}
+{"id": "nemotron-f4336c71b8ea", "spans": [[137, 147, "PHONE"]], "ms": 0.04}
+{"id": "nemotron-ab5cfd547a81", "spans": [[44, 54, "PHONE"], [104, 114, "PHONE"]], "ms": 0.03}
+{"id": "nemotron-92f390a47220", "spans": [[1751, 1763, "PHONE"]], "ms": 0.23}
+{"id": "nemotron-6a5c6b0dcae5", "spans": [[543, 554, "PHONE"], [651, 660, "PHONE"], [97, 194, "URL"]], "ms": 0.1}
+{"id": "nemotron-ac631900ac67", "spans": [[1084, 1106, "EMAIL"], [222, 233, "PHONE"], [407, 417, "PHONE"]], "ms": 0.15}
+{"id": "nemotron-5b1499cbea6e", "spans": [[120, 131, "PHONE"], [120, 131, "SSN"]], "ms": 0.06}
+{"id": "nemotron-5645a68a0e4e", "spans": [[699, 709, "PHONE"]], "ms": 0.11}
+{"id": "nemotron-273417a90cbc", "spans": [[445, 476, "EMAIL"], [97, 109, "PHONE"], [494, 506, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-2d8817fab008", "spans": [[680, 690, "PHONE"], [563, 648, "URL"]], "ms": 0.12}
+{"id": "nemotron-6de029fa6e9f", "spans": [[185, 205, "EMAIL"], [142, 152, "PHONE"], [226, 238, "PHONE"]], "ms": 0.07}
+{"id": "nemotron-04ada091b8d0", "spans": [[158, 185, "EMAIL"], [138, 149, "PHONE"], [1148, 1167, "PHONE"], [1148, 1167, "CARD"], [138, 149, "SSN"]], "ms": 0.23}
+{"id": "nemotron-f9c87861db76", "spans": [[851, 930, "URL"]], "ms": 0.19}
+{"id": "nemotron-47f5e70bfc5b", "spans": [[109, 126, "EMAIL"], [77, 87, "PHONE"], [142, 154, "PHONE"], [208, 218, "PHONE"]], "ms": 0.04}
+{"id": "nemotron-2aa86e5ce628", "spans": [[697, 721, "EMAIL"], [155, 164, "PHONE"], [319, 329, "PHONE"], [527, 571, "URL"]], "ms": 0.13}
+{"id": "nemotron-b07d5b996756", "spans": [[49, 59, "PHONE"], [77, 144, "URL"]], "ms": 0.07}
+{"id": "nemotron-11f4e5333b4a", "spans": [], "ms": 0.11}
+{"id": "nemotron-b8193d02e09e", "spans": [[918, 965, "URL"]], "ms": 0.14}
+{"id": "nemotron-e76d83afd563", "spans": [[49, 59, "PHONE"], [69, 79, "PHONE"], [405, 415, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-7db8e635d312", "spans": [[150, 173, "EMAIL"]], "ms": 0.07}
+{"id": "nemotron-0588bbcd303f", "spans": [[134, 203, "URL"], [1545, 1616, "URL"]], "ms": 0.23}
+{"id": "nemotron-14a81c7ff6b1", "spans": [[127, 137, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-15e518003cde", "spans": [[1039, 1058, "EMAIL"], [1566, 1625, "URL"]], "ms": 0.25}
+{"id": "nemotron-d43597349b9b", "spans": [[223, 244, "EMAIL"], [3, 13, "PHONE"], [194, 206, "PHONE"], [309, 350, "URL"]], "ms": 0.09}
+{"id": "nemotron-fa750a3c23d3", "spans": [[2401, 2413, "PHONE"]], "ms": 0.41}
+{"id": "nemotron-f7ef33a27b88", "spans": [[0, 10, "PHONE"], [129, 144, "PHONE"], [228, 241, "PHONE"], [129, 145, "CARD"], [228, 241, "IP"], [35, 56, "URL"]], "ms": 0.07}
+{"id": "nemotron-e2869ae46831", "spans": [], "ms": 0.24}
+{"id": "nemotron-fb34a3648f89", "spans": [[324, 333, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-bfa21c33a1bd", "spans": [[210, 222, "PHONE"], [677, 763, "URL"]], "ms": 0.13}
+{"id": "nemotron-a92ba3ae5d41", "spans": [[618, 635, "PHONE"], [618, 636, "CARD"], [369, 422, "URL"]], "ms": 0.11}
+{"id": "nemotron-d1aa08609b1e", "spans": [[345, 355, "PHONE"], [183, 201, "URL"]], "ms": 0.14}
+{"id": "nemotron-eaffe101c36f", "spans": [[483, 502, "EMAIL"], [531, 543, "PHONE"], [1463, 1570, "URL"]], "ms": 0.25}
+{"id": "nemotron-af7249514c5a", "spans": [[86, 108, "EMAIL"], [148, 160, "PHONE"], [263, 272, "PHONE"]], "ms": 0.08}
+{"id": "nemotron-6c0c97b9a165", "spans": [[215, 242, "EMAIL"], [70, 80, "PHONE"], [98, 108, "PHONE"], [288, 339, "URL"]], "ms": 0.08}
+{"id": "nemotron-26d6ab0e702b", "spans": [[891, 910, "EMAIL"], [1752, 1770, "EMAIL"], [194, 206, "PHONE"], [1713, 1725, "PHONE"]], "ms": 0.32}
+{"id": "nemotron-345b51dfa900", "spans": [[120, 140, "EMAIL"]], "ms": 0.14}
+{"id": "nemotron-d807db090c1a", "spans": [], "ms": 0.08}
+{"id": "nemotron-397194d8cc7a", "spans": [[254, 264, "PHONE"], [387, 402, "PHONE"], [749, 762, "PHONE"], [387, 402, "CARD"], [749, 762, "IP"], [512, 541, "URL"]], "ms": 0.2}
+{"id": "nemotron-9e11754e93f4", "spans": [[114, 137, "EMAIL"], [342, 361, "PHONE"], [342, 362, "CARD"]], "ms": 0.1}
+{"id": "nemotron-f391a762f949", "spans": [[216, 327, "URL"]], "ms": 0.16}
+{"id": "nemotron-aa4fdd3a44ac", "spans": [[121, 139, "EMAIL"], [69, 79, "PHONE"], [155, 167, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-3a91b7c2bf48", "spans": [], "ms": 0.16}
+{"id": "nemotron-02b3fc460774", "spans": [[437, 461, "EMAIL"], [259, 273, "PHONE"], [345, 355, "PHONE"], [534, 553, "PHONE"], [534, 553, "CARD"]], "ms": 0.14}
+{"id": "nemotron-9de44b8705af", "spans": [], "ms": 0.16}
+{"id": "nemotron-b0ac50377b50", "spans": [[157, 168, "PHONE"], [210, 221, "PHONE"], [291, 305, "PHONE"], [291, 305, "CARD"], [157, 168, "SSN"], [210, 221, "SSN"]], "ms": 0.08}
+{"id": "nemotron-77bc2f0f3534", "spans": [[1254, 1281, "EMAIL"], [812, 822, "PHONE"], [1232, 1244, "PHONE"], [1293, 1316, "URL"]], "ms": 0.19}
+{"id": "nemotron-730765d9f394", "spans": [[417, 428, "PHONE"], [552, 571, "PHONE"], [552, 571, "CARD"]], "ms": 0.08}
+{"id": "nemotron-e3a87d0fbcad", "spans": [[159, 184, "EMAIL"], [33, 43, "PHONE"], [605, 614, "PHONE"]], "ms": 0.11}
+{"id": "nemotron-88e9a4d1352f", "spans": [[658, 684, "EMAIL"], [592, 602, "PHONE"], [728, 738, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-05b532108379", "spans": [[287, 297, "PHONE"], [387, 400, "PHONE"], [409, 424, "PHONE"], [409, 424, "CARD"], [387, 400, "IP"]], "ms": 0.07}
+{"id": "nemotron-1d4b92bf5c66", "spans": [[128, 138, "PHONE"], [169, 180, "PHONE"], [169, 180, "SSN"]], "ms": 0.09}
+{"id": "nemotron-cc953a52f6c7", "spans": [[160, 170, "PHONE"], [2147, 2190, "URL"]], "ms": 0.3}
+{"id": "nemotron-b430a7cbec2b", "spans": [[125, 146, "EMAIL"], [160, 169, "PHONE"], [547, 556, "PHONE"], [588, 597, "PHONE"]], "ms": 0.18}
+{"id": "nemotron-0bd48bdbdc54", "spans": [[133, 157, "EMAIL"], [1273, 1297, "EMAIL"], [108, 119, "PHONE"], [388, 407, "PHONE"], [388, 407, "CARD"], [108, 119, "SSN"]], "ms": 0.19}
+{"id": "nemotron-fb1394bfe7a4", "spans": [[232, 263, "EMAIL"], [201, 213, "PHONE"], [472, 513, "URL"]], "ms": 0.12}
+{"id": "nemotron-fcc39e7c961a", "spans": [[278, 287, "PHONE"], [433, 442, "PHONE"]], "ms": 0.09}
+{"id": "nemotron-25dfce76b5eb", "spans": [[876, 893, "EMAIL"], [327, 338, "PHONE"], [853, 865, "PHONE"], [374, 412, "URL"]], "ms": 0.14}
+{"id": "nemotron-da6ef687b711", "spans": [[207, 234, "EMAIL"], [121, 132, "PHONE"], [185, 197, "PHONE"], [402, 411, "PHONE"], [597, 609, "PHONE"], [121, 132, "SSN"]], "ms": 0.09}
+{"id": "nemotron-858802ed1dd7", "spans": [[268, 308, "EMAIL"], [177, 189, "PHONE"], [499, 513, "PHONE"], [499, 513, "IP"], [343, 370, "URL"]], "ms": 0.1}
+{"id": "nemotron-3566bd3b4cfc", "spans": [[69, 79, "PHONE"], [249, 263, "PHONE"], [251, 263, "IP"]], "ms": 0.21}
+{"id": "nemotron-e15ca9c5f6fb", "spans": [[246, 255, "PHONE"]], "ms": 0.11}
+{"id": "nemotron-f898be035500", "spans": [[125, 135, "PHONE"], [153, 163, "PHONE"], [180, 192, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-5845d006c9ba", "spans": [[150, 166, "PHONE"], [639, 649, "PHONE"], [1137, 1174, "URL"]], "ms": 0.21}
+{"id": "nemotron-3e50ebd6fc8d", "spans": [[97, 106, "PHONE"], [138, 157, "PHONE"], [138, 157, "CARD"]], "ms": 0.11}
+{"id": "nemotron-672a4d2f4c99", "spans": [[479, 502, "EMAIL"], [436, 448, "PHONE"], [539, 548, "PHONE"], [645, 726, "URL"]], "ms": 0.1}
+{"id": "nemotron-fccb487946c4", "spans": [[207, 241, "EMAIL"], [178, 190, "PHONE"], [327, 339, "PHONE"], [383, 393, "PHONE"]], "ms": 0.06}
+{"id": "nemotron-94d3e91ced2a", "spans": [[363, 386, "EMAIL"], [15, 25, "PHONE"]], "ms": 0.05}
+{"id": "nemotron-1315605091be", "spans": [[58, 68, "PHONE"], [134, 143, "PHONE"], [509, 521, "PHONE"], [509, 521, "IP"], [502, 540, "URL"]], "ms": 0.1}
+{"id": "nemotron-3a28e3b31fd3", "spans": [[2224, 2242, "EMAIL"], [2249, 2261, "PHONE"], [2481, 2500, "PHONE"], [2481, 2500, "CARD"]], "ms": 0.39}
+{"id": "nemotron-2501fd22f13d", "spans": [[205, 215, "PHONE"], [384, 393, "PHONE"], [423, 432, "PHONE"], [475, 494, "PHONE"], [475, 495, "CARD"], [615, 648, "URL"]], "ms": 0.1}
+{"id": "nemotron-92b004af30d2", "spans": [[655, 676, "EMAIL"], [548, 560, "PHONE"], [575, 587, "PHONE"], [139, 221, "URL"]], "ms": 0.11}
+{"id": "nemotron-677c14f05b43", "spans": [[612, 631, "EMAIL"], [590, 602, "PHONE"], [427, 485, "URL"]], "ms": 0.11}
+{"id": "nemotron-f52a867b7418", "spans": [[425, 436, "PHONE"], [425, 436, "IP"], [70, 118, "URL"]], "ms": 0.14}
+{"id": "nemotron-e11a6a5693a6", "spans": [[53, 63, "PHONE"], [284, 297, "PHONE"], [303, 313, "PHONE"], [395, 414, "PHONE"], [547, 556, "PHONE"], [395, 414, "CARD"], [738, 799, "URL"]], "ms": 0.14}
+{"id": "nemotron-fe395feebef4", "spans": [[529, 555, "EMAIL"], [640, 652, "PHONE"], [690, 700, "PHONE"]], "ms": 0.1}
+{"id": "nemotron-52428a7b35c0", "spans": [[378, 398, "EMAIL"], [668, 680, "PHONE"], [743, 752, "PHONE"], [193, 252, "URL"]], "ms": 0.15}
+{"id": "nemotron-76ed6bf640ff", "spans": [[362, 388, "EMAIL"], [455, 468, "PHONE"], [594, 604, "PHONE"], [83, 126, "URL"]], "ms": 0.1}
+{"id": "nemotron-19ced186ba3b", "spans": [[977, 989, "PHONE"]], "ms": 0.26}
+{"id": "nemotron-058035940188", "spans": [], "ms": 0.2}
+{"id": "nemotron-621f9a0a7c04", "spans": [[205, 230, "EMAIL"]], "ms": 0.11}
+{"id": "nemotron-99b35f429db8", "spans": [[515, 535, "EMAIL"], [162, 181, "PHONE"], [253, 270, "PHONE"], [298, 307, "PHONE"], [162, 181, "CARD"], [253, 270, "CARD"], [570, 628, "URL"]], "ms": 0.11}
+{"id": "nemotron-6feed3cc9423", "spans": [[97, 107, "PHONE"], [750, 761, "PHONE"], [750, 761, "SSN"]], "ms": 0.17}

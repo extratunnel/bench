@@ -1,0 +1,40 @@
+{
+ "name": "BERT-small PII tagger alone (gravitee)",
+ "version": "gravitee-io/bert-small-pii-detection, model.quant.onnx",
+ "kind": "open-source PII model (baseline)",
+ "install_ok": true,
+ "notes": "All 25 labels of the model. The same file ExtraTunnel uses as its fast tier (for names only), with no rules around it.",
+ "setup_seconds": 0.2,
+ "runs": {
+  "adversarial_heldout": {
+   "docs": 265,
+   "chars": 27103,
+   "errors": 0,
+   "ms_per_1k_chars": 60.86,
+   "ms_per_doc": 6.2
+  },
+  "gretel_finance_heldout": {
+   "docs": 150,
+   "chars": 223023,
+   "errors": 0,
+   "ms_per_1k_chars": 33.78,
+   "ms_per_doc": 50.2
+  },
+  "nemotron_pii_heldout": {
+   "docs": 150,
+   "chars": 129274,
+   "errors": 0,
+   "ms_per_1k_chars": 25.09,
+   "ms_per_doc": 21.6
+  },
+  "ai4privacy_500k_heldout": {
+   "docs": 150,
+   "chars": 16866,
+   "errors": 0,
+   "ms_per_1k_chars": 31.98,
+   "ms_per_doc": 3.6
+  }
+ },
+ "peak_rss_mb": 140,
+ "install_mb": 29.4
+}

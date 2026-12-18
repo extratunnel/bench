@@ -1,0 +1,720 @@
+{"id": "gretel-21582", "spans": [[83, 96, "PHONE"]], "ms": 0.21}
+{"id": "gretel-1661", "spans": [[161, 178, "PHONE"]], "ms": 0.19}
+{"id": "gretel-24948", "spans": [[192, 203, "EMAIL"], [212, 223, "EMAIL"], [1087, 1098, "EMAIL"], [1107, 1118, "EMAIL"], [167, 182, "PHONE"], [1062, 1077, "PHONE"]], "ms": 0.19}
+{"id": "gretel-1388", "spans": [], "ms": 0.22}
+{"id": "gretel-18035", "spans": [[139, 149, "PHONE"], [920, 930, "PHONE"]], "ms": 0.19}
+{"id": "gretel-9022", "spans": [], "ms": 0.22}
+{"id": "gretel-4264", "spans": [], "ms": 0.22}
+{"id": "gretel-21022", "spans": [[802, 812, "PHONE"], [968, 983, "PHONE"], [968, 979, "SSN"]], "ms": 0.23}
+{"id": "gretel-4304", "spans": [[483, 496, "PHONE"], [483, 496, "IP"]], "ms": 0.15}
+{"id": "gretel-24120", "spans": [], "ms": 0.17}
+{"id": "gretel-14764", "spans": [[31, 41, "PHONE"], [67, 81, "PHONE"], [117, 131, "PHONE"], [167, 181, "PHONE"], [217, 231, "PHONE"], [267, 281, "PHONE"], [318, 332, "PHONE"], [388, 408, "PHONE"], [67, 81, "CARD"], [117, 131, "CARD"], [167, 181, "CARD"], [217, 231, "CARD"], [267, 281, "CARD"], [318, 332, "CARD"], [386, 408, "IBAN"]], "ms": 0.11}
+{"id": "gretel-21697", "spans": [[232, 242, "PHONE"], [1111, 1125, "PHONE"], [1103, 1125, "IBAN"]], "ms": 0.19}
+{"id": "gretel-28347", "spans": [[63, 72, "PHONE"], [80, 90, "PHONE"], [285, 295, "PHONE"], [432, 441, "PHONE"], [479, 497, "PHONE"], [1059, 1071, "PHONE"], [1103, 1112, "PHONE"], [479, 497, "CARD"], [1049, 1071, "IBAN"]], "ms": 0.19}
+{"id": "gretel-24141", "spans": [[431, 441, "PHONE"], [1048, 1058, "PHONE"]], "ms": 0.16}
+{"id": "gretel-12229", "spans": [[341, 351, "PHONE"]], "ms": 0.17}
+{"id": "gretel-9061", "spans": [[171, 181, "PHONE"], [439, 449, "PHONE"], [740, 756, "PHONE"], [904, 913, "PHONE"]], "ms": 0.14}
+{"id": "gretel-776", "spans": [[161, 171, "PHONE"], [188, 198, "PHONE"], [354, 364, "PHONE"], [381, 391, "PHONE"], [547, 557, "PHONE"], [574, 584, "PHONE"]], "ms": 0.18}
+{"id": "gretel-28644", "spans": [[213, 237, "EMAIL"], [255, 271, "PHONE"], [316, 325, "PHONE"], [569, 578, "PHONE"], [724, 733, "PHONE"], [992, 1002, "PHONE"], [1021, 1030, "PHONE"], [1051, 1061, "PHONE"]], "ms": 0.23}
+{"id": "gretel-16511", "spans": [[530, 543, "PHONE"]], "ms": 0.22}
+{"id": "gretel-15736", "spans": [], "ms": 0.23}
+{"id": "gretel-1583", "spans": [[600, 612, "PHONE"], [1018, 1028, "PHONE"], [1396, 1406, "PHONE"], [64, 103, "URL"], [115, 157, "URL"], [178, 216, "URL"], [217, 279, "URL"], [556, 622, "URL"]], "ms": 0.25}
+{"id": "gretel-16677", "spans": [[94, 104, "PHONE"], [175, 185, "PHONE"], [255, 265, "PHONE"], [335, 345, "PHONE"], [393, 403, "PHONE"], [452, 462, "PHONE"], [510, 520, "PHONE"], [568, 578, "PHONE"], [627, 637, "PHONE"]], "ms": 0.14}
+{"id": "gretel-15940", "spans": [[640, 658, "EMAIL"], [667, 685, "EMAIL"], [597, 614, "PHONE"], [707, 724, "PHONE"]], "ms": 0.19}
+{"id": "gretel-14163", "spans": [[98, 109, "PHONE"], [117, 127, "PHONE"]], "ms": 0.07}
+{"id": "gretel-6558", "spans": [[56, 66, "PHONE"], [399, 409, "PHONE"]], "ms": 0.11}
+{"id": "gretel-31096", "spans": [[50, 60, "PHONE"], [132, 145, "PHONE"], [48, 63, "IBAN"]], "ms": 0.03}
+{"id": "gretel-22704", "spans": [], "ms": 0.19}
+{"id": "gretel-5157", "spans": [[122, 136, "PHONE"], [875, 893, "PHONE"], [875, 893, "CARD"]], "ms": 0.19}
+{"id": "gretel-828", "spans": [[21, 33, "PHONE"], [76, 86, "PHONE"], [98, 107, "PHONE"], [199, 209, "PHONE"], [223, 233, "PHONE"], [247, 257, "PHONE"], [68, 86, "IBAN"], [191, 209, "IBAN"], [215, 233, "IBAN"], [239, 257, "IBAN"]], "ms": 0.07}
+{"id": "gretel-6975", "spans": [[179, 190, "PHONE"]], "ms": 0.18}
+{"id": "gretel-4506", "spans": [[93, 103, "PHONE"], [305, 314, "PHONE"]], "ms": 0.16}
+{"id": "gretel-30644", "spans": [[165, 175, "PHONE"], [292, 317, "PHONE"], [396, 421, "PHONE"], [446, 456, "PHONE"], [915, 925, "PHONE"], [940, 949, "PHONE"], [295, 317, "CARD"], [399, 421, "CARD"], [290, 317, "IBAN"], [394, 421, "IBAN"]], "ms": 0.15}
+{"id": "gretel-16591", "spans": [], "ms": 0.15}
+{"id": "gretel-6808", "spans": [], "ms": 0.08}
+{"id": "gretel-22035", "spans": [], "ms": 0.17}
+{"id": "gretel-24772", "spans": [], "ms": 0.22}
+{"id": "gretel-3928", "spans": [[77, 87, "PHONE"]], "ms": 0.2}
+{"id": "gretel-8909", "spans": [[12, 22, "PHONE"], [36, 46, "PHONE"], [78, 88, "PHONE"], [185, 195, "PHONE"], [225, 235, "PHONE"], [248, 258, "PHONE"], [298, 308, "PHONE"], [329, 339, "PHONE"], [680, 690, "PHONE"], [4, 22, "IBAN"]], "ms": 0.13}
+{"id": "gretel-15854", "spans": [], "ms": 0.22}
+{"id": "gretel-28777", "spans": [], "ms": 0.21}
+{"id": "gretel-21356", "spans": [], "ms": 0.21}
+{"id": "gretel-18419", "spans": [[253, 266, "PHONE"], [363, 372, "PHONE"], [501, 514, "PHONE"], [753, 766, "PHONE"], [1016, 1029, "PHONE"]], "ms": 0.21}
+{"id": "gretel-431", "spans": [], "ms": 0.2}
+{"id": "gretel-5687", "spans": [[1203, 1229, "EMAIL"], [1238, 1264, "EMAIL"], [1166, 1186, "PHONE"]], "ms": 0.2}
+{"id": "gretel-21531", "spans": [[59, 69, "PHONE"], [200, 210, "PHONE"], [305, 315, "PHONE"], [333, 343, "PHONE"], [461, 471, "PHONE"], [583, 593, "PHONE"]], "ms": 0.12}
+{"id": "gretel-28929", "spans": [], "ms": 0.22}
+{"id": "gretel-11018", "spans": [[54, 67, "PHONE"], [567, 577, "PHONE"], [896, 909, "PHONE"]], "ms": 0.13}
+{"id": "gretel-20174", "spans": [], "ms": 0.12}
+{"id": "gretel-21001", "spans": [], "ms": 0.21}
+{"id": "gretel-27121", "spans": [[313, 322, "PHONE"], [1009, 1018, "PHONE"], [1036, 1045, "PHONE"], [1090, 1099, "PHONE"], [1223, 1232, "PHONE"]], "ms": 0.2}
+{"id": "gretel-2960", "spans": [], "ms": 0.14}
+{"id": "gretel-24572", "spans": [], "ms": 0.2}
+{"id": "gretel-7284", "spans": [[1210, 1228, "PHONE"], [1210, 1228, "CARD"]], "ms": 0.24}
+{"id": "gretel-31101", "spans": [[60, 72, "PHONE"], [220, 233, "PHONE"]], "ms": 0.06}
+{"id": "gretel-9937", "spans": [], "ms": 0.2}
+{"id": "gretel-10926", "spans": [], "ms": 0.47}
+{"id": "gretel-11484", "spans": [], "ms": 0.34}
+{"id": "gretel-578", "spans": [[63, 73, "PHONE"], [175, 185, "PHONE"], [290, 300, "PHONE"], [335, 348, "PHONE"], [397, 410, "PHONE"], [455, 468, "PHONE"], [517, 530, "PHONE"], [575, 588, "PHONE"], [632, 645, "PHONE"]], "ms": 0.26}
+{"id": "gretel-9447", "spans": [[398, 412, "PHONE"], [1107, 1117, "PHONE"], [1170, 1180, "PHONE"], [398, 412, "IP"], [66, 106, "URL"], [134, 176, "URL"], [213, 252, "URL"], [253, 307, "URL"]], "ms": 0.23}
+{"id": "gretel-20091", "spans": [[910, 943, "EMAIL"], [952, 985, "EMAIL"]], "ms": 0.23}
+{"id": "gretel-21847", "spans": [], "ms": 0.23}
+{"id": "gretel-9384", "spans": [[121, 131, "PHONE"], [277, 287, "PHONE"], [302, 312, "PHONE"], [443, 453, "PHONE"], [494, 504, "PHONE"], [521, 531, "PHONE"], [701, 711, "PHONE"]], "ms": 0.11}
+{"id": "gretel-26338", "spans": [[386, 395, "PHONE"]], "ms": 0.09}
+{"id": "gretel-28592", "spans": [[74, 84, "PHONE"], [208, 218, "PHONE"], [339, 349, "PHONE"], [461, 471, "PHONE"], [587, 597, "PHONE"]], "ms": 0.17}
+{"id": "gretel-28907", "spans": [], "ms": 0.21}
+{"id": "gretel-27496", "spans": [[117, 133, "PHONE"], [217, 233, "PHONE"], [315, 331, "PHONE"], [384, 400, "PHONE"], [529, 545, "PHONE"], [110, 133, "IBAN"], [210, 233, "IBAN"], [308, 331, "IBAN"], [377, 400, "IBAN"], [522, 545, "IBAN"]], "ms": 0.1}
+{"id": "gretel-19663", "spans": [[573, 594, "EMAIL"], [326, 339, "PHONE"], [595, 612, "PHONE"]], "ms": 0.1}
+{"id": "gretel-7686", "spans": [[510, 523, "PHONE"], [547, 561, "PHONE"], [1047, 1060, "PHONE"], [510, 523, "CARD"], [548, 561, "CARD"], [1047, 1060, "CARD"]], "ms": 0.2}
+{"id": "gretel-30633", "spans": [[998, 1027, "EMAIL"], [150, 160, "PHONE"], [560, 570, "PHONE"]], "ms": 0.17}
+{"id": "gretel-26780", "spans": [], "ms": 0.07}
+{"id": "gretel-13858", "spans": [[68, 78, "PHONE"], [189, 201, "PHONE"], [221, 231, "PHONE"], [235, 244, "PHONE"], [255, 265, "PHONE"], [269, 278, "PHONE"], [289, 299, "PHONE"], [303, 312, "PHONE"], [323, 333, "PHONE"], [337, 346, "PHONE"], [357, 367, "PHONE"], [371, 380, "PHONE"], [391, 401, "PHONE"], [405, 414, "PHONE"], [424, 434, "PHONE"], [438, 447, "PHONE"], [457, 467, "PHONE"], [477, 487, "PHONE"], [498, 508, "PHONE"], [519, 529, "PHONE"], [540, 550, "PHONE"], [561, 571, "PHONE"]], "ms": 0.1}
+{"id": "gretel-14240", "spans": [[8, 19, "PHONE"], [54, 68, "PHONE"]], "ms": 0.04}
+{"id": "gretel-5996", "spans": [], "ms": 0.23}
+{"id": "gretel-10009", "spans": [[583, 594, "PHONE"], [693, 704, "PHONE"], [753, 764, "PHONE"], [813, 823, "PHONE"], [1125, 1136, "PHONE"], [1235, 1244, "PHONE"]], "ms": 0.2}
+{"id": "gretel-1097", "spans": [[226, 239, "PHONE"]], "ms": 0.11}
+{"id": "gretel-20330", "spans": [[759, 769, "PHONE"], [843, 853, "PHONE"], [66, 95, "URL"], [107, 149, "URL"], [170, 230, "URL"]], "ms": 0.25}
+{"id": "gretel-23310", "spans": [[387, 409, "EMAIL"], [146, 155, "PHONE"], [353, 366, "PHONE"], [659, 672, "PHONE"], [1013, 1023, "PHONE"]], "ms": 0.17}
+{"id": "gretel-5360", "spans": [], "ms": 0.02}
+{"id": "gretel-18849", "spans": [], "ms": 0.18}
+{"id": "gretel-23743", "spans": [[17, 27, "PHONE"], [28, 38, "PHONE"], [45, 55, "PHONE"], [56, 66, "PHONE"], [119, 130, "PHONE"], [151, 161, "PHONE"], [192, 204, "PHONE"], [366, 377, "PHONE"], [395, 405, "PHONE"], [413, 423, "PHONE"], [424, 436, "PHONE"], [522, 534, "PHONE"], [556, 565, "PHONE"], [585, 596, "PHONE"]], "ms": 0.12}
+{"id": "gretel-10713", "spans": [], "ms": 0.2}
+{"id": "gretel-20788", "spans": [[895, 936, "EMAIL"], [945, 986, "EMAIL"], [1088, 1136, "EMAIL"], [1145, 1193, "EMAIL"], [347, 357, "PHONE"], [424, 434, "PHONE"], [456, 466, "PHONE"], [609, 619, "PHONE"], [690, 715, "PHONE"], [693, 715, "CARD"], [688, 715, "IBAN"]], "ms": 0.19}
+{"id": "gretel-15191", "spans": [[139, 149, "PHONE"], [151, 161, "PHONE"], [163, 173, "PHONE"], [175, 185, "PHONE"], [187, 197, "PHONE"], [199, 209, "PHONE"], [211, 221, "PHONE"], [223, 233, "PHONE"], [235, 245, "PHONE"], [247, 257, "PHONE"], [259, 269, "PHONE"], [271, 281, "PHONE"], [283, 293, "PHONE"], [295, 305, "PHONE"], [307, 317, "PHONE"], [319, 329, "PHONE"], [331, 341, "PHONE"], [343, 353, "PHONE"], [355, 365, "PHONE"], [367, 377, "PHONE"], [379, 389, "PHONE"], [391, 401, "PHONE"], [403, 413, "PHONE"], [415, 425, "PHONE"], [427, 437, "PHONE"], [439, 449, "PHONE"], [451, 461, "PHONE"], [463, 473, "PHONE"], [475, 485, "PHONE"], [487, 497, "PHONE"], [499, 509, "PHONE"], [511, 521, "PHONE"], [523, 533, "PHONE"], [535, 545, "PHONE"]], "ms": 0.11}
+{"id": "gretel-17002", "spans": [[350, 360, "PHONE"], [434, 444, "PHONE"], [611, 620, "PHONE"], [57, 91, "URL"], [103, 139, "URL"], [151, 193, "URL"], [214, 249, "URL"]], "ms": 0.15}
+{"id": "gretel-16962", "spans": [[255, 280, "EMAIL"], [289, 314, "EMAIL"], [217, 233, "PHONE"]], "ms": 0.18}
+{"id": "gretel-15444", "spans": [], "ms": 0.15}
+{"id": "gretel-21714", "spans": [[344, 360, "EMAIL"], [369, 385, "EMAIL"], [150, 159, "PHONE"], [300, 311, "PHONE"], [323, 334, "PHONE"], [397, 421, "URL"]], "ms": 0.16}
+{"id": "gretel-29752", "spans": [[32, 42, "PHONE"], [117, 127, "PHONE"], [152, 162, "PHONE"], [184, 198, "PHONE"], [284, 294, "PHONE"], [312, 328, "PHONE"], [398, 408, "PHONE"], [431, 441, "PHONE"], [527, 542, "PHONE"], [566, 581, "PHONE"], [600, 615, "PHONE"], [639, 654, "PHONE"], [675, 690, "PHONE"], [176, 198, "IBAN"]], "ms": 0.15}
+{"id": "gretel-31310", "spans": [[143, 153, "PHONE"], [176, 185, "PHONE"], [229, 239, "PHONE"]], "ms": 0.13}
+{"id": "gretel-212", "spans": [], "ms": 0.21}
+{"id": "gretel-13624", "spans": [[48, 70, "PHONE"], [43, 70, "IBAN"]], "ms": 0.03}
+{"id": "gretel-6759", "spans": [[38, 48, "PHONE"], [55, 64, "PHONE"], [70, 80, "PHONE"], [113, 123, "PHONE"], [180, 190, "PHONE"]], "ms": 0.13}
+{"id": "gretel-13098", "spans": [], "ms": 0.17}
+{"id": "gretel-20715", "spans": [[148, 158, "PHONE"], [174, 184, "PHONE"], [327, 337, "PHONE"], [353, 363, "PHONE"], [506, 516, "PHONE"], [532, 542, "PHONE"]], "ms": 0.12}
+{"id": "gretel-14614", "spans": [], "ms": 0.21}
+{"id": "gretel-8470", "spans": [[58, 72, "PHONE"], [80, 102, "PHONE"], [189, 199, "PHONE"], [204, 214, "PHONE"], [230, 240, "PHONE"], [246, 256, "PHONE"], [280, 305, "PHONE"], [311, 333, "PHONE"], [418, 427, "PHONE"], [442, 452, "PHONE"], [311, 333, "CARD"], [78, 102, "IBAN"]], "ms": 0.12}
+{"id": "gretel-22659", "spans": [[274, 283, "PHONE"], [425, 434, "PHONE"]], "ms": 0.1}
+{"id": "gretel-28736", "spans": [[46, 72, "PHONE"], [179, 189, "PHONE"], [190, 206, "PHONE"], [218, 240, "PHONE"], [246, 255, "PHONE"], [266, 282, "PHONE"], [289, 298, "PHONE"], [299, 308, "PHONE"], [309, 318, "PHONE"], [190, 206, "CARD"], [266, 282, "CARD"], [44, 72, "IBAN"]], "ms": 0.11}
+{"id": "gretel-25042", "spans": [], "ms": 0.24}
+{"id": "gretel-22013", "spans": [[29, 47, "PHONE"], [54, 65, "PHONE"], [90, 101, "PHONE"], [167, 178, "PHONE"], [190, 205, "PHONE"], [258, 267, "PHONE"], [275, 291, "PHONE"], [299, 309, "PHONE"], [316, 326, "PHONE"], [355, 364, "PHONE"], [403, 414, "PHONE"], [422, 432, "PHONE"], [440, 450, "PHONE"], [496, 512, "PHONE"], [523, 532, "PHONE"], [563, 573, "PHONE"], [581, 591, "PHONE"], [275, 291, "CARD"], [496, 512, "CARD"]], "ms": 0.11}
+{"id": "gretel-11203", "spans": [[1645, 1655, "PHONE"], [1754, 1764, "PHONE"]], "ms": 0.26}
+{"id": "gretel-15594", "spans": [], "ms": 0.21}
+{"id": "gretel-27462", "spans": [[90, 100, "PHONE"], [1292, 1306, "PHONE"], [1292, 1306, "IP"]], "ms": 0.18}
+{"id": "gretel-14395", "spans": [[71, 85, "PHONE"], [145, 163, "PHONE"], [165, 199, "PHONE"], [209, 259, "PHONE"], [260, 278, "PHONE"], [280, 314, "PHONE"], [324, 342, "PHONE"], [359, 379, "PHONE"], [385, 403, "PHONE"], [405, 439, "PHONE"], [449, 499, "PHONE"], [500, 518, "PHONE"], [520, 554, "PHONE"], [564, 579, "PHONE"], [71, 85, "CARD"]], "ms": 0.16}
+{"id": "gretel-13871", "spans": [[284, 297, "PHONE"], [825, 842, "PHONE"]], "ms": 0.18}
+{"id": "gretel-17598", "spans": [], "ms": 0.24}
+{"id": "gretel-2579", "spans": [], "ms": 0.21}
+{"id": "gretel-24033", "spans": [], "ms": 0.21}
+{"id": "gretel-16610", "spans": [], "ms": 0.22}
+{"id": "gretel-13911", "spans": [[125, 145, "EMAIL"], [154, 174, "EMAIL"], [1001, 1021, "EMAIL"], [1030, 1050, "EMAIL"], [458, 482, "PHONE"], [516, 541, "PHONE"], [616, 625, "PHONE"], [461, 482, "CARD"], [519, 541, "CARD"], [456, 482, "IBAN"], [514, 541, "IBAN"]], "ms": 0.16}
+{"id": "gretel-11373", "spans": [], "ms": 0.02}
+{"id": "gretel-31278", "spans": [[355, 374, "EMAIL"], [623, 644, "EMAIL"], [131, 141, "PHONE"], [252, 265, "PHONE"], [383, 395, "PHONE"], [518, 531, "PHONE"], [653, 665, "PHONE"], [712, 722, "PHONE"], [893, 903, "PHONE"], [1060, 1070, "PHONE"], [1368, 1381, "PHONE"], [67, 98, "URL"]], "ms": 0.21}
+{"id": "gretel-19876", "spans": [[102, 115, "PHONE"], [544, 557, "PHONE"]], "ms": 0.1}
+{"id": "gretel-22897", "spans": [], "ms": 0.18}
+{"id": "gretel-27908", "spans": [[1112, 1122, "PHONE"], [56, 98, "URL"], [112, 146, "URL"], [159, 193, "URL"], [205, 236, "URL"], [248, 279, "URL"], [295, 328, "URL"], [345, 377, "URL"], [393, 424, "URL"], [440, 471, "URL"], [490, 524, "URL"], [540, 571, "URL"], [587, 618, "URL"], [634, 665, "URL"], [679, 708, "URL"], [723, 754, "URL"], [991, 1049, "URL"]], "ms": 0.19}
+{"id": "gretel-7652", "spans": [], "ms": 0.21}
+{"id": "gretel-20626", "spans": [[224, 253, "EMAIL"], [393, 422, "EMAIL"], [197, 214, "PHONE"], [366, 383, "PHONE"]], "ms": 0.2}
+{"id": "gretel-15054", "spans": [[58, 72, "PHONE"], [50, 72, "IBAN"]], "ms": 0.02}
+{"id": "gretel-9620", "spans": [[124, 153, "EMAIL"], [162, 191, "EMAIL"], [337, 356, "EMAIL"], [365, 384, "EMAIL"]], "ms": 0.25}
+{"id": "gretel-12498", "spans": [[71, 80, "PHONE"]], "ms": 0.07}
+{"id": "gretel-30756", "spans": [[209, 223, "PHONE"]], "ms": 0.12}
+{"id": "gretel-20016", "spans": [[36, 46, "PHONE"], [58, 73, "PHONE"], [107, 132, "PHONE"], [105, 132, "IBAN"], [58, 73, "IP"]], "ms": 0.1}
+{"id": "gretel-22753", "spans": [], "ms": 0.17}
+{"id": "gretel-9908", "spans": [[1006, 1016, "PHONE"], [1049, 1059, "PHONE"], [1141, 1151, "PHONE"], [53, 82, "URL"], [94, 136, "URL"], [157, 185, "URL"], [186, 230, "URL"]], "ms": 0.21}
+{"id": "gretel-25079", "spans": [[1502, 1512, "PHONE"], [52, 89, "URL"], [107, 149, "URL"], [176, 212, "URL"], [213, 259, "URL"]], "ms": 0.23}
+{"id": "gretel-15759", "spans": [], "ms": 0.31}
+{"id": "gretel-26976", "spans": [[177, 187, "PHONE"], [238, 248, "PHONE"], [299, 309, "PHONE"], [360, 370, "PHONE"], [453, 463, "PHONE"]], "ms": 0.16}
+{"id": "gretel-110", "spans": [[174, 184, "PHONE"], [434, 444, "PHONE"], [724, 734, "PHONE"], [956, 968, "PHONE"]], "ms": 0.18}
+{"id": "gretel-21654", "spans": [[313, 322, "PHONE"]], "ms": 0.15}
+{"id": "gretel-19246", "spans": [], "ms": 0.32}
+{"id": "gretel-13370", "spans": [[51, 61, "PHONE"], [310, 320, "PHONE"], [735, 744, "PHONE"]], "ms": 0.12}
+{"id": "gretel-10565", "spans": [], "ms": 0.23}
+{"id": "gretel-27501", "spans": [], "ms": 0.31}
+{"id": "gretel-21490", "spans": [[90, 109, "EMAIL"], [118, 137, "EMAIL"], [163, 173, "PHONE"]], "ms": 0.2}
+{"id": "gretel-22472", "spans": [[37, 47, "PHONE"], [151, 161, "PHONE"], [219, 243, "PHONE"], [249, 258, "PHONE"], [264, 273, "PHONE"], [279, 288, "PHONE"], [353, 377, "PHONE"], [425, 434, "PHONE"], [440, 449, "PHONE"], [455, 464, "PHONE"], [470, 479, "PHONE"], [501, 525, "PHONE"], [217, 243, "IBAN"], [351, 377, "IBAN"], [499, 525, "IBAN"]], "ms": 0.1}
+{"id": "gretel-16144", "spans": [[209, 233, "EMAIL"], [242, 266, "EMAIL"], [148, 161, "PHONE"], [277, 290, "PHONE"], [342, 352, "PHONE"], [905, 915, "PHONE"]], "ms": 0.14}
+{"id": "gretel-9848", "spans": [[1248, 1265, "PHONE"], [1215, 1236, "URL"]], "ms": 0.2}
+{"id": "gretel-17542", "spans": [], "ms": 0.21}
+{"id": "gretel-3265", "spans": [[24, 35, "PHONE"], [142, 151, "PHONE"], [213, 223, "PHONE"], [407, 416, "PHONE"], [427, 436, "PHONE"], [505, 514, "PHONE"], [633, 643, "PHONE"], [707, 716, "PHONE"], [888, 898, "PHONE"]], "ms": 0.17}
+{"id": "gretel-29208", "spans": [[85, 96, "PHONE"], [249, 260, "PHONE"]], "ms": 0.11}
+{"id": "gretel-7667", "spans": [[1052, 1063, "PHONE"], [1250, 1263, "PHONE"]], "ms": 0.2}
+{"id": "gretel-20089", "spans": [], "ms": 0.15}
+{"id": "gretel-11761", "spans": [[260, 275, "PHONE"], [296, 311, "PHONE"], [333, 348, "PHONE"], [371, 380, "PHONE"], [400, 415, "PHONE"], [608, 623, "PHONE"], [729, 741, "PHONE"], [1032, 1042, "PHONE"], [1087, 1096, "PHONE"], [260, 275, "CARD"], [296, 311, "CARD"], [333, 348, "CARD"], [400, 415, "CARD"], [608, 623, "CARD"]], "ms": 0.2}
+{"id": "gretel-21317", "spans": [[200, 209, "PHONE"], [225, 235, "PHONE"], [338, 348, "PHONE"], [362, 379, "PHONE"], [454, 464, "PHONE"], [479, 496, "PHONE"], [508, 525, "PHONE"], [558, 575, "PHONE"], [724, 733, "PHONE"]], "ms": 0.12}
+{"id": "gretel-15355", "spans": [[95, 104, "PHONE"]], "ms": 0.15}
+{"id": "gretel-11380", "spans": [[1022, 1047, "EMAIL"], [1056, 1081, "EMAIL"], [1006, 1020, "PHONE"]], "ms": 0.16}
+{"id": "gretel-22510", "spans": [], "ms": 0.24}
+{"id": "gretel-3263", "spans": [[45, 59, "PHONE"], [202, 212, "PHONE"], [232, 249, "PHONE"], [269, 286, "PHONE"], [306, 323, "PHONE"], [343, 360, "PHONE"], [380, 397, "PHONE"], [417, 434, "PHONE"], [454, 471, "PHONE"], [491, 508, "PHONE"], [528, 545, "PHONE"]], "ms": 0.11}
+{"id": "gretel-13719", "spans": [], "ms": 0.25}
+{"id": "gretel-26792", "spans": [], "ms": 0.19}
+{"id": "gretel-9709", "spans": [], "ms": 0.25}
+{"id": "gretel-12007", "spans": [[143, 154, "PHONE"], [1090, 1101, "PHONE"]], "ms": 0.23}
+{"id": "gretel-13774", "spans": [[19, 31, "PHONE"], [38, 67, "PHONE"], [70, 88, "PHONE"], [96, 105, "PHONE"], [157, 167, "PHONE"], [168, 178, "PHONE"], [179, 189, "PHONE"], [197, 208, "PHONE"], [215, 224, "PHONE"], [234, 244, "PHONE"], [270, 280, "PHONE"], [281, 290, "PHONE"], [298, 309, "PHONE"], [315, 325, "PHONE"], [326, 335, "PHONE"], [343, 354, "PHONE"], [360, 370, "PHONE"], [371, 380, "PHONE"], [388, 399, "PHONE"], [405, 415, "PHONE"], [416, 425, "PHONE"], [433, 444, "PHONE"], [450, 460, "PHONE"], [468, 477, "PHONE"], [478, 488, "PHONE"], [496, 505, "PHONE"], [506, 516, "PHONE"], [524, 533, "PHONE"], [534, 544, "PHONE"], [552, 563, "PHONE"]], "ms": 0.18}
+{"id": "gretel-25250", "spans": [[1597, 1607, "PHONE"]], "ms": 0.24}
+{"id": "gretel-2399", "spans": [[83, 97, "PHONE"], [132, 141, "PHONE"], [200, 209, "PHONE"], [228, 237, "PHONE"]], "ms": 0.11}
+{"id": "gretel-16348", "spans": [[115, 136, "EMAIL"], [145, 166, "EMAIL"], [54, 67, "PHONE"], [179, 191, "PHONE"]], "ms": 0.22}
+{"id": "gretel-16842", "spans": [[115, 129, "PHONE"], [188, 198, "PHONE"], [107, 129, "IBAN"]], "ms": 0.14}
+{"id": "gretel-6468", "spans": [], "ms": 0.29}
+{"id": "gretel-7427", "spans": [[94, 105, "PHONE"], [578, 587, "PHONE"]], "ms": 0.18}
+{"id": "gretel-11266", "spans": [], "ms": 0.13}
+{"id": "gretel-28652", "spans": [[58, 81, "PHONE"], [147, 156, "PHONE"], [200, 209, "PHONE"], [267, 276, "PHONE"], [290, 299, "PHONE"], [321, 330, "PHONE"], [412, 421, "PHONE"], [438, 447, "PHONE"], [472, 481, "PHONE"], [505, 514, "PHONE"], [592, 601, "PHONE"], [690, 699, "PHONE"], [722, 731, "PHONE"]], "ms": 0.14}
+{"id": "gretel-9353", "spans": [], "ms": 0.15}
+{"id": "gretel-15024", "spans": [], "ms": 0.25}
+{"id": "gretel-11097", "spans": [[21, 54, "EMAIL"], [72, 97, "EMAIL"]], "ms": 0.2}
+{"id": "gretel-9313", "spans": [], "ms": 0.23}
+{"id": "gretel-7063", "spans": [[796, 822, "EMAIL"], [71, 82, "PHONE"], [162, 173, "PHONE"], [411, 425, "PHONE"], [832, 848, "PHONE"], [162, 173, "SSN"]], "ms": 0.17}
+{"id": "gretel-16423", "spans": [[1274, 1286, "PHONE"]], "ms": 0.22}
+{"id": "gretel-2493", "spans": [[370, 381, "PHONE"], [370, 381, "SSN"]], "ms": 0.2}
+{"id": "gretel-3940", "spans": [[273, 282, "PHONE"]], "ms": 0.12}
+{"id": "gretel-25231", "spans": [[81, 106, "PHONE"], [270, 280, "PHONE"], [79, 106, "IBAN"]], "ms": 0.09}
+{"id": "gretel-16276", "spans": [[701, 711, "PHONE"], [860, 870, "PHONE"], [52, 89, "URL"], [101, 143, "URL"], [164, 200, "URL"], [201, 252, "URL"]], "ms": 0.22}
+{"id": "gretel-1866", "spans": [], "ms": 0.2}
+{"id": "gretel-29213", "spans": [[169, 181, "PHONE"], [243, 252, "PHONE"], [159, 181, "IBAN"]], "ms": 0.18}
+{"id": "gretel-5970", "spans": [], "ms": 0.2}
+{"id": "gretel-5835", "spans": [], "ms": 0.2}
+{"id": "gretel-30950", "spans": [[115, 126, "PHONE"], [1039, 1051, "PHONE"]], "ms": 0.19}
+{"id": "gretel-22292", "spans": [[401, 411, "PHONE"], [424, 434, "PHONE"], [970, 982, "PHONE"], [960, 982, "IBAN"]], "ms": 0.21}
+{"id": "gretel-7683", "spans": [], "ms": 0.26}
+{"id": "gretel-292", "spans": [[567, 576, "PHONE"], [621, 632, "PHONE"], [770, 780, "PHONE"], [807, 816, "PHONE"], [906, 916, "PHONE"], [944, 953, "PHONE"], [975, 984, "PHONE"], [1022, 1031, "PHONE"]], "ms": 0.17}
+{"id": "gretel-24270", "spans": [[801, 824, "EMAIL"], [29, 39, "PHONE"], [570, 580, "PHONE"]], "ms": 0.15}
+{"id": "gretel-19557", "spans": [[529, 540, "PHONE"], [1093, 1104, "PHONE"]], "ms": 0.18}
+{"id": "gretel-18194", "spans": [[314, 323, "PHONE"]], "ms": 0.07}
+{"id": "gretel-24745", "spans": [], "ms": 0.2}
+{"id": "gretel-7456", "spans": [[172, 182, "PHONE"], [287, 297, "PHONE"], [371, 382, "PHONE"], [414, 423, "PHONE"], [425, 434, "PHONE"]], "ms": 0.15}
+{"id": "gretel-12263", "spans": [[512, 522, "PHONE"], [728, 737, "PHONE"], [833, 842, "PHONE"], [1012, 1021, "PHONE"], [1121, 1130, "PHONE"], [56, 98, "URL"], [111, 145, "URL"], [157, 201, "URL"], [209, 243, "URL"], [264, 307, "URL"], [390, 440, "URL"]], "ms": 0.18}
+{"id": "gretel-15982", "spans": [], "ms": 0.22}
+{"id": "gretel-24412", "spans": [[30, 40, "PHONE"], [45, 55, "PHONE"], [121, 136, "PHONE"]], "ms": 0.15}
+{"id": "gretel-1182", "spans": [[81, 133, "URL"]], "ms": 0.07}
+{"id": "gretel-7251", "spans": [[442, 452, "PHONE"], [486, 496, "PHONE"], [530, 540, "PHONE"], [574, 584, "PHONE"], [878, 888, "PHONE"], [922, 932, "PHONE"], [966, 976, "PHONE"], [1010, 1020, "PHONE"], [74, 113, "URL"], [125, 168, "URL"]], "ms": 0.17}
+{"id": "gretel-28062", "spans": [[58, 69, "PHONE"], [93, 104, "PHONE"]], "ms": 0.19}
+{"id": "gretel-29880", "spans": [[71, 81, "PHONE"], [82, 91, "PHONE"], [102, 124, "PHONE"], [135, 157, "PHONE"], [175, 185, "PHONE"], [186, 195, "PHONE"], [226, 236, "PHONE"], [237, 246, "PHONE"], [251, 261, "PHONE"], [272, 283, "PHONE"], [300, 310, "PHONE"], [311, 320, "PHONE"], [376, 386, "PHONE"], [387, 396, "PHONE"], [424, 434, "PHONE"], [435, 444, "PHONE"], [483, 493, "PHONE"], [494, 503, "PHONE"], [509, 519, "PHONE"], [4, 31, "IBAN"], [97, 124, "IBAN"], [130, 157, "IBAN"]], "ms": 0.11}
+{"id": "gretel-28136", "spans": [], "ms": 0.22}
+{"id": "gretel-24383", "spans": [[43, 52, "PHONE"], [206, 215, "PHONE"]], "ms": 0.05}
+{"id": "gretel-454", "spans": [[690, 700, "PHONE"], [66, 95, "URL"], [107, 149, "URL"], [170, 198, "URL"], [199, 240, "URL"]], "ms": 0.21}
+{"id": "gretel-10279", "spans": [[439, 456, "PHONE"]], "ms": 0.21}
+{"id": "gretel-20177", "spans": [], "ms": 0.22}
+{"id": "gretel-7706", "spans": [[161, 172, "PHONE"]], "ms": 0.21}
+{"id": "gretel-1246", "spans": [], "ms": 0.16}
+{"id": "gretel-28953", "spans": [[337, 347, "PHONE"], [785, 798, "PHONE"]], "ms": 0.23}
+{"id": "gretel-7613", "spans": [], "ms": 0.25}
+{"id": "gretel-23891", "spans": [], "ms": 0.24}
+{"id": "gretel-7132", "spans": [], "ms": 0.17}
+{"id": "gretel-26678", "spans": [], "ms": 0.23}
+{"id": "gretel-30291", "spans": [[541, 563, "EMAIL"], [952, 962, "PHONE"], [997, 1007, "PHONE"], [1042, 1052, "PHONE"], [1206, 1216, "PHONE"], [1251, 1261, "PHONE"], [1296, 1306, "PHONE"], [72, 101, "URL"], [113, 155, "URL"], [176, 204, "URL"], [205, 248, "URL"]], "ms": 0.2}
+{"id": "gretel-25442", "spans": [], "ms": 0.01}
+{"id": "gretel-22573", "spans": [], "ms": 0.2}
+{"id": "gretel-13124", "spans": [[95, 105, "PHONE"], [383, 393, "PHONE"]], "ms": 0.19}
+{"id": "gretel-30006", "spans": [[66, 76, "PHONE"], [780, 789, "PHONE"], [800, 827, "PHONE"], [891, 900, "PHONE"], [803, 823, "CARD"], [798, 827, "IBAN"]], "ms": 0.14}
+{"id": "gretel-3882", "spans": [], "ms": 0.07}
+{"id": "gretel-25007", "spans": [[386, 395, "PHONE"]], "ms": 0.21}
+{"id": "gretel-3142", "spans": [], "ms": 0.23}
+{"id": "gretel-21916", "spans": [[178, 188, "PHONE"], [688, 698, "PHONE"]], "ms": 0.12}
+{"id": "gretel-10644", "spans": [[263, 289, "EMAIL"], [298, 324, "EMAIL"], [225, 241, "PHONE"]], "ms": 0.17}
+{"id": "gretel-428", "spans": [], "ms": 0.19}
+{"id": "gretel-21449", "spans": [], "ms": 0.22}
+{"id": "gretel-1491", "spans": [[172, 189, "EMAIL"], [53, 62, "PHONE"], [72, 82, "PHONE"], [267, 278, "PHONE"], [350, 360, "PHONE"], [380, 390, "PHONE"]], "ms": 0.23}
+{"id": "gretel-18517", "spans": [[707, 719, "PHONE"]], "ms": 0.23}
+{"id": "gretel-936", "spans": [[1070, 1089, "PHONE"], [1070, 1089, "CARD"]], "ms": 0.17}
+{"id": "gretel-9987", "spans": [], "ms": 0.14}
+{"id": "gretel-24456", "spans": [[236, 250, "PHONE"]], "ms": 0.11}
+{"id": "gretel-24184", "spans": [[285, 302, "PHONE"]], "ms": 0.21}
+{"id": "gretel-6271", "spans": [[3, 25, "PHONE"], [27, 46, "PHONE"], [48, 70, "PHONE"], [116, 125, "PHONE"], [128, 537, "PHONE"]], "ms": 0.84}
+{"id": "gretel-2210", "spans": [], "ms": 0.21}
+{"id": "gretel-5348", "spans": [[50, 63, "PHONE"]], "ms": 0.21}
+{"id": "gretel-29264", "spans": [[0, 13, "PHONE"], [405, 418, "PHONE"], [717, 730, "PHONE"], [941, 954, "PHONE"], [1174, 1187, "PHONE"]], "ms": 0.18}
+{"id": "gretel-15517", "spans": [[1120, 1142, "EMAIL"], [1151, 1173, "EMAIL"], [1083, 1098, "PHONE"]], "ms": 0.21}
+{"id": "gretel-6425", "spans": [[83, 92, "PHONE"]], "ms": 0.14}
+{"id": "gretel-16778", "spans": [[194, 217, "PHONE"], [63, 105, "URL"]], "ms": 0.08}
+{"id": "gretel-5975", "spans": [[412, 434, "EMAIL"], [443, 465, "EMAIL"], [955, 979, "EMAIL"], [19, 28, "PHONE"], [79, 89, "PHONE"], [145, 155, "PHONE"], [386, 402, "PHONE"], [560, 572, "PHONE"], [989, 1005, "PHONE"]], "ms": 0.16}
+{"id": "gretel-10986", "spans": [[555, 575, "EMAIL"], [584, 604, "EMAIL"], [78, 87, "PHONE"], [278, 287, "PHONE"], [540, 552, "PHONE"], [683, 701, "PHONE"], [683, 701, "CARD"]], "ms": 0.13}
+{"id": "gretel-7703", "spans": [[359, 372, "PHONE"], [549, 562, "PHONE"], [833, 846, "PHONE"], [1065, 1078, "PHONE"], [1347, 1360, "PHONE"], [1632, 1645, "PHONE"]], "ms": 0.3}
+{"id": "gretel-9621", "spans": [[270, 280, "PHONE"], [836, 846, "PHONE"], [940, 950, "PHONE"], [1234, 1244, "PHONE"], [1293, 1303, "PHONE"], [1352, 1362, "PHONE"], [1411, 1421, "PHONE"], [66, 95, "URL"], [107, 149, "URL"], [170, 198, "URL"], [199, 240, "URL"]], "ms": 0.2}
+{"id": "gretel-22949", "spans": [[55, 87, "PHONE"], [93, 106, "PHONE"], [117, 149, "PHONE"], [154, 167, "PHONE"], [178, 210, "PHONE"], [215, 228, "PHONE"], [239, 271, "PHONE"], [276, 289, "PHONE"], [300, 332, "PHONE"], [337, 350, "PHONE"], [435, 445, "PHONE"]], "ms": 0.16}
+{"id": "gretel-14951", "spans": [[231, 251, "PHONE"]], "ms": 0.21}
+{"id": "gretel-25915", "spans": [[90, 100, "PHONE"], [186, 195, "PHONE"], [540, 550, "PHONE"], [649, 659, "PHONE"], [981, 990, "PHONE"]], "ms": 0.2}
+{"id": "gretel-21391", "spans": [], "ms": 0.21}
+{"id": "gretel-11396", "spans": [[14, 23, "PHONE"]], "ms": 0.08}
+{"id": "gretel-20495", "spans": [[200, 210, "PHONE"], [1285, 1295, "PHONE"]], "ms": 0.19}
+{"id": "gretel-30610", "spans": [[143, 157, "PHONE"], [447, 456, "PHONE"], [143, 157, "CARD"]], "ms": 0.19}
+{"id": "gretel-15742", "spans": [[32, 42, "PHONE"], [46, 55, "PHONE"], [139, 150, "PHONE"], [504, 514, "PHONE"], [518, 527, "PHONE"]], "ms": 0.16}
+{"id": "gretel-29591", "spans": [[515, 542, "PHONE"], [518, 538, "CARD"], [513, 542, "IBAN"]], "ms": 0.12}
+{"id": "gretel-29261", "spans": [[913, 922, "PHONE"]], "ms": 0.21}
+{"id": "gretel-13053", "spans": [[701, 726, "EMAIL"], [336, 345, "PHONE"], [671, 691, "PHONE"]], "ms": 0.13}
+{"id": "gretel-11872", "spans": [], "ms": 0.21}
+{"id": "gretel-12285", "spans": [[113, 125, "PHONE"], [139, 153, "PHONE"], [332, 343, "PHONE"], [139, 153, "CARD"], [332, 343, "SSN"]], "ms": 0.07}
+{"id": "gretel-6010", "spans": [[27, 36, "PHONE"], [143, 158, "PHONE"], [246, 261, "PHONE"], [354, 369, "PHONE"]], "ms": 0.12}
+{"id": "gretel-29065", "spans": [], "ms": 0.21}
+{"id": "gretel-21579", "spans": [[470, 484, "PHONE"]], "ms": 0.15}
+{"id": "gretel-18218", "spans": [[536, 566, "EMAIL"], [901, 943, "EMAIL"], [501, 518, "PHONE"], [865, 882, "PHONE"], [1073, 1090, "PHONE"], [1156, 1173, "PHONE"], [616, 653, "URL"]], "ms": 0.19}
+{"id": "gretel-30210", "spans": [[78, 88, "PHONE"], [206, 228, "PHONE"], [614, 629, "PHONE"], [651, 665, "PHONE"], [687, 701, "PHONE"], [724, 745, "PHONE"], [777, 794, "PHONE"], [724, 746, "CARD"], [201, 228, "IBAN"]], "ms": 0.18}
+{"id": "gretel-1219", "spans": [], "ms": 0.26}
+{"id": "gretel-15118", "spans": [], "ms": 0.21}
+{"id": "gretel-2593", "spans": [[160, 169, "PHONE"], [244, 253, "PHONE"], [304, 313, "PHONE"], [582, 591, "PHONE"]], "ms": 0.15}
+{"id": "gretel-22041", "spans": [[114, 124, "PHONE"], [129, 139, "PHONE"]], "ms": 0.19}
+{"id": "gretel-24654", "spans": [[32, 41, "PHONE"], [137, 148, "PHONE"], [349, 358, "PHONE"]], "ms": 0.1}
+{"id": "gretel-15981", "spans": [], "ms": 0.22}
+{"id": "gretel-20033", "spans": [], "ms": 0.22}
+{"id": "gretel-4219", "spans": [[19, 35, "PHONE"], [44, 53, "PHONE"], [65, 85, "PHONE"], [193, 215, "PHONE"], [384, 404, "PHONE"]], "ms": 0.15}
+{"id": "gretel-8874", "spans": [[861, 874, "PHONE"]], "ms": 0.16}
+{"id": "gretel-29094", "spans": [], "ms": 0.28}
+{"id": "gretel-21846", "spans": [], "ms": 0.21}
+{"id": "gretel-11337", "spans": [], "ms": 0.26}
+{"id": "gretel-14894", "spans": [[241, 251, "PHONE"], [350, 360, "PHONE"], [545, 555, "PHONE"], [585, 595, "PHONE"], [660, 670, "PHONE"], [737, 747, "PHONE"], [812, 822, "PHONE"], [56, 98, "URL"], [112, 146, "URL"], [159, 193, "URL"], [204, 252, "URL"], [268, 301, "URL"], [317, 361, "URL"], [376, 408, "URL"], [422, 451, "URL"], [472, 505, "URL"], [506, 561, "URL"]], "ms": 0.18}
+{"id": "gretel-31102", "spans": [], "ms": 0.19}
+{"id": "gretel-7845", "spans": [], "ms": 0.23}
+{"id": "gretel-1632", "spans": [[201, 215, "PHONE"]], "ms": 0.26}
+{"id": "gretel-9829", "spans": [], "ms": 0.23}
+{"id": "gretel-1655", "spans": [[140, 173, "EMAIL"], [182, 215, "EMAIL"], [121, 137, "PHONE"]], "ms": 0.2}
+{"id": "gretel-30334", "spans": [[509, 518, "PHONE"]], "ms": 0.2}
+{"id": "gretel-15459", "spans": [], "ms": 0.2}
+{"id": "gretel-25612", "spans": [[1405, 1420, "PHONE"]], "ms": 0.24}
+{"id": "gretel-26591", "spans": [[405, 417, "PHONE"], [434, 444, "PHONE"]], "ms": 0.08}
+{"id": "gretel-13748", "spans": [], "ms": 0.18}
+{"id": "gretel-7932", "spans": [], "ms": 0.21}
+{"id": "gretel-18998", "spans": [], "ms": 0.26}
+{"id": "gretel-1641", "spans": [[518, 535, "EMAIL"], [544, 561, "EMAIL"], [349, 358, "PHONE"], [492, 507, "PHONE"], [1064, 1073, "PHONE"]], "ms": 0.17}
+{"id": "gretel-21908", "spans": [], "ms": 0.14}
+{"id": "gretel-20787", "spans": [], "ms": 0.36}
+{"id": "gretel-14286", "spans": [[53, 63, "PHONE"], [71, 81, "PHONE"], [197, 206, "PHONE"], [264, 273, "PHONE"]], "ms": 0.15}
+{"id": "gretel-19972", "spans": [], "ms": 0.21}
+{"id": "gretel-16079", "spans": [[360, 382, "EMAIL"], [182, 191, "PHONE"], [205, 214, "PHONE"], [335, 349, "PHONE"], [644, 655, "PHONE"], [419, 448, "URL"]], "ms": 0.18}
+{"id": "gretel-3788", "spans": [[226, 236, "PHONE"], [309, 319, "PHONE"], [372, 383, "PHONE"], [499, 510, "PHONE"], [542, 553, "PHONE"], [752, 762, "PHONE"], [815, 826, "PHONE"], [942, 953, "PHONE"], [985, 996, "PHONE"], [1172, 1182, "PHONE"], [1235, 1246, "PHONE"]], "ms": 0.2}
+{"id": "gretel-14976", "spans": [], "ms": 0.27}
+{"id": "gretel-16253", "spans": [[219, 251, "EMAIL"], [260, 292, "EMAIL"], [935, 958, "EMAIL"], [967, 990, "EMAIL"], [1053, 1078, "EMAIL"], [1087, 1112, "EMAIL"], [108, 123, "PHONE"], [195, 208, "PHONE"], [1243, 1253, "PHONE"]], "ms": 0.17}
+{"id": "gretel-25031", "spans": [[43, 54, "PHONE"], [74, 84, "PHONE"], [620, 630, "PHONE"]], "ms": 0.12}
+{"id": "gretel-21861", "spans": [[118, 127, "PHONE"]], "ms": 0.16}
+{"id": "gretel-19412", "spans": [], "ms": 0.24}
+{"id": "gretel-19011", "spans": [], "ms": 0.09}
+{"id": "gretel-13325", "spans": [[169, 179, "PHONE"], [180, 190, "PHONE"], [191, 201, "PHONE"], [202, 212, "PHONE"], [213, 223, "PHONE"], [274, 284, "PHONE"], [285, 295, "PHONE"], [296, 306, "PHONE"], [307, 317, "PHONE"], [318, 328, "PHONE"]], "ms": 0.08}
+{"id": "gretel-14835", "spans": [[103, 114, "PHONE"], [249, 266, "PHONE"], [389, 406, "PHONE"]], "ms": 0.15}
+{"id": "gretel-23436", "spans": [[294, 304, "PHONE"], [580, 590, "PHONE"], [781, 791, "PHONE"], [56, 98, "URL"], [112, 146, "URL"], [159, 193, "URL"], [207, 241, "URL"], [257, 305, "URL"], [321, 354, "URL"], [366, 395, "URL"], [410, 445, "URL"], [459, 488, "URL"], [509, 542, "URL"], [543, 596, "URL"], [669, 709, "URL"]], "ms": 0.17}
+{"id": "gretel-273", "spans": [[57, 66, "PHONE"], [589, 598, "PHONE"]], "ms": 0.17}
+{"id": "gretel-4229", "spans": [[331, 340, "PHONE"]], "ms": 0.17}
+{"id": "gretel-3955", "spans": [[375, 385, "PHONE"], [56, 98, "URL"], [111, 145, "URL"], [157, 190, "URL"], [198, 231, "URL"], [287, 343, "URL"]], "ms": 0.19}
+{"id": "gretel-2322", "spans": [[1049, 1079, "EMAIL"], [1088, 1118, "EMAIL"], [1005, 1017, "PHONE"]], "ms": 0.18}
+{"id": "gretel-22722", "spans": [[80, 90, "PHONE"]], "ms": 0.19}
+{"id": "gretel-10430", "spans": [], "ms": 0.21}
+{"id": "gretel-22824", "spans": [[468, 478, "PHONE"], [902, 912, "PHONE"]], "ms": 0.21}
+{"id": "gretel-13511", "spans": [[217, 228, "PHONE"], [276, 286, "PHONE"], [292, 301, "PHONE"]], "ms": 0.08}
+{"id": "gretel-10520", "spans": [[94, 104, "PHONE"]], "ms": 0.02}
+{"id": "gretel-29649", "spans": [[37, 48, "PHONE"], [85, 95, "PHONE"], [161, 170, "PHONE"], [183, 193, "PHONE"], [201, 211, "PHONE"], [264, 273, "PHONE"], [286, 296, "PHONE"], [304, 314, "PHONE"], [367, 376, "PHONE"], [389, 399, "PHONE"], [407, 417, "PHONE"], [465, 474, "PHONE"], [489, 499, "PHONE"], [513, 523, "PHONE"], [537, 547, "PHONE"], [77, 95, "IBAN"], [175, 193, "IBAN"], [199, 214, "IBAN"], [278, 296, "IBAN"], [302, 317, "IBAN"], [381, 399, "IBAN"], [405, 420, "IBAN"], [481, 499, "IBAN"], [505, 523, "IBAN"], [529, 547, "IBAN"]], "ms": 0.11}
+{"id": "gretel-22088", "spans": [[236, 245, "PHONE"]], "ms": 0.21}
+{"id": "gretel-30463", "spans": [[108, 118, "PHONE"], [148, 158, "PHONE"], [275, 285, "PHONE"], [306, 316, "PHONE"], [341, 351, "PHONE"], [371, 381, "PHONE"], [440, 450, "PHONE"], [470, 480, "PHONE"], [499, 509, "PHONE"], [565, 575, "PHONE"], [632, 642, "PHONE"], [662, 672, "PHONE"], [692, 702, "PHONE"]], "ms": 0.13}
+{"id": "gretel-26983", "spans": [], "ms": 0.22}
+{"id": "gretel-9568", "spans": [], "ms": 0.07}
+{"id": "gretel-5359", "spans": [], "ms": 0.21}
+{"id": "gretel-17113", "spans": [[22, 32, "PHONE"]], "ms": 0.21}
+{"id": "gretel-9584", "spans": [[125, 137, "PHONE"], [644, 656, "PHONE"], [115, 137, "IBAN"], [634, 656, "IBAN"]], "ms": 0.15}
+{"id": "gretel-28309", "spans": [], "ms": 0.2}
+{"id": "gretel-27544", "spans": [], "ms": 0.07}
+{"id": "gretel-4039", "spans": [], "ms": 0.22}
+{"id": "gretel-27123", "spans": [], "ms": 0.18}
+{"id": "gretel-8925", "spans": [[94, 118, "EMAIL"], [37, 46, "PHONE"]], "ms": 0.13}
+{"id": "gretel-10880", "spans": [[683, 711, "EMAIL"], [720, 748, "EMAIL"], [186, 199, "PHONE"], [459, 472, "PHONE"], [939, 952, "PHONE"]], "ms": 0.22}
+{"id": "gretel-3394", "spans": [], "ms": 0.09}
+{"id": "gretel-17552", "spans": [[1584, 1603, "PHONE"]], "ms": 0.24}
+{"id": "gretel-25284", "spans": [], "ms": 0.26}
+{"id": "gretel-30070", "spans": [], "ms": 0.21}
+{"id": "gretel-20149", "spans": [], "ms": 0.2}
+{"id": "gretel-22833", "spans": [], "ms": 0.15}
+{"id": "gretel-15004", "spans": [[76, 99, "EMAIL"]], "ms": 0.02}
+{"id": "gretel-2072", "spans": [[193, 203, "PHONE"], [232, 242, "PHONE"], [491, 501, "PHONE"]], "ms": 0.1}
+{"id": "gretel-462", "spans": [], "ms": 0.02}
+{"id": "gretel-3335", "spans": [], "ms": 0.22}
+{"id": "gretel-24672", "spans": [[840, 863, "EMAIL"], [671, 696, "PHONE"], [873, 891, "PHONE"], [674, 696, "CARD"], [669, 696, "IBAN"]], "ms": 0.15}
+{"id": "gretel-28510", "spans": [[88, 97, "PHONE"], [125, 147, "PHONE"], [123, 147, "IBAN"]], "ms": 0.04}
+{"id": "gretel-28359", "spans": [[228, 248, "PHONE"], [226, 248, "IBAN"]], "ms": 0.18}
+{"id": "gretel-30275", "spans": [[66, 86, "PHONE"]], "ms": 0.02}
+{"id": "gretel-30277", "spans": [[13, 23, "PHONE"], [28, 38, "PHONE"], [60, 90, "PHONE"], [107, 135, "PHONE"], [163, 172, "PHONE"], [193, 221, "PHONE"], [254, 263, "PHONE"], [294, 303, "PHONE"], [326, 335, "PHONE"], [386, 395, "PHONE"], [419, 428, "PHONE"], [476, 485, "PHONE"], [508, 517, "PHONE"], [570, 579, "PHONE"], [105, 123, "IBAN"], [191, 209, "IBAN"]], "ms": 0.12}
+{"id": "gretel-26772", "spans": [], "ms": 0.18}
+{"id": "gretel-18576", "spans": [[44, 59, "PHONE"], [1666, 1691, "PHONE"], [1706, 1717, "PHONE"], [1664, 1691, "IBAN"]], "ms": 0.25}
+{"id": "gretel-27743", "spans": [[93, 103, "PHONE"], [489, 514, "PHONE"], [931, 941, "PHONE"]], "ms": 0.16}
+{"id": "gretel-5169", "spans": [[201, 210, "PHONE"]], "ms": 0.24}
+{"id": "gretel-4890", "spans": [], "ms": 0.19}
+{"id": "gretel-20570", "spans": [[226, 261, "EMAIL"], [270, 305, "EMAIL"], [316, 336, "PHONE"]], "ms": 0.23}
+{"id": "gretel-19718", "spans": [], "ms": 0.2}
+{"id": "gretel-1584", "spans": [], "ms": 0.22}
+{"id": "gretel-6013", "spans": [], "ms": 0.1}
+{"id": "gretel-27468", "spans": [[320, 330, "PHONE"]], "ms": 0.19}
+{"id": "gretel-20082", "spans": [[140, 166, "PHONE"], [1111, 1121, "PHONE"], [1298, 1321, "PHONE"]], "ms": 0.23}
+{"id": "gretel-22417", "spans": [[197, 220, "EMAIL"], [229, 252, "EMAIL"], [360, 384, "EMAIL"], [393, 417, "EMAIL"], [524, 549, "EMAIL"], [558, 583, "EMAIL"], [688, 714, "EMAIL"], [723, 749, "EMAIL"], [846, 871, "EMAIL"], [880, 905, "EMAIL"], [256, 266, "PHONE"], [278, 288, "PHONE"], [421, 431, "PHONE"], [443, 453, "PHONE"], [587, 597, "PHONE"], [609, 619, "PHONE"], [753, 763, "PHONE"], [775, 785, "PHONE"], [909, 919, "PHONE"], [931, 941, "PHONE"]], "ms": 0.16}
+{"id": "gretel-31443", "spans": [[676, 699, "EMAIL"], [708, 731, "EMAIL"], [1003, 1026, "EMAIL"], [1035, 1058, "EMAIL"], [753, 767, "PHONE"]], "ms": 0.15}
+{"id": "gretel-12358", "spans": [[117, 126, "PHONE"]], "ms": 0.15}
+{"id": "gretel-31061", "spans": [], "ms": 0.22}
+{"id": "gretel-3184", "spans": [[1023, 1043, "PHONE"], [1021, 1043, "IBAN"]], "ms": 0.19}
+{"id": "gretel-27047", "spans": [[629, 645, "EMAIL"], [654, 670, "EMAIL"], [286, 295, "PHONE"], [297, 306, "PHONE"], [591, 601, "PHONE"]], "ms": 0.11}
+{"id": "gretel-3279", "spans": [[39, 73, "PHONE"], [88, 101, "PHONE"], [102, 115, "PHONE"], [121, 134, "PHONE"], [135, 148, "PHONE"], [154, 167, "PHONE"], [168, 181, "PHONE"], [187, 196, "PHONE"], [269, 280, "PHONE"], [326, 337, "PHONE"], [361, 372, "PHONE"], [428, 438, "PHONE"], [439, 449, "PHONE"], [491, 504, "PHONE"], [505, 518, "PHONE"], [529, 540, "PHONE"], [559, 569, "PHONE"], [88, 101, "CARD"], [102, 115, "CARD"], [121, 134, "CARD"], [135, 148, "CARD"], [154, 167, "CARD"], [168, 181, "CARD"], [491, 504, "CARD"], [505, 518, "CARD"], [264, 293, "IBAN"], [321, 350, "IBAN"], [356, 385, "IBAN"], [524, 553, "IBAN"]], "ms": 0.12}
+{"id": "gretel-18163", "spans": [[536, 559, "EMAIL"], [568, 591, "EMAIL"], [1150, 1166, "EMAIL"], [511, 526, "PHONE"], [1104, 1118, "PHONE"], [1126, 1140, "PHONE"]], "ms": 0.17}
+{"id": "gretel-10881", "spans": [[1513, 1537, "EMAIL"], [1538, 1554, "PHONE"]], "ms": 0.22}
+{"id": "gretel-14061", "spans": [[184, 195, "PHONE"]], "ms": 0.2}
+{"id": "gretel-10648", "spans": [], "ms": 0.19}
+{"id": "gretel-27271", "spans": [[1156, 1166, "PHONE"]], "ms": 0.19}
+{"id": "gretel-17960", "spans": [], "ms": 0.07}
+{"id": "gretel-21018", "spans": [[400, 422, "PHONE"], [398, 422, "IBAN"]], "ms": 0.1}
+{"id": "gretel-28434", "spans": [[29, 43, "PHONE"], [191, 206, "PHONE"], [419, 433, "PHONE"], [535, 550, "PHONE"], [191, 206, "CARD"], [535, 550, "CARD"], [29, 43, "IP"], [419, 433, "IP"]], "ms": 0.14}
+{"id": "gretel-30012", "spans": [], "ms": 0.23}
+{"id": "gretel-25807", "spans": [[47, 57, "PHONE"], [789, 799, "PHONE"], [826, 835, "PHONE"]], "ms": 0.13}
+{"id": "gretel-10424", "spans": [[244, 265, "EMAIL"], [274, 295, "EMAIL"], [207, 222, "PHONE"]], "ms": 0.2}
+{"id": "gretel-6132", "spans": [], "ms": 0.15}
+{"id": "gretel-5936", "spans": [[72, 94, "EMAIL"], [103, 125, "EMAIL"], [28, 38, "PHONE"], [137, 148, "PHONE"]], "ms": 0.19}
+{"id": "gretel-26964", "spans": [], "ms": 0.24}
+{"id": "gretel-27438", "spans": [[361, 372, "PHONE"], [361, 372, "SSN"]], "ms": 0.12}
+{"id": "gretel-29384", "spans": [[207, 219, "PHONE"], [220, 232, "PHONE"], [318, 330, "PHONE"], [331, 343, "PHONE"], [815, 825, "PHONE"]], "ms": 0.18}
+{"id": "gretel-7343", "spans": [], "ms": 0.2}
+{"id": "gretel-13602", "spans": [[0, 13, "PHONE"], [117, 130, "PHONE"], [210, 223, "PHONE"], [390, 403, "PHONE"], [465, 496, "PHONE"], [620, 633, "PHONE"], [691, 704, "PHONE"], [1061, 1074, "PHONE"], [465, 480, "CARD"]], "ms": 0.18}
+{"id": "gretel-7272", "spans": [[330, 340, "PHONE"], [390, 400, "PHONE"], [601, 611, "PHONE"], [688, 698, "PHONE"], [743, 753, "PHONE"], [804, 814, "PHONE"], [891, 901, "PHONE"], [946, 956, "PHONE"], [1050, 1060, "PHONE"], [56, 98, "URL"], [111, 145, "URL"], [161, 194, "URL"], [202, 236, "URL"], [257, 290, "URL"], [291, 346, "URL"], [645, 711, "URL"], [848, 914, "URL"]], "ms": 0.19}
+{"id": "gretel-7621", "spans": [[235, 246, "PHONE"], [298, 309, "PHONE"], [765, 776, "PHONE"], [944, 954, "PHONE"], [1008, 1017, "PHONE"]], "ms": 0.18}
+{"id": "gretel-3419", "spans": [[321, 331, "PHONE"]], "ms": 0.13}
+{"id": "gretel-30965", "spans": [[270, 288, "EMAIL"], [100, 110, "PHONE"], [298, 308, "PHONE"]], "ms": 0.17}
+{"id": "gretel-8960", "spans": [[385, 401, "EMAIL"], [410, 426, "EMAIL"], [346, 360, "PHONE"], [578, 593, "PHONE"], [578, 593, "CARD"]], "ms": 0.2}
+{"id": "gretel-21114", "spans": [], "ms": 0.3}
+{"id": "gretel-16671", "spans": [], "ms": 0.17}
+{"id": "gretel-10577", "spans": [], "ms": 0.23}
+{"id": "gretel-29625", "spans": [[76, 86, "PHONE"]], "ms": 0.22}
+{"id": "gretel-20333", "spans": [[449, 469, "EMAIL"]], "ms": 0.21}
+{"id": "gretel-20839", "spans": [], "ms": 0.22}
+{"id": "gretel-29973", "spans": [[218, 228, "PHONE"], [371, 381, "PHONE"], [433, 443, "PHONE"]], "ms": 0.13}
+{"id": "gretel-12443", "spans": [[229, 240, "PHONE"], [940, 949, "PHONE"], [1008, 1018, "PHONE"], [229, 240, "SSN"]], "ms": 0.2}
+{"id": "gretel-9266", "spans": [[121, 130, "PHONE"], [222, 232, "PHONE"], [320, 333, "PHONE"], [423, 436, "PHONE"], [525, 538, "PHONE"], [626, 639, "PHONE"], [729, 742, "PHONE"], [912, 922, "PHONE"], [1046, 1056, "PHONE"], [1177, 1186, "PHONE"], [1214, 1228, "PHONE"]], "ms": 0.19}
+{"id": "gretel-5707", "spans": [], "ms": 0.18}
+{"id": "gretel-16311", "spans": [[436, 445, "PHONE"], [635, 644, "PHONE"]], "ms": 0.21}
+{"id": "gretel-13685", "spans": [[186, 196, "PHONE"], [306, 316, "PHONE"], [407, 417, "PHONE"], [298, 316, "IBAN"], [399, 417, "IBAN"]], "ms": 0.13}
+{"id": "gretel-22225", "spans": [], "ms": 0.2}
+{"id": "gretel-10583", "spans": [], "ms": 0.07}
+{"id": "gretel-12407", "spans": [[1325, 1334, "PHONE"]], "ms": 0.19}
+{"id": "gretel-7920", "spans": [], "ms": 0.27}
+{"id": "gretel-15382", "spans": [[30, 43, "PHONE"], [253, 270, "PHONE"]], "ms": 0.17}
+{"id": "gretel-31316", "spans": [[539, 557, "EMAIL"], [406, 416, "PHONE"], [567, 578, "PHONE"], [665, 675, "PHONE"]], "ms": 0.17}
+{"id": "gretel-1281", "spans": [], "ms": 0.21}
+{"id": "gretel-25313", "spans": [], "ms": 0.25}
+{"id": "gretel-16332", "spans": [], "ms": 0.22}
+{"id": "gretel-7780", "spans": [[177, 188, "PHONE"]], "ms": 0.21}
+{"id": "gretel-971", "spans": [[79, 107, "PHONE"], [155, 164, "PHONE"], [258, 278, "PHONE"], [290, 318, "PHONE"], [413, 422, "PHONE"], [917, 926, "PHONE"], [83, 103, "CARD"], [294, 314, "CARD"], [73, 107, "IBAN"], [256, 278, "IBAN"], [284, 318, "IBAN"]], "ms": 0.16}
+{"id": "gretel-24057", "spans": [[63, 73, "PHONE"], [160, 178, "PHONE"], [241, 259, "PHONE"], [544, 554, "PHONE"], [158, 178, "IBAN"], [239, 259, "IBAN"]], "ms": 0.12}
+{"id": "gretel-16261", "spans": [[1118, 1140, "EMAIL"], [1141, 1156, "PHONE"]], "ms": 0.18}
+{"id": "gretel-30546", "spans": [[717, 753, "URL"], [1005, 1055, "URL"], [1272, 1297, "URL"]], "ms": 0.2}
+{"id": "gretel-12557", "spans": [[85, 95, "PHONE"]], "ms": 0.02}
+{"id": "gretel-4091", "spans": [], "ms": 0.22}
+{"id": "gretel-2965", "spans": [[157, 166, "PHONE"], [286, 295, "PHONE"], [363, 372, "PHONE"], [501, 510, "PHONE"], [621, 630, "PHONE"], [921, 930, "PHONE"], [951, 960, "PHONE"]], "ms": 0.18}
+{"id": "gretel-9807", "spans": [], "ms": 0.24}
+{"id": "gretel-31163", "spans": [[567, 578, "PHONE"]], "ms": 0.17}
+{"id": "gretel-7743", "spans": [], "ms": 0.17}
+{"id": "gretel-19110", "spans": [], "ms": 0.28}
+{"id": "gretel-21428", "spans": [[442, 451, "PHONE"]], "ms": 0.24}
+{"id": "gretel-26394", "spans": [[528, 547, "EMAIL"], [800, 815, "EMAIL"], [279, 289, "PHONE"], [461, 473, "PHONE"], [733, 745, "PHONE"], [862, 872, "PHONE"], [962, 972, "PHONE"], [1007, 1017, "PHONE"], [67, 97, "URL"], [109, 151, "URL"], [172, 201, "URL"], [202, 249, "URL"]], "ms": 0.19}
+{"id": "gretel-7175", "spans": [[158, 180, "PHONE"], [200, 222, "PHONE"], [367, 389, "PHONE"], [528, 537, "PHONE"], [592, 614, "PHONE"], [753, 762, "PHONE"], [817, 839, "PHONE"], [153, 180, "IBAN"], [195, 222, "IBAN"], [362, 389, "IBAN"], [587, 614, "IBAN"], [812, 839, "IBAN"]], "ms": 0.14}
+{"id": "gretel-27680", "spans": [[38, 48, "PHONE"], [81, 91, "PHONE"], [140, 150, "PHONE"], [243, 253, "PHONE"], [283, 293, "PHONE"], [609, 619, "PHONE"], [259, 277, "IBAN"], [305, 326, "IBAN"]], "ms": 0.12}
+{"id": "gretel-28008", "spans": [[8, 22, "PHONE"], [27, 37, "PHONE"], [120, 130, "PHONE"], [140, 154, "PHONE"], [192, 212, "PHONE"], [338, 368, "PHONE"], [399, 413, "PHONE"], [440, 460, "PHONE"], [524, 534, "PHONE"]], "ms": 0.11}
+{"id": "gretel-1005", "spans": [], "ms": 0.2}
+{"id": "gretel-27443", "spans": [[323, 356, "EMAIL"], [601, 634, "EMAIL"]], "ms": 0.12}
+{"id": "gretel-14233", "spans": [[776, 797, "EMAIL"], [116, 125, "PHONE"], [140, 149, "PHONE"], [807, 820, "PHONE"]], "ms": 0.14}
+{"id": "gretel-29451", "spans": [], "ms": 0.2}
+{"id": "gretel-14471", "spans": [[625, 635, "PHONE"]], "ms": 0.31}
+{"id": "gretel-8943", "spans": [[42, 53, "PHONE"]], "ms": 0.2}
+{"id": "gretel-9389", "spans": [[137, 150, "PHONE"], [317, 327, "PHONE"], [341, 351, "PHONE"], [365, 375, "PHONE"], [389, 399, "PHONE"], [413, 423, "PHONE"], [437, 447, "PHONE"], [461, 471, "PHONE"]], "ms": 0.16}
+{"id": "gretel-6976", "spans": [[368, 392, "EMAIL"], [401, 425, "EMAIL"], [337, 350, "PHONE"], [442, 455, "PHONE"], [747, 757, "PHONE"]], "ms": 0.16}
+{"id": "gretel-1221", "spans": [], "ms": 0.24}
+{"id": "gretel-28122", "spans": [[308, 326, "PHONE"], [904, 914, "PHONE"], [308, 326, "CARD"]], "ms": 0.16}
+{"id": "gretel-8478", "spans": [], "ms": 0.13}
+{"id": "gretel-24925", "spans": [[56, 72, "PHONE"], [176, 192, "PHONE"], [274, 290, "PHONE"], [302, 314, "PHONE"], [326, 336, "PHONE"], [449, 465, "PHONE"], [510, 526, "PHONE"], [57, 72, "CARD"], [177, 192, "CARD"], [275, 290, "CARD"], [450, 465, "CARD"], [511, 526, "CARD"]], "ms": 0.17}
+{"id": "gretel-17193", "spans": [[76, 87, "PHONE"], [692, 703, "PHONE"]], "ms": 0.13}
+{"id": "gretel-28785", "spans": [], "ms": 0.15}
+{"id": "gretel-5692", "spans": [], "ms": 0.22}
+{"id": "gretel-10727", "spans": [], "ms": 0.22}
+{"id": "gretel-697", "spans": [[403, 413, "PHONE"], [433, 443, "PHONE"]], "ms": 0.21}
+{"id": "gretel-12248", "spans": [], "ms": 0.24}
+{"id": "gretel-25177", "spans": [[191, 202, "PHONE"]], "ms": 0.19}
+{"id": "gretel-1138", "spans": [], "ms": 0.22}
+{"id": "gretel-23975", "spans": [[23, 48, "EMAIL"], [253, 263, "PHONE"], [310, 320, "PHONE"], [367, 377, "PHONE"], [424, 434, "PHONE"], [481, 491, "PHONE"], [538, 548, "PHONE"], [595, 605, "PHONE"], [652, 662, "PHONE"], [709, 719, "PHONE"], [765, 774, "PHONE"]], "ms": 0.13}
+{"id": "gretel-3519", "spans": [[111, 121, "PHONE"]], "ms": 0.14}
+{"id": "gretel-8676", "spans": [], "ms": 0.29}
+{"id": "gretel-4028", "spans": [[595, 605, "PHONE"], [628, 638, "PHONE"], [942, 952, "PHONE"], [975, 985, "PHONE"], [52, 86, "URL"], [99, 141, "URL"], [163, 196, "URL"], [198, 250, "URL"]], "ms": 0.19}
+{"id": "gretel-24683", "spans": [[154, 168, "PHONE"]], "ms": 0.19}
+{"id": "gretel-8740", "spans": [[204, 214, "PHONE"], [274, 284, "PHONE"], [350, 360, "PHONE"], [427, 437, "PHONE"], [471, 481, "PHONE"], [588, 598, "PHONE"], [888, 898, "PHONE"]], "ms": 0.15}
+{"id": "gretel-11547", "spans": [[33, 42, "PHONE"], [56, 78, "PHONE"], [51, 78, "IBAN"]], "ms": 0.04}
+{"id": "gretel-7598", "spans": [[202, 211, "PHONE"], [334, 345, "PHONE"], [460, 469, "PHONE"], [587, 598, "PHONE"], [697, 706, "PHONE"], [816, 825, "PHONE"], [851, 860, "PHONE"]], "ms": 0.17}
+{"id": "gretel-30156", "spans": [], "ms": 0.21}
+{"id": "gretel-8854", "spans": [], "ms": 0.2}
+{"id": "gretel-21166", "spans": [[74, 84, "PHONE"], [996, 1006, "PHONE"], [1031, 1041, "PHONE"]], "ms": 0.22}
+{"id": "gretel-26846", "spans": [], "ms": 0.24}
+{"id": "gretel-30427", "spans": [[148, 173, "PHONE"], [207, 217, "PHONE"], [234, 248, "PHONE"], [263, 272, "PHONE"], [293, 302, "PHONE"], [303, 313, "PHONE"], [336, 345, "PHONE"], [346, 356, "PHONE"], [379, 388, "PHONE"], [389, 399, "PHONE"], [422, 431, "PHONE"], [432, 442, "PHONE"], [465, 474, "PHONE"], [475, 485, "PHONE"], [508, 517, "PHONE"], [518, 528, "PHONE"], [551, 560, "PHONE"], [561, 571, "PHONE"], [234, 248, "CARD"], [146, 173, "IBAN"]], "ms": 0.11}
+{"id": "gretel-22245", "spans": [[798, 817, "EMAIL"], [826, 845, "EMAIL"], [230, 240, "PHONE"], [870, 885, "PHONE"]], "ms": 0.16}
+{"id": "gretel-7327", "spans": [[385, 397, "PHONE"]], "ms": 0.25}
+{"id": "gretel-11458", "spans": [], "ms": 0.26}
+{"id": "gretel-26938", "spans": [], "ms": 0.22}
+{"id": "gretel-4918", "spans": [], "ms": 0.2}
+{"id": "gretel-16987", "spans": [[1015, 1025, "PHONE"], [1272, 1282, "PHONE"], [60, 101, "URL"], [113, 155, "URL"], [176, 216, "URL"], [217, 272, "URL"], [334, 404, "URL"], [431, 490, "URL"], [631, 707, "URL"], [734, 793, "URL"]], "ms": 0.22}
+{"id": "gretel-2630", "spans": [], "ms": 0.2}
+{"id": "gretel-31176", "spans": [], "ms": 0.23}
+{"id": "gretel-16290", "spans": [], "ms": 0.21}
+{"id": "gretel-14971", "spans": [[967, 992, "PHONE"]], "ms": 0.25}
+{"id": "gretel-21345", "spans": [[518, 528, "PHONE"], [642, 652, "PHONE"], [837, 847, "PHONE"], [935, 945, "PHONE"], [1063, 1074, "PHONE"], [1179, 1189, "PHONE"], [1063, 1074, "SSN"], [56, 98, "URL"], [112, 146, "URL"], [159, 193, "URL"], [205, 266, "URL"], [282, 315, "URL"], [327, 381, "URL"], [395, 444, "URL"], [458, 488, "URL"], [587, 671, "URL"], [1015, 1093, "URL"]], "ms": 0.19}
+{"id": "gretel-1856", "spans": [[213, 223, "PHONE"]], "ms": 0.21}
+{"id": "gretel-7892", "spans": [], "ms": 0.21}
+{"id": "gretel-23629", "spans": [[30, 43, "PHONE"]], "ms": 0.19}
+{"id": "gretel-26174", "spans": [[31, 41, "PHONE"], [263, 273, "PHONE"], [319, 329, "PHONE"], [374, 384, "PHONE"], [430, 440, "PHONE"], [485, 495, "PHONE"], [539, 549, "PHONE"], [594, 604, "PHONE"], [647, 657, "PHONE"], [701, 711, "PHONE"], [756, 765, "PHONE"]], "ms": 0.16}
+{"id": "gretel-26163", "spans": [[465, 475, "PHONE"], [505, 516, "PHONE"], [635, 645, "PHONE"], [676, 687, "PHONE"]], "ms": 0.2}
+{"id": "gretel-23278", "spans": [[286, 298, "PHONE"], [299, 311, "PHONE"], [456, 468, "PHONE"], [469, 481, "PHONE"]], "ms": 0.12}
+{"id": "gretel-11742", "spans": [[550, 566, "PHONE"]], "ms": 0.21}
+{"id": "gretel-25607", "spans": [], "ms": 0.23}
+{"id": "gretel-251", "spans": [[145, 154, "PHONE"], [412, 425, "PHONE"], [623, 633, "PHONE"], [854, 864, "PHONE"]], "ms": 0.17}
+{"id": "gretel-15393", "spans": [[145, 154, "PHONE"]], "ms": 0.26}
+{"id": "gretel-16992", "spans": [], "ms": 0.19}
+{"id": "gretel-2298", "spans": [[865, 897, "EMAIL"], [906, 938, "EMAIL"], [60, 79, "PHONE"], [101, 124, "PHONE"], [373, 383, "PHONE"], [421, 431, "PHONE"], [476, 486, "PHONE"], [525, 535, "PHONE"], [581, 591, "PHONE"], [629, 639, "PHONE"], [677, 687, "PHONE"], [842, 855, "PHONE"], [60, 79, "CARD"]], "ms": 0.15}
+{"id": "gretel-2296", "spans": [], "ms": 0.21}
+{"id": "gretel-19313", "spans": [[1109, 1128, "EMAIL"]], "ms": 0.19}
+{"id": "gretel-29658", "spans": [[36, 58, "PHONE"], [162, 184, "PHONE"], [413, 435, "PHONE"], [442, 462, "PHONE"], [157, 184, "IBAN"], [408, 435, "IBAN"]], "ms": 0.09}
+{"id": "gretel-8510", "spans": [[258, 271, "PHONE"], [573, 586, "PHONE"], [755, 768, "PHONE"], [915, 928, "PHONE"], [1090, 1103, "PHONE"], [1246, 1259, "PHONE"], [1493, 1506, "PHONE"]], "ms": 0.25}
+{"id": "gretel-31441", "spans": [[255, 270, "PHONE"], [284, 303, "URL"]], "ms": 0.17}
+{"id": "gretel-30915", "spans": [], "ms": 0.21}
+{"id": "gretel-29976", "spans": [[286, 296, "PHONE"], [341, 351, "PHONE"], [583, 593, "PHONE"], [56, 98, "URL"], [112, 146, "URL"], [159, 193, "URL"], [209, 242, "URL"], [258, 297, "URL"], [313, 353, "URL"], [428, 475, "URL"]], "ms": 0.17}
+{"id": "gretel-10955", "spans": [[1320, 1340, "EMAIL"], [1349, 1369, "EMAIL"]], "ms": 0.2}
+{"id": "gretel-1696", "spans": [], "ms": 0.21}
+{"id": "gretel-13399", "spans": [], "ms": 0.22}
+{"id": "gretel-9632", "spans": [], "ms": 0.17}
+{"id": "gretel-7182", "spans": [[8, 19, "PHONE"], [90, 101, "PHONE"]], "ms": 0.1}
+{"id": "gretel-19652", "spans": [[37, 69, "URL"]], "ms": 0.16}
+{"id": "gretel-4729", "spans": [], "ms": 0.21}
+{"id": "gretel-13449", "spans": [], "ms": 0.16}
+{"id": "gretel-10406", "spans": [], "ms": 0.18}
+{"id": "gretel-20385", "spans": [[39, 49, "PHONE"], [219, 229, "PHONE"], [393, 403, "PHONE"]], "ms": 0.09}
+{"id": "gretel-3418", "spans": [[110, 120, "PHONE"], [148, 158, "PHONE"], [199, 211, "PHONE"], [245, 256, "PHONE"], [266, 279, "PHONE"], [311, 322, "PHONE"], [483, 496, "PHONE"], [516, 527, "PHONE"], [258, 276, "IBAN"], [475, 493, "IBAN"]], "ms": 0.1}
+{"id": "gretel-11893", "spans": [], "ms": 0.21}
+{"id": "gretel-10496", "spans": [[36, 56, "PHONE"], [67, 77, "PHONE"], [78, 88, "PHONE"], [94, 105, "PHONE"]], "ms": 0.02}
+{"id": "gretel-21218", "spans": [[13, 26, "PHONE"], [990, 1003, "PHONE"]], "ms": 0.14}
+{"id": "gretel-25148", "spans": [[361, 370, "PHONE"], [373, 382, "PHONE"]], "ms": 0.09}
+{"id": "gretel-13167", "spans": [[154, 171, "PHONE"], [154, 171, "CARD"]], "ms": 0.2}
+{"id": "gretel-25478", "spans": [[98, 120, "PHONE"], [168, 178, "PHONE"], [264, 274, "PHONE"], [280, 290, "PHONE"], [346, 356, "PHONE"], [362, 372, "PHONE"], [388, 398, "PHONE"], [96, 120, "IBAN"]], "ms": 0.11}
+{"id": "gretel-26642", "spans": [], "ms": 0.23}
+{"id": "gretel-23389", "spans": [[202, 212, "PHONE"], [226, 235, "PHONE"], [282, 292, "PHONE"], [703, 713, "PHONE"], [794, 804, "PHONE"]], "ms": 0.17}
+{"id": "gretel-3003", "spans": [[293, 304, "PHONE"], [961, 972, "PHONE"]], "ms": 0.19}
+{"id": "gretel-29819", "spans": [], "ms": 0.25}
+{"id": "gretel-18349", "spans": [[937, 946, "PHONE"]], "ms": 0.21}
+{"id": "gretel-17471", "spans": [[84, 98, "PHONE"], [168, 181, "PHONE"], [263, 273, "PHONE"], [384, 396, "PHONE"], [414, 423, "PHONE"], [703, 713, "PHONE"], [84, 98, "CARD"]], "ms": 0.12}
+{"id": "gretel-21393", "spans": [], "ms": 0.16}
+{"id": "gretel-8239", "spans": [[400, 412, "EMAIL"], [421, 433, "EMAIL"], [369, 386, "PHONE"], [593, 602, "PHONE"]], "ms": 0.18}
+{"id": "gretel-1967", "spans": [], "ms": 0.23}
+{"id": "gretel-25930", "spans": [], "ms": 0.2}
+{"id": "gretel-25386", "spans": [[42, 51, "PHONE"], [59, 69, "PHONE"]], "ms": 0.13}
+{"id": "gretel-14295", "spans": [[73, 82, "PHONE"], [90, 100, "PHONE"]], "ms": 0.07}
+{"id": "gretel-15278", "spans": [], "ms": 0.3}
+{"id": "gretel-25139", "spans": [], "ms": 0.24}
+{"id": "gretel-22902", "spans": [], "ms": 0.09}
+{"id": "gretel-25907", "spans": [], "ms": 0.22}
+{"id": "gretel-20198", "spans": [[68, 77, "PHONE"]], "ms": 0.18}
+{"id": "gretel-14104", "spans": [[447, 457, "PHONE"], [894, 904, "PHONE"], [919, 929, "PHONE"], [944, 954, "PHONE"], [66, 95, "URL"], [107, 149, "URL"], [170, 198, "URL"], [199, 240, "URL"]], "ms": 0.19}
+{"id": "gretel-5879", "spans": [], "ms": 0.22}
+{"id": "gretel-8517", "spans": [], "ms": 0.23}
+{"id": "gretel-29699", "spans": [], "ms": 0.19}
+{"id": "gretel-1842", "spans": [], "ms": 0.21}
+{"id": "gretel-10814", "spans": [[668, 677, "PHONE"], [1024, 1035, "PHONE"]], "ms": 0.18}
+{"id": "gretel-18265", "spans": [[133, 142, "PHONE"]], "ms": 0.1}
+{"id": "gretel-17832", "spans": [[1284, 1310, "EMAIL"], [1319, 1345, "EMAIL"], [1258, 1268, "PHONE"]], "ms": 0.21}
+{"id": "gretel-15944", "spans": [[86, 96, "PHONE"], [173, 183, "PHONE"], [165, 183, "IBAN"]], "ms": 0.09}
+{"id": "gretel-1410", "spans": [], "ms": 0.23}
+{"id": "gretel-8426", "spans": [[45, 56, "PHONE"], [107, 122, "PHONE"], [928, 960, "PHONE"], [1127, 1140, "PHONE"], [931, 951, "CARD"], [926, 960, "IBAN"], [109, 122, "IP"]], "ms": 0.21}
+{"id": "gretel-3899", "spans": [], "ms": 0.19}
+{"id": "gretel-10499", "spans": [[1282, 1304, "PHONE"], [1280, 1305, "IBAN"]], "ms": 0.23}
+{"id": "gretel-6288", "spans": [[213, 224, "PHONE"], [259, 268, "PHONE"], [422, 432, "PHONE"]], "ms": 0.19}
+{"id": "gretel-14237", "spans": [[286, 295, "PHONE"], [320, 329, "PHONE"], [429, 438, "PHONE"], [461, 470, "PHONE"], [568, 577, "PHONE"], [686, 695, "PHONE"], [776, 785, "PHONE"], [842, 851, "PHONE"]], "ms": 0.16}
+{"id": "gretel-13203", "spans": [[839, 864, "EMAIL"], [250, 263, "PHONE"], [600, 613, "PHONE"], [780, 792, "PHONE"], [878, 891, "PHONE"], [1175, 1185, "PHONE"]], "ms": 0.29}
+{"id": "gretel-800", "spans": [[312, 326, "PHONE"]], "ms": 0.2}
+{"id": "gretel-12117", "spans": [], "ms": 0.22}
+{"id": "gretel-24384", "spans": [], "ms": 0.23}
+{"id": "gretel-4877", "spans": [[16, 26, "PHONE"], [346, 356, "PHONE"]], "ms": 0.08}
+{"id": "gretel-23469", "spans": [[169, 179, "PHONE"], [608, 618, "PHONE"]], "ms": 0.19}
+{"id": "gretel-6", "spans": [], "ms": 0.21}
+{"id": "gretel-31271", "spans": [[309, 319, "PHONE"]], "ms": 0.15}
+{"id": "gretel-3095", "spans": [[206, 217, "PHONE"]], "ms": 0.21}
+{"id": "gretel-10915", "spans": [[66, 75, "PHONE"], [191, 206, "PHONE"], [317, 332, "PHONE"]], "ms": 0.19}
+{"id": "gretel-29105", "spans": [[316, 339, "PHONE"]], "ms": 0.2}
+{"id": "gretel-1414", "spans": [[704, 714, "PHONE"]], "ms": 0.19}
+{"id": "gretel-10981", "spans": [], "ms": 0.23}
+{"id": "gretel-18698", "spans": [[145, 165, "PHONE"]], "ms": 0.22}
+{"id": "gretel-25485", "spans": [[512, 530, "PHONE"], [512, 531, "CARD"]], "ms": 0.16}
+{"id": "gretel-9024", "spans": [[97, 107, "PHONE"], [150, 159, "PHONE"]], "ms": 0.15}
+{"id": "gretel-31224", "spans": [], "ms": 0.19}
+{"id": "gretel-19574", "spans": [], "ms": 0.24}
+{"id": "gretel-12465", "spans": [[182, 200, "PHONE"], [213, 223, "PHONE"], [224, 238, "PHONE"], [250, 260, "PHONE"], [299, 309, "PHONE"], [310, 320, "PHONE"], [332, 342, "PHONE"], [379, 389, "PHONE"], [390, 400, "PHONE"], [412, 422, "PHONE"], [451, 461, "PHONE"], [489, 499, "PHONE"], [593, 607, "PHONE"], [182, 200, "CARD"], [224, 238, "IP"], [593, 607, "IP"]], "ms": 0.12}
+{"id": "gretel-10803", "spans": [], "ms": 0.23}
+{"id": "gretel-30943", "spans": [[37, 47, "PHONE"], [69, 92, "PHONE"], [111, 121, "PHONE"], [420, 430, "PHONE"], [492, 502, "PHONE"], [565, 575, "PHONE"], [639, 649, "PHONE"], [712, 722, "PHONE"]], "ms": 0.25}
+{"id": "gretel-659", "spans": [[383, 402, "EMAIL"], [411, 430, "EMAIL"], [177, 186, "PHONE"], [356, 369, "PHONE"], [861, 870, "PHONE"]], "ms": 0.18}
+{"id": "gretel-21496", "spans": [], "ms": 0.24}
+{"id": "gretel-7836", "spans": [[354, 368, "PHONE"], [637, 648, "PHONE"]], "ms": 0.19}
+{"id": "gretel-2885", "spans": [[171, 198, "EMAIL"], [207, 234, "EMAIL"], [138, 149, "PHONE"], [439, 452, "PHONE"], [439, 452, "CARD"]], "ms": 0.16}
+{"id": "gretel-16613", "spans": [[141, 164, "PHONE"], [254, 264, "PHONE"], [294, 304, "PHONE"], [356, 366, "PHONE"], [410, 420, "PHONE"], [462, 472, "PHONE"], [511, 521, "PHONE"], [558, 577, "PHONE"], [594, 607, "PHONE"], [558, 577, "CARD"]], "ms": 0.13}
+{"id": "gretel-18737", "spans": [], "ms": 0.18}
+{"id": "gretel-21768", "spans": [], "ms": 0.22}
+{"id": "gretel-8665", "spans": [], "ms": 0.17}
+{"id": "gretel-14603", "spans": [], "ms": 0.17}
+{"id": "gretel-16062", "spans": [], "ms": 0.22}
+{"id": "gretel-15711", "spans": [[160, 170, "PHONE"], [211, 221, "PHONE"], [259, 269, "PHONE"], [509, 519, "PHONE"], [541, 551, "PHONE"], [573, 583, "PHONE"], [605, 615, "PHONE"], [152, 170, "IBAN"]], "ms": 0.12}
+{"id": "gretel-24633", "spans": [], "ms": 0.2}
+{"id": "gretel-8745", "spans": [[169, 178, "PHONE"]], "ms": 0.2}
+{"id": "gretel-13477", "spans": [[325, 355, "EMAIL"]], "ms": 0.2}
+{"id": "gretel-30404", "spans": [[80, 90, "PHONE"], [101, 111, "PHONE"]], "ms": 0.09}
+{"id": "gretel-11647", "spans": [], "ms": 0.22}
+{"id": "gretel-31436", "spans": [], "ms": 0.21}
+{"id": "gretel-22377", "spans": [[19, 28, "PHONE"], [119, 128, "PHONE"], [325, 334, "PHONE"]], "ms": 0.06}
+{"id": "gretel-2182", "spans": [], "ms": 0.21}
+{"id": "gretel-20071", "spans": [], "ms": 0.17}
+{"id": "gretel-6491", "spans": [[14, 24, "PHONE"], [26, 36, "PHONE"], [50, 60, "PHONE"], [411, 421, "PHONE"], [425, 434, "PHONE"], [522, 532, "PHONE"]], "ms": 0.12}
+{"id": "gretel-6418", "spans": [[52, 61, "PHONE"], [238, 248, "PHONE"], [720, 729, "PHONE"], [906, 916, "PHONE"]], "ms": 0.17}
+{"id": "gretel-14081", "spans": [[600, 614, "PHONE"], [1180, 1190, "PHONE"]], "ms": 0.2}
+{"id": "gretel-2761", "spans": [[1185, 1208, "EMAIL"], [1217, 1240, "EMAIL"]], "ms": 0.18}
+{"id": "gretel-28115", "spans": [[31, 41, "PHONE"], [42, 52, "PHONE"], [67, 81, "PHONE"], [118, 128, "PHONE"], [134, 149, "PHONE"], [207, 222, "PHONE"], [223, 233, "PHONE"], [270, 280, "PHONE"], [323, 333, "PHONE"], [334, 344, "PHONE"], [349, 358, "PHONE"], [364, 374, "PHONE"], [375, 385, "PHONE"], [390, 399, "PHONE"], [424, 433, "PHONE"], [467, 476, "PHONE"], [535, 545, "PHONE"], [546, 555, "PHONE"], [134, 149, "CARD"], [207, 222, "CARD"]], "ms": 0.11}
+{"id": "gretel-1253", "spans": [[101, 114, "PHONE"], [145, 155, "PHONE"]], "ms": 0.06}
+{"id": "gretel-14448", "spans": [[1033, 1043, "PHONE"], [1390, 1400, "PHONE"], [52, 92, "URL"], [110, 152, "URL"], [179, 218, "URL"], [219, 282, "URL"]], "ms": 0.2}
+{"id": "gretel-5187", "spans": [[438, 450, "PHONE"]], "ms": 0.22}
+{"id": "gretel-15179", "spans": [], "ms": 0.2}
+{"id": "gretel-15716", "spans": [], "ms": 0.22}
+{"id": "gretel-21840", "spans": [[267, 277, "PHONE"]], "ms": 0.11}
+{"id": "gretel-28332", "spans": [], "ms": 0.21}
+{"id": "gretel-2360", "spans": [], "ms": 0.18}
+{"id": "gretel-30665", "spans": [], "ms": 0.19}
+{"id": "gretel-7149", "spans": [[562, 572, "PHONE"], [1134, 1144, "PHONE"], [52, 86, "URL"], [104, 146, "URL"], [173, 206, "URL"], [213, 275, "URL"]], "ms": 0.23}
+{"id": "gretel-16413", "spans": [[1255, 1265, "PHONE"]], "ms": 0.22}
+{"id": "gretel-4377", "spans": [], "ms": 0.22}
+{"id": "gretel-16162", "spans": [], "ms": 0.19}
+{"id": "gretel-16454", "spans": [[163, 172, "PHONE"], [189, 199, "PHONE"], [312, 322, "PHONE"], [1021, 1031, "PHONE"]], "ms": 0.19}
+{"id": "gretel-18572", "spans": [], "ms": 0.22}
+{"id": "gretel-19387", "spans": [], "ms": 0.32}
+{"id": "gretel-21656", "spans": [[197, 207, "PHONE"], [212, 222, "PHONE"]], "ms": 0.21}
+{"id": "gretel-2616", "spans": [[63, 110, "URL"]], "ms": 0.06}
+{"id": "gretel-12967", "spans": [[129, 140, "PHONE"]], "ms": 0.19}
+{"id": "gretel-21926", "spans": [[1074, 1083, "PHONE"], [1092, 1123, "PHONE"], [1313, 1330, "PHONE"], [1095, 1115, "CARD"], [1090, 1123, "IBAN"]], "ms": 0.2}
+{"id": "gretel-28655", "spans": [[14, 24, "PHONE"], [123, 137, "PHONE"], [143, 157, "PHONE"]], "ms": 0.18}
+{"id": "gretel-21232", "spans": [[54, 65, "PHONE"]], "ms": 0.02}
+{"id": "gretel-11245", "spans": [[251, 265, "PHONE"]], "ms": 0.16}
+{"id": "gretel-28751", "spans": [[174, 183, "PHONE"]], "ms": 0.13}
+{"id": "gretel-16408", "spans": [[94, 103, "PHONE"], [146, 164, "IBAN"], [492, 510, "IBAN"]], "ms": 0.13}
+{"id": "gretel-30145", "spans": [[1129, 1144, "PHONE"], [1269, 1279, "PHONE"], [1283, 1292, "PHONE"]], "ms": 0.2}
+{"id": "gretel-19182", "spans": [[22, 32, "PHONE"], [99, 110, "PHONE"], [123, 135, "PHONE"], [166, 176, "PHONE"], [216, 227, "PHONE"], [240, 252, "PHONE"], [762, 772, "PHONE"], [846, 855, "PHONE"], [1021, 1034, "PHONE"]], "ms": 0.17}
+{"id": "gretel-24195", "spans": [[325, 348, "EMAIL"], [297, 311, "PHONE"], [443, 457, "PHONE"], [673, 682, "PHONE"], [705, 714, "PHONE"], [389, 419, "URL"]], "ms": 0.21}
+{"id": "gretel-24208", "spans": [], "ms": 0.01}
+{"id": "gretel-4060", "spans": [[160, 172, "PHONE"], [330, 340, "PHONE"], [380, 392, "PHONE"], [647, 659, "PHONE"]], "ms": 0.12}
+{"id": "gretel-6537", "spans": [[797, 812, "PHONE"], [826, 839, "PHONE"]], "ms": 0.21}
+{"id": "gretel-24753", "spans": [[16, 26, "PHONE"], [97, 107, "PHONE"], [120, 130, "PHONE"], [138, 153, "PHONE"], [275, 290, "PHONE"], [296, 305, "PHONE"], [570, 579, "PHONE"], [136, 153, "IBAN"], [273, 290, "IBAN"]], "ms": 0.15}
+{"id": "gretel-21035", "spans": [], "ms": 0.22}
+{"id": "gretel-396", "spans": [], "ms": 0.2}
+{"id": "gretel-10276", "spans": [], "ms": 0.19}
+{"id": "gretel-6230", "spans": [[725, 742, "PHONE"], [771, 782, "PHONE"], [840, 858, "PHONE"], [840, 858, "CARD"]], "ms": 0.22}
+{"id": "gretel-3638", "spans": [[695, 705, "PHONE"], [995, 1004, "PHONE"], [1238, 1247, "PHONE"]], "ms": 0.2}
+{"id": "gretel-12400", "spans": [[110, 130, "PHONE"]], "ms": 0.2}
+{"id": "gretel-25281", "spans": [[228, 247, "PHONE"]], "ms": 0.19}
+{"id": "gretel-14169", "spans": [[54, 64, "PHONE"], [208, 220, "PHONE"], [391, 401, "PHONE"], [545, 557, "PHONE"], [728, 738, "PHONE"], [882, 894, "PHONE"], [208, 220, "IP"], [545, 557, "IP"], [882, 894, "IP"]], "ms": 0.15}
+{"id": "gretel-9738", "spans": [[217, 242, "EMAIL"], [251, 276, "EMAIL"], [102, 112, "PHONE"], [194, 207, "PHONE"], [386, 396, "PHONE"], [1086, 1096, "PHONE"]], "ms": 0.28}
+{"id": "gretel-22858", "spans": [[284, 294, "PHONE"], [339, 349, "PHONE"], [375, 385, "PHONE"], [472, 482, "PHONE"], [555, 565, "PHONE"], [652, 662, "PHONE"], [785, 795, "PHONE"], [838, 848, "PHONE"], [872, 882, "PHONE"], [56, 98, "URL"], [112, 146, "URL"], [159, 193, "URL"], [209, 242, "URL"], [253, 295, "URL"], [311, 351, "URL"], [761, 796, "URL"], [815, 849, "URL"]], "ms": 0.15}
+{"id": "gretel-25722", "spans": [], "ms": 0.22}
+{"id": "gretel-27069", "spans": [[122, 132, "PHONE"], [795, 809, "PHONE"], [917, 932, "PHONE"], [935, 947, "PHONE"], [915, 947, "IBAN"]], "ms": 0.2}
+{"id": "gretel-14341", "spans": [[95, 104, "PHONE"], [474, 485, "PHONE"], [752, 761, "PHONE"]], "ms": 0.17}
+{"id": "gretel-28061", "spans": [[42, 52, "PHONE"], [382, 392, "PHONE"], [502, 512, "PHONE"], [778, 788, "PHONE"], [893, 903, "PHONE"], [1163, 1173, "PHONE"]], "ms": 0.17}
+{"id": "gretel-24047", "spans": [[326, 349, "PHONE"]], "ms": 0.26}
+{"id": "gretel-19653", "spans": [[948, 958, "PHONE"], [1324, 1339, "PHONE"], [1561, 1571, "PHONE"], [1611, 1621, "PHONE"], [1324, 1339, "IP"], [66, 96, "URL"]], "ms": 0.23}
+{"id": "gretel-27602", "spans": [], "ms": 0.21}
+{"id": "gretel-6788", "spans": [], "ms": 0.21}
+{"id": "gretel-4850", "spans": [[249, 259, "PHONE"], [1004, 1014, "PHONE"]], "ms": 0.18}
+{"id": "gretel-12345", "spans": [[1011, 1026, "PHONE"], [1011, 1027, "CARD"]], "ms": 0.21}
+{"id": "gretel-20427", "spans": [[22, 44, "PHONE"], [49, 63, "PHONE"], [84, 106, "PHONE"], [111, 127, "PHONE"], [233, 249, "PHONE"], [324, 346, "PHONE"], [358, 368, "PHONE"], [373, 389, "PHONE"], [414, 436, "PHONE"], [448, 458, "PHONE"], [463, 479, "PHONE"], [504, 526, "PHONE"], [538, 548, "PHONE"], [553, 569, "PHONE"], [594, 616, "PHONE"], [628, 638, "PHONE"], [49, 63, "CARD"], [17, 44, "IBAN"], [228, 253, "IBAN"]], "ms": 0.19}
+{"id": "gretel-9960", "spans": [[96, 110, "PHONE"], [144, 156, "PHONE"], [257, 267, "PHONE"], [281, 291, "PHONE"], [305, 315, "PHONE"], [448, 458, "PHONE"], [472, 482, "PHONE"], [496, 506, "PHONE"], [699, 708, "PHONE"], [722, 731, "PHONE"], [745, 754, "PHONE"], [877, 889, "PHONE"]], "ms": 0.15}
+{"id": "gretel-29950", "spans": [[303, 313, "PHONE"], [495, 505, "PHONE"], [1093, 1103, "PHONE"], [1138, 1148, "PHONE"], [1183, 1193, "PHONE"], [52, 89, "URL"], [107, 149, "URL"], [176, 212, "URL"], [213, 273, "URL"]], "ms": 0.19}
+{"id": "gretel-7785", "spans": [[299, 308, "PHONE"]], "ms": 0.08}
+{"id": "gretel-26659", "spans": [], "ms": 0.22}
+{"id": "gretel-28518", "spans": [[21, 31, "PHONE"], [64, 91, "PHONE"], [204, 218, "PHONE"], [224, 238, "PHONE"], [243, 257, "PHONE"], [263, 277, "PHONE"], [279, 301, "PHONE"], [307, 321, "PHONE"], [323, 345, "PHONE"], [351, 365, "PHONE"], [367, 389, "PHONE"], [581, 594, "PHONE"], [67, 87, "CARD"], [204, 218, "CARD"], [224, 238, "CARD"], [243, 257, "CARD"], [62, 91, "IBAN"]], "ms": 0.15}
+{"id": "gretel-1390", "spans": [[306, 315, "PHONE"], [368, 377, "PHONE"], [431, 440, "PHONE"], [492, 501, "PHONE"], [553, 562, "PHONE"], [620, 629, "PHONE"], [733, 742, "PHONE"]], "ms": 0.14}
+{"id": "gretel-3375", "spans": [[461, 487, "EMAIL"], [489, 505, "PHONE"], [793, 805, "PHONE"], [816, 827, "PHONE"]], "ms": 0.19}
+{"id": "gretel-15483", "spans": [], "ms": 0.07}
+{"id": "gretel-13103", "spans": [], "ms": 0.1}
+{"id": "gretel-26495", "spans": [], "ms": 0.22}
+{"id": "gretel-1901", "spans": [], "ms": 0.22}
+{"id": "gretel-20286", "spans": [], "ms": 0.19}
+{"id": "gretel-8596", "spans": [[1014, 1023, "PHONE"]], "ms": 0.17}
+{"id": "gretel-21373", "spans": [[135, 145, "PHONE"]], "ms": 0.11}
+{"id": "gretel-18466", "spans": [[179, 189, "PHONE"], [231, 241, "PHONE"], [501, 524, "PHONE"], [54, 88, "URL"]], "ms": 0.12}
+{"id": "gretel-21214", "spans": [[386, 396, "PHONE"], [398, 407, "PHONE"]], "ms": 0.2}
+{"id": "gretel-12181", "spans": [[255, 277, "EMAIL"], [201, 210, "PHONE"], [231, 246, "PHONE"]], "ms": 0.26}
+{"id": "gretel-14802", "spans": [], "ms": 0.12}
+{"id": "gretel-12510", "spans": [[370, 393, "PHONE"], [438, 448, "PHONE"], [57, 91, "URL"], [103, 145, "URL"], [153, 195, "URL"], [216, 257, "URL"], [341, 406, "URL"]], "ms": 0.19}
+{"id": "gretel-4046", "spans": [[378, 388, "PHONE"], [582, 592, "PHONE"], [964, 974, "PHONE"], [1006, 1015, "PHONE"], [1133, 1142, "PHONE"], [56, 98, "URL"], [112, 146, "URL"], [159, 193, "URL"], [205, 252, "URL"], [273, 319, "URL"], [434, 484, "URL"], [721, 771, "URL"]], "ms": 0.19}
+{"id": "gretel-8188", "spans": [[244, 269, "EMAIL"], [278, 303, "EMAIL"], [221, 234, "PHONE"]], "ms": 0.19}
+{"id": "gretel-3645", "spans": [[227, 250, "EMAIL"], [259, 282, "EMAIL"], [336, 364, "EMAIL"], [373, 401, "EMAIL"], [1119, 1147, "EMAIL"], [1156, 1184, "EMAIL"], [114, 124, "PHONE"], [145, 155, "PHONE"], [644, 654, "PHONE"], [1195, 1211, "PHONE"]], "ms": 0.18}
+{"id": "gretel-17941", "spans": [], "ms": 0.16}
+{"id": "gretel-6994", "spans": [[662, 677, "PHONE"], [662, 677, "CARD"]], "ms": 0.23}
+{"id": "gretel-11499", "spans": [], "ms": 0.22}
+{"id": "gretel-22864", "spans": [], "ms": 0.23}
+{"id": "gretel-890", "spans": [[239, 264, "EMAIL"], [279, 292, "PHONE"]], "ms": 0.17}
+{"id": "gretel-14902", "spans": [], "ms": 0.35}
+{"id": "gretel-708", "spans": [[106, 115, "PHONE"], [164, 174, "PHONE"], [285, 295, "PHONE"], [298, 307, "PHONE"], [415, 427, "PHONE"], [464, 476, "PHONE"], [525, 537, "PHONE"], [578, 589, "PHONE"], [627, 638, "PHONE"], [675, 686, "PHONE"], [725, 736, "PHONE"], [771, 782, "PHONE"], [830, 839, "PHONE"]], "ms": 0.15}
+{"id": "gretel-4157", "spans": [], "ms": 0.21}
+{"id": "gretel-2101", "spans": [[146, 155, "PHONE"], [156, 165, "PHONE"], [209, 218, "PHONE"], [348, 357, "PHONE"], [390, 399, "PHONE"], [483, 492, "PHONE"], [493, 502, "PHONE"], [546, 555, "PHONE"]], "ms": 0.16}
+{"id": "gretel-21915", "spans": [[892, 915, "EMAIL"], [924, 947, "EMAIL"], [190, 199, "PHONE"], [212, 222, "PHONE"], [497, 513, "PHONE"], [871, 882, "PHONE"], [497, 513, "CARD"], [487, 513, "IBAN"]], "ms": 0.18}
+{"id": "gretel-13150", "spans": [], "ms": 0.2}
+{"id": "gretel-17835", "spans": [[135, 145, "PHONE"], [426, 436, "PHONE"], [718, 728, "PHONE"]], "ms": 0.14}
+{"id": "gretel-12840", "spans": [[76, 87, "PHONE"], [156, 169, "PHONE"], [1022, 1035, "PHONE"]], "ms": 0.2}
+{"id": "gretel-3085", "spans": [], "ms": 0.21}
+{"id": "gretel-7200", "spans": [[201, 211, "PHONE"], [241, 257, "PHONE"], [260, 282, "PHONE"], [453, 475, "PHONE"], [536, 558, "PHONE"], [230, 257, "IBAN"], [258, 282, "IBAN"], [451, 475, "IBAN"], [534, 558, "IBAN"]], "ms": 0.14}
+{"id": "gretel-9195", "spans": [], "ms": 0.25}
+{"id": "gretel-2893", "spans": [[97, 122, "PHONE"], [95, 122, "IBAN"]], "ms": 0.21}
+{"id": "gretel-26645", "spans": [], "ms": 0.23}
+{"id": "gretel-12153", "spans": [], "ms": 0.23}
+{"id": "gretel-4488", "spans": [[1523, 1539, "PHONE"], [1521, 1539, "IBAN"]], "ms": 0.21}
+{"id": "gretel-4053", "spans": [[308, 328, "PHONE"], [306, 328, "IBAN"]], "ms": 0.21}
+{"id": "gretel-10407", "spans": [[170, 185, "PHONE"]], "ms": 0.21}
+{"id": "gretel-26542", "spans": [], "ms": 0.27}
+{"id": "gretel-11902", "spans": [[379, 389, "PHONE"], [655, 665, "PHONE"], [909, 919, "PHONE"], [56, 98, "URL"], [112, 146, "URL"], [159, 193, "URL"], [209, 242, "URL"], [256, 285, "URL"], [306, 339, "URL"], [340, 393, "URL"], [394, 422, "URL"]], "ms": 0.2}
+{"id": "gretel-25980", "spans": [[138, 156, "EMAIL"], [165, 183, "EMAIL"], [117, 128, "PHONE"], [223, 233, "PHONE"], [265, 274, "PHONE"], [733, 743, "PHONE"], [766, 776, "PHONE"]], "ms": 0.18}
+{"id": "gretel-15639", "spans": [], "ms": 0.24}
+{"id": "gretel-5011", "spans": [[410, 426, "EMAIL"], [435, 451, "EMAIL"], [100, 110, "PHONE"], [377, 390, "PHONE"]], "ms": 0.19}
+{"id": "gretel-6434", "spans": [[101, 111, "PHONE"]], "ms": 0.03}
+{"id": "gretel-25949", "spans": [[236, 246, "PHONE"], [423, 433, "PHONE"], [491, 501, "PHONE"], [662, 671, "PHONE"], [56, 98, "URL"], [112, 146, "URL"], [159, 193, "URL"], [204, 247, "URL"], [259, 303, "URL"], [319, 352, "URL"], [366, 396, "URL"]], "ms": 0.18}
+{"id": "gretel-29335", "spans": [], "ms": 0.21}
+{"id": "gretel-11810", "spans": [], "ms": 0.2}
+{"id": "gretel-3025", "spans": [[1071, 1083, "PHONE"]], "ms": 0.19}
+{"id": "gretel-10544", "spans": [[289, 301, "PHONE"], [289, 301, "IP"]], "ms": 0.06}
+{"id": "gretel-15815", "spans": [[572, 583, "PHONE"], [572, 583, "SSN"]], "ms": 0.22}
+{"id": "gretel-18457", "spans": [[231, 242, "PHONE"], [834, 845, "PHONE"]], "ms": 0.21}
+{"id": "gretel-1621", "spans": [[72, 86, "PHONE"], [123, 132, "PHONE"], [157, 166, "PHONE"], [320, 329, "PHONE"], [346, 355, "PHONE"], [419, 428, "PHONE"], [439, 448, "PHONE"]], "ms": 0.13}
+{"id": "gretel-22726", "spans": [[61, 71, "PHONE"]], "ms": 0.13}
+{"id": "gretel-14067", "spans": [[987, 1016, "EMAIL"], [1025, 1054, "EMAIL"], [504, 526, "PHONE"], [964, 978, "PHONE"], [499, 526, "IBAN"]], "ms": 0.17}
+{"id": "gretel-8455", "spans": [[60, 70, "PHONE"]], "ms": 0.22}
+{"id": "gretel-16674", "spans": [[243, 265, "EMAIL"], [149, 160, "PHONE"], [214, 227, "PHONE"], [391, 403, "PHONE"], [569, 579, "PHONE"], [600, 610, "PHONE"], [944, 954, "PHONE"]], "ms": 0.15}
+{"id": "gretel-26259", "spans": [], "ms": 0.21}
+{"id": "gretel-19120", "spans": [[47, 57, "PHONE"], [200, 210, "PHONE"], [468, 478, "PHONE"], [618, 628, "PHONE"], [710, 728, "PHONE"], [864, 874, "PHONE"], [1000, 1010, "PHONE"], [710, 728, "CARD"], [192, 210, "IBAN"], [610, 628, "IBAN"], [992, 1010, "IBAN"]], "ms": 0.19}
+{"id": "gretel-28856", "spans": [], "ms": 0.21}
+{"id": "gretel-27857", "spans": [[427, 451, "EMAIL"], [362, 376, "PHONE"]], "ms": 0.19}
+{"id": "gretel-26388", "spans": [[80, 89, "PHONE"], [338, 348, "PHONE"], [504, 518, "PHONE"]], "ms": 0.17}
+{"id": "gretel-3272", "spans": [[654, 670, "PHONE"]], "ms": 0.13}
+{"id": "gretel-6809", "spans": [[147, 165, "PHONE"], [294, 305, "PHONE"], [342, 351, "PHONE"], [142, 169, "IBAN"]], "ms": 0.22}
+{"id": "gretel-12481", "spans": [[246, 256, "PHONE"]], "ms": 0.21}
+{"id": "gretel-285", "spans": [], "ms": 0.23}
+{"id": "gretel-19327", "spans": [[184, 193, "PHONE"], [248, 270, "PHONE"], [246, 270, "IBAN"]], "ms": 0.06}
+{"id": "gretel-24421", "spans": [[173, 182, "PHONE"], [229, 239, "PHONE"]], "ms": 0.13}
+{"id": "gretel-29298", "spans": [[16, 25, "PHONE"], [47, 57, "PHONE"], [86, 95, "PHONE"], [174, 184, "PHONE"], [264, 274, "PHONE"], [284, 294, "PHONE"], [310, 319, "PHONE"], [392, 402, "PHONE"], [412, 422, "PHONE"], [498, 508, "PHONE"], [518, 528, "PHONE"], [605, 615, "PHONE"], [625, 635, "PHONE"]], "ms": 0.12}
+{"id": "gretel-1372", "spans": [[606, 615, "PHONE"]], "ms": 0.2}
+{"id": "gretel-476", "spans": [[86, 96, "PHONE"], [474, 484, "PHONE"], [1303, 1313, "PHONE"]], "ms": 0.2}
+{"id": "gretel-26346", "spans": [[183, 200, "PHONE"], [437, 451, "PHONE"]], "ms": 0.2}
+{"id": "gretel-17777", "spans": [], "ms": 0.19}
+{"id": "gretel-28912", "spans": [[1161, 1183, "EMAIL"], [1192, 1214, "EMAIL"], [1145, 1159, "PHONE"], [1331, 1345, "PHONE"], [1512, 1548, "URL"]], "ms": 0.22}
+{"id": "gretel-23899", "spans": [[137, 146, "PHONE"], [235, 246, "PHONE"]], "ms": 0.19}
+{"id": "gretel-1314", "spans": [[48, 58, "PHONE"], [407, 417, "PHONE"], [422, 432, "PHONE"], [485, 495, "PHONE"], [500, 510, "PHONE"], [658, 667, "PHONE"], [679, 689, "PHONE"], [775, 785, "PHONE"], [790, 800, "PHONE"], [834, 844, "PHONE"], [849, 859, "PHONE"]], "ms": 0.17}
+{"id": "gretel-19761", "spans": [], "ms": 0.2}
+{"id": "gretel-6919", "spans": [[11, 22, "PHONE"], [22, 33, "PHONE"], [143, 154, "PHONE"], [165, 176, "PHONE"], [296, 307, "PHONE"], [399, 410, "PHONE"]], "ms": 0.09}
+{"id": "gretel-11096", "spans": [[28, 38, "PHONE"]], "ms": 0.2}
+{"id": "gretel-2710", "spans": [], "ms": 0.22}
+{"id": "gretel-5058", "spans": [[234, 264, "EMAIL"], [273, 303, "EMAIL"], [99, 108, "PHONE"], [317, 331, "PHONE"], [478, 492, "PHONE"], [946, 963, "PHONE"], [1038, 1052, "PHONE"], [1062, 1092, "PHONE"], [946, 963, "CARD"], [1065, 1085, "CARD"], [1060, 1092, "IBAN"]], "ms": 0.16}
+{"id": "gretel-14384", "spans": [[55, 65, "PHONE"], [75, 84, "PHONE"], [104, 115, "PHONE"], [332, 342, "PHONE"], [533, 547, "PHONE"], [706, 716, "PHONE"], [104, 115, "SSN"], [533, 547, "IP"]], "ms": 0.13}
+{"id": "gretel-12451", "spans": [[475, 495, "PHONE"]], "ms": 0.23}
+{"id": "gretel-1483", "spans": [[8, 18, "PHONE"], [60, 70, "PHONE"], [72, 96, "PHONE"], [102, 112, "PHONE"], [113, 123, "PHONE"], [125, 147, "PHONE"], [161, 171, "PHONE"]], "ms": 0.04}
+{"id": "gretel-31157", "spans": [[452, 461, "PHONE"], [628, 637, "PHONE"]], "ms": 0.15}
+{"id": "gretel-30719", "spans": [[53, 69, "PHONE"]], "ms": 0.02}
+{"id": "gretel-22146", "spans": [], "ms": 0.24}
+{"id": "gretel-26310", "spans": [[966, 993, "EMAIL"], [1002, 1029, "EMAIL"], [947, 964, "PHONE"], [86, 120, "URL"]], "ms": 0.16}
+{"id": "gretel-19682", "spans": [[175, 186, "PHONE"], [293, 304, "PHONE"], [522, 531, "PHONE"], [641, 650, "PHONE"]], "ms": 0.14}
+{"id": "gretel-16768", "spans": [], "ms": 0.24}
+{"id": "gretel-25234", "spans": [], "ms": 0.2}
+{"id": "gretel-7982", "spans": [], "ms": 0.11}
+{"id": "gretel-7744", "spans": [], "ms": 0.21}
+{"id": "gretel-1603", "spans": [], "ms": 0.19}
+{"id": "gretel-16714", "spans": [[1478, 1505, "EMAIL"], [1514, 1541, "EMAIL"]], "ms": 0.22}
+{"id": "gretel-26960", "spans": [[338, 362, "EMAIL"], [371, 395, "EMAIL"], [419, 434, "PHONE"]], "ms": 0.23}

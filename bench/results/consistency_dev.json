@@ -1,0 +1,34 @@
+{
+ "strict/adversarial": {
+  "documents": 1526,
+  "blocked_by_checker": 0
+ },
+ "strict/gretel_finance": {
+  "documents": 300,
+  "blocked_by_checker": 0
+ },
+ "strict/nemotron_pii": {
+  "documents": 300,
+  "blocked_by_checker": 0
+ },
+ "strict/ai4privacy_500k": {
+  "documents": 300,
+  "blocked_by_checker": 0
+ },
+ "smart/adversarial": {
+  "documents": 1526,
+  "blocked_by_checker": 0
+ },
+ "smart/gretel_finance": {
+  "documents": 300,
+  "blocked_by_checker": 0
+ },
+ "smart/nemotron_pii": {
+  "documents": 300,
+  "blocked_by_checker": 0
+ },
+ "smart/ai4privacy_500k": {
+  "documents": 300,
+  "blocked_by_checker": 0
+ }
+}

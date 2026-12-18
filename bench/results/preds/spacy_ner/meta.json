@@ -1,0 +1,61 @@
+{
+ "name": "spaCy NER (en_core_web_sm)",
+ "version": "spaCy 3.8.21, en_core_web_sm 3.8.0",
+ "kind": "open-source NER baseline",
+ "install_ok": true,
+ "notes": "Masks PERSON, ORG, GPE, LOC, FAC, NORP, DATE, TIME, MONEY, CARDINAL entities.",
+ "setup_seconds": 1.1,
+ "runs": {
+  "adversarial_heldout": {
+   "docs": 1525,
+   "chars": 143110,
+   "errors": 0,
+   "ms_per_1k_chars": 24.3,
+   "ms_per_doc": 2.3
+  },
+  "gretel_finance_heldout": {
+   "docs": 1000,
+   "chars": 1450262,
+   "errors": 0,
+   "ms_per_1k_chars": 13.13,
+   "ms_per_doc": 19.0
+  },
+  "nemotron_pii_heldout": {
+   "docs": 1000,
+   "chars": 895689,
+   "errors": 0,
+   "ms_per_1k_chars": 14.49,
+   "ms_per_doc": 13.0
+  },
+  "ai4privacy_500k_heldout": {
+   "docs": 939,
+   "chars": 107094,
+   "errors": 0,
+   "ms_per_1k_chars": 25.7,
+   "ms_per_doc": 2.9
+  },
+  "gretel_finance_multilingual_heldout": {
+   "docs": 720,
+   "chars": 865896,
+   "errors": 0,
+   "ms_per_1k_chars": 16.82,
+   "ms_per_doc": 20.2
+  },
+  "ai4privacy_500k_multilingual_heldout": {
+   "docs": 700,
+   "chars": 82529,
+   "errors": 0,
+   "ms_per_1k_chars": 33.01,
+   "ms_per_doc": 3.9
+  },
+  "industry_heldout": {
+   "docs": 360,
+   "chars": 71998,
+   "errors": 0,
+   "ms_per_1k_chars": 17.6,
+   "ms_per_doc": 3.5
+  }
+ },
+ "peak_rss_mb": 157,
+ "install_mb": 107
+}

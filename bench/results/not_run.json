@@ -1,0 +1,20 @@
+[
+ {
+  "name": "LLM Guard (Anonymize scanner)",
+  "kind": "open-source LLM guardrail",
+  "version": "not installed",
+  "notes": "Not run: does not fit in the disk budget on this machine. It needs PyTorch, transformers, Presidio and a DeBERTa-v3 PII model (roughly 2 GB in total; from the packages' published sizes, not measured here), and free disk stayed between 0.7 and 1.9 GB all day with a 1 GB floor. The runner is written: bash bench/setup_competitors.sh llm_guard. Its default model was trained on ai4privacy data, so its score on the ai4privacy set would not be a clean test."
+ },
+ {
+  "name": "GLiNER through the gliner Python package",
+  "kind": "open-source PII model",
+  "version": "not installed",
+  "notes": "Not run in that form: the package needs PyTorch. A GLiNER PII model was run instead from its published ONNX export (see 'GLiNER PII edge' above)."
+ },
+ {
+  "name": "Open-source LLM privacy proxies (Dataiku Kiji, PasteGuard, PrivAiTe, prompt-anonymizer)",
+  "kind": "LLM privacy proxy",
+  "version": "not installed",
+  "notes": "Not attempted. Disk headroom allowed only small Python packages, and we did not check whether each of these installs on this machine. No numbers are given for them."
+ }
+]

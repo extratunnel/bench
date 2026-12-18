@@ -1,0 +1,47 @@
+{
+ "name": "GLiNER PII edge (knowledgator)",
+ "version": "knowledgator/gliner-pii-edge-v1.0, onnx/model_quint8.onnx",
+ "kind": "open-source PII model (zero-shot NER)",
+ "install_ok": true,
+ "notes": "Run from the published ONNX export with our own 80-line decoder, not through the gliner Python package (which needs PyTorch and did not fit on the test machine). Labels and threshold from the model card.",
+ "setup_seconds": 0.6,
+ "runs": {
+  "adversarial_heldout": {
+   "docs": 265,
+   "chars": 27103,
+   "errors": 0,
+   "ms_per_1k_chars": 391.76,
+   "ms_per_doc": 40.1
+  },
+  "gretel_finance_heldout": {
+   "docs": 150,
+   "chars": 223023,
+   "errors": 1,
+   "ms_per_1k_chars": 227.54,
+   "ms_per_doc": 338.3
+  },
+  "nemotron_pii_heldout": {
+   "docs": 150,
+   "chars": 129274,
+   "errors": 0,
+   "ms_per_1k_chars": 174.79,
+   "ms_per_doc": 150.6
+  },
+  "ai4privacy_500k_heldout": {
+   "docs": 150,
+   "chars": 16866,
+   "errors": 0,
+   "ms_per_1k_chars": 177.97,
+   "ms_per_doc": 20.0
+  },
+  "industry_heldout": {
+   "docs": 360,
+   "chars": 71998,
+   "errors": 0,
+   "ms_per_1k_chars": 208.01,
+   "ms_per_doc": 41.6
+  }
+ },
+ "peak_rss_mb": 384,
+ "install_mb": 49.4
+}

@@ -1,0 +1,40 @@
+{
+ "name": "BERT-base uncased NER alone",
+ "version": "Xenova/bert-base-NER-uncased, model_quantized.onnx",
+ "kind": "open-source NER model (baseline)",
+ "install_ok": true,
+ "notes": "CoNLL-03 labels (person, organisation, location, misc). The same file ExtraTunnel uses as its accurate tier, with no rules around it.",
+ "setup_seconds": 0.1,
+ "runs": {
+  "adversarial_heldout": {
+   "docs": 265,
+   "chars": 27103,
+   "errors": 0,
+   "ms_per_1k_chars": 154.98,
+   "ms_per_doc": 15.9
+  },
+  "gretel_finance_heldout": {
+   "docs": 150,
+   "chars": 223023,
+   "errors": 0,
+   "ms_per_1k_chars": 105.11,
+   "ms_per_doc": 156.3
+  },
+  "nemotron_pii_heldout": {
+   "docs": 150,
+   "chars": 129274,
+   "errors": 0,
+   "ms_per_1k_chars": 171.57,
+   "ms_per_doc": 147.9
+  },
+  "ai4privacy_500k_heldout": {
+   "docs": 150,
+   "chars": 16866,
+   "errors": 0,
+   "ms_per_1k_chars": 238.25,
+   "ms_per_doc": 26.8
+  }
+ },
+ "peak_rss_mb": 246,
+ "install_mb": 110.8
+}

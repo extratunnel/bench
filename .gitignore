@@ -1,0 +1,13 @@
+# Caches, virtual environments, downloaded data and model weights stay out of the repository.
+.venv/
+.cache/
+__pycache__/
+*.pyc
+bench/data/raw/
+*.onnx
+*.safetensors
+*.bin
+# The ExtraTunnel runners read the engines from sibling checkouts linked here (see README).
+/app
+/cloud
+.DS_Store

@@ -1,0 +1,61 @@
+{
+ "name": "Regex baseline",
+ "version": "bench/runners/regex_baseline.py",
+ "kind": "baseline (hand-written regexes)",
+ "install_ok": true,
+ "notes": "Eight common patterns, no checksums and no name detection. The floor any product should beat.",
+ "setup_seconds": 0.0,
+ "runs": {
+  "adversarial_heldout": {
+   "docs": 1525,
+   "chars": 143110,
+   "errors": 0,
+   "ms_per_1k_chars": 0.18,
+   "ms_per_doc": 0.0
+  },
+  "gretel_finance_heldout": {
+   "docs": 1000,
+   "chars": 1450262,
+   "errors": 0,
+   "ms_per_1k_chars": 0.15,
+   "ms_per_doc": 0.2
+  },
+  "nemotron_pii_heldout": {
+   "docs": 1000,
+   "chars": 895689,
+   "errors": 0,
+   "ms_per_1k_chars": 0.15,
+   "ms_per_doc": 0.1
+  },
+  "ai4privacy_500k_heldout": {
+   "docs": 939,
+   "chars": 107094,
+   "errors": 0,
+   "ms_per_1k_chars": 0.15,
+   "ms_per_doc": 0.0
+  },
+  "gretel_finance_multilingual_heldout": {
+   "docs": 720,
+   "chars": 865896,
+   "errors": 0,
+   "ms_per_1k_chars": 0.15,
+   "ms_per_doc": 0.2
+  },
+  "ai4privacy_500k_multilingual_heldout": {
+   "docs": 700,
+   "chars": 82529,
+   "errors": 0,
+   "ms_per_1k_chars": 0.16,
+   "ms_per_doc": 0.0
+  },
+  "industry_heldout": {
+   "docs": 360,
+   "chars": 71998,
+   "errors": 0,
+   "ms_per_1k_chars": 0.16,
+   "ms_per_doc": 0.0
+  }
+ },
+ "peak_rss_mb": 24,
+ "install_mb": 0.0
+}

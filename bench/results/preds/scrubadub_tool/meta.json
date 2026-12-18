@@ -1,0 +1,61 @@
+{
+ "name": "scrubadub",
+ "version": "scrubadub 2.0.1",
+ "kind": "open-source PII scrubber",
+ "install_ok": true,
+ "notes": "Scrubber() defaults, locale en_US.",
+ "setup_seconds": 1.5,
+ "runs": {
+  "adversarial_heldout": {
+   "docs": 1525,
+   "chars": 143110,
+   "errors": 0,
+   "ms_per_1k_chars": 0.72,
+   "ms_per_doc": 0.1
+  },
+  "gretel_finance_heldout": {
+   "docs": 1000,
+   "chars": 1450262,
+   "errors": 0,
+   "ms_per_1k_chars": 0.32,
+   "ms_per_doc": 0.5
+  },
+  "nemotron_pii_heldout": {
+   "docs": 1000,
+   "chars": 895689,
+   "errors": 0,
+   "ms_per_1k_chars": 0.3,
+   "ms_per_doc": 0.3
+  },
+  "ai4privacy_500k_heldout": {
+   "docs": 939,
+   "chars": 107094,
+   "errors": 0,
+   "ms_per_1k_chars": 0.57,
+   "ms_per_doc": 0.1
+  },
+  "gretel_finance_multilingual_heldout": {
+   "docs": 720,
+   "chars": 865896,
+   "errors": 0,
+   "ms_per_1k_chars": 0.35,
+   "ms_per_doc": 0.4
+  },
+  "ai4privacy_500k_multilingual_heldout": {
+   "docs": 700,
+   "chars": 82529,
+   "errors": 0,
+   "ms_per_1k_chars": 0.46,
+   "ms_per_doc": 0.1
+  },
+  "industry_heldout": {
+   "docs": 360,
+   "chars": 71998,
+   "errors": 0,
+   "ms_per_1k_chars": 0.7,
+   "ms_per_doc": 0.1
+  }
+ },
+ "peak_rss_mb": 150,
+ "install_mb": 165
+}

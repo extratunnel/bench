@@ -1,0 +1,61 @@
+{
+ "name": "ExtraTunnel Cloud, strict",
+ "version": "cloud/src/detect (working tree, Dec 2026), detection strict, min confidence 0.6",
+ "kind": "privacy gateway (this project)",
+ "install_ok": true,
+ "notes": "Cloud detectors plus the fail-closed word rule (public English vocabulary from en_US SCOWL). No ML model.",
+ "setup_seconds": 0.0,
+ "runs": {
+  "adversarial_heldout": {
+   "docs": 1525,
+   "chars": 143110,
+   "errors": 0,
+   "ms_per_1k_chars": 1.5,
+   "ms_per_doc": 0.1
+  },
+  "gretel_finance_heldout": {
+   "docs": 1000,
+   "chars": 1450262,
+   "errors": 0,
+   "ms_per_1k_chars": 0.49,
+   "ms_per_doc": 0.7
+  },
+  "nemotron_pii_heldout": {
+   "docs": 1000,
+   "chars": 895689,
+   "errors": 0,
+   "ms_per_1k_chars": 0.48,
+   "ms_per_doc": 0.4
+  },
+  "ai4privacy_500k_heldout": {
+   "docs": 939,
+   "chars": 107094,
+   "errors": 0,
+   "ms_per_1k_chars": 0.86,
+   "ms_per_doc": 0.1
+  },
+  "gretel_finance_multilingual_heldout": {
+   "docs": 720,
+   "chars": 865896,
+   "errors": 0,
+   "ms_per_1k_chars": 0.5,
+   "ms_per_doc": 0.6
+  },
+  "ai4privacy_500k_multilingual_heldout": {
+   "docs": 700,
+   "chars": 82529,
+   "errors": 0,
+   "ms_per_1k_chars": 0.8,
+   "ms_per_doc": 0.1
+  },
+  "industry_heldout": {
+   "docs": 360,
+   "chars": 71998,
+   "errors": 0,
+   "ms_per_1k_chars": 0.68,
+   "ms_per_doc": 0.1
+  }
+ },
+ "peak_rss_mb": 24,
+ "install_mb": 1.1
+}

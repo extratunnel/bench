@@ -1,0 +1,939 @@
+{"id": "ai4p-5258047", "spans": [[0, 7, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5258578", "spans": [[0, 16, "PRIVATE_ID"], [21, 30, "PRIVATE_ID"], [74, 79, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5259265", "spans": [[101, 106, "PERSON_NAME"], [110, 114, "PRIVATE_ID"], [122, 126, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5260500", "spans": [[0, 13, "PERSON_NAME"], [68, 72, "PRIVATE_ID"], [119, 129, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5260664", "spans": [[9, 20, "PERSON_NAME"], [28, 43, "PERSON_NAME"], [69, 79, "DATE"]], "ms": 0.07}
+{"id": "ai4p-5260761", "spans": [[0, 8, "PERSON_NAME"], [9, 23, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5261221", "spans": [[5, 12, "PERSON_NAME"], [65, 87, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5263466", "spans": [[0, 16, "PERSON_NAME"], [63, 69, "PERSON_NAME"], [73, 83, "PERSON_NAME"], [118, 126, "PERSON_NAME"], [166, 176, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5279202", "spans": [[4, 21, "PERSON_NAME"], [24, 33, "PRIVATE_WORD"], [53, 73, "PRIVATE_ID"], [123, 133, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5279579", "spans": [[0, 16, "PERSON_NAME"], [40, 67, "PERSON_NAME"], [82, 95, "PRIVATE_ID"], [100, 109, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5279739", "spans": [[0, 16, "PERSON_NAME"], [17, 39, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5279843", "spans": [[5, 11, "PERSON_NAME"], [87, 96, "PRIVATE_ID"], [101, 111, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5280491", "spans": [[12, 16, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5281930", "spans": [[31, 35, "PERSON_NAME"], [73, 89, "PERSON_NAME"], [95, 103, "PERSON_NAME"], [118, 128, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5282345", "spans": [[43, 51, "PERSON_NAME"], [76, 85, "PRIVATE_ID"], [95, 106, "PHONE_NUMBER"]], "ms": 0.07}
+{"id": "ai4p-5283484", "spans": [[0, 6, "PERSON_NAME"], [37, 47, "PRIVATE_WORD"], [91, 107, "PHONE_NUMBER"], [112, 122, "EMAIL_ADDRESS"]], "ms": 0.08}
+{"id": "ai4p-5285093", "spans": [[4, 20, "ORGANIZATION"], [35, 42, "PERSON_NAME"], [44, 59, "PERSON_NAME"], [65, 74, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5285094", "spans": [[0, 10, "DATE"], [30, 39, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5285238", "spans": [[0, 19, "PERSON_NAME"], [20, 30, "PERSON_NAME"], [44, 64, "PRIVATE_ID"]], "ms": 0.06}
+{"id": "ai4p-5285343", "spans": [[130, 139, "PRIVATE_ID"], [144, 155, "US_SSN"]], "ms": 0.09}
+{"id": "ai4p-5309473", "spans": [[0, 9, "PERSON_NAME"], [28, 42, "PRIVATE_ID"], [82, 101, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5309486", "spans": [[5, 12, "PERSON_NAME"], [18, 30, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5309508", "spans": [[0, 15, "PERSON_NAME"], [77, 82, "PERSON_NAME"], [90, 107, "DATE"]], "ms": 0.07}
+{"id": "ai4p-5309832", "spans": [[85, 109, "PERSON_NAME"], [121, 134, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5309839", "spans": [[42, 52, "DATE"]], "ms": 0.07}
+{"id": "ai4p-5309901", "spans": [[4, 17, "PRIVATE_WORD"], [82, 91, "PRIVATE_WORD"]], "ms": 0.06}
+{"id": "ai4p-5310110", "spans": [[0, 36, "PERSON_NAME"], [43, 53, "DATE"], [64, 85, "PERSON_NAME"], [110, 123, "PERSON_NAME"], [145, 150, "PERSON_NAME"], [179, 198, "PERSON_NAME"]], "ms": 0.15}
+{"id": "ai4p-5310222", "spans": [[0, 24, "PERSON_NAME"], [65, 80, "PERSON_NAME"], [138, 151, "EMAIL_ADDRESS"], [155, 159, "PRIVATE_ID"], [160, 171, "PRIVATE_ID"]], "ms": 0.11}
+{"id": "ai4p-5310324", "spans": [[0, 10, "PERSON_NAME"], [47, 65, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5311823", "spans": [[23, 51, "ORGANIZATION"], [86, 102, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5312282", "spans": [[0, 10, "PERSON_NAME"], [16, 21, "PERSON_NAME"], [57, 83, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5312484", "spans": [[0, 10, "PERSON_NAME"], [15, 22, "PERSON_NAME"], [24, 28, "PERSON_NAME"], [55, 68, "PERSON_NAME"], [86, 93, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5314444", "spans": [[0, 12, "EMAIL_ADDRESS"]], "ms": 0.05}
+{"id": "ai4p-5314478", "spans": [[36, 41, "PERSON_NAME"], [46, 61, "PERSON_NAME"], [83, 102, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5315550", "spans": [[4, 13, "PRIVATE_WORD"], [28, 36, "ORGANIZATION"], [46, 57, "PERSON_NAME"], [84, 103, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5315863", "spans": [[9, 20, "PERSON_NAME"], [56, 66, "PRIVATE_ID"], [71, 80, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5427982", "spans": [[0, 12, "PRIVATE_ID"], [51, 58, "PERSON_NAME"]], "ms": 0.05}
+{"id": "ai4p-5316425", "spans": [[0, 9, "NATIONAL_ID"], [35, 46, "PERSON_NAME"], [61, 75, "LOCATION"], [76, 80, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5316623", "spans": [[12, 37, "PERSON_NAME"], [42, 48, "PERSON_NAME"], [49, 63, "PERSON_NAME"], [78, 92, "PHONE_NUMBER"], [104, 115, "EMAIL_ADDRESS"]], "ms": 0.1}
+{"id": "ai4p-5339419", "spans": [[0, 6, "PERSON_NAME"], [11, 15, "PERSON_NAME"], [28, 46, "PERSON_NAME"], [62, 72, "DATE"], [136, 157, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5339830", "spans": [[4, 15, "PERSON_NAME"], [28, 42, "PHONE_NUMBER"]], "ms": 0.07}
+{"id": "ai4p-5341370", "spans": [[4, 11, "PERSON_NAME"], [12, 17, "PERSON_NAME"], [25, 46, "PERSON_NAME"], [57, 72, "PERSON_NAME"], [103, 112, "PRIVATE_WORD"], [149, 166, "DATE"]], "ms": 0.14}
+{"id": "ai4p-5341516", "spans": [[0, 18, "PERSON_NAME"], [22, 44, "PERSON_NAME"], [77, 84, "ORGANIZATION"]], "ms": 0.09}
+{"id": "ai4p-5342107", "spans": [[0, 11, "PERSON_NAME"], [12, 18, "PERSON_NAME"], [23, 32, "PERSON_NAME"], [56, 64, "PERSON_NAME"], [82, 103, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5343127", "spans": [[4, 27, "PERSON_NAME"], [33, 43, "DATE"], [69, 74, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5343198", "spans": [[0, 12, "PERSON_NAME"], [136, 145, "PRIVATE_ID"], [160, 165, "PERSON_NAME"], [178, 188, "LOCATION"]], "ms": 0.13}
+{"id": "ai4p-5344524", "spans": [[7, 18, "EMAIL_ADDRESS"], [83, 89, "LOCATION"]], "ms": 0.07}
+{"id": "ai4p-5344905", "spans": [[0, 6, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5360729", "spans": [[0, 10, "PERSON_NAME"], [15, 22, "PERSON_NAME"], [29, 34, "PERSON_NAME"], [44, 50, "PERSON_NAME"], [51, 55, "PRIVATE_ID"], [65, 76, "PERSON_NAME"], [94, 104, "PRIVATE_ID"]], "ms": 0.12}
+{"id": "ai4p-5360830", "spans": [[0, 18, "PERSON_NAME"], [27, 33, "PERSON_NAME"], [35, 54, "PERSON_NAME"], [58, 75, "PERSON_NAME"], [82, 88, "PERSON_NAME"], [94, 125, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5361533", "spans": [[5, 30, "PERSON_NAME"], [38, 49, "PERSON_NAME"], [112, 119, "PRIVATE_ID"], [128, 146, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5363501", "spans": [[9, 23, "PERSON_NAME"], [27, 35, "PERSON_NAME"], [105, 115, "PERSON_NAME"]], "ms": 0.13}
+{"id": "ai4p-5364484", "spans": [[0, 15, "EMAIL_ADDRESS"], [25, 33, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5364726", "spans": [[0, 12, "PERSON_NAME"], [66, 79, "DATE"], [83, 97, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5366578", "spans": [[0, 23, "PERSON_NAME"], [47, 57, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5366690", "spans": [[42, 48, "PERSON_NAME"], [87, 92, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5366815", "spans": [[0, 5, "PERSON_NAME"], [52, 56, "PRIVATE_WORD"]], "ms": 0.05}
+{"id": "ai4p-5366838", "spans": [[0, 8, "PERSON_NAME"], [26, 31, "PRIVATE_WORD"], [47, 59, "PHONE_NUMBER"], [72, 81, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5367332", "spans": [[6, 21, "PERSON_NAME"], [30, 40, "PERSON_NAME"], [149, 168, "CREDIT_CARD"], [173, 183, "PRIVATE_ID"]], "ms": 0.15}
+{"id": "ai4p-5715861", "spans": [[19, 30, "US_SSN"]], "ms": 0.09}
+{"id": "ai4p-5239569", "spans": [[0, 15, "PERSON_NAME"], [69, 83, "PERSON_NAME"], [126, 138, "PHONE_NUMBER"]], "ms": 0.12}
+{"id": "ai4p-5265427", "spans": [[0, 8, "PERSON_NAME"], [13, 18, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5309478", "spans": [[6, 11, "PERSON_NAME"], [18, 25, "PERSON_NAME"], [58, 67, "PRIVATE_WORD"]], "ms": 0.1}
+{"id": "ai4p-5386758", "spans": [[11, 20, "REFERENCE_NUMBER"], [29, 39, "PERSON_NAME"], [74, 93, "PERSON_NAME"]], "ms": 0.16}
+{"id": "ai4p-5400075", "spans": [[0, 5, "PERSON_NAME"], [6, 18, "PERSON_NAME"], [66, 76, "DATE"]], "ms": 0.09}
+{"id": "ai4p-5416997", "spans": [[79, 85, "PERSON_NAME"], [90, 94, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5417006", "spans": [[0, 10, "PERSON_NAME"], [15, 43, "PERSON_NAME"], [66, 80, "PERSON_NAME"], [81, 89, "PRIVATE_WORD"]], "ms": 0.08}
+{"id": "ai4p-5445465", "spans": [[0, 13, "EMAIL_ADDRESS"], [19, 31, "PERSON_NAME"], [51, 55, "PRIVATE_WORD"], [60, 83, "STREET_ADDRESS"]], "ms": 0.07}
+{"id": "ai4p-5462480", "spans": [[18, 23, "PERSON_NAME"], [27, 41, "PERSON_NAME"], [128, 132, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5462778", "spans": [[5, 10, "PERSON_NAME"], [54, 63, "PRIVATE_WORD"]], "ms": 0.09}
+{"id": "ai4p-5462943", "spans": [[27, 38, "PERSON_NAME"], [43, 59, "DATE"]], "ms": 0.08}
+{"id": "ai4p-5463008", "spans": [[41, 55, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5463769", "spans": [[0, 13, "PERSON_NAME"], [15, 19, "PERSON_NAME"], [26, 33, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5464546", "spans": [[25, 36, "PERSON_NAME"], [75, 83, "PERSON_NAME"], [100, 114, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5464712", "spans": [[52, 58, "PERSON_NAME"], [62, 84, "PERSON_NAME"], [88, 97, "PRIVATE_ID"]], "ms": 0.12}
+{"id": "ai4p-5477884", "spans": [[11, 26, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5477974", "spans": [[10, 17, "PRIVATE_ID"]], "ms": 0.12}
+{"id": "ai4p-5478125", "spans": [[5, 12, "PERSON_NAME"], [17, 31, "PERSON_NAME"], [83, 87, "PRIVATE_WORD"], [110, 125, "DATE"], [129, 145, "EMAIL_ADDRESS"]], "ms": 0.15}
+{"id": "ai4p-5478645", "spans": [[29, 42, "LOCATION"], [45, 53, "PERSON_NAME"], [54, 58, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5478646", "spans": [[6, 15, "PERSON_NAME"], [40, 52, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5479138", "spans": [[7, 14, "PERSON_NAME"], [54, 81, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5479253", "spans": [[6, 19, "PERSON_NAME"], [87, 97, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5479255", "spans": [[4, 16, "EMAIL_ADDRESS"], [17, 21, "PERSON_NAME"], [23, 35, "EMAIL_ADDRESS"], [52, 63, "PERSON_NAME"], [69, 95, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5479510", "spans": [[8, 22, "PERSON_NAME"], [57, 68, "PHONE_NUMBER"]], "ms": 0.07}
+{"id": "ai4p-5479966", "spans": [[9, 22, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5480102", "spans": [[10, 23, "PERSON_NAME"], [50, 64, "PRIVATE_ID"]], "ms": 0.06}
+{"id": "ai4p-5480762", "spans": [[8, 20, "PERSON_NAME"], [54, 63, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5480980", "spans": [[0, 16, "PHONE_NUMBER"], [48, 58, "LOCATION"]], "ms": 0.08}
+{"id": "ai4p-5481020", "spans": [[70, 74, "PERSON_NAME"], [160, 176, "PERSON_NAME"], [177, 182, "PRIVATE_ID"]], "ms": 0.14}
+{"id": "ai4p-5481223", "spans": [[0, 9, "PERSON_NAME"], [23, 44, "PERSON_NAME"], [65, 93, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5490460", "spans": [[3, 8, "PERSON_NAME"], [14, 29, "PERSON_NAME"], [173, 188, "PHONE_NUMBER"]], "ms": 0.13}
+{"id": "ai4p-5490490", "spans": [[40, 50, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5490524", "spans": [[36, 43, "PERSON_NAME"], [50, 54, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5491112", "spans": [[16, 32, "PERSON_NAME"], [58, 85, "PERSON_NAME"], [87, 97, "PERSON_NAME"], [98, 102, "PRIVATE_ID"], [104, 110, "LOCATION"], [125, 136, "PRIVATE_ID"]], "ms": 0.29}
+{"id": "ai4p-5491242", "spans": [[7, 23, "PERSON_NAME"], [24, 28, "PERSON_NAME"], [30, 34, "PERSON_NAME"], [98, 102, "PERSON_NAME"], [108, 119, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5491344", "spans": [[21, 25, "PERSON_NAME"], [57, 72, "LOCATION"]], "ms": 0.07}
+{"id": "ai4p-5491701", "spans": [[0, 19, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5491859", "spans": [[19, 30, "PERSON_NAME"], [130, 139, "PRIVATE_WORD"], [148, 154, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5492080", "spans": [[39, 77, "PERSON_NAME"], [79, 85, "PERSON_NAME"], [87, 93, "PERSON_NAME"], [99, 118, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5492699", "spans": [[53, 64, "EMAIL_ADDRESS"], [68, 78, "DATE"]], "ms": 0.08}
+{"id": "ai4p-5492870", "spans": [[26, 38, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5493306", "spans": [[106, 113, "PERSON_NAME"], [116, 127, "EMAIL_ADDRESS"], [151, 155, "PRIVATE_WORD"]], "ms": 0.11}
+{"id": "ai4p-5493382", "spans": [[13, 20, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5494296", "spans": [[9, 35, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5499858", "spans": [[0, 8, "PERSON_NAME"], [44, 65, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5500167", "spans": [[10, 14, "PERSON_NAME"], [76, 81, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5500408", "spans": [[32, 44, "PERSON_NAME"], [81, 94, "PERSON_NAME"], [125, 134, "LOCATION"], [135, 139, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5500425", "spans": [[21, 37, "EMAIL_ADDRESS"], [41, 53, "EMAIL_ADDRESS"], [88, 97, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5501014", "spans": [[4, 18, "PERSON_NAME"], [111, 120, "PRIVATE_ID"], [121, 130, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5501293", "spans": [[28, 53, "PERSON_NAME"], [81, 94, "PERSON_NAME"], [95, 99, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5501849", "spans": [[53, 64, "US_SSN"]], "ms": 0.07}
+{"id": "ai4p-5501930", "spans": [[5, 29, "PERSON_NAME"], [30, 37, "PERSON_NAME"], [65, 103, "PERSON_NAME"], [128, 137, "PRIVATE_ID"]], "ms": 0.11}
+{"id": "ai4p-5501932", "spans": [[0, 15, "PERSON_NAME"], [23, 59, "PERSON_NAME"], [103, 115, "PERSON_NAME"], [120, 126, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5502547", "spans": [[15, 20, "PERSON_NAME"], [24, 28, "PRIVATE_ID"], [36, 40, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5502769", "spans": [[60, 66, "PRIVATE_ID"], [71, 78, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5507583", "spans": [[33, 41, "PERSON_NAME"], [42, 51, "PRIVATE_WORD"], [100, 107, "PERSON_NAME"], [135, 152, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5507807", "spans": [[0, 20, "PERSON_NAME"], [42, 52, "PERSON_NAME"], [57, 66, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5509716", "spans": [[5, 18, "PERSON_NAME"], [115, 121, "PERSON_NAME"], [134, 150, "DATE"], [162, 175, "PERSON_NAME"], [176, 191, "PERSON_NAME"], [193, 208, "PRIVATE_ID"]], "ms": 0.16}
+{"id": "ai4p-5511353", "spans": [[0, 36, "PERSON_NAME"], [39, 50, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5516191", "spans": [[0, 10, "PERSON_NAME"], [16, 22, "PERSON_NAME"], [77, 92, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5516935", "spans": [[0, 22, "PERSON_NAME"], [68, 78, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5517334", "spans": [[7, 18, "LOCATION"], [76, 88, "PERSON_NAME"]], "ms": 0.15}
+{"id": "ai4p-5517550", "spans": [[30, 44, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5517749", "spans": [[0, 5, "PERSON_NAME"], [37, 43, "PERSON_NAME"], [67, 72, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5517905", "spans": [[64, 71, "PHONE_NUMBER"]], "ms": 0.08}
+{"id": "ai4p-5518047", "spans": [[44, 60, "DATE"], [77, 83, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5518052", "spans": [[30, 37, "PERSON_NAME"], [40, 53, "EMAIL_ADDRESS"]], "ms": 0.08}
+{"id": "ai4p-5518066", "spans": [[9, 26, "PERSON_NAME"], [71, 83, "PRIVATE_WORD"]], "ms": 0.1}
+{"id": "ai4p-5518073", "spans": [[6, 16, "PERSON_NAME"], [55, 66, "PERSON_NAME"], [67, 71, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5518701", "spans": [[51, 81, "PERSON_NAME"], [102, 116, "EMAIL_ADDRESS"]], "ms": 0.08}
+{"id": "ai4p-5519430", "spans": [[6, 17, "PERSON_NAME"], [57, 66, "EMAIL_ADDRESS"]], "ms": 0.09}
+{"id": "ai4p-5519736", "spans": [[0, 17, "PERSON_NAME"], [22, 34, "PERSON_NAME"], [54, 92, "PERSON_NAME"], [108, 129, "EMAIL_ADDRESS"], [147, 169, "PRIVATE_ID"]], "ms": 0.13}
+{"id": "ai4p-5519896", "spans": [[88, 98, "PRIVATE_ID"], [102, 121, "STREET_ADDRESS"], [150, 155, "PERSON_NAME"], [159, 173, "PHONE_NUMBER"]], "ms": 0.1}
+{"id": "ai4p-5529578", "spans": [[5, 20, "PERSON_NAME"], [115, 134, "DATE"], [136, 150, "PRIVATE_ID"]], "ms": 0.12}
+{"id": "ai4p-5529932", "spans": [[5, 19, "PERSON_NAME"], [173, 184, "NATIONAL_ID"]], "ms": 0.13}
+{"id": "ai4p-5530367", "spans": [[11, 17, "PERSON_NAME"], [31, 52, "PERSON_NAME"], [53, 57, "PRIVATE_ID"], [59, 81, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5530763", "spans": [[6, 23, "PHONE_NUMBER"]], "ms": 0.08}
+{"id": "ai4p-5531020", "spans": [[32, 44, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5531392", "spans": [[0, 17, "PERSON_NAME"], [34, 52, "PERSON_NAME"], [75, 99, "PERSON_NAME"], [117, 122, "PERSON_NAME"], [133, 142, "PRIVATE_ID"]], "ms": 0.11}
+{"id": "ai4p-5531616", "spans": [[46, 60, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5532062", "spans": [[12, 35, "PERSON_NAME"], [37, 57, "PERSON_NAME"], [93, 103, "PRIVATE_ID"]], "ms": 0.12}
+{"id": "ai4p-5532296", "spans": [[102, 106, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5532531", "spans": [[12, 19, "PERSON_NAME"], [42, 56, "PHONE_NUMBER"]], "ms": 0.07}
+{"id": "ai4p-5533960", "spans": [[3, 12, "PERSON_NAME"], [84, 94, "PERSON_NAME"], [142, 155, "PHONE_NUMBER"], [159, 181, "EMAIL_ADDRESS"]], "ms": 0.11}
+{"id": "ai4p-5534284", "spans": [[6, 17, "PHONE_NUMBER"], [72, 79, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5534406", "spans": [[7, 14, "PERSON_NAME"]], "ms": 0.05}
+{"id": "ai4p-5534811", "spans": [[8, 21, "PERSON_NAME"], [47, 64, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5535104", "spans": [[0, 12, "PERSON_NAME"], [57, 67, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5535166", "spans": [[59, 68, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5535780", "spans": [[6, 21, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5536090", "spans": [[24, 30, "PERSON_NAME"], [82, 90, "ORGANIZATION"]], "ms": 0.08}
+{"id": "ai4p-5536125", "spans": [[3, 18, "PERSON_NAME"], [32, 46, "EMAIL_ADDRESS"], [98, 109, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5536128", "spans": [[0, 33, "PERSON_NAME"], [38, 43, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5536178", "spans": [[54, 76, "PERSON_NAME"], [83, 102, "DATE"], [106, 125, "DATE"]], "ms": 0.09}
+{"id": "ai4p-5536505", "spans": [[30, 48, "PERSON_NAME"], [49, 60, "PERSON_NAME"], [78, 97, "PRIVATE_ID"], [126, 136, "PERSON_NAME"], [141, 170, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5537507", "spans": [[68, 78, "PERSON_NAME"], [88, 93, "PERSON_NAME"], [95, 112, "DATE_OF_BIRTH"]], "ms": 0.09}
+{"id": "ai4p-5546228", "spans": [[34, 51, "PERSON_NAME"], [65, 82, "DATE"]], "ms": 0.06}
+{"id": "ai4p-5546338", "spans": [[76, 93, "PERSON_NAME"], [110, 116, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5546641", "spans": [[15, 20, "PERSON_NAME"], [36, 43, "PERSON_NAME"], [63, 78, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5547445", "spans": [[27, 42, "PERSON_NAME"], [59, 64, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5550069", "spans": [[0, 20, "PERSON_NAME"], [31, 42, "PERSON_NAME"], [43, 51, "PERSON_NAME"], [67, 90, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5550257", "spans": [[3, 9, "PERSON_NAME"], [19, 34, "PERSON_NAME"], [114, 134, "PRIVATE_ID"]], "ms": 0.11}
+{"id": "ai4p-5550900", "spans": [[26, 38, "PERSON_NAME"], [68, 90, "EMAIL_ADDRESS"]], "ms": 0.08}
+{"id": "ai4p-5552074", "spans": [[5, 18, "PERSON_NAME"]], "ms": 0.05}
+{"id": "ai4p-5552389", "spans": [[4, 22, "PERSON_NAME"], [23, 33, "PERSON_NAME"], [38, 46, "PRIVATE_ID"], [72, 79, "ORGANIZATION"], [80, 102, "PERSON_NAME"], [109, 123, "PERSON_NAME"]], "ms": 0.17}
+{"id": "ai4p-5552638", "spans": [[0, 8, "PRIVATE_ID"], [9, 25, "PERSON_NAME"], [116, 131, "PHONE_NUMBER"]], "ms": 0.09}
+{"id": "ai4p-5552682", "spans": [[102, 121, "ORGANIZATION"], [154, 169, "PHONE_NUMBER"]], "ms": 0.09}
+{"id": "ai4p-5552813", "spans": [[0, 14, "PERSON_NAME"], [20, 25, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5552837", "spans": [[0, 13, "PERSON_NAME"], [115, 136, "STREET_ADDRESS"]], "ms": 0.09}
+{"id": "ai4p-5553096", "spans": [[30, 49, "PERSON_NAME"], [53, 64, "PERSON_NAME"], [109, 121, "LOCATION"], [126, 132, "LOCATION"], [134, 142, "POSTAL_CODE"]], "ms": 0.1}
+{"id": "ai4p-5553392", "spans": [[0, 5, "PERSON_NAME"], [132, 145, "PERSON_NAME"], [146, 150, "PRIVATE_ID"]], "ms": 0.11}
+{"id": "ai4p-5553643", "spans": [[5, 19, "PERSON_NAME"], [37, 53, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5554606", "spans": [[53, 60, "PERSON_NAME"], [61, 78, "PERSON_NAME"], [82, 100, "DATE"], [134, 148, "PERSON_NAME"], [152, 162, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5554647", "spans": [[4, 11, "PERSON_NAME"], [33, 43, "PERSON_NAME"], [44, 48, "PRIVATE_ID"], [127, 131, "PRIVATE_WORD"], [136, 143, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5563405", "spans": [[3, 11, "PERSON_NAME"], [21, 29, "PERSON_NAME"], [39, 47, "PERSON_NAME"], [87, 91, "PRIVATE_ID"], [92, 100, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5564688", "spans": [[6, 9, "PERSON_NAME"], [150, 159, "PRIVATE_ID"]], "ms": 0.11}
+{"id": "ai4p-5565078", "spans": [[46, 61, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5566750", "spans": [[6, 12, "PERSON_NAME"], [132, 148, "PHONE_NUMBER"]], "ms": 0.09}
+{"id": "ai4p-5580531", "spans": [[21, 28, "PERSON_NAME"], [50, 54, "PRIVATE_ID"], [55, 66, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5581185", "spans": [[3, 8, "PERSON_NAME"], [111, 121, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5581321", "spans": [[96, 107, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5581855", "spans": [[118, 126, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5582325", "spans": [[8, 15, "PERSON_NAME"], [71, 84, "PRIVATE_ID"], [135, 138, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5582333", "spans": [[42, 51, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5582429", "spans": [[0, 15, "PHONE_NUMBER"]], "ms": 0.09}
+{"id": "ai4p-5583542", "spans": [[38, 45, "PRIVATE_ID"], [67, 81, "EMAIL_ADDRESS"]], "ms": 0.07}
+{"id": "ai4p-5584540", "spans": [[5, 16, "PERSON_NAME"], [111, 125, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5584686", "spans": [[42, 56, "PERSON_NAME"], [93, 105, "PRIVATE_ID"], [106, 110, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5602784", "spans": [[4, 18, "PERSON_NAME"], [20, 24, "PERSON_NAME"], [26, 52, "PERSON_NAME"], [84, 94, "PHONE_NUMBER"]], "ms": 0.1}
+{"id": "ai4p-5602993", "spans": [[47, 60, "PERSON_NAME"], [70, 75, "PERSON_NAME"], [77, 87, "DATE_OF_BIRTH"], [98, 115, "PERSON_NAME"], [117, 137, "PERSON_NAME"], [139, 149, "PRIVATE_ID"], [169, 183, "PHONE_NUMBER"]], "ms": 0.17}
+{"id": "ai4p-5603002", "spans": [[51, 56, "PERSON_NAME"], [63, 70, "PERSON_NAME"], [72, 79, "PERSON_NAME"], [81, 88, "PERSON_NAME"], [104, 120, "PHONE_NUMBER"], [135, 156, "PERSON_NAME"], [158, 163, "PERSON_NAME"], [165, 175, "PRIVATE_ID"]], "ms": 0.16}
+{"id": "ai4p-5603457", "spans": [[58, 76, "PERSON_NAME"], [77, 82, "PRIVATE_WORD"]], "ms": 0.08}
+{"id": "ai4p-5604504", "spans": [[3, 10, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5604680", "spans": [[0, 7, "PERSON_NAME"], [11, 18, "PERSON_NAME"], [78, 88, "NATIONAL_ID"]], "ms": 0.08}
+{"id": "ai4p-5605472", "spans": [[44, 70, "PERSON_NAME"], [139, 147, "PERSON_NAME"], [169, 178, "PERSON_NAME"], [182, 193, "PRIVATE_ID"]], "ms": 0.12}
+{"id": "ai4p-5605955", "spans": [[15, 20, "PERSON_NAME"], [28, 35, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5606100", "spans": [[106, 120, "EMAIL_ADDRESS"]], "ms": 0.08}
+{"id": "ai4p-5606302", "spans": [[39, 49, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5615819", "spans": [[0, 6, "PERSON_NAME"]], "ms": 0.05}
+{"id": "ai4p-5615884", "spans": [[55, 75, "PERSON_NAME"], [94, 104, "DATE"]], "ms": 0.09}
+{"id": "ai4p-5616066", "spans": [[115, 163, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5616494", "spans": [[0, 7, "PERSON_NAME"], [31, 37, "PERSON_NAME"]], "ms": 0.05}
+{"id": "ai4p-5616923", "spans": [[3, 9, "PERSON_NAME"], [81, 95, "PRIVATE_WORD"], [96, 103, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5617944", "spans": [[14, 20, "PERSON_NAME"], [151, 162, "EMAIL_ADDRESS"], [167, 183, "PHONE_NUMBER"]], "ms": 0.13}
+{"id": "ai4p-5618171", "spans": [[47, 53, "PERSON_NAME"], [61, 72, "PRIVATE_ID"], [73, 79, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5618299", "spans": [[9, 22, "PERSON_NAME"], [66, 83, "STREET_ADDRESS"], [84, 98, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5618362", "spans": [[0, 6, "PERSON_NAME"], [110, 114, "PRIVATE_WORD"]], "ms": 0.09}
+{"id": "ai4p-5619099", "spans": [[126, 130, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5619126", "spans": [[60, 80, "EMAIL_ADDRESS"], [85, 99, "PHONE_NUMBER"]], "ms": 0.08}
+{"id": "ai4p-5619616", "spans": [[6, 11, "PERSON_NAME"], [12, 29, "PERSON_NAME"], [57, 62, "PERSON_NAME"], [124, 134, "PRIVATE_ID"]], "ms": 0.11}
+{"id": "ai4p-5619670", "spans": [[68, 87, "PRIVATE_ID"], [97, 110, "PERSON_NAME"], [114, 129, "PHONE_NUMBER"]], "ms": 0.08}
+{"id": "ai4p-5619800", "spans": [[47, 62, "PERSON_NAME"], [64, 68, "PRIVATE_ID"], [70, 93, "PERSON_NAME"], [99, 105, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5633338", "spans": [[4, 21, "EMAIL_ADDRESS"], [28, 52, "PERSON_NAME"], [71, 78, "PERSON_NAME"], [83, 108, "PERSON_NAME"], [114, 121, "PERSON_NAME"], [224, 231, "PRIVATE_WORD"], [414, 432, "LOCATION"], [438, 444, "PERSON_NAME"]], "ms": 0.25}
+{"id": "ai4p-5633357", "spans": [[0, 30, "PERSON_NAME"], [45, 73, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5633552", "spans": [[6, 12, "PERSON_NAME"], [81, 95, "PERSON_NAME"], [101, 125, "PERSON_NAME"], [129, 139, "DATE"]], "ms": 0.13}
+{"id": "ai4p-5633675", "spans": [[19, 45, "PERSON_NAME"], [61, 64, "PERSON_NAME"], [103, 115, "PERSON_NAME"], [116, 121, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5634694", "spans": [[71, 86, "EMAIL_ADDRESS"], [112, 118, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5635159", "spans": [[13, 21, "PERSON_NAME"], [31, 37, "PERSON_NAME"], [114, 126, "PERSON_NAME"], [132, 137, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5635202", "spans": [[39, 56, "PERSON_NAME"], [73, 94, "EMAIL_ADDRESS"]], "ms": 0.11}
+{"id": "ai4p-5635361", "spans": [[64, 70, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5635483", "spans": [[11, 27, "PERSON_NAME"], [37, 42, "PERSON_NAME"], [103, 123, "PERSON_NAME"], [138, 143, "PERSON_NAME"], [147, 179, "ORGANIZATION"]], "ms": 0.13}
+{"id": "ai4p-5636016", "spans": [[7, 30, "PERSON_NAME"], [45, 48, "PERSON_NAME"], [50, 61, "PERSON_NAME"], [63, 86, "PERSON_NAME"], [95, 109, "EMAIL_ADDRESS"], [118, 135, "PHONE_NUMBER"]], "ms": 0.13}
+{"id": "ai4p-5636632", "spans": [[0, 20, "PERSON_NAME"], [38, 49, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5636821", "spans": [[3, 12, "PERSON_NAME"], [30, 49, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5636941", "spans": [[12, 19, "PERSON_NAME"], [68, 77, "PRIVATE_ID"], [94, 103, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5646878", "spans": [[0, 8, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5647164", "spans": [[0, 19, "PERSON_NAME"], [41, 54, "PRIVATE_ID"], [59, 70, "US_SSN"]], "ms": 0.1}
+{"id": "ai4p-5647231", "spans": [[0, 5, "PERSON_NAME"], [14, 24, "PERSON_NAME"]], "ms": 0.05}
+{"id": "ai4p-5649389", "spans": [[32, 43, "PHONE_NUMBER"], [47, 51, "PERSON_NAME"], [52, 62, "PERSON_NAME"], [63, 67, "PERSON_NAME"], [68, 74, "PRIVATE_ID"], [96, 111, "PERSON_NAME"], [112, 119, "PERSON_NAME"], [124, 130, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5650096", "spans": [[9, 19, "PERSON_NAME"], [44, 50, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5650380", "spans": [[63, 84, "ORGANIZATION"]], "ms": 0.07}
+{"id": "ai4p-5650503", "spans": [[3, 8, "PERSON_NAME"], [93, 102, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5651224", "spans": [[34, 43, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5651324", "spans": [[11, 21, "PERSON_NAME"], [35, 41, "POSTAL_CODE"]], "ms": 0.08}
+{"id": "ai4p-5665519", "spans": [[6, 16, "PERSON_NAME"], [32, 53, "PERSON_NAME"], [66, 92, "LOCATION"], [106, 122, "DATE"]], "ms": 0.09}
+{"id": "ai4p-5666167", "spans": [[0, 9, "PRIVATE_ID"], [54, 73, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5666734", "spans": [[119, 136, "PHONE_NUMBER"], [141, 155, "EMAIL_ADDRESS"]], "ms": 0.09}
+{"id": "ai4p-5667120", "spans": [[5, 14, "PRIVATE_ID"], [27, 37, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5667268", "spans": [[0, 12, "PERSON_NAME"], [70, 80, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5667759", "spans": [[66, 76, "DATE"]], "ms": 0.09}
+{"id": "ai4p-5669176", "spans": [[94, 100, "PERSON_NAME"], [102, 106, "PERSON_NAME"], [108, 123, "EMAIL_ADDRESS"]], "ms": 0.1}
+{"id": "ai4p-5669246", "spans": [[9, 15, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5669278", "spans": [[3, 17, "PERSON_NAME"], [58, 67, "PRIVATE_WORD"], [152, 158, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5669316", "spans": [[4, 18, "PERSON_NAME"], [82, 91, "PRIVATE_WORD"]], "ms": 0.11}
+{"id": "ai4p-5674284", "spans": [[22, 50, "PERSON_NAME"], [152, 164, "PERSON_NAME"], [165, 177, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5674310", "spans": [[0, 16, "PHONE_NUMBER"], [47, 73, "PERSON_NAME"], [95, 110, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5674324", "spans": [[13, 26, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5674922", "spans": [[9, 47, "PERSON_NAME"], [52, 86, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5676191", "spans": [[6, 12, "PERSON_NAME"], [38, 45, "PERSON_NAME"], [61, 71, "DATE"]], "ms": 0.07}
+{"id": "ai4p-5676492", "spans": [[8, 16, "PERSON_NAME"], [20, 36, "PHONE_NUMBER"], [55, 58, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5676550", "spans": [[4, 9, "PERSON_NAME"], [40, 56, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5676596", "spans": [[5, 18, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5676962", "spans": [[6, 20, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5677352", "spans": [[18, 29, "US_SSN"], [60, 83, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5677551", "spans": [[12, 26, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5677635", "spans": [[31, 68, "PERSON_NAME"], [177, 190, "PERSON_NAME"], [193, 198, "PRIVATE_ID"]], "ms": 0.13}
+{"id": "ai4p-5677660", "spans": [[6, 19, "PERSON_NAME"], [29, 36, "PERSON_NAME"], [41, 54, "PRIVATE_WORD"], [154, 164, "DATE"], [168, 184, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5678000", "spans": [[48, 55, "LOCATION"], [56, 62, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5697051", "spans": [[24, 33, "PERSON_NAME"], [70, 77, "POSTAL_CODE"]], "ms": 0.08}
+{"id": "ai4p-5697249", "spans": [[11, 32, "PERSON_NAME"], [71, 81, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5697493", "spans": [[63, 72, "PRIVATE_ID"], [76, 86, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5697808", "spans": [[22, 27, "PERSON_NAME"], [29, 45, "PERSON_NAME"], [51, 66, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5700268", "spans": [[9, 24, "PHONE_NUMBER"]], "ms": 0.07}
+{"id": "ai4p-5700325", "spans": [[0, 13, "PERSON_NAME"], [33, 50, "EMAIL_ADDRESS"]], "ms": 0.08}
+{"id": "ai4p-5700349", "spans": [[32, 51, "PERSON_NAME"], [55, 63, "PERSON_NAME"], [67, 80, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5700816", "spans": [[0, 20, "PERSON_NAME"], [42, 59, "PERSON_NAME"], [117, 127, "PRIVATE_ID"], [129, 138, "PRIVATE_WORD"], [140, 150, "DATE_OF_BIRTH"], [168, 182, "PHONE_NUMBER"], [196, 223, "PERSON_NAME"], [229, 242, "PERSON_NAME"], [244, 250, "PRIVATE_ID"]], "ms": 0.17}
+{"id": "ai4p-5701071", "spans": [[4, 24, "PERSON_NAME"], [26, 32, "PERSON_NAME"], [39, 50, "PERSON_NAME"], [52, 56, "PERSON_NAME"], [66, 103, "PERSON_NAME"], [107, 118, "PRIVATE_ID"]], "ms": 0.12}
+{"id": "ai4p-5715929", "spans": [[10, 19, "PRIVATE_ID"], [24, 34, "PHONE_NUMBER"]], "ms": 0.05}
+{"id": "ai4p-5716704", "spans": [[0, 7, "PERSON_NAME"], [28, 38, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5717302", "spans": [], "ms": 0.1}
+{"id": "ai4p-5717357", "spans": [[4, 19, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5717957", "spans": [[0, 17, "PERSON_NAME"], [87, 109, "STREET_ADDRESS"], [113, 121, "LOCATION"]], "ms": 0.1}
+{"id": "ai4p-5718084", "spans": [[34, 43, "PRIVATE_ID"]], "ms": 0.06}
+{"id": "ai4p-5718263", "spans": [[6, 13, "PERSON_NAME"], [34, 45, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5719151", "spans": [[7, 12, "PERSON_NAME"], [54, 74, "LOCATION"]], "ms": 0.19}
+{"id": "ai4p-5719425", "spans": [[15, 19, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5719451", "spans": [[0, 7, "PERSON_NAME"], [47, 57, "CUSTOMER_ID"]], "ms": 0.08}
+{"id": "ai4p-5720145", "spans": [[0, 7, "LOCATION"], [22, 36, "PERSON_NAME"], [113, 118, "PRIVATE_ID"]], "ms": 0.12}
+{"id": "ai4p-5720294", "spans": [[6, 11, "PERSON_NAME"], [13, 16, "PERSON_NAME"], [22, 44, "PERSON_NAME"], [73, 82, "PERSON_NAME"], [109, 115, "PRIVATE_WORD"]], "ms": 0.11}
+{"id": "ai4p-5720384", "spans": [[3, 7, "PERSON_NAME"], [58, 86, "PERSON_NAME"], [120, 130, "DATE"]], "ms": 0.12}
+{"id": "ai4p-5720467", "spans": [[101, 111, "PERSON_NAME"], [130, 137, "PERSON_NAME"]], "ms": 0.49}
+{"id": "ai4p-5732730", "spans": [[5, 13, "PERSON_NAME"], [24, 30, "PERSON_NAME"], [52, 55, "PERSON_NAME"], [61, 68, "PRIVATE_ID"]], "ms": 0.32}
+{"id": "ai4p-5733365", "spans": [[0, 23, "PERSON_NAME"], [45, 55, "PERSON_NAME"]], "ms": 0.29}
+{"id": "ai4p-5733655", "spans": [[57, 71, "PERSON_NAME"]], "ms": 0.19}
+{"id": "ai4p-5733659", "spans": [[5, 11, "PERSON_NAME"], [113, 125, "PHONE_NUMBER"]], "ms": 0.24}
+{"id": "ai4p-5734255", "spans": [[10, 21, "PERSON_NAME"], [34, 41, "PERSON_NAME"], [61, 80, "PERSON_NAME"]], "ms": 0.26}
+{"id": "ai4p-5734456", "spans": [[32, 49, "PERSON_NAME"]], "ms": 0.4}
+{"id": "ai4p-5735171", "spans": [[0, 21, "PERSON_NAME"], [73, 87, "PHONE_NUMBER"]], "ms": 0.16}
+{"id": "ai4p-5749635", "spans": [[0, 12, "PERSON_NAME"]], "ms": 0.34}
+{"id": "ai4p-5750164", "spans": [[7, 11, "PERSON_NAME"], [38, 54, "PHONE_NUMBER"]], "ms": 0.11}
+{"id": "ai4p-5750171", "spans": [[32, 38, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5750290", "spans": [[69, 79, "DATE"]], "ms": 0.13}
+{"id": "ai4p-5750692", "spans": [[6, 19, "PRIVATE_ID"], [162, 173, "PHONE_NUMBER"]], "ms": 0.18}
+{"id": "ai4p-5750760", "spans": [[11, 26, "PHONE_NUMBER"], [33, 39, "PERSON_NAME"], [40, 44, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5750808", "spans": [[65, 91, "PERSON_NAME"]], "ms": 0.14}
+{"id": "ai4p-5751135", "spans": [[0, 10, "PRIVATE_ID"]], "ms": 0.11}
+{"id": "ai4p-5751385", "spans": [[14, 26, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5752360", "spans": [[22, 31, "PRIVATE_WORD"], [69, 92, "PERSON_NAME"], [97, 107, "DATE"]], "ms": 0.1}
+{"id": "ai4p-5753257", "spans": [[0, 3, "PERSON_NAME"], [90, 103, "PHONE_NUMBER"]], "ms": 0.1}
+{"id": "ai4p-5753365", "spans": [[0, 7, "PERSON_NAME"], [26, 38, "DATE"]], "ms": 0.09}
+{"id": "ai4p-5753992", "spans": [[0, 15, "PHONE_NUMBER"], [46, 65, "EMAIL_ADDRESS"]], "ms": 0.1}
+{"id": "ai4p-5753999", "spans": [[0, 15, "PHONE_NUMBER"], [46, 62, "EMAIL_ADDRESS"], [90, 97, "PERSON_NAME"], [102, 108, "PERSON_NAME"]], "ms": 0.13}
+{"id": "ai4p-5754868", "spans": [[12, 19, "PERSON_NAME"], [24, 42, "PERSON_NAME"], [45, 58, "PHONE_NUMBER"]], "ms": 0.08}
+{"id": "ai4p-5754120", "spans": [[4, 17, "PERSON_NAME"], [24, 30, "PERSON_NAME"], [40, 53, "PRIVATE_WORD"]], "ms": 0.13}
+{"id": "ai4p-5754216", "spans": [[11, 24, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5754400", "spans": [[40, 50, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5764560", "spans": [[0, 12, "PHONE_NUMBER"]], "ms": 0.08}
+{"id": "ai4p-5764798", "spans": [[0, 5, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5764983", "spans": [[11, 16, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5765384", "spans": [[9, 16, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5765553", "spans": [[0, 15, "PHONE_NUMBER"]], "ms": 0.09}
+{"id": "ai4p-5766572", "spans": [[7, 21, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5771737", "spans": [[50, 59, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5771956", "spans": [[0, 6, "PERSON_NAME"], [106, 122, "PHONE_NUMBER"]], "ms": 0.1}
+{"id": "ai4p-5772401", "spans": [[0, 5, "PERSON_NAME"], [47, 66, "PERSON_NAME"], [70, 78, "PERSON_NAME"], [79, 83, "PRIVATE_ID"], [85, 96, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5773104", "spans": [[18, 35, "DATE_OF_BIRTH"], [40, 54, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5773741", "spans": [[16, 32, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5779373", "spans": [[3, 9, "PERSON_NAME"], [22, 32, "DATE"]], "ms": 0.08}
+{"id": "ai4p-5779404", "spans": [[47, 64, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5779469", "spans": [[37, 52, "PHONE_NUMBER"]], "ms": 0.07}
+{"id": "ai4p-5779618", "spans": [[0, 4, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5780095", "spans": [[0, 16, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5780395", "spans": [[13, 30, "PERSON_NAME"], [31, 50, "PERSON_NAME"], [66, 87, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5780399", "spans": [[11, 17, "PERSON_NAME"], [18, 30, "PERSON_NAME"], [73, 83, "DATE"]], "ms": 0.12}
+{"id": "ai4p-5780764", "spans": [[14, 29, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5788477", "spans": [[4, 9, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5788484", "spans": [[19, 33, "PERSON_NAME"], [61, 78, "EMAIL_ADDRESS"]], "ms": 0.11}
+{"id": "ai4p-5788761", "spans": [[25, 35, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5788963", "spans": [[22, 44, "PERSON_NAME"], [45, 62, "ORGANIZATION"], [63, 67, "PERSON_NAME"], [90, 94, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5789895", "spans": [[0, 4, "PERSON_NAME"], [7, 41, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5789994", "spans": [[0, 21, "PERSON_NAME"], [24, 43, "PRIVATE_ID"], [46, 67, "PERSON_NAME"]], "ms": 0.22}
+{"id": "ai4p-5790082", "spans": [[113, 121, "PERSON_NAME"], [122, 126, "PERSON_NAME"], [127, 131, "PRIVATE_ID"], [133, 155, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5790331", "spans": [[16, 45, "PERSON_NAME"], [47, 51, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5790340", "spans": [[9, 14, "PERSON_NAME"], [27, 34, "PRIVATE_ID"]], "ms": 0.06}
+{"id": "ai4p-5795474", "spans": [[3, 9, "PERSON_NAME"], [56, 66, "PRIVATE_ID"], [96, 116, "PRIVATE_ID"]], "ms": 0.11}
+{"id": "ai4p-5796064", "spans": [[8, 28, "PERSON_NAME"], [44, 61, "PERSON_NAME"], [97, 110, "PERSON_NAME"], [130, 149, "DATE"]], "ms": 0.15}
+{"id": "ai4p-5796779", "spans": [[57, 64, "PERSON_NAME"], [78, 90, "PRIVATE_ID"], [95, 107, "EMAIL_ADDRESS"]], "ms": 0.1}
+{"id": "ai4p-5796866", "spans": [[0, 12, "PERSON_NAME"], [104, 129, "EMAIL_ADDRESS"]], "ms": 0.09}
+{"id": "ai4p-5797565", "spans": [[9, 22, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5797602", "spans": [[6, 14, "PERSON_NAME"], [24, 31, "PERSON_NAME"], [80, 85, "PERSON_NAME"], [90, 94, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5804068", "spans": [[46, 49, "PERSON_NAME"], [50, 56, "PRIVATE_WORD"], [78, 89, "LOCATION"], [90, 96, "LOCATION"], [105, 122, "PERSON_NAME"], [154, 162, "PERSON_NAME"], [186, 189, "PRIVATE_WORD"]], "ms": 0.15}
+{"id": "ai4p-5813212", "spans": [[0, 30, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5813666", "spans": [[14, 37, "PERSON_NAME"], [44, 57, "DATE"]], "ms": 0.08}
+{"id": "ai4p-5813804", "spans": [[0, 9, "PERSON_NAME"], [25, 37, "PERSON_NAME"], [43, 49, "PERSON_NAME"], [53, 72, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5813971", "spans": [[0, 11, "PHONE_NUMBER"]], "ms": 0.08}
+{"id": "ai4p-5814159", "spans": [[11, 31, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5814290", "spans": [[9, 16, "PERSON_NAME"], [25, 34, "DRIVER_LICENSE"]], "ms": 0.07}
+{"id": "ai4p-5814319", "spans": [], "ms": 0.06}
+{"id": "ai4p-5820666", "spans": [[34, 41, "PRIVATE_WORD"], [57, 73, "PERSON_NAME"], [102, 112, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5820793", "spans": [[9, 15, "PERSON_NAME"], [45, 50, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5821385", "spans": [[0, 7, "PERSON_NAME"], [38, 53, "EMAIL_ADDRESS"]], "ms": 0.07}
+{"id": "ai4p-5821410", "spans": [[0, 39, "PERSON_NAME"], [63, 73, "PRIVATE_ID"], [89, 112, "PERSON_NAME"], [143, 156, "EMAIL_ADDRESS"]], "ms": 0.14}
+{"id": "ai4p-5821765", "spans": [[18, 27, "PERSON_NAME"], [39, 58, "PERSON_NAME"], [64, 69, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5830088", "spans": [[112, 142, "PERSON_NAME"], [170, 178, "DRIVER_LICENSE"], [200, 219, "EMAIL_ADDRESS"]], "ms": 0.15}
+{"id": "ai4p-5830224", "spans": [[95, 105, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5830539", "spans": [[60, 75, "DATE"]], "ms": 0.08}
+{"id": "ai4p-5830796", "spans": [[0, 15, "PERSON_NAME"], [17, 33, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5831164", "spans": [[0, 12, "PRIVATE_ID"], [17, 24, "PERSON_NAME"], [34, 37, "PERSON_NAME"], [43, 51, "PERSON_NAME"], [111, 121, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5831776", "spans": [[6, 13, "PRIVATE_ID"], [63, 69, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5837336", "spans": [[5, 25, "PERSON_NAME"], [91, 110, "PERSON_NAME"], [127, 136, "PRIVATE_ID"]], "ms": 0.12}
+{"id": "ai4p-5837525", "spans": [[40, 47, "PERSON_NAME"]], "ms": 0.13}
+{"id": "ai4p-5837816", "spans": [[4, 16, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5837875", "spans": [[12, 26, "PERSON_NAME"], [40, 48, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5838344", "spans": [[4, 16, "PERSON_NAME"], [83, 88, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5839119", "spans": [[52, 71, "PERSON_NAME"], [142, 152, "PRIVATE_ID"]], "ms": 0.11}
+{"id": "ai4p-5846582", "spans": [[6, 11, "PERSON_NAME"], [12, 26, "PERSON_NAME"], [27, 31, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5846712", "spans": [[0, 9, "PRIVATE_ID"], [27, 39, "PRIVATE_WORD"]], "ms": 0.06}
+{"id": "ai4p-5847233", "spans": [[0, 39, "PERSON_NAME"], [47, 60, "PERSON_NAME"], [78, 90, "PHONE_NUMBER"]], "ms": 0.13}
+{"id": "ai4p-5847356", "spans": [[1, 12, "PERSON_NAME"], [19, 36, "EMAIL_ADDRESS"], [53, 57, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5847611", "spans": [[61, 78, "PERSON_NAME"], [79, 83, "PRIVATE_ID"], [85, 105, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5848167", "spans": [[0, 21, "PERSON_NAME"], [41, 50, "PERSON_NAME"], [55, 74, "PRIVATE_ID"], [101, 118, "PHONE_NUMBER"]], "ms": 0.1}
+{"id": "ai4p-5853801", "spans": [[12, 28, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5854991", "spans": [[9, 17, "PERSON_NAME"], [50, 61, "PERSON_NAME"], [85, 100, "PHONE_NUMBER"]], "ms": 0.11}
+{"id": "ai4p-5855288", "spans": [[20, 27, "PRIVATE_ID"], [29, 52, "PERSON_NAME"], [57, 70, "PERSON_NAME"], [102, 108, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5855395", "spans": [[0, 14, "PERSON_NAME"], [26, 45, "PERSON_NAME"], [89, 100, "PERSON_NAME"], [101, 105, "PERSON_NAME"], [106, 111, "PRIVATE_ID"], [113, 121, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5855449", "spans": [[67, 85, "EMAIL_ADDRESS"], [109, 118, "PRIVATE_WORD"]], "ms": 0.1}
+{"id": "ai4p-5864185", "spans": [[0, 19, "DATE"], [55, 61, "PERSON_NAME"], [69, 75, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5864581", "spans": [[6, 14, "PERSON_NAME"], [16, 21, "PERSON_NAME"], [55, 65, "PERSON_NAME"], [110, 114, "PERSON_NAME"], [118, 128, "DATE"]], "ms": 0.12}
+{"id": "ai4p-5864647", "spans": [[68, 75, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5864858", "spans": [[0, 12, "PERSON_NAME"], [23, 29, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5865846", "spans": [[61, 80, "DATE"]], "ms": 0.09}
+{"id": "ai4p-5871129", "spans": [[19, 25, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5871785", "spans": [[20, 31, "PHONE_NUMBER"]], "ms": 0.06}
+{"id": "ai4p-5872574", "spans": [[0, 5, "PERSON_NAME"], [18, 22, "PERSON_NAME"], [47, 63, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5873142", "spans": [[0, 5, "PERSON_NAME"], [44, 50, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5873283", "spans": [[17, 22, "PERSON_NAME"], [40, 55, "DATE"]], "ms": 0.08}
+{"id": "ai4p-5881659", "spans": [[3, 18, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5881664", "spans": [[37, 44, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5882115", "spans": [[6, 21, "PHONE_NUMBER"], [40, 59, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5882804", "spans": [[0, 8, "PERSON_NAME"], [86, 100, "EMAIL_ADDRESS"]], "ms": 0.1}
+{"id": "ai4p-5882961", "spans": [[6, 19, "PERSON_NAME"], [29, 45, "PERSON_NAME"], [51, 57, "LOCATION"], [82, 101, "DATE"]], "ms": 0.1}
+{"id": "ai4p-5883778", "spans": [[6, 19, "PERSON_NAME"], [58, 65, "LOCATION"], [81, 91, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5883840", "spans": [[6, 16, "PERSON_NAME"], [26, 42, "PERSON_NAME"], [92, 108, "PRIVATE_ID"]], "ms": 0.11}
+{"id": "ai4p-5889044", "spans": [[60, 73, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5890588", "spans": [[4, 9, "PERSON_NAME"], [10, 14, "PERSON_NAME"], [16, 21, "PERSON_NAME"], [31, 48, "PERSON_NAME"], [53, 56, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5890592", "spans": [[27, 33, "PRIVATE_ID"]], "ms": 0.06}
+{"id": "ai4p-5891142", "spans": [[4, 10, "PERSON_NAME"], [11, 26, "PERSON_NAME"], [37, 79, "STREET_ADDRESS"]], "ms": 0.1}
+{"id": "ai4p-5891415", "spans": [[11, 21, "PRIVATE_ID"]], "ms": 0.06}
+{"id": "ai4p-5899513", "spans": [[0, 10, "PERSON_NAME"], [13, 31, "PERSON_NAME"], [34, 59, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5899516", "spans": [[0, 13, "PERSON_NAME"], [16, 45, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5899931", "spans": [[27, 40, "PERSON_NAME"], [45, 61, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5899932", "spans": [[34, 53, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5899974", "spans": [[9, 21, "PRIVATE_WORD"], [72, 78, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5900631", "spans": [[16, 29, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5900738", "spans": [[0, 10, "PERSON_NAME"], [34, 38, "PERSON_NAME"], [53, 63, "DATE"]], "ms": 0.08}
+{"id": "ai4p-5901062", "spans": [[26, 40, "PHONE_NUMBER"], [42, 51, "EMAIL_ADDRESS"]], "ms": 0.08}
+{"id": "ai4p-5909357", "spans": [[0, 9, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5909404", "spans": [[117, 125, "PERSON_NAME"], [127, 132, "PERSON_NAME"], [138, 151, "PHONE_NUMBER"]], "ms": 0.12}
+{"id": "ai4p-5909553", "spans": [[20, 30, "PRIVATE_ID"], [35, 45, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5909687", "spans": [[0, 16, "PERSON_NAME"], [45, 58, "PRIVATE_WORD"]], "ms": 0.06}
+{"id": "ai4p-5910552", "spans": [[32, 46, "PERSON_NAME"], [48, 63, "PHONE_NUMBER"]], "ms": 0.07}
+{"id": "ai4p-5917621", "spans": [[8, 16, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5920080", "spans": [[25, 39, "LOCATION"], [40, 44, "PRIVATE_ID"], [46, 52, "PERSON_NAME"], [54, 59, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5920089", "spans": [[24, 46, "EMAIL_ADDRESS"]], "ms": 0.07}
+{"id": "ai4p-5920220", "spans": [[30, 45, "PERSON_NAME"], [46, 50, "PRIVATE_ID"]], "ms": 0.06}
+{"id": "ai4p-5924897", "spans": [[75, 96, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5925081", "spans": [[10, 15, "PERSON_NAME"], [30, 40, "PRIVATE_ID"]], "ms": 0.06}
+{"id": "ai4p-5925569", "spans": [[18, 23, "PRIVATE_ID"]], "ms": 0.05}
+{"id": "ai4p-5929660", "spans": [[56, 67, "PERSON_NAME"], [79, 87, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5929776", "spans": [[9, 17, "PERSON_NAME"], [25, 31, "PRIVATE_ID"]], "ms": 0.06}
+{"id": "ai4p-5930041", "spans": [[3, 9, "PERSON_NAME"], [55, 68, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5930220", "spans": [[3, 9, "PERSON_NAME"], [22, 32, "PERSON_NAME"], [49, 68, "DATE"], [128, 153, "EMAIL_ADDRESS"]], "ms": 0.12}
+{"id": "ai4p-5933106", "spans": [[11, 15, "PERSON_NAME"], [117, 121, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5933463", "spans": [[108, 121, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5933478", "spans": [[0, 8, "PERSON_NAME"], [14, 27, "PERSON_NAME"], [35, 59, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5934143", "spans": [[55, 60, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5938405", "spans": [[6, 11, "PERSON_NAME"], [72, 85, "PRIVATE_WORD"], [99, 108, "PRIVATE_WORD"]], "ms": 0.11}
+{"id": "ai4p-5938548", "spans": [[47, 57, "CUSTOMER_ID"], [74, 79, "PRIVATE_WORD"]], "ms": 0.09}
+{"id": "ai4p-5938585", "spans": [[51, 61, "DATE"], [72, 92, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5938631", "spans": [[0, 12, "PRIVATE_ID"], [44, 59, "PHONE_NUMBER"]], "ms": 0.06}
+{"id": "ai4p-5938732", "spans": [[66, 80, "PERSON_NAME"], [81, 85, "PRIVATE_ID"], [87, 111, "PERSON_NAME"]], "ms": 0.13}
+{"id": "ai4p-5939083", "spans": [[72, 77, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5939259", "spans": [[1, 4, "PRIVATE_WORD"], [5, 19, "PRIVATE_WORD"], [20, 42, "PERSON_NAME"], [89, 104, "DATE"]], "ms": 0.08}
+{"id": "ai4p-5942811", "spans": [[52, 62, "DATE"]], "ms": 0.07}
+{"id": "ai4p-5942973", "spans": [[18, 30, "PERSON_NAME"], [35, 41, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5947182", "spans": [[17, 32, "PERSON_NAME"], [76, 80, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5947599", "spans": [[0, 11, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5950650", "spans": [[27, 37, "DRIVER_LICENSE"]], "ms": 0.06}
+{"id": "ai4p-5950856", "spans": [[35, 48, "PERSON_NAME"], [50, 55, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5951247", "spans": [[34, 37, "PERSON_NAME"]], "ms": 0.05}
+{"id": "ai4p-5951258", "spans": [[32, 51, "PERSON_NAME"], [54, 61, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5951287", "spans": [[7, 18, "PERSON_NAME"], [76, 85, "PRIVATE_ID"]], "ms": 0.12}
+{"id": "ai4p-5951683", "spans": [[127, 141, "PERSON_NAME"]], "ms": 0.15}
+{"id": "ai4p-5955686", "spans": [[48, 61, "PERSON_NAME"], [87, 97, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5955748", "spans": [[13, 16, "PERSON_NAME"], [51, 64, "PRIVATE_ID"], [68, 76, "PERSON_NAME"], [77, 81, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5956133", "spans": [[59, 63, "PERSON_NAME"], [68, 77, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5956137", "spans": [[26, 33, "PRIVATE_ID"]], "ms": 0.06}
+{"id": "ai4p-5956391", "spans": [[0, 26, "PERSON_NAME"], [28, 33, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5961435", "spans": [[48, 56, "PERSON_NAME"], [66, 70, "PRIVATE_WORD"]], "ms": 0.08}
+{"id": "ai4p-5961450", "spans": [[0, 10, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5964229", "spans": [[27, 42, "PERSON_NAME"], [46, 56, "DATE"]], "ms": 0.06}
+{"id": "ai4p-5964279", "spans": [[59, 68, "EMAIL_ADDRESS"]], "ms": 0.08}
+{"id": "ai4p-5964416", "spans": [[3, 11, "PERSON_NAME"], [107, 123, "PRIVATE_ID"], [128, 147, "PRIVATE_ID"]], "ms": 0.12}
+{"id": "ai4p-5964721", "spans": [[0, 31, "PERSON_NAME"], [36, 41, "PERSON_NAME"], [52, 57, "PERSON_NAME"], [59, 78, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5964793", "spans": [[66, 77, "EMAIL_ADDRESS"], [82, 96, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5964820", "spans": [[5, 11, "PERSON_NAME"], [28, 39, "PERSON_NAME"], [41, 56, "PERSON_NAME"], [58, 62, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5965018", "spans": [[60, 72, "PERSON_NAME"], [74, 97, "PERSON_NAME"], [103, 118, "PERSON_NAME"], [119, 127, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5969689", "spans": [[5, 12, "PERSON_NAME"], [119, 128, "PRIVATE_ID"]], "ms": 0.11}
+{"id": "ai4p-5972708", "spans": [[0, 12, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5973127", "spans": [[15, 29, "PERSON_NAME"], [77, 87, "PRIVATE_WORD"]], "ms": 0.1}
+{"id": "ai4p-5973161", "spans": [[108, 119, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5973417", "spans": [], "ms": 0.06}
+{"id": "ai4p-5976479", "spans": [[36, 55, "DATE"]], "ms": 0.07}
+{"id": "ai4p-5976482", "spans": [[24, 45, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5976781", "spans": [[18, 23, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5976836", "spans": [[3, 14, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5976852", "spans": [[5, 26, "PERSON_NAME"], [27, 32, "PERSON_NAME"]], "ms": 0.17}
+{"id": "ai4p-5977370", "spans": [[0, 20, "PERSON_NAME"], [53, 71, "PERSON_NAME"], [73, 86, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5977372", "spans": [[48, 54, "PERSON_NAME"], [111, 123, "PHONE_NUMBER"]], "ms": 0.1}
+{"id": "ai4p-5981474", "spans": [[0, 8, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5981983", "spans": [[101, 123, "PERSON_NAME"], [227, 241, "EMAIL_ADDRESS"]], "ms": 0.13}
+{"id": "ai4p-5982455", "spans": [[6, 18, "PERSON_NAME"], [35, 64, "PERSON_NAME"], [150, 159, "PRIVATE_ID"]], "ms": 0.14}
+{"id": "ai4p-5989045", "spans": [[12, 26, "PERSON_NAME"], [43, 53, "EMAIL_ADDRESS"]], "ms": 0.07}
+{"id": "ai4p-5989699", "spans": [[3, 15, "PERSON_NAME"], [21, 31, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5989908", "spans": [[15, 19, "PERSON_NAME"]], "ms": 0.05}
+{"id": "ai4p-5994345", "spans": [[4, 17, "PERSON_NAME"], [56, 95, "STREET_ADDRESS"]], "ms": 0.08}
+{"id": "ai4p-5994383", "spans": [[37, 51, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5997339", "spans": [[46, 56, "PERSON_NAME"], [60, 70, "DATE"]], "ms": 0.07}
+{"id": "ai4p-5998730", "spans": [[49, 58, "PRIVATE_ID"]], "ms": 0.06}
+{"id": "ai4p-5998841", "spans": [[42, 47, "PERSON_NAME"], [92, 104, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5998908", "spans": [[89, 105, "EMAIL_ADDRESS"]], "ms": 0.08}
+{"id": "ai4p-5998935", "spans": [[24, 33, "CUSTOMER_ID"]], "ms": 0.05}
+{"id": "ai4p-5998945", "spans": [[20, 33, "PERSON_NAME"]], "ms": 0.05}
+{"id": "ai4p-6001582", "spans": [[0, 23, "PERSON_NAME"]], "ms": 0.05}
+{"id": "ai4p-6001650", "spans": [[9, 25, "PRIVATE_ID"], [65, 77, "PRIVATE_WORD"]], "ms": 0.09}
+{"id": "ai4p-6001671", "spans": [[0, 22, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-6006141", "spans": [[3, 16, "PERSON_NAME"], [30, 39, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-6006268", "spans": [[3, 15, "PERSON_NAME"], [46, 63, "PERSON_NAME"], [168, 187, "PRIVATE_ID"]], "ms": 0.13}
+{"id": "ai4p-6008548", "spans": [[3, 12, "PERSON_NAME"], [37, 46, "PRIVATE_WORD"]], "ms": 0.07}
+{"id": "ai4p-6008676", "spans": [[65, 75, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-6009009", "spans": [[85, 96, "PERSON_NAME"], [98, 102, "PERSON_NAME"], [104, 110, "PRIVATE_ID"], [116, 133, "PHONE_NUMBER"]], "ms": 0.12}
+{"id": "ai4p-6010809", "spans": [[20, 42, "EMAIL_ADDRESS"], [47, 55, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-6013192", "spans": [[0, 15, "PERSON_NAME"], [18, 35, "PERSON_NAME"], [45, 55, "DATE"]], "ms": 0.07}
+{"id": "ai4p-6013456", "spans": [[0, 21, "PERSON_NAME"], [35, 44, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-6015956", "spans": [[27, 31, "PRIVATE_ID"], [32, 43, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-6016253", "spans": [[5, 10, "PERSON_NAME"], [74, 92, "EMAIL_ADDRESS"]], "ms": 0.08}
+{"id": "ai4p-6016412", "spans": [[68, 74, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-6018946", "spans": [[5, 12, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-6023133", "spans": [[48, 58, "DATE"], [62, 76, "DATE"]], "ms": 0.07}
+{"id": "ai4p-5393193", "spans": [[0, 14, "PERSON_NAME"], [49, 78, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5395610", "spans": [[59, 71, "PERSON_NAME"], [72, 82, "PERSON_NAME"], [83, 87, "PERSON_NAME"], [88, 92, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5395757", "spans": [[0, 8, "PERSON_NAME"], [16, 22, "PRIVATE_WORD"], [24, 30, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5395764", "spans": [[79, 88, "PRIVATE_ID"], [112, 127, "PHONE_NUMBER"], [132, 150, "EMAIL_ADDRESS"]], "ms": 0.11}
+{"id": "ai4p-5402135", "spans": [[0, 4, "PERSON_NAME"], [8, 15, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5402229", "spans": [[31, 50, "PERSON_NAME"], [62, 73, "PRIVATE_ID"], [96, 115, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5402470", "spans": [[0, 11, "PERSON_NAME"], [26, 35, "PRIVATE_ID"], [68, 74, "PRIVATE_WORD"], [105, 121, "PRIVATE_ID"]], "ms": 0.13}
+{"id": "ai4p-5402657", "spans": [[10, 19, "PERSON_NAME"], [73, 85, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5404345", "spans": [[0, 19, "PERSON_NAME"], [59, 66, "PERSON_NAME"], [75, 86, "PRIVATE_ID"], [103, 118, "EMAIL_ADDRESS"]], "ms": 0.11}
+{"id": "ai4p-5405815", "spans": [[0, 3, "PERSON_NAME"], [20, 30, "PRIVATE_WORD"], [36, 44, "PERSON_NAME"], [45, 48, "PRIVATE_WORD"]], "ms": 0.11}
+{"id": "ai4p-5405819", "spans": [[0, 31, "PERSON_NAME"], [67, 76, "PRIVATE_WORD"]], "ms": 0.08}
+{"id": "ai4p-5409611", "spans": [[36, 40, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5411347", "spans": [[0, 7, "PERSON_NAME"], [94, 111, "PHONE_NUMBER"], [116, 131, "PHONE_NUMBER"]], "ms": 0.1}
+{"id": "ai4p-5415086", "spans": [[4, 11, "PERSON_NAME"], [95, 119, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5415223", "spans": [[4, 15, "PRIVATE_ID"], [16, 30, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5417297", "spans": [[0, 5, "PERSON_NAME"], [35, 41, "PERSON_NAME"], [68, 75, "POSTAL_CODE"], [101, 110, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5420722", "spans": [[0, 16, "DATE"], [55, 69, "PRIVATE_ID"], [102, 106, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5420742", "spans": [[44, 66, "PERSON_NAME"], [70, 77, "LOCATION"], [81, 99, "DATE"], [101, 110, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5429149", "spans": [[3, 16, "PERSON_NAME"], [121, 144, "EMAIL_ADDRESS"]], "ms": 0.13}
+{"id": "ai4p-5433704", "spans": [[0, 14, "PERSON_NAME"], [142, 162, "PERSON_NAME"], [168, 179, "LOCATION"]], "ms": 0.12}
+{"id": "ai4p-5438316", "spans": [[0, 15, "PERSON_NAME"], [47, 53, "PERSON_NAME"], [104, 109, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5439246", "spans": [[0, 13, "EMAIL_ADDRESS"], [23, 26, "PERSON_NAME"], [87, 91, "PRIVATE_WORD"]], "ms": 0.08}
+{"id": "ai4p-5443837", "spans": [[12, 29, "PERSON_NAME"], [98, 104, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5449370", "spans": [[0, 14, "PERSON_NAME"], [25, 32, "PERSON_NAME"], [36, 46, "PERSON_NAME"], [78, 88, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5454144", "spans": [[0, 8, "PERSON_NAME"], [54, 60, "PERSON_NAME"], [138, 148, "PERSON_NAME"], [279, 284, "PERSON_NAME"]], "ms": 0.17}
+{"id": "ai4p-5454402", "spans": [[0, 11, "PERSON_NAME"], [12, 18, "PERSON_NAME"], [24, 35, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5455163", "spans": [[4, 38, "PERSON_NAME"], [108, 114, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5456052", "spans": [[5, 11, "PERSON_NAME"], [25, 31, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5399303", "spans": [[0, 12, "PERSON_NAME"], [31, 37, "PERSON_NAME"], [72, 79, "PERSON_NAME"], [83, 93, "DATE"]], "ms": 0.1}
+{"id": "ai4p-5374964", "spans": [[35, 47, "PERSON_NAME"], [48, 52, "PRIVATE_ID"], [56, 74, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5374967", "spans": [[0, 7, "PERSON_NAME"], [33, 39, "PERSON_NAME"], [75, 82, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5243072", "spans": [[0, 5, "PERSON_NAME"], [40, 48, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5245032", "spans": [[0, 22, "PERSON_NAME"], [52, 65, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5246056", "spans": [[4, 14, "PRIVATE_ID"], [18, 48, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5246600", "spans": [[0, 16, "PERSON_NAME"], [17, 40, "PERSON_NAME"], [47, 59, "PERSON_NAME"], [70, 105, "PERSON_NAME"], [161, 165, "PERSON_NAME"], [182, 200, "PERSON_NAME"], [230, 241, "PRIVATE_ID"], [246, 255, "PRIVATE_ID"]], "ms": 0.19}
+{"id": "ai4p-5246880", "spans": [[14, 31, "PERSON_NAME"], [57, 61, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5248249", "spans": [[0, 13, "PERSON_NAME"], [40, 52, "PRIVATE_ID"], [53, 63, "PERSON_NAME"], [67, 73, "LOCATION"], [74, 78, "PERSON_NAME"], [79, 83, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5248814", "spans": [[14, 24, "PRIVATE_ID"], [25, 47, "PERSON_NAME"], [59, 78, "PERSON_NAME"], [79, 83, "PRIVATE_ID"], [85, 106, "PERSON_NAME"], [107, 113, "PRIVATE_ID"]], "ms": 0.11}
+{"id": "ai4p-5249060", "spans": [[0, 21, "PERSON_NAME"], [84, 93, "PRIVATE_WORD"], [137, 144, "PHONE_NUMBER"]], "ms": 0.13}
+{"id": "ai4p-5249861", "spans": [[4, 17, "PHONE_NUMBER"], [22, 26, "PERSON_NAME"], [46, 53, "PRIVATE_ID"]], "ms": 0.06}
+{"id": "ai4p-5264597", "spans": [[5, 10, "PERSON_NAME"], [89, 98, "PRIVATE_WORD"], [136, 143, "PERSON_NAME"], [149, 158, "PERSON_NAME"]], "ms": 0.15}
+{"id": "ai4p-5265697", "spans": [[50, 60, "PRIVATE_ID"], [65, 74, "EMAIL_ADDRESS"]], "ms": 0.08}
+{"id": "ai4p-5267153", "spans": [[6, 15, "PERSON_NAME"], [22, 28, "PERSON_NAME"], [55, 61, "PERSON_NAME"], [74, 84, "DATE"]], "ms": 0.11}
+{"id": "ai4p-5267443", "spans": [[5, 16, "PERSON_NAME"], [69, 114, "PERSON_NAME"], [115, 124, "PRIVATE_WORD"], [162, 172, "PRIVATE_ID"]], "ms": 0.16}
+{"id": "ai4p-5268012", "spans": [[6, 13, "PERSON_NAME"], [20, 32, "PERSON_NAME"], [54, 71, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5268625", "spans": [[0, 12, "EMAIL_ADDRESS"], [16, 22, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5269988", "spans": [[0, 13, "PERSON_NAME"], [35, 43, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5287512", "spans": [[20, 35, "PRIVATE_ID"], [40, 53, "PERSON_NAME"], [68, 79, "US_SSN"], [84, 92, "PRIVATE_ID"]], "ms": 0.11}
+{"id": "ai4p-5288373", "spans": [[36, 45, "PRIVATE_ID"], [50, 69, "EMAIL_ADDRESS"]], "ms": 0.08}
+{"id": "ai4p-5289552", "spans": [[0, 4, "PERSON_NAME"], [49, 68, "ORGANIZATION"], [149, 164, "EMAIL_ADDRESS"]], "ms": 0.12}
+{"id": "ai4p-5290750", "spans": [[0, 13, "PERSON_NAME"], [90, 101, "PERSON_NAME"], [208, 218, "PERSON_NAME"], [219, 223, "PRIVATE_ID"]], "ms": 0.17}
+{"id": "ai4p-5291026", "spans": [[4, 39, "PERSON_NAME"], [42, 58, "PRIVATE_ID"], [62, 77, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5291794", "spans": [[34, 64, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5291808", "spans": [[5, 25, "PERSON_NAME"], [111, 130, "EMAIL_ADDRESS"], [135, 150, "PRIVATE_ID"]], "ms": 0.14}
+{"id": "ai4p-5292029", "spans": [[3, 18, "PERSON_NAME"], [216, 231, "PRIVATE_WORD"]], "ms": 0.15}
+{"id": "ai4p-5292956", "spans": [[14, 24, "PRIVATE_ID"], [29, 38, "PRIVATE_ID"], [58, 77, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5302866", "spans": [[0, 6, "PERSON_NAME"], [33, 52, "PERSON_NAME"], [89, 97, "LOCATION"], [101, 111, "DATE"]], "ms": 0.36}
+{"id": "ai4p-5303267", "spans": [[0, 18, "PERSON_NAME"]], "ms": 0.16}
+{"id": "ai4p-5304196", "spans": [[4, 13, "PERSON_NAME"], [25, 39, "PERSON_NAME"], [49, 61, "PRIVATE_ID"], [66, 75, "PRIVATE_ID"]], "ms": 0.26}
+{"id": "ai4p-5305019", "spans": [[46, 57, "PHONE_NUMBER"], [73, 84, "PRIVATE_ID"], [107, 118, "PHONE_NUMBER"]], "ms": 0.13}
+{"id": "ai4p-5305135", "spans": [[4, 9, "PERSON_NAME"], [10, 16, "PRIVATE_ID"], [34, 58, "PERSON_NAME"], [85, 89, "PERSON_NAME"]], "ms": 0.15}
+{"id": "ai4p-5305562", "spans": [[4, 18, "PERSON_NAME"], [20, 51, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5307257", "spans": [[52, 62, "DATE"], [64, 79, "PERSON_NAME"]], "ms": 0.16}
+{"id": "ai4p-5308222", "spans": [[17, 21, "PERSON_NAME"], [26, 36, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5308935", "spans": [[7, 21, "PERSON_NAME"], [87, 101, "PERSON_NAME"]], "ms": 0.13}
+{"id": "ai4p-5308937", "spans": [[0, 38, "PERSON_NAME"], [67, 92, "PERSON_NAME"], [170, 188, "DATE"]], "ms": 0.14}
+{"id": "ai4p-5317977", "spans": [[0, 8, "PERSON_NAME"], [63, 73, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5318040", "spans": [[0, 13, "EMAIL_ADDRESS"], [43, 52, "PRIVATE_WORD"]], "ms": 0.08}
+{"id": "ai4p-5318172", "spans": [[0, 13, "PERSON_NAME"], [54, 63, "PERSON_NAME"], [77, 85, "POSTAL_CODE"]], "ms": 0.09}
+{"id": "ai4p-5318818", "spans": [[10, 26, "PERSON_NAME"], [51, 70, "DATE"]], "ms": 0.1}
+{"id": "ai4p-5319831", "spans": [[0, 17, "PHONE_NUMBER"], [65, 73, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5320742", "spans": [[0, 6, "PERSON_NAME"], [11, 16, "PERSON_NAME"], [45, 49, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5322233", "spans": [[39, 51, "PERSON_NAME"], [71, 78, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5322741", "spans": [[6, 36, "PERSON_NAME"], [41, 58, "PERSON_NAME"], [68, 85, "PERSON_NAME"], [90, 96, "PERSON_NAME"], [101, 106, "PERSON_NAME"], [110, 114, "PERSON_NAME"], [272, 281, "PERSON_NAME"]], "ms": 0.22}
+{"id": "ai4p-5323562", "spans": [[0, 13, "PERSON_NAME"], [51, 58, "PERSON_NAME"], [78, 90, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5323847", "spans": [[0, 9, "PASSPORT_NUMBER"], [36, 46, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5323940", "spans": [[11, 20, "PERSON_NAME"], [76, 105, "PERSON_NAME"], [106, 111, "PRIVATE_WORD"]], "ms": 0.13}
+{"id": "ai4p-5323941", "spans": [[11, 28, "PHONE_NUMBER"], [73, 77, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5324270", "spans": [[6, 12, "PERSON_NAME"], [101, 109, "PERSON_NAME"], [126, 142, "DATE"]], "ms": 0.12}
+{"id": "ai4p-5332506", "spans": [[0, 6, "PERSON_NAME"], [28, 37, "PRIVATE_WORD"]], "ms": 0.08}
+{"id": "ai4p-5407699", "spans": [[5, 17, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5412313", "spans": [[0, 10, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5237738", "spans": [[5, 10, "PERSON_NAME"], [51, 60, "PRIVATE_ID"], [116, 119, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5239413", "spans": [[0, 6, "PERSON_NAME"], [59, 69, "PERSON_NAME"], [165, 169, "PERSON_NAME"]], "ms": 0.13}
+{"id": "ai4p-5240068", "spans": [[0, 5, "PERSON_NAME"], [15, 25, "PRIVATE_ID"], [83, 90, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5240343", "spans": [[0, 15, "EMAIL_ADDRESS"], [98, 105, "PERSON_NAME"], [107, 122, "PERSON_NAME"], [124, 131, "PERSON_NAME"], [137, 151, "PERSON_NAME"]], "ms": 0.14}
+{"id": "ai4p-5242333", "spans": [[85, 95, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5251242", "spans": [[0, 8, "PERSON_NAME"], [26, 35, "PRIVATE_ID"], [48, 62, "PERSON_NAME"], [90, 97, "PRIVATE_WORD"]], "ms": 0.1}
+{"id": "ai4p-5253023", "spans": [[4, 41, "ORGANIZATION"], [69, 89, "PRIVATE_ID"], [113, 122, "PRIVATE_WORD"]], "ms": 0.09}
+{"id": "ai4p-5253129", "spans": [[0, 20, "PERSON_NAME"], [34, 54, "PRIVATE_ID"], [123, 129, "LOCATION"]], "ms": 0.09}
+{"id": "ai4p-5253501", "spans": [[13, 19, "PERSON_NAME"], [22, 36, "PERSON_NAME"], [152, 165, "PERSON_NAME"]], "ms": 0.15}
+{"id": "ai4p-5255572", "spans": [[8, 12, "PRIVATE_ID"], [16, 37, "PERSON_NAME"], [120, 134, "PRIVATE_ID"]], "ms": 0.11}
+{"id": "ai4p-5256447", "spans": [[4, 30, "PERSON_NAME"], [54, 59, "PERSON_NAME"], [71, 82, "PHONE_NUMBER"]], "ms": 0.12}
+{"id": "ai4p-5256649", "spans": [[0, 15, "PERSON_NAME"], [93, 106, "EMAIL_ADDRESS"]], "ms": 0.31}
+{"id": "ai4p-5256671", "spans": [[6, 12, "PERSON_NAME"], [19, 31, "PERSON_NAME"], [79, 91, "PHONE_NUMBER"], [179, 192, "PRIVATE_ID"], [207, 216, "PRIVATE_ID"]], "ms": 0.15}
+{"id": "ai4p-5256807", "spans": [[0, 6, "PERSON_NAME"], [48, 53, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5257038", "spans": [[47, 56, "PRIVATE_ID"], [76, 87, "PHONE_NUMBER"], [108, 124, "CREDIT_CARD"], [143, 148, "PERSON_NAME"]], "ms": 0.14}
+{"id": "ai4p-5257075", "spans": [[0, 8, "PERSON_NAME"], [32, 53, "PERSON_NAME"], [91, 104, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5272864", "spans": [[23, 39, "PERSON_NAME"], [99, 108, "PERSON_NAME"], [146, 161, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5275679", "spans": [[0, 6, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5276660", "spans": [[4, 54, "PERSON_NAME"], [73, 82, "PRIVATE_ID"], [90, 98, "PRIVATE_ID"], [102, 112, "PRIVATE_ID"]], "ms": 0.12}
+{"id": "ai4p-5277962", "spans": [[0, 7, "PERSON_NAME"], [11, 23, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5278294", "spans": [[20, 33, "PERSON_NAME"], [61, 67, "PERSON_NAME"], [96, 101, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5294133", "spans": [[27, 42, "PERSON_NAME"], [43, 68, "PERSON_NAME"], [89, 96, "PRIVATE_ID"], [155, 172, "PERSON_NAME"], [173, 177, "PRIVATE_ID"]], "ms": 0.12}
+{"id": "ai4p-5295728", "spans": [[197, 212, "PHONE_NUMBER"], [388, 404, "EMAIL_ADDRESS"], [497, 506, "PRIVATE_ID"], [510, 519, "PRIVATE_ID"], [607, 611, "PRIVATE_ID"]], "ms": 0.32}
+{"id": "ai4p-5295770", "spans": [[0, 8, "PERSON_NAME"], [21, 26, "PERSON_NAME"], [31, 36, "PERSON_NAME"], [63, 76, "PERSON_NAME"], [77, 81, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5297033", "spans": [[0, 36, "PERSON_NAME"], [59, 87, "PERSON_NAME"], [127, 142, "DATE"]], "ms": 0.12}
+{"id": "ai4p-5297383", "spans": [[0, 5, "PERSON_NAME"], [68, 77, "PERSON_NAME"], [96, 118, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5297686", "spans": [[8, 22, "PERSON_NAME"], [75, 95, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5298514", "spans": [[0, 13, "PERSON_NAME"], [32, 46, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5299596", "spans": [[110, 136, "PERSON_NAME"], [185, 207, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5300877", "spans": [[60, 88, "PERSON_NAME"], [127, 146, "EMAIL_ADDRESS"]], "ms": 0.12}
+{"id": "ai4p-5325455", "spans": [[0, 16, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5328042", "spans": [[4, 9, "PERSON_NAME"], [42, 47, "PERSON_NAME"], [65, 82, "DATE_OF_BIRTH"], [95, 103, "PERSON_NAME"], [107, 122, "DATE"]], "ms": 0.11}
+{"id": "ai4p-5328048", "spans": [[0, 5, "PERSON_NAME"], [16, 23, "PRIVATE_ID"], [57, 83, "PERSON_NAME"], [121, 133, "LOCATION"]], "ms": 0.11}
+{"id": "ai4p-5328076", "spans": [[6, 13, "PERSON_NAME"], [63, 76, "PERSON_NAME"], [121, 125, "PRIVATE_WORD"], [147, 160, "EMAIL_ADDRESS"], [164, 182, "EMAIL_ADDRESS"]], "ms": 0.13}
+{"id": "ai4p-5328534", "spans": [[7, 20, "PERSON_NAME"], [58, 66, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5328695", "spans": [[0, 8, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5353432", "spans": [[25, 40, "DATE"], [84, 92, "PERSON_NAME"], [97, 103, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5353465", "spans": [[76, 89, "PHONE_NUMBER"], [94, 117, "EMAIL_ADDRESS"]], "ms": 0.13}
+{"id": "ai4p-5354416", "spans": [[4, 34, "PERSON_NAME"], [67, 79, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5354488", "spans": [[0, 9, "PERSON_NAME"], [14, 18, "PERSON_NAME"], [48, 58, "DATE"], [140, 150, "PRIVATE_ID"]], "ms": 0.14}
+{"id": "ai4p-5354978", "spans": [[0, 17, "PERSON_NAME"], [79, 97, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5355086", "spans": [[0, 6, "PERSON_NAME"], [100, 109, "EMAIL_ADDRESS"]], "ms": 0.09}
+{"id": "ai4p-5355401", "spans": [[0, 19, "PERSON_NAME"], [45, 68, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5355584", "spans": [[9, 25, "PRIVATE_ID"], [79, 100, "PRIVATE_ID"]], "ms": 0.12}
+{"id": "ai4p-5355928", "spans": [[6, 19, "PERSON_NAME"], [73, 90, "PHONE_NUMBER"]], "ms": 0.12}
+{"id": "ai4p-5356148", "spans": [[11, 34, "PERSON_NAME"], [69, 88, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5357371", "spans": [[0, 13, "PERSON_NAME"], [29, 38, "PRIVATE_WORD"], [87, 93, "PERSON_NAME"], [202, 207, "PERSON_NAME"]], "ms": 0.14}
+{"id": "ai4p-5357383", "spans": [[4, 28, "ORGANIZATION"], [74, 78, "PERSON_NAME"], [91, 103, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5357875", "spans": [[5, 20, "PERSON_NAME"], [115, 135, "EMAIL_ADDRESS"], [140, 155, "PHONE_NUMBER"]], "ms": 0.13}
+{"id": "ai4p-5359250", "spans": [[0, 15, "PHONE_NUMBER"], [52, 55, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5359771", "spans": [[55, 60, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5359889", "spans": [[0, 10, "PRIVATE_ID"], [36, 42, "PERSON_NAME"], [93, 99, "PRIVATE_WORD"]], "ms": 0.09}
+{"id": "ai4p-5359901", "spans": [[0, 10, "PERSON_NAME"], [30, 34, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5360491", "spans": [[0, 14, "PERSON_NAME"], [65, 75, "DATE"], [86, 96, "DATE"]], "ms": 0.11}
+{"id": "ai4p-5378235", "spans": [[13, 19, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5379736", "spans": [[0, 20, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5379912", "spans": [[25, 31, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5380142", "spans": [[0, 25, "PERSON_NAME"], [49, 65, "PHONE_NUMBER"]], "ms": 0.08}
+{"id": "ai4p-5380144", "spans": [[14, 28, "PERSON_NAME"], [32, 62, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5381315", "spans": [[0, 11, "PERSON_NAME"], [36, 50, "PERSON_NAME"], [72, 91, "DATE"]], "ms": 0.08}
+{"id": "ai4p-5381929", "spans": [[62, 80, "PERSON_NAME"], [193, 207, "EMAIL_ADDRESS"], [211, 225, "DATE"]], "ms": 0.15}
+{"id": "ai4p-5374596", "spans": [[0, 24, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5438572", "spans": [[26, 42, "PERSON_NAME"], [74, 84, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5246755", "spans": [[66, 81, "STREET_ADDRESS"]], "ms": 0.09}
+{"id": "ai4p-5247071", "spans": [[8, 26, "PERSON_NAME"], [81, 94, "PRIVATE_ID"]], "ms": 0.14}
+{"id": "ai4p-5248056", "spans": [[27, 40, "PERSON_NAME"], [47, 58, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5248778", "spans": [[0, 13, "PERSON_NAME"], [23, 38, "EMAIL_ADDRESS"], [59, 73, "PERSON_NAME"], [74, 80, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5248815", "spans": [[2, 8, "PRIVATE_WORD"], [20, 39, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5248820", "spans": [[0, 14, "PERSON_NAME"], [29, 39, "DATE"], [61, 67, "PRIVATE_ID"], [68, 71, "PERSON_NAME"], [78, 96, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5249715", "spans": [[28, 44, "PRIVATE_ID"], [49, 53, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5264289", "spans": [[4, 10, "PERSON_NAME"], [42, 70, "PERSON_NAME"], [106, 121, "PHONE_NUMBER"]], "ms": 0.1}
+{"id": "ai4p-5264796", "spans": [[4, 15, "PERSON_NAME"], [20, 34, "PERSON_NAME"], [56, 68, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5264947", "spans": [[0, 5, "PERSON_NAME"], [185, 200, "PHONE_NUMBER"]], "ms": 0.14}
+{"id": "ai4p-5265423", "spans": [[0, 15, "PHONE_NUMBER"], [71, 82, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5266074", "spans": [[3, 15, "PERSON_NAME"], [133, 139, "PERSON_NAME"], [143, 148, "PRIVATE_ID"]], "ms": 0.11}
+{"id": "ai4p-5266821", "spans": [[54, 62, "PERSON_NAME"], [66, 77, "PRIVATE_ID"], [82, 95, "EMAIL_ADDRESS"]], "ms": 0.1}
+{"id": "ai4p-5266858", "spans": [[0, 10, "DATE"], [13, 39, "PERSON_NAME"], [41, 63, "PERSON_NAME"], [86, 106, "PERSON_NAME"], [121, 130, "PRIVATE_WORD"]], "ms": 0.11}
+{"id": "ai4p-5269204", "spans": [[5, 10, "PERSON_NAME"], [84, 94, "PRIVATE_ID"]], "ms": 0.11}
+{"id": "ai4p-5425159", "spans": [[0, 8, "PERSON_NAME"], [44, 49, "PERSON_NAME"], [68, 72, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5286993", "spans": [[17, 23, "PERSON_NAME"], [30, 36, "PERSON_NAME"], [73, 85, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5288024", "spans": [[31, 46, "PERSON_NAME"], [51, 56, "PERSON_NAME"], [139, 147, "PERSON_NAME"], [159, 164, "LOCATION"]], "ms": 0.11}
+{"id": "ai4p-5288688", "spans": [[0, 22, "PERSON_NAME"], [120, 140, "PERSON_NAME"], [162, 166, "PERSON_NAME"]], "ms": 0.13}
+{"id": "ai4p-5288880", "spans": [[26, 39, "PERSON_NAME"], [50, 59, "PERSON_NAME"], [60, 64, "PERSON_NAME"], [65, 74, "PRIVATE_WORD"]], "ms": 0.1}
+{"id": "ai4p-5288885", "spans": [[0, 13, "PHONE_NUMBER"], [38, 45, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5290185", "spans": [[54, 67, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5292559", "spans": [[0, 19, "PERSON_NAME"], [44, 56, "PERSON_NAME"], [104, 109, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5292653", "spans": [[0, 10, "PRIVATE_ID"], [75, 84, "PRIVATE_ID"], [89, 106, "EMAIL_ADDRESS"]], "ms": 0.1}
+{"id": "ai4p-5292768", "spans": [[8, 24, "PERSON_NAME"], [52, 68, "PRIVATE_ID"], [96, 106, "EMAIL_ADDRESS"]], "ms": 0.1}
+{"id": "ai4p-5292931", "spans": [[0, 9, "PERSON_NAME"], [79, 89, "PERSON_NAME"], [104, 121, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5302876", "spans": [[0, 20, "PERSON_NAME"], [37, 47, "PRIVATE_ID"], [52, 62, "PHONE_NUMBER"]], "ms": 0.09}
+{"id": "ai4p-5304995", "spans": [[0, 19, "PERSON_NAME"], [23, 27, "PERSON_NAME"], [68, 85, "PHONE_NUMBER"], [146, 154, "PERSON_NAME"]], "ms": 0.13}
+{"id": "ai4p-5306984", "spans": [[56, 88, "PERSON_NAME"], [111, 126, "PRIVATE_ID"], [148, 161, "PRIVATE_ID"], [177, 181, "PRIVATE_ID"]], "ms": 0.13}
+{"id": "ai4p-5308036", "spans": [[0, 12, "PRIVATE_ID"], [70, 83, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5308086", "spans": [[0, 20, "PERSON_NAME"], [88, 104, "PRIVATE_ID"], [115, 126, "PHONE_NUMBER"], [140, 152, "PHONE_NUMBER"]], "ms": 0.13}
+{"id": "ai4p-5308383", "spans": [[6, 14, "PERSON_NAME"], [29, 33, "PERSON_NAME"], [56, 81, "EMAIL_ADDRESS"]], "ms": 0.09}
+{"id": "ai4p-5308931", "spans": [[6, 11, "PERSON_NAME"], [28, 43, "PRIVATE_ID"], [73, 83, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5317617", "spans": [[0, 11, "US_SSN"], [23, 29, "PERSON_NAME"], [44, 56, "PERSON_NAME"], [57, 64, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5318169", "spans": [[22, 27, "LOCATION"], [28, 39, "PERSON_NAME"], [76, 85, "PRIVATE_ID"], [90, 104, "EMAIL_ADDRESS"]], "ms": 0.1}
+{"id": "ai4p-5319247", "spans": [[0, 18, "PERSON_NAME"], [36, 46, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5319626", "spans": [[5, 19, "PERSON_NAME"], [30, 35, "PERSON_NAME"], [129, 133, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5320865", "spans": [[0, 10, "PERSON_NAME"], [45, 54, "PERSON_NAME"], [81, 100, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5321314", "spans": [[4, 13, "PERSON_NAME"], [61, 74, "PERSON_NAME"], [105, 118, "DATE"], [147, 161, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5322359", "spans": [[37, 71, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5323506", "spans": [[0, 5, "PERSON_NAME"], [49, 59, "PERSON_NAME"], [104, 117, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5332745", "spans": [[0, 8, "PERSON_NAME"], [18, 29, "PERSON_NAME"], [33, 50, "PERSON_NAME"], [112, 118, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5333257", "spans": [[0, 23, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5333347", "spans": [[20, 25, "PERSON_NAME"], [60, 81, "PERSON_NAME"], [139, 156, "EMAIL_ADDRESS"]], "ms": 0.14}
+{"id": "ai4p-5333477", "spans": [[0, 19, "PERSON_NAME"], [57, 72, "PERSON_NAME"], [96, 129, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5334743", "spans": [[0, 8, "PERSON_NAME"], [57, 63, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5335045", "spans": [[0, 12, "PERSON_NAME"], [24, 30, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5335704", "spans": [[0, 11, "PERSON_NAME"], [37, 54, "PERSON_NAME"], [72, 81, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5335849", "spans": [[0, 20, "PERSON_NAME"], [52, 68, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5336904", "spans": [[0, 9, "PERSON_NAME"], [52, 58, "PERSON_NAME"], [63, 69, "PERSON_NAME"], [91, 100, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5337948", "spans": [[47, 57, "PRIVATE_ID"], [62, 80, "EMAIL_ADDRESS"]], "ms": 0.11}
+{"id": "ai4p-5338702", "spans": [[0, 13, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5346830", "spans": [[0, 14, "PHONE_NUMBER"], [45, 52, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5347150", "spans": [[0, 6, "PERSON_NAME"], [51, 61, "PRIVATE_ID"], [66, 80, "EMAIL_ADDRESS"]], "ms": 0.07}
+{"id": "ai4p-5348597", "spans": [[0, 6, "PERSON_NAME"], [24, 37, "PERSON_NAME"], [41, 52, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5348860", "spans": [[0, 5, "PERSON_NAME"], [58, 64, "PERSON_NAME"], [84, 90, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5349681", "spans": [[0, 16, "PERSON_NAME"], [21, 39, "PERSON_NAME"], [72, 82, "DATE"], [102, 108, "LOCATION"], [109, 116, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5350029", "spans": [[53, 59, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5350910", "spans": [[0, 23, "PERSON_NAME"], [49, 55, "PERSON_NAME"], [93, 102, "PRIVATE_ID"], [107, 130, "EMAIL_ADDRESS"]], "ms": 0.1}
+{"id": "ai4p-5351338", "spans": [[11, 15, "PERSON_NAME"], [66, 78, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5352080", "spans": [[0, 7, "PRIVATE_ID"], [8, 12, "PRIVATE_ID"], [109, 115, "PERSON_NAME"], [140, 146, "PERSON_NAME"]], "ms": 0.15}
+{"id": "ai4p-5352466", "spans": [[34, 53, "PRIVATE_ID"], [58, 92, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5352521", "spans": [[34, 45, "PRIVATE_WORD"], [106, 120, "EMAIL_ADDRESS"], [125, 142, "PHONE_NUMBER"]], "ms": 0.1}
+{"id": "ai4p-5398612", "spans": [[0, 13, "PHONE_NUMBER"], [49, 62, "PERSON_NAME"], [111, 117, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5368256", "spans": [[24, 35, "LOCATION"], [39, 46, "LOCATION"], [47, 57, "PERSON_NAME"], [64, 79, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5369391", "spans": [[0, 29, "PERSON_NAME"], [32, 42, "PERSON_NAME"], [53, 61, "POSTAL_CODE"], [62, 79, "PERSON_NAME"], [118, 134, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5369574", "spans": [[4, 21, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5369615", "spans": [[20, 26, "PERSON_NAME"], [77, 81, "PRIVATE_ID"], [112, 126, "DATE"]], "ms": 0.1}
+{"id": "ai4p-5372971", "spans": [[0, 10, "DATE"], [44, 49, "PERSON_NAME"], [114, 126, "PERSON_NAME"], [150, 156, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5373017", "spans": [[0, 7, "PERSON_NAME"], [39, 46, "POSTAL_CODE"], [51, 61, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5373045", "spans": [[0, 3, "PERSON_NAME"], [34, 40, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5373048", "spans": [[4, 15, "PERSON_NAME"], [65, 78, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5373293", "spans": [[0, 24, "PERSON_NAME"], [78, 89, "PRIVATE_ID"], [102, 108, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5376027", "spans": [[77, 93, "PRIVATE_ID"]], "ms": 0.12}
+{"id": "ai4p-5376512", "spans": [[0, 5, "PERSON_NAME"], [37, 43, "PERSON_NAME"], [79, 94, "PHONE_NUMBER"]], "ms": 0.1}
+{"id": "ai4p-5376673", "spans": [[0, 8, "PERSON_NAME"], [36, 49, "PHONE_NUMBER"], [184, 195, "PERSON_NAME"]], "ms": 0.14}
+{"id": "ai4p-5384020", "spans": [[5, 9, "PERSON_NAME"], [34, 46, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5384643", "spans": [[44, 51, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5384816", "spans": [[68, 83, "DATE"]], "ms": 0.08}
+{"id": "ai4p-5385324", "spans": [[0, 25, "PERSON_NAME"], [68, 92, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5383109", "spans": [[0, 38, "PERSON_NAME"], [67, 77, "PRIVATE_WORD"], [115, 125, "PRIVATE_ID"], [130, 139, "PRIVATE_ID"]], "ms": 0.11}
+{"id": "ai4p-5383339", "spans": [[22, 33, "PRIVATE_ID"], [34, 38, "PRIVATE_ID"], [74, 83, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5259209", "spans": [[0, 8, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5302291", "spans": [[42, 51, "PERSON_NAME"], [90, 100, "PRIVATE_ID"], [134, 143, "PRIVATE_ID"]], "ms": 0.15}
+{"id": "ai4p-5344599", "spans": [[0, 16, "PERSON_NAME"], [17, 22, "PERSON_NAME"], [25, 52, "PERSON_NAME"], [54, 64, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5346852", "spans": [[42, 51, "PRIVATE_ID"], [56, 67, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5349006", "spans": [[0, 12, "PERSON_NAME"], [45, 49, "PERSON_NAME"], [102, 114, "EMAIL_ADDRESS"]], "ms": 0.09}
+{"id": "ai4p-5349252", "spans": [[0, 12, "PERSON_NAME"], [114, 127, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5360366", "spans": [[14, 24, "DATE"]], "ms": 0.06}
+{"id": "ai4p-5391944", "spans": [[6, 11, "PERSON_NAME"], [18, 25, "PERSON_NAME"], [82, 91, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5411190", "spans": [[0, 5, "PERSON_NAME"], [10, 25, "CREDIT_CARD"], [30, 35, "PRIVATE_ID"]], "ms": 0.06}
+{"id": "ai4p-5441792", "spans": [[15, 38, "PERSON_NAME"], [55, 74, "LOCATION"], [78, 88, "DATE"], [97, 101, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5442023", "spans": [[0, 22, "PERSON_NAME"], [36, 50, "EMAIL_ADDRESS"]], "ms": 0.09}
+{"id": "ai4p-5469328", "spans": [[130, 140, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5469600", "spans": [[6, 11, "PERSON_NAME"], [83, 88, "PERSON_NAME"], [165, 171, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5470458", "spans": [[5, 13, "PERSON_NAME"], [63, 79, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5470490", "spans": [[12, 30, "PRIVATE_ID"], [45, 55, "PERSON_NAME"], [95, 114, "PERSON_NAME"], [154, 164, "PERSON_NAME"], [165, 173, "PRIVATE_ID"]], "ms": 0.13}
+{"id": "ai4p-5470718", "spans": [[0, 19, "PERSON_NAME"], [62, 74, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5471079", "spans": [[32, 41, "PRIVATE_ID"], [46, 56, "PHONE_NUMBER"]], "ms": 0.08}
+{"id": "ai4p-5471080", "spans": [[20, 33, "PRIVATE_WORD"], [80, 90, "PERSON_NAME"], [102, 106, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5471194", "spans": [[11, 18, "PERSON_NAME"], [52, 57, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5471916", "spans": [[3, 14, "PERSON_NAME"], [134, 148, "DATE"]], "ms": 0.12}
+{"id": "ai4p-5471994", "spans": [[4, 10, "PERSON_NAME"], [88, 102, "EMAIL_ADDRESS"]], "ms": 0.11}
+{"id": "ai4p-5472101", "spans": [[117, 131, "EMAIL_ADDRESS"]], "ms": 0.1}
+{"id": "ai4p-5472404", "spans": [[29, 39, "NATIONAL_ID"], [87, 98, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5472410", "spans": [[5, 19, "PERSON_NAME"], [67, 76, "EMAIL_ADDRESS"]], "ms": 0.1}
+{"id": "ai4p-5472527", "spans": [[76, 100, "PERSON_NAME"]], "ms": 0.15}
+{"id": "ai4p-5472600", "spans": [[63, 73, "PRIVATE_ID"], [120, 130, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5472824", "spans": [[29, 35, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5473033", "spans": [[8, 14, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5473114", "spans": [[49, 63, "PERSON_NAME"], [67, 81, "EMAIL_ADDRESS"]], "ms": 0.08}
+{"id": "ai4p-5473466", "spans": [[10, 16, "PERSON_NAME"], [58, 68, "DATE"], [101, 121, "EMAIL_ADDRESS"]], "ms": 0.11}
+{"id": "ai4p-5473474", "spans": [[6, 16, "PERSON_NAME"], [89, 99, "DATE"]], "ms": 0.1}
+{"id": "ai4p-5482418", "spans": [[5, 35, "PERSON_NAME"], [157, 169, "EMAIL_ADDRESS"], [174, 187, "PHONE_NUMBER"]], "ms": 0.14}
+{"id": "ai4p-5482436", "spans": [[0, 12, "PRIVATE_ID"], [14, 47, "ORGANIZATION"], [48, 52, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5482441", "spans": [[4, 16, "PERSON_NAME"], [42, 54, "PRIVATE_WORD"], [99, 108, "PERSON_NAME"], [115, 121, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5482540", "spans": [[101, 112, "PRIVATE_ID"], [117, 127, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5482574", "spans": [[11, 16, "PERSON_NAME"], [31, 39, "PRIVATE_WORD"], [80, 86, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5484202", "spans": [[37, 47, "DATE"], [101, 106, "PERSON_NAME"], [112, 138, "PERSON_NAME"], [146, 156, "PERSON_NAME"], [158, 166, "PERSON_NAME"]], "ms": 0.13}
+{"id": "ai4p-5484398", "spans": [[0, 12, "DATE"], [18, 44, "PERSON_NAME"], [82, 117, "PERSON_NAME"], [132, 160, "PERSON_NAME"], [167, 177, "PRIVATE_ID"]], "ms": 0.18}
+{"id": "ai4p-5485584", "spans": [[8, 13, "PERSON_NAME"], [23, 32, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5485786", "spans": [[47, 57, "PRIVATE_ID"], [62, 74, "PHONE_NUMBER"]], "ms": 0.11}
+{"id": "ai4p-5511857", "spans": [[71, 90, "PRIVATE_ID"], [94, 103, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5512051", "spans": [[0, 10, "PERSON_NAME"], [14, 25, "PRIVATE_ID"]], "ms": 0.15}
+{"id": "ai4p-5512467", "spans": [[84, 89, "PERSON_NAME"], [120, 132, "PERSON_NAME"], [133, 147, "PERSON_NAME"]], "ms": 0.13}
+{"id": "ai4p-5512589", "spans": [[0, 32, "PERSON_NAME"], [102, 106, "PRIVATE_WORD"]], "ms": 0.1}
+{"id": "ai4p-5513748", "spans": [[96, 106, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5513980", "spans": [[92, 104, "PERSON_NAME"], [110, 118, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5514202", "spans": [[6, 12, "PERSON_NAME"], [125, 143, "DATE"]], "ms": 0.14}
+{"id": "ai4p-5514226", "spans": [[43, 68, "PERSON_NAME"], [72, 83, "PRIVATE_ID"], [97, 109, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5514228", "spans": [[34, 46, "PERSON_NAME"], [101, 114, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5514674", "spans": [[0, 15, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5514727", "spans": [[39, 49, "PERSON_NAME"], [52, 61, "PRIVATE_WORD"]], "ms": 0.1}
+{"id": "ai4p-5514757", "spans": [[63, 67, "PERSON_NAME"], [81, 92, "PRIVATE_ID"], [107, 127, "PERSON_NAME"]], "ms": 0.16}
+{"id": "ai4p-5514906", "spans": [[16, 27, "PERSON_NAME"], [43, 50, "PERSON_NAME"], [103, 117, "PERSON_NAME"], [119, 138, "PERSON_NAME"], [140, 153, "PHONE_NUMBER"], [157, 185, "EMAIL_ADDRESS"]], "ms": 0.16}
+{"id": "ai4p-5514908", "spans": [[6, 20, "PERSON_NAME"], [56, 86, "PERSON_NAME"], [161, 171, "PRIVATE_ID"], [179, 193, "PERSON_NAME"], [195, 198, "PERSON_NAME"]], "ms": 0.18}
+{"id": "ai4p-5514938", "spans": [[121, 137, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5514976", "spans": [[59, 63, "LOCATION"]], "ms": 0.08}
+{"id": "ai4p-5515236", "spans": [[74, 83, "LOCATION"], [94, 108, "DATE"]], "ms": 0.09}
+{"id": "ai4p-5515609", "spans": [[9, 22, "PERSON_NAME"], [102, 133, "PERSON_NAME"], [134, 139, "PRIVATE_ID"]], "ms": 0.11}
+{"id": "ai4p-5515716", "spans": [[22, 42, "STREET_ADDRESS"], [54, 64, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5525077", "spans": [[19, 23, "PERSON_NAME"], [58, 69, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5525133", "spans": [[18, 26, "PERSON_NAME"], [52, 60, "PRIVATE_WORD"], [77, 80, "PERSON_NAME"], [126, 142, "PERSON_NAME"], [143, 148, "PRIVATE_ID"], [150, 156, "PERSON_NAME"]], "ms": 0.13}
+{"id": "ai4p-5525367", "spans": [[0, 20, "PERSON_NAME"], [82, 97, "PRIVATE_ID"]], "ms": 0.11}
+{"id": "ai4p-5525446", "spans": [[21, 28, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5526739", "spans": [[21, 29, "PERSON_NAME"], [72, 86, "PHONE_NUMBER"]], "ms": 0.09}
+{"id": "ai4p-5526748", "spans": [[0, 30, "PERSON_NAME"], [236, 245, "PRIVATE_ID"]], "ms": 0.17}
+{"id": "ai4p-5526949", "spans": [[0, 30, "PERSON_NAME"], [63, 93, "PERSON_NAME"], [143, 153, "DATE"]], "ms": 0.14}
+{"id": "ai4p-5527217", "spans": [[122, 128, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5527331", "spans": [[110, 116, "PERSON_NAME"], [120, 130, "DATE"], [164, 178, "CUSTOMER_ID"]], "ms": 0.14}
+{"id": "ai4p-5527424", "spans": [[0, 28, "PERSON_NAME"], [35, 51, "PERSON_NAME"], [61, 69, "PRIVATE_ID"], [121, 149, "PERSON_NAME"], [178, 189, "PERSON_NAME"], [193, 206, "PHONE_NUMBER"]], "ms": 0.17}
+{"id": "ai4p-5528353", "spans": [[58, 68, "DATE"], [124, 134, "PERSON_NAME"], [138, 142, "PRIVATE_ID"], [144, 150, "PERSON_NAME"], [151, 158, "PERSON_NAME"]], "ms": 0.13}
+{"id": "ai4p-5528501", "spans": [[6, 12, "PERSON_NAME"], [90, 101, "PHONE_NUMBER"]], "ms": 0.24}
+{"id": "ai4p-5541924", "spans": [[6, 11, "PERSON_NAME"]], "ms": 0.13}
+{"id": "ai4p-5542550", "spans": [[9, 16, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5542953", "spans": [[88, 100, "PRIVATE_ID"], [105, 115, "EMAIL_ADDRESS"]], "ms": 0.1}
+{"id": "ai4p-5543079", "spans": [], "ms": 0.07}
+{"id": "ai4p-5543520", "spans": [[30, 40, "PRIVATE_ID"], [45, 55, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5543672", "spans": [], "ms": 0.06}
+{"id": "ai4p-5543797", "spans": [[76, 90, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5543886", "spans": [[23, 29, "PERSON_NAME"], [111, 127, "PERSON_NAME"], [130, 140, "DATE"]], "ms": 0.12}
+{"id": "ai4p-5544241", "spans": [[0, 5, "PERSON_NAME"], [61, 66, "PERSON_NAME"]], "ms": 0.2}
+{"id": "ai4p-5544428", "spans": [[23, 32, "PRIVATE_ID"], [123, 136, "EMAIL_ADDRESS"]], "ms": 0.11}
+{"id": "ai4p-5544825", "spans": [[66, 74, "PRIVATE_ID"], [75, 79, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5545135", "spans": [[5, 10, "PERSON_NAME"], [29, 51, "PERSON_NAME"], [55, 65, "PERSON_NAME"], [102, 112, "PRIVATE_ID"]], "ms": 0.13}
+{"id": "ai4p-5554918", "spans": [[0, 6, "PERSON_NAME"], [13, 31, "STREET_ADDRESS"], [37, 44, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5555052", "spans": [[3, 23, "PERSON_NAME"], [58, 74, "PRIVATE_ID"], [129, 139, "REFERENCE_NUMBER"]], "ms": 0.13}
+{"id": "ai4p-5555326", "spans": [[30, 44, "PERSON_NAME"], [64, 86, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5555364", "spans": [[76, 93, "EMAIL_ADDRESS"], [131, 140, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5555937", "spans": [[0, 22, "EMAIL_ADDRESS"]], "ms": 0.09}
+{"id": "ai4p-5556175", "spans": [[4, 17, "PERSON_NAME"], [49, 60, "PHONE_NUMBER"]], "ms": 0.1}
+{"id": "ai4p-5556897", "spans": [[5, 10, "PERSON_NAME"], [50, 59, "PRIVATE_WORD"], [177, 193, "PERSON_NAME"]], "ms": 0.14}
+{"id": "ai4p-5556950", "spans": [[0, 11, "PRIVATE_ID"], [30, 48, "STREET_ADDRESS"], [113, 125, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5557605", "spans": [[6, 11, "PERSON_NAME"], [17, 27, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5558032", "spans": [[0, 16, "PERSON_NAME"], [65, 81, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5558482", "spans": [[8, 21, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5572326", "spans": [[6, 19, "PHONE_NUMBER"], [58, 63, "PERSON_NAME"]], "ms": 0.17}
+{"id": "ai4p-5572982", "spans": [[117, 122, "PERSON_NAME"], [125, 141, "CREDIT_CARD"]], "ms": 0.1}
+{"id": "ai4p-5573309", "spans": [[0, 27, "PERSON_NAME"], [29, 42, "PERSON_NAME"], [51, 64, "EMAIL_ADDRESS"], [66, 82, "PHONE_NUMBER"]], "ms": 0.12}
+{"id": "ai4p-5573311", "spans": [[0, 28, "PERSON_NAME"], [57, 71, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5573548", "spans": [[23, 28, "PRIVATE_WORD"], [32, 38, "PERSON_NAME"], [57, 61, "PRIVATE_WORD"], [92, 97, "PRIVATE_WORD"], [113, 131, "EMAIL_ADDRESS"]], "ms": 0.09}
+{"id": "ai4p-5573552", "spans": [[77, 92, "PHONE_NUMBER"]], "ms": 0.08}
+{"id": "ai4p-5573850", "spans": [[46, 65, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5573993", "spans": [[58, 65, "PRIVATE_WORD"], [82, 91, "PRIVATE_WORD"], [99, 104, "PERSON_NAME"], [136, 144, "PERSON_NAME"], [149, 158, "PERSON_NAME"], [160, 166, "PERSON_NAME"]], "ms": 0.13}
+{"id": "ai4p-5574285", "spans": [[22, 30, "PERSON_NAME"], [67, 92, "PERSON_NAME"], [96, 106, "DATE"]], "ms": 0.28}
+{"id": "ai4p-5575574", "spans": [[13, 23, "CUSTOMER_ID"], [31, 56, "PERSON_NAME"], [67, 82, "PERSON_NAME"], [84, 101, "PERSON_NAME"], [103, 109, "PRIVATE_ID"], [124, 134, "DATE"]], "ms": 0.15}
+{"id": "ai4p-5576152", "spans": [[20, 30, "PRIVATE_ID"]], "ms": 0.07}
+{"id": "ai4p-5584943", "spans": [[9, 25, "PERSON_NAME"], [36, 46, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5585720", "spans": [[5, 18, "PRIVATE_ID"], [44, 60, "PERSON_NAME"], [67, 73, "PRIVATE_WORD"]], "ms": 0.09}
+{"id": "ai4p-5586074", "spans": [[8, 14, "PERSON_NAME"], [37, 44, "PERSON_NAME"], [142, 146, "PRIVATE_ID"], [147, 155, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5587031", "spans": [[6, 12, "PERSON_NAME"], [38, 56, "PERSON_NAME"], [94, 109, "PHONE_NUMBER"]], "ms": 0.09}
+{"id": "ai4p-5587318", "spans": [[60, 70, "DATE"], [74, 85, "PERSON_NAME"]], "ms": 0.13}
+{"id": "ai4p-5587528", "spans": [[6, 23, "PERSON_NAME"], [71, 77, "PERSON_NAME"], [113, 129, "EMAIL_ADDRESS"]], "ms": 0.1}
+{"id": "ai4p-5588125", "spans": [[6, 11, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5588930", "spans": [[11, 18, "PERSON_NAME"], [22, 33, "PERSON_NAME"], [68, 77, "PRIVATE_ID"], [82, 94, "PHONE_NUMBER"]], "ms": 0.1}
+{"id": "ai4p-5598084", "spans": [[9, 24, "PHONE_NUMBER"], [100, 119, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5599695", "spans": [[115, 129, "PRIVATE_ID"], [133, 143, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5599800", "spans": [[15, 19, "PERSON_NAME"], [23, 40, "EMAIL_ADDRESS"], [101, 106, "PRIVATE_WORD"]], "ms": 0.09}
+{"id": "ai4p-5599848", "spans": [[45, 70, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5600437", "spans": [[0, 29, "PERSON_NAME"], [51, 64, "PERSON_NAME"], [68, 85, "PHONE_NUMBER"]], "ms": 0.1}
+{"id": "ai4p-5600584", "spans": [[63, 67, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5600870", "spans": [[5, 9, "PRIVATE_ID"], [10, 21, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5601627", "spans": [[35, 45, "DATE"]], "ms": 0.07}
+{"id": "ai4p-5601727", "spans": [[6, 12, "PERSON_NAME"], [31, 41, "DATE"]], "ms": 0.06}
+{"id": "ai4p-5611916", "spans": [[9, 25, "PERSON_NAME"], [90, 104, "PERSON_NAME"], [118, 121, "PERSON_NAME"], [133, 152, "PRIVATE_ID"], [181, 188, "PRIVATE_ID"], [189, 194, "PRIVATE_ID"]], "ms": 0.13}
+{"id": "ai4p-5611950", "spans": [[0, 31, "PERSON_NAME"], [41, 46, "PERSON_NAME"], [64, 86, "PRIVATE_ID"], [88, 116, "PERSON_NAME"], [125, 129, "PERSON_NAME"], [139, 148, "PERSON_NAME"], [210, 232, "PRIVATE_ID"]], "ms": 0.15}
+{"id": "ai4p-5612163", "spans": [[106, 132, "STREET_ADDRESS"]], "ms": 0.09}
+{"id": "ai4p-5613229", "spans": [[63, 69, "PRIVATE_ID"], [70, 74, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5613431", "spans": [[20, 40, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5613464", "spans": [[56, 66, "PERSON_NAME"], [70, 83, "DATE"]], "ms": 0.07}
+{"id": "ai4p-5613640", "spans": [[28, 33, "PERSON_NAME"], [44, 51, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5614330", "spans": [[0, 23, "PERSON_NAME"], [97, 104, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5614397", "spans": [[5, 12, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5614916", "spans": [[20, 48, "PERSON_NAME"], [91, 107, "DATE"]], "ms": 0.1}
+{"id": "ai4p-5615408", "spans": [[5, 15, "PERSON_NAME"], [102, 108, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5628803", "spans": [[39, 49, "PERSON_NAME"], [71, 89, "EMAIL_ADDRESS"]], "ms": 0.07}
+{"id": "ai4p-5628831", "spans": [[3, 9, "PERSON_NAME"], [55, 72, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5628832", "spans": [[0, 8, "PERSON_NAME"], [40, 48, "PERSON_NAME"], [68, 84, "PERSON_NAME"], [85, 89, "PERSON_NAME"], [90, 95, "PRIVATE_ID"], [97, 104, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5629006", "spans": [[35, 62, "PERSON_NAME"], [184, 190, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5629014", "spans": [[6, 12, "PERSON_NAME"], [30, 34, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5629620", "spans": [[15, 19, "PERSON_NAME"], [67, 79, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5629772", "spans": [[0, 7, "PERSON_NAME"], [9, 13, "PERSON_NAME"], [32, 37, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5629918", "spans": [[0, 12, "PERSON_NAME"], [28, 39, "PERSON_NAME"], [40, 53, "PRIVATE_ID"], [95, 112, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5630170", "spans": [[0, 6, "PERSON_NAME"], [9, 37, "PERSON_NAME"], [40, 50, "DATE"]], "ms": 0.06}
+{"id": "ai4p-5630295", "spans": [[10, 23, "PERSON_NAME"], [25, 46, "PERSON_NAME"], [51, 68, "PERSON_NAME"], [71, 80, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5630723", "spans": [[59, 72, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5632126", "spans": [[9, 16, "PERSON_NAME"], [53, 63, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5632901", "spans": [[14, 33, "PERSON_NAME"], [59, 66, "PERSON_NAME"], [67, 77, "DATE"]], "ms": 0.09}
+{"id": "ai4p-5632921", "spans": [[4, 17, "PERSON_NAME"], [47, 57, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5642999", "spans": [[0, 12, "PERSON_NAME"], [13, 28, "PERSON_NAME"], [31, 47, "PHONE_NUMBER"]], "ms": 0.07}
+{"id": "ai4p-5643646", "spans": [[4, 13, "PERSON_NAME"], [27, 36, "PRIVATE_WORD"]], "ms": 0.07}
+{"id": "ai4p-5643803", "spans": [[16, 29, "PERSON_NAME"], [71, 81, "DATE"]], "ms": 0.09}
+{"id": "ai4p-5644594", "spans": [[0, 14, "PERSON_NAME"], [16, 26, "PRIVATE_ID"], [39, 57, "DATE"], [59, 75, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5644935", "spans": [[16, 31, "PERSON_NAME"], [87, 97, "PRIVATE_ID"]], "ms": 0.09}
+{"id": "ai4p-5645117", "spans": [[87, 93, "PERSON_NAME"], [97, 110, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5645608", "spans": [[6, 16, "PRIVATE_ID"], [17, 21, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5646680", "spans": [[48, 60, "PERSON_NAME"], [61, 66, "PERSON_NAME"], [68, 86, "PERSON_NAME"], [109, 144, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5660729", "spans": [[9, 14, "PERSON_NAME"], [86, 105, "EMAIL_ADDRESS"]], "ms": 0.08}
+{"id": "ai4p-5661176", "spans": [[0, 13, "PERSON_NAME"], [14, 19, "PERSON_NAME"], [36, 47, "PRIVATE_ID"], [52, 61, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5661980", "spans": [[0, 17, "PERSON_NAME"], [26, 52, "PERSON_NAME"], [76, 90, "PHONE_NUMBER"], [101, 144, "STREET_ADDRESS"]], "ms": 0.13}
+{"id": "ai4p-5662120", "spans": [[9, 16, "PERSON_NAME"], [19, 28, "PRIVATE_WORD"]], "ms": 0.07}
+{"id": "ai4p-5662708", "spans": [[3, 27, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5662991", "spans": [[0, 15, "PERSON_NAME"], [69, 75, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5663433", "spans": [[0, 7, "PERSON_NAME"], [68, 98, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5663455", "spans": [[0, 5, "PERSON_NAME"], [26, 38, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5664066", "spans": [[0, 10, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5664081", "spans": [[57, 60, "PERSON_NAME"], [61, 73, "PERSON_NAME"], [74, 79, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5664255", "spans": [[30, 64, "PERSON_NAME"], [116, 131, "EMAIL_ADDRESS"]], "ms": 0.09}
+{"id": "ai4p-5664517", "spans": [[21, 27, "PERSON_NAME"]], "ms": 0.05}
+{"id": "ai4p-5664774", "spans": [[0, 28, "PERSON_NAME"], [38, 55, "PERSON_NAME"], [63, 79, "EMAIL_ADDRESS"], [94, 107, "PHONE_NUMBER"], [108, 118, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5683141", "spans": [[30, 49, "PERSON_NAME"], [76, 81, "PERSON_NAME"], [86, 93, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5683445", "spans": [[20, 26, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5684147", "spans": [[0, 9, "PERSON_NAME"], [72, 78, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5684466", "spans": [[21, 43, "PERSON_NAME"], [63, 81, "DATE"]], "ms": 0.07}
+{"id": "ai4p-5684483", "spans": [[23, 36, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5685181", "spans": [[54, 64, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5685317", "spans": [[9, 39, "PERSON_NAME"], [47, 54, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5686208", "spans": [[57, 82, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5686396", "spans": [[0, 22, "PERSON_NAME"], [37, 58, "PERSON_NAME"], [60, 80, "PERSON_NAME"], [89, 91, "PERSON_NAME"], [117, 131, "PERSON_NAME"], [135, 144, "PRIVATE_ID"]], "ms": 0.12}
+{"id": "ai4p-5686590", "spans": [[5, 19, "PERSON_NAME"], [148, 158, "PRIVATE_ID"]], "ms": 0.14}
+{"id": "ai4p-5686677", "spans": [[0, 14, "PHONE_NUMBER"], [82, 108, "STREET_ADDRESS"], [131, 143, "EMAIL_ADDRESS"], [149, 165, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5692565", "spans": [[0, 26, "PERSON_NAME"], [30, 36, "PERSON_NAME"]], "ms": 0.05}
+{"id": "ai4p-5692668", "spans": [[5, 21, "PHONE_NUMBER"], [55, 60, "PERSON_NAME"]], "ms": 0.13}
+{"id": "ai4p-5693199", "spans": [[5, 15, "PERSON_NAME"], [33, 44, "US_SSN"], [64, 73, "PRIVATE_ID"]], "ms": 0.11}
+{"id": "ai4p-5693201", "spans": [[119, 130, "PRIVATE_ID"], [131, 135, "PRIVATE_ID"]], "ms": 0.11}
+{"id": "ai4p-5693347", "spans": [[5, 26, "PERSON_NAME"], [49, 58, "PRIVATE_ID"], [86, 104, "DATE"]], "ms": 0.12}
+{"id": "ai4p-5693565", "spans": [[0, 15, "PERSON_NAME"], [26, 30, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5693949", "spans": [[8, 25, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5694440", "spans": [[5, 9, "PERSON_NAME"], [69, 81, "PERSON_NAME"], [84, 99, "PHONE_NUMBER"]], "ms": 0.11}
+{"id": "ai4p-5694523", "spans": [[0, 9, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5694572", "spans": [[0, 15, "PERSON_NAME"], [34, 47, "PHONE_NUMBER"], [99, 120, "PERSON_NAME"]], "ms": 0.12}
+{"id": "ai4p-5694821", "spans": [[32, 45, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5695043", "spans": [[35, 51, "PHONE_NUMBER"], [78, 90, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5696455", "spans": [[6, 26, "PERSON_NAME"], [29, 33, "PERSON_NAME"], [139, 145, "PERSON_NAME"]], "ms": 0.11}
+{"id": "ai4p-5696539", "spans": [[0, 29, "PERSON_NAME"], [83, 107, "PERSON_NAME"], [113, 129, "PERSON_NAME"], [130, 136, "PERSON_NAME"], [138, 143, "PRIVATE_ID"]], "ms": 0.12}
+{"id": "ai4p-5706386", "spans": [[10, 20, "DATE"], [21, 26, "PERSON_NAME"], [65, 81, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5707305", "spans": [], "ms": 0.07}
+{"id": "ai4p-5708168", "spans": [[5, 12, "PERSON_NAME"], [52, 55, "PERSON_NAME"], [87, 94, "PERSON_NAME"], [99, 111, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5708310", "spans": [[0, 11, "PERSON_NAME"], [12, 22, "PERSON_NAME"], [26, 57, "PERSON_NAME"], [141, 150, "PRIVATE_WORD"], [158, 168, "DATE"]], "ms": 0.12}
+{"id": "ai4p-5708353", "spans": [[0, 7, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5708384", "spans": [[8, 22, "PHONE_NUMBER"], [43, 60, "STREET_ADDRESS"]], "ms": 0.1}
+{"id": "ai4p-5708385", "spans": [[9, 14, "PERSON_NAME"], [60, 72, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5709375", "spans": [[3, 8, "PERSON_NAME"], [123, 132, "PRIVATE_ID"]], "ms": 0.1}
+{"id": "ai4p-5709506", "spans": [[23, 50, "PERSON_NAME"], [51, 54, "PRIVATE_WORD"], [55, 60, "PERSON_NAME"], [97, 103, "PERSON_NAME"]], "ms": 0.1}
+{"id": "ai4p-5709772", "spans": [[11, 21, "PERSON_NAME"], [48, 61, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5709779", "spans": [[9, 19, "PERSON_NAME"], [20, 27, "PERSON_NAME"]], "ms": 0.08}
+{"id": "ai4p-5709782", "spans": [[11, 16, "PERSON_NAME"]], "ms": 0.06}
+{"id": "ai4p-5710001", "spans": [[34, 44, "PERSON_NAME"], [68, 77, "PRIVATE_ID"]], "ms": 0.08}
+{"id": "ai4p-5710014", "spans": [[0, 8, "PERSON_NAME"], [61, 70, "PERSON_NAME"]], "ms": 0.07}
+{"id": "ai4p-5710073", "spans": [[36, 52, "PERSON_NAME"], [56, 72, "EMAIL_ADDRESS"]], "ms": 0.07}
+{"id": "ai4p-5710198", "spans": [[61, 68, "PERSON_NAME"], [73, 78, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5710465", "spans": [[71, 80, "PRIVATE_ID"], [82, 92, "PERSON_NAME"], [98, 108, "PHONE_NUMBER"]], "ms": 0.11}
+{"id": "ai4p-5710541", "spans": [[0, 23, "PERSON_NAME"], [32, 46, "PERSON_NAME"], [57, 72, "PERSON_NAME"], [77, 81, "PRIVATE_ID"], [83, 89, "PERSON_NAME"], [91, 96, "PRIVATE_ID"]], "ms": 0.12}
+{"id": "ai4p-5710547", "spans": [[6, 13, "PERSON_NAME"], [18, 33, "PERSON_NAME"], [36, 66, "PERSON_NAME"]], "ms": 0.09}
+{"id": "ai4p-5710913", "spans": [[0, 20, "PERSON_NAME"], [21, 28, "PERSON_NAME"], [31, 39, "PERSON_NAME"], [55, 61, "PERSON_NAME"], [62, 66, "PRIVATE_ID"]], "ms": 0.07}

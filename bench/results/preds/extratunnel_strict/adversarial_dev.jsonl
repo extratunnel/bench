@@ -1,0 +1,1526 @@
+{"id": "adv-dev-00000", "spans": [[4, 8, "NAME"], [9, 13, "NAME"], [17, 20, "NAME"], [21, 25, "NAME"]], "ms": 5.54}
+{"id": "adv-dev-00001", "spans": [[4, 8, "NAME"], [9, 13, "NAME"], [17, 20, "NAME"], [21, 25, "NAME"]], "ms": 6.71}
+{"id": "adv-dev-00002", "spans": [[4, 8, "NAME"], [9, 13, "NAME"], [17, 20, "NAME"], [21, 25, "NAME"]], "ms": 8.3}
+{"id": "adv-dev-00003", "spans": [[16, 20, "NAME"], [21, 26, "NAME"], [31, 39, "NAME"], [40, 45, "NAME"]], "ms": 7.74}
+{"id": "adv-dev-00004", "spans": [[16, 20, "NAME"], [21, 26, "NAME"], [31, 39, "NAME"], [40, 45, "NAME"]], "ms": 7.53}
+{"id": "adv-dev-00005", "spans": [[0, 7, "NAME"], [16, 20, "NAME"], [21, 26, "NAME"], [31, 39, "NAME"], [40, 45, "NAME"]], "ms": 7.93}
+{"id": "adv-dev-00006", "spans": [[7, 11, "NAME"], [12, 18, "NAME"]], "ms": 9.28}
+{"id": "adv-dev-00007", "spans": [[7, 11, "NAME"], [12, 18, "NAME"]], "ms": 8.02}
+{"id": "adv-dev-00008", "spans": [[3, 6, "NAME"], [7, 11, "NAME"], [12, 18, "NAME"], [46, 52, "NAME"], [53, 57, "NAME"]], "ms": 8.51}
+{"id": "adv-dev-00009", "spans": [[0, 5, "NAME"], [6, 11, "NAME"], [52, 58, "NAME"]], "ms": 7.75}
+{"id": "adv-dev-00010", "spans": [[0, 5, "NAME"], [6, 11, "NAME"], [52, 58, "NAME"]], "ms": 7.48}
+{"id": "adv-dev-00011", "spans": [[0, 5, "NAME"], [6, 11, "NAME"], [52, 58, "NAME"]], "ms": 7.83}
+{"id": "adv-dev-00012", "spans": [[5, 9, "NAME"], [10, 15, "NAME"], [38, 47, "NAME"], [57, 63, "TERM"]], "ms": 6.79}
+{"id": "adv-dev-00013", "spans": [[5, 9, "TERM"], [10, 15, "NAME"], [38, 47, "TERM"], [57, 63, "TERM"]], "ms": 8.6}
+{"id": "adv-dev-00014", "spans": [[5, 9, "NAME"], [10, 15, "NAME"], [38, 47, "NAME"], [48, 53, "NAME"], [57, 63, "NAME"]], "ms": 7.21}
+{"id": "adv-dev-00015", "spans": [[0, 5, "NAME"], [6, 10, "NAME"], [51, 57, "NAME"], [58, 61, "NAME"], [62, 69, "NAME"]], "ms": 7.79}
+{"id": "adv-dev-00016", "spans": [[0, 5, "NAME"], [6, 10, "NAME"], [51, 57, "NAME"], [58, 61, "TERM"], [62, 69, "NAME"]], "ms": 9.75}
+{"id": "adv-dev-00017", "spans": [[0, 5, "NAME"], [6, 10, "NAME"], [51, 57, "NAME"], [58, 61, "NAME"], [62, 69, "NAME"]], "ms": 8.64}
+{"id": "adv-dev-00018", "spans": [[5, 10, "NAME"], [11, 15, "NAME"], [38, 45, "NAME"], [55, 61, "TERM"]], "ms": 10.28}
+{"id": "adv-dev-00019", "spans": [[5, 10, "NAME"], [11, 15, "NAME"], [38, 45, "TERM"], [55, 61, "TERM"]], "ms": 11.34}
+{"id": "adv-dev-00020", "spans": [[5, 10, "NAME"], [11, 15, "NAME"], [38, 45, "NAME"], [46, 51, "NAME"], [55, 61, "NAME"]], "ms": 9.21}
+{"id": "adv-dev-00021", "spans": [[0, 4, "NAME"], [5, 10, "NAME"], [51, 58, "NAME"], [59, 67, "NAME"]], "ms": 7.26}
+{"id": "adv-dev-00022", "spans": [[0, 4, "NAME"], [5, 10, "TERM"], [51, 58, "TERM"], [59, 67, "NAME"]], "ms": 17.0}
+{"id": "adv-dev-00023", "spans": [[0, 4, "NAME"], [5, 10, "NAME"], [51, 58, "NAME"], [59, 67, "NAME"]], "ms": 9.14}
+{"id": "adv-dev-00024", "spans": [[4, 7, "NAME"], [8, 14, "NAME"], [18, 24, "NAME"]], "ms": 7.79}
+{"id": "adv-dev-00025", "spans": [[4, 7, "TERM"], [8, 14, "TERM"], [18, 24, "NAME"]], "ms": 6.84}
+{"id": "adv-dev-00026", "spans": [[4, 7, "NAME"], [8, 14, "NAME"], [18, 24, "NAME"]], "ms": 7.35}
+{"id": "adv-dev-00027", "spans": [[29, 35, "NAME"], [36, 42, "NAME"], [52, 56, "NAME"], [57, 62, "NAME"]], "ms": 12.47}
+{"id": "adv-dev-00028", "spans": [[29, 35, "NAME"], [36, 42, "TERM"], [52, 56, "NAME"], [57, 62, "NAME"]], "ms": 19.57}
+{"id": "adv-dev-00029", "spans": [[29, 35, "NAME"], [36, 42, "NAME"], [52, 56, "NAME"], [57, 62, "NAME"]], "ms": 19.3}
+{"id": "adv-dev-00030", "spans": [[18, 23, "NAME"], [24, 30, "NAME"], [34, 38, "NAME"], [39, 44, "NAME"]], "ms": 9.41}
+{"id": "adv-dev-00031", "spans": [[34, 38, "NAME"], [39, 44, "TERM"]], "ms": 6.98}
+{"id": "adv-dev-00032", "spans": [[34, 38, "NAME"], [39, 44, "NAME"], [60, 65, "NAME"]], "ms": 9.04}
+{"id": "adv-dev-00033", "spans": [[29, 33, "NAME"], [34, 40, "NAME"], [50, 54, "NAME"], [55, 59, "NAME"]], "ms": 7.8}
+{"id": "adv-dev-00034", "spans": [[29, 33, "NAME"], [34, 40, "NAME"], [50, 54, "NAME"], [55, 59, "NAME"]], "ms": 7.91}
+{"id": "adv-dev-00035", "spans": [[29, 33, "NAME"], [34, 40, "NAME"], [50, 54, "NAME"], [55, 59, "NAME"]], "ms": 9.6}
+{"id": "adv-dev-00036", "spans": [[29, 34, "NAME"], [35, 41, "NAME"], [46, 50, "NAME"], [51, 54, "NAME"], [55, 61, "NAME"]], "ms": 6.61}
+{"id": "adv-dev-00037", "spans": [[29, 34, "NAME"], [35, 41, "TERM"], [46, 50, "NAME"], [51, 54, "NAME"], [55, 61, "TERM"]], "ms": 9.82}
+{"id": "adv-dev-00038", "spans": [[29, 34, "NAME"], [35, 41, "NAME"], [46, 50, "NAME"], [51, 54, "NAME"], [55, 61, "NAME"]], "ms": 10.75}
+{"id": "adv-dev-00039", "spans": [[29, 32, "NAME"], [33, 39, "NAME"], [44, 48, "NAME"], [49, 52, "NAME"], [53, 58, "NAME"]], "ms": 9.01}
+{"id": "adv-dev-00040", "spans": [[29, 32, "NAME"], [33, 39, "NAME"], [44, 48, "NAME"], [49, 52, "NAME"], [53, 58, "NAME"]], "ms": 9.35}
+{"id": "adv-dev-00041", "spans": [[29, 32, "NAME"], [33, 39, "NAME"], [44, 48, "NAME"], [49, 52, "NAME"], [53, 58, "NAME"]], "ms": 10.07}
+{"id": "adv-dev-00042", "spans": [[7, 13, "NAME"], [14, 17, "NAME"]], "ms": 8.84}
+{"id": "adv-dev-00043", "spans": [[7, 13, "NAME"], [14, 17, "NAME"]], "ms": 7.75}
+{"id": "adv-dev-00044", "spans": [[3, 6, "NAME"], [7, 13, "NAME"], [14, 17, "NAME"], [45, 51, "NAME"], [52, 56, "NAME"]], "ms": 9.44}
+{"id": "adv-dev-00045", "spans": [[16, 21, "NAME"], [22, 27, "NAME"], [32, 36, "NAME"], [37, 41, "NAME"]], "ms": 5.89}
+{"id": "adv-dev-00046", "spans": [[16, 21, "NAME"], [22, 27, "NAME"], [32, 36, "NAME"], [37, 41, "NAME"]], "ms": 4.78}
+{"id": "adv-dev-00047", "spans": [[0, 7, "NAME"], [16, 21, "NAME"], [22, 27, "NAME"], [32, 36, "NAME"], [37, 41, "NAME"]], "ms": 8.01}
+{"id": "adv-dev-00048", "spans": [[18, 25, "NAME"], [29, 33, "NAME"], [34, 39, "NAME"]], "ms": 9.02}
+{"id": "adv-dev-00049", "spans": [[18, 25, "TERM"], [29, 33, "NAME"], [34, 39, "TERM"]], "ms": 9.01}
+{"id": "adv-dev-00050", "spans": [[18, 25, "NAME"], [29, 33, "NAME"], [34, 39, "NAME"], [55, 60, "NAME"]], "ms": 10.33}
+{"id": "adv-dev-00051", "spans": [[27, 31, "NAME"], [32, 36, "NAME"]], "ms": 8.13}
+{"id": "adv-dev-00052", "spans": [[27, 31, "NAME"], [32, 36, "NAME"]], "ms": 7.66}
+{"id": "adv-dev-00053", "spans": [[27, 31, "NAME"], [32, 36, "NAME"]], "ms": 10.42}
+{"id": "adv-dev-00054", "spans": [[13, 17, "NAME"], [18, 23, "NAME"], [29, 36, "NAME"], [37, 45, "NAME"]], "ms": 6.87}
+{"id": "adv-dev-00055", "spans": [[13, 17, "NAME"], [18, 23, "NAME"], [29, 36, "TERM"], [37, 45, "NAME"]], "ms": 10.04}
+{"id": "adv-dev-00056", "spans": [[13, 17, "NAME"], [18, 23, "NAME"], [29, 36, "NAME"], [37, 45, "NAME"]], "ms": 11.16}
+{"id": "adv-dev-00057", "spans": [[18, 24, "NAME"], [28, 32, "NAME"], [33, 39, "NAME"]], "ms": 9.23}
+{"id": "adv-dev-00058", "spans": [[28, 32, "NAME"], [33, 39, "NAME"]], "ms": 7.41}
+{"id": "adv-dev-00059", "spans": [[28, 32, "NAME"], [33, 39, "NAME"], [55, 60, "NAME"]], "ms": 6.81}
+{"id": "adv-dev-00060", "spans": [[29, 35, "NAME"], [36, 42, "NAME"], [52, 56, "NAME"], [57, 63, "NAME"]], "ms": 9.35}
+{"id": "adv-dev-00061", "spans": [[29, 35, "NAME"], [36, 42, "NAME"], [52, 56, "NAME"], [57, 63, "TERM"]], "ms": 8.96}
+{"id": "adv-dev-00062", "spans": [[29, 35, "NAME"], [36, 42, "NAME"], [52, 56, "NAME"], [57, 63, "NAME"]], "ms": 8.8}
+{"id": "adv-dev-00063", "spans": [[18, 22, "NAME"], [23, 27, "NAME"], [31, 38, "NAME"], [39, 44, "NAME"]], "ms": 7.79}
+{"id": "adv-dev-00064", "spans": [[18, 22, "NAME"], [23, 27, "NAME"], [31, 38, "NAME"], [39, 44, "NAME"]], "ms": 8.34}
+{"id": "adv-dev-00065", "spans": [[18, 22, "NAME"], [23, 27, "NAME"], [31, 38, "NAME"], [39, 44, "NAME"], [60, 65, "NAME"]], "ms": 6.22}
+{"id": "adv-dev-00066", "spans": [[16, 20, "NAME"], [21, 25, "NAME"], [30, 35, "NAME"], [36, 40, "NAME"]], "ms": 4.77}
+{"id": "adv-dev-00067", "spans": [[16, 20, "NAME"], [21, 25, "NAME"], [30, 35, "NAME"], [36, 40, "NAME"]], "ms": 5.34}
+{"id": "adv-dev-00068", "spans": [[0, 7, "NAME"], [16, 20, "NAME"], [21, 25, "NAME"], [30, 35, "NAME"], [36, 40, "NAME"]], "ms": 6.34}
+{"id": "adv-dev-00069", "spans": [[0, 5, "NAME"], [6, 11, "NAME"], [52, 57, "NAME"], [58, 64, "NAME"]], "ms": 7.53}
+{"id": "adv-dev-00070", "spans": [[0, 5, "NAME"], [6, 11, "NAME"]], "ms": 8.13}
+{"id": "adv-dev-00071", "spans": [[0, 5, "NAME"], [6, 11, "NAME"]], "ms": 13.82}
+{"id": "adv-dev-00072", "spans": [[29, 32, "NAME"], [33, 38, "NAME"], [48, 53, "NAME"], [54, 58, "NAME"]], "ms": 14.14}
+{"id": "adv-dev-00073", "spans": [[29, 32, "NAME"], [33, 38, "NAME"], [48, 53, "NAME"], [54, 58, "NAME"]], "ms": 13.45}
+{"id": "adv-dev-00074", "spans": [[29, 32, "NAME"], [33, 38, "NAME"], [48, 53, "NAME"], [54, 58, "NAME"]], "ms": 9.57}
+{"id": "adv-dev-00075", "spans": [[4, 9, "NAME"], [10, 16, "NAME"], [20, 23, "NAME"], [24, 28, "NAME"], [29, 39, "NAME"]], "ms": 6.92}
+{"id": "adv-dev-00076", "spans": [[4, 9, "NAME"], [10, 16, "NAME"], [20, 23, "NAME"], [24, 28, "NAME"], [29, 39, "NAME"]], "ms": 5.09}
+{"id": "adv-dev-00077", "spans": [[4, 9, "NAME"], [10, 16, "NAME"], [20, 23, "NAME"], [24, 28, "NAME"], [29, 39, "NAME"]], "ms": 5.94}
+{"id": "adv-dev-00078", "spans": [[18, 25, "NAME"], [29, 32, "NAME"], [33, 39, "NAME"]], "ms": 9.39}
+{"id": "adv-dev-00079", "spans": [[18, 25, "TERM"], [29, 32, "NAME"], [33, 39, "NAME"]], "ms": 9.27}
+{"id": "adv-dev-00080", "spans": [[18, 25, "NAME"], [29, 32, "NAME"], [33, 39, "NAME"], [55, 60, "NAME"]], "ms": 9.6}
+{"id": "adv-dev-00081", "spans": [[38, 43, "NAME"], [44, 48, "NAME"], [56, 62, "TERM"]], "ms": 8.32}
+{"id": "adv-dev-00082", "spans": [[38, 43, "NAME"], [44, 48, "NAME"], [56, 62, "TERM"]], "ms": 7.05}
+{"id": "adv-dev-00083", "spans": [[27, 37, "NAME"], [38, 43, "NAME"], [44, 48, "NAME"], [56, 62, "NAME"]], "ms": 7.08}
+{"id": "adv-dev-00084", "spans": [[0, 4, "NAME"], [5, 8, "NAME"], [9, 14, "NAME"], [37, 44, "NAME"], [45, 53, "NAME"], [71, 77, "TERM"]], "ms": 6.64}
+{"id": "adv-dev-00085", "spans": [[0, 4, "NAME"], [5, 8, "NAME"], [9, 14, "NAME"], [37, 44, "TERM"], [45, 53, "NAME"], [71, 77, "TERM"]], "ms": 10.07}
+{"id": "adv-dev-00086", "spans": [[0, 4, "NAME"], [5, 8, "NAME"], [9, 14, "NAME"], [37, 44, "NAME"], [45, 53, "NAME"], [71, 77, "NAME"]], "ms": 6.16}
+{"id": "adv-dev-00087", "spans": [[7, 12, "NAME"], [13, 18, "NAME"]], "ms": 6.26}
+{"id": "adv-dev-00088", "spans": [[7, 12, "NAME"], [13, 18, "NAME"]], "ms": 6.5}
+{"id": "adv-dev-00089", "spans": [[3, 6, "NAME"], [7, 12, "NAME"], [13, 18, "NAME"], [46, 52, "NAME"], [53, 57, "NAME"]], "ms": 5.35}
+{"id": "adv-dev-00090", "spans": [[13, 17, "NAME"], [18, 24, "NAME"], [30, 36, "NAME"]], "ms": 6.85}
+{"id": "adv-dev-00091", "spans": [[13, 17, "NAME"], [18, 24, "TERM"], [30, 36, "TERM"]], "ms": 9.84}
+{"id": "adv-dev-00092", "spans": [[13, 17, "NAME"], [18, 24, "NAME"], [30, 36, "NAME"]], "ms": 6.45}
+{"id": "adv-dev-00093", "spans": [[13, 19, "NAME"], [20, 26, "NAME"], [32, 39, "NAME"]], "ms": 9.37}
+{"id": "adv-dev-00094", "spans": [[13, 19, "NAME"], [20, 26, "NAME"], [32, 39, "TERM"]], "ms": 8.28}
+{"id": "adv-dev-00095", "spans": [[13, 19, "NAME"], [20, 26, "NAME"], [32, 39, "NAME"]], "ms": 9.42}
+{"id": "adv-dev-00096", "spans": [[0, 5, "NAME"], [6, 12, "NAME"], [53, 57, "NAME"], [58, 64, "NAME"]], "ms": 8.99}
+{"id": "adv-dev-00097", "spans": [[0, 5, "NAME"], [6, 12, "NAME"], [53, 57, "NAME"], [58, 64, "NAME"]], "ms": 8.29}
+{"id": "adv-dev-00098", "spans": [[0, 5, "NAME"], [6, 12, "NAME"], [53, 57, "NAME"], [58, 64, "NAME"]], "ms": 9.78}
+{"id": "adv-dev-00099", "spans": [[18, 27, "NAME"], [31, 36, "NAME"], [37, 41, "NAME"]], "ms": 9.23}
+{"id": "adv-dev-00100", "spans": [[18, 27, "TERM"], [31, 36, "NAME"], [37, 41, "NAME"]], "ms": 10.76}
+{"id": "adv-dev-00101", "spans": [[18, 27, "NAME"], [31, 36, "NAME"], [37, 41, "NAME"], [57, 62, "NAME"]], "ms": 8.2}
+{"id": "adv-dev-00102", "spans": [[13, 18, "NAME"], [19, 24, "NAME"], [30, 38, "NAME"]], "ms": 9.38}
+{"id": "adv-dev-00103", "spans": [[13, 18, "NAME"], [19, 24, "NAME"], [30, 38, "NAME"]], "ms": 6.76}
+{"id": "adv-dev-00104", "spans": [[13, 18, "NAME"], [19, 24, "NAME"], [30, 38, "NAME"]], "ms": 7.26}
+{"id": "adv-dev-00105", "spans": [[18, 26, "NAME"], [30, 34, "NAME"], [35, 41, "NAME"]], "ms": 11.19}
+{"id": "adv-dev-00106", "spans": [[18, 26, "TERM"], [30, 34, "NAME"], [35, 41, "NAME"]], "ms": 9.25}
+{"id": "adv-dev-00107", "spans": [[18, 26, "NAME"], [30, 34, "NAME"], [35, 41, "NAME"], [57, 62, "NAME"]], "ms": 9.48}
+{"id": "adv-dev-00108", "spans": [[4, 8, "NAME"], [9, 13, "NAME"], [17, 24, "NAME"]], "ms": 6.53}
+{"id": "adv-dev-00109", "spans": [[4, 8, "NAME"], [9, 13, "NAME"], [17, 24, "NAME"]], "ms": 5.39}
+{"id": "adv-dev-00110", "spans": [[4, 8, "NAME"], [9, 13, "NAME"], [17, 24, "NAME"]], "ms": 5.95}
+{"id": "adv-dev-00111", "spans": [[27, 31, "NAME"], [32, 38, "NAME"]], "ms": 9.68}
+{"id": "adv-dev-00112", "spans": [[27, 31, "TERM"], [32, 38, "NAME"]], "ms": 8.31}
+{"id": "adv-dev-00113", "spans": [[27, 31, "NAME"], [32, 38, "NAME"]], "ms": 7.67}
+{"id": "adv-dev-00114", "spans": [[5, 9, "NAME"], [10, 16, "NAME"], [39, 48, "NAME"], [58, 64, "TERM"]], "ms": 6.35}
+{"id": "adv-dev-00115", "spans": [[5, 9, "NAME"], [10, 16, "TERM"], [39, 48, "TERM"], [58, 64, "TERM"]], "ms": 7.39}
+{"id": "adv-dev-00116", "spans": [[5, 9, "NAME"], [10, 16, "NAME"], [39, 48, "NAME"], [49, 54, "NAME"], [58, 64, "NAME"]], "ms": 6.66}
+{"id": "adv-dev-00117", "spans": [[18, 26, "NAME"], [30, 36, "NAME"], [37, 42, "NAME"]], "ms": 6.63}
+{"id": "adv-dev-00118", "spans": [[18, 26, "TERM"], [30, 36, "NAME"], [37, 42, "NAME"]], "ms": 9.33}
+{"id": "adv-dev-00119", "spans": [[18, 26, "NAME"], [30, 36, "NAME"], [37, 42, "NAME"], [58, 63, "NAME"]], "ms": 9.0}
+{"id": "adv-dev-00120", "spans": [[4, 9, "NAME"], [10, 16, "NAME"], [20, 24, "NAME"], [25, 29, "NAME"]], "ms": 5.4}
+{"id": "adv-dev-00121", "spans": [[4, 9, "NAME"], [10, 16, "TERM"], [20, 24, "TERM"], [25, 29, "TERM"]], "ms": 7.01}
+{"id": "adv-dev-00122", "spans": [[4, 9, "NAME"], [10, 16, "NAME"], [20, 24, "NAME"], [25, 29, "NAME"]], "ms": 7.58}
+{"id": "adv-dev-00123", "spans": [[18, 27, "NAME"], [31, 35, "NAME"], [36, 41, "NAME"]], "ms": 6.32}
+{"id": "adv-dev-00124", "spans": [[18, 27, "TERM"], [31, 35, "TERM"], [36, 41, "NAME"]], "ms": 10.54}
+{"id": "adv-dev-00125", "spans": [[18, 27, "NAME"], [31, 35, "NAME"], [36, 41, "NAME"], [57, 62, "NAME"]], "ms": 9.04}
+{"id": "adv-dev-00126", "spans": [[38, 43, "NAME"], [44, 50, "NAME"], [58, 64, "TERM"]], "ms": 7.9}
+{"id": "adv-dev-00127", "spans": [[38, 43, "NAME"], [44, 50, "TERM"], [58, 64, "TERM"]], "ms": 9.12}
+{"id": "adv-dev-00128", "spans": [[27, 37, "NAME"], [38, 43, "NAME"], [44, 50, "NAME"], [58, 64, "NAME"]], "ms": 6.95}
+{"id": "adv-dev-00129", "spans": [[5, 8, "NAME"], [9, 14, "NAME"], [37, 41, "NAME"], [42, 48, "NAME"], [49, 57, "NAME"], [71, 77, "TERM"]], "ms": 9.64}
+{"id": "adv-dev-00130", "spans": [[5, 8, "NAME"], [9, 14, "NAME"], [37, 41, "TERM"], [42, 48, "TERM"], [49, 57, "NAME"], [58, 61, "TERM"], [71, 77, "TERM"]], "ms": 9.87}
+{"id": "adv-dev-00131", "spans": [[5, 8, "NAME"], [9, 14, "NAME"], [37, 41, "NAME"], [42, 48, "NAME"], [49, 57, "NAME"], [71, 77, "NAME"]], "ms": 10.44}
+{"id": "adv-dev-00132", "spans": [[4, 10, "NAME"], [11, 15, "NAME"], [19, 24, "NAME"]], "ms": 8.98}
+{"id": "adv-dev-00133", "spans": [[4, 10, "NAME"], [11, 15, "NAME"], [19, 24, "TERM"]], "ms": 8.33}
+{"id": "adv-dev-00134", "spans": [[4, 10, "NAME"], [11, 15, "NAME"], [19, 24, "NAME"]], "ms": 9.13}
+{"id": "adv-dev-00135", "spans": [[27, 31, "NAME"], [32, 37, "NAME"]], "ms": 9.96}
+{"id": "adv-dev-00136", "spans": [[27, 31, "NAME"], [32, 37, "NAME"]], "ms": 7.51}
+{"id": "adv-dev-00137", "spans": [[27, 31, "NAME"], [32, 37, "NAME"]], "ms": 9.13}
+{"id": "adv-dev-00138", "spans": [[13, 16, "NAME"], [17, 22, "NAME"], [28, 31, "NAME"], [32, 36, "NAME"], [37, 47, "NAME"]], "ms": 10.03}
+{"id": "adv-dev-00139", "spans": [[13, 16, "NAME"], [17, 22, "NAME"], [28, 31, "NAME"], [32, 36, "NAME"], [37, 47, "NAME"]], "ms": 6.8}
+{"id": "adv-dev-00140", "spans": [[13, 16, "NAME"], [17, 22, "NAME"], [28, 31, "NAME"], [32, 36, "NAME"], [37, 47, "NAME"]], "ms": 8.89}
+{"id": "adv-dev-00141", "spans": [[38, 43, "NAME"], [44, 49, "NAME"], [57, 63, "TERM"]], "ms": 8.81}
+{"id": "adv-dev-00142", "spans": [[38, 43, "NAME"], [44, 49, "TERM"], [57, 63, "TERM"]], "ms": 6.15}
+{"id": "adv-dev-00143", "spans": [[27, 37, "NAME"], [38, 43, "NAME"], [44, 49, "NAME"], [57, 63, "NAME"]], "ms": 8.73}
+{"id": "adv-dev-00144", "spans": [[18, 24, "NAME"], [28, 32, "NAME"], [33, 37, "NAME"]], "ms": 8.53}
+{"id": "adv-dev-00145", "spans": [[18, 24, "TERM"], [28, 32, "NAME"], [33, 37, "NAME"]], "ms": 7.52}
+{"id": "adv-dev-00146", "spans": [[18, 24, "NAME"], [28, 32, "NAME"], [33, 37, "NAME"], [53, 58, "NAME"]], "ms": 10.16}
+{"id": "adv-dev-00147", "spans": [[4, 7, "NAME"], [8, 12, "NAME"], [16, 20, "NAME"], [21, 27, "NAME"]], "ms": 7.36}
+{"id": "adv-dev-00148", "spans": [[4, 7, "NAME"], [8, 12, "NAME"], [16, 20, "NAME"], [21, 27, "NAME"]], "ms": 7.06}
+{"id": "adv-dev-00149", "spans": [[4, 7, "NAME"], [8, 12, "NAME"], [16, 20, "NAME"], [21, 27, "NAME"]], "ms": 7.79}
+{"id": "adv-dev-00150", "spans": [[4, 8, "NAME"], [9, 13, "NAME"], [17, 23, "NAME"], [24, 31, "NAME"], [32, 37, "NAME"]], "ms": 10.83}
+{"id": "adv-dev-00151", "spans": [[4, 8, "NAME"], [9, 13, "NAME"], [17, 23, "NAME"], [24, 31, "NAME"], [32, 37, "NAME"]], "ms": 11.91}
+{"id": "adv-dev-00152", "spans": [[4, 8, "NAME"], [9, 13, "NAME"], [17, 23, "NAME"], [24, 31, "NAME"], [32, 37, "NAME"]], "ms": 9.94}
+{"id": "adv-dev-00153", "spans": [[18, 21, "NAME"], [22, 26, "NAME"], [30, 34, "NAME"], [35, 40, "NAME"]], "ms": 7.6}
+{"id": "adv-dev-00154", "spans": [[18, 21, "NAME"], [22, 26, "NAME"], [30, 34, "NAME"], [35, 40, "NAME"]], "ms": 10.16}
+{"id": "adv-dev-00155", "spans": [[18, 21, "NAME"], [22, 26, "NAME"], [30, 34, "NAME"], [35, 40, "NAME"], [56, 61, "NAME"]], "ms": 11.22}
+{"id": "adv-dev-00156", "spans": [[0, 4, "NAME"], [5, 10, "NAME"], [11, 16, "NAME"], [39, 44, "NAME"], [54, 60, "TERM"]], "ms": 14.84}
+{"id": "adv-dev-00157", "spans": [[0, 4, "NAME"], [5, 10, "NAME"], [11, 16, "NAME"], [39, 44, "TERM"], [54, 60, "TERM"]], "ms": 17.4}
+{"id": "adv-dev-00158", "spans": [[0, 4, "NAME"], [5, 10, "NAME"], [11, 16, "NAME"], [39, 44, "NAME"], [45, 50, "NAME"], [54, 60, "NAME"]], "ms": 9.67}
+{"id": "adv-dev-00159", "spans": [[38, 41, "NAME"], [42, 48, "NAME"], [56, 62, "TERM"]], "ms": 7.07}
+{"id": "adv-dev-00160", "spans": [[38, 41, "TERM"], [42, 48, "NAME"], [56, 62, "TERM"]], "ms": 6.95}
+{"id": "adv-dev-00161", "spans": [[27, 37, "NAME"], [38, 41, "NAME"], [42, 48, "NAME"], [56, 62, "NAME"]], "ms": 13.19}
+{"id": "adv-dev-00162", "spans": [[4, 10, "NAME"], [11, 17, "NAME"], [21, 27, "NAME"], [28, 31, "NAME"], [32, 39, "NAME"]], "ms": 8.58}
+{"id": "adv-dev-00163", "spans": [[4, 10, "NAME"], [11, 17, "NAME"], [21, 27, "NAME"], [28, 31, "TERM"], [32, 39, "NAME"]], "ms": 6.42}
+{"id": "adv-dev-00164", "spans": [[4, 10, "NAME"], [11, 17, "NAME"], [21, 27, "NAME"], [28, 31, "NAME"], [32, 39, "NAME"]], "ms": 8.34}
+{"id": "adv-dev-00165", "spans": [[16, 20, "NAME"], [21, 25, "NAME"], [30, 34, "NAME"], [35, 40, "NAME"]], "ms": 7.22}
+{"id": "adv-dev-00166", "spans": [[16, 20, "NAME"], [21, 25, "NAME"], [30, 34, "NAME"], [35, 40, "NAME"]], "ms": 8.25}
+{"id": "adv-dev-00167", "spans": [[0, 7, "NAME"], [16, 20, "NAME"], [21, 25, "NAME"], [30, 34, "NAME"], [35, 40, "NAME"]], "ms": 6.92}
+{"id": "adv-dev-00168", "spans": [[5, 10, "NAME"], [11, 17, "NAME"], [40, 47, "NAME"], [57, 63, "TERM"]], "ms": 8.83}
+{"id": "adv-dev-00169", "spans": [[5, 10, "NAME"], [11, 17, "NAME"], [40, 47, "TERM"], [57, 63, "TERM"]], "ms": 10.15}
+{"id": "adv-dev-00170", "spans": [[5, 10, "NAME"], [11, 17, "NAME"], [40, 47, "NAME"], [48, 53, "NAME"], [57, 63, "NAME"]], "ms": 8.72}
+{"id": "adv-dev-00171", "spans": [[18, 26, "NAME"], [30, 34, "NAME"], [35, 42, "NAME"]], "ms": 11.22}
+{"id": "adv-dev-00172", "spans": [[18, 26, "NAME"], [30, 34, "TERM"], [35, 42, "TERM"]], "ms": 8.5}
+{"id": "adv-dev-00173", "spans": [[18, 26, "NAME"], [30, 34, "NAME"], [35, 42, "NAME"], [58, 63, "NAME"]], "ms": 9.24}
+{"id": "adv-dev-00174", "spans": [[7, 14, "NAME"], [15, 20, "NAME"]], "ms": 6.93}
+{"id": "adv-dev-00175", "spans": [[7, 14, "NAME"], [15, 20, "NAME"]], "ms": 7.99}
+{"id": "adv-dev-00176", "spans": [[3, 6, "NAME"], [7, 14, "NAME"], [15, 20, "NAME"], [48, 54, "NAME"], [55, 59, "NAME"]], "ms": 8.09}
+{"id": "adv-dev-00177", "spans": [[0, 3, "NAME"], [4, 9, "NAME"], [50, 57, "NAME"]], "ms": 8.68}
+{"id": "adv-dev-00178", "spans": [[0, 3, "NAME"], [4, 9, "TERM"], [50, 57, "TERM"]], "ms": 9.18}
+{"id": "adv-dev-00179", "spans": [[0, 3, "NAME"], [4, 9, "NAME"], [50, 57, "NAME"]], "ms": 7.41}
+{"id": "adv-dev-00180", "spans": [[29, 36, "NAME"], [37, 46, "NAME"], [56, 62, "NAME"], [63, 69, "NAME"]], "ms": 8.42}
+{"id": "adv-dev-00181", "spans": [[29, 36, "TERM"], [37, 46, "TERM"], [56, 62, "TERM"], [63, 69, "TERM"]], "ms": 12.2}
+{"id": "adv-dev-00182", "spans": [[29, 36, "NAME"], [37, 46, "NAME"], [56, 62, "NAME"], [63, 69, "NAME"]], "ms": 9.75}
+{"id": "adv-dev-00183", "spans": [[4, 7, "NAME"], [8, 14, "NAME"], [18, 22, "NAME"], [23, 29, "NAME"]], "ms": 6.81}
+{"id": "adv-dev-00184", "spans": [[4, 7, "TERM"], [8, 14, "TERM"], [18, 22, "NAME"], [23, 29, "NAME"]], "ms": 5.4}
+{"id": "adv-dev-00185", "spans": [[4, 7, "NAME"], [8, 14, "NAME"], [18, 22, "NAME"], [23, 29, "NAME"]], "ms": 6.42}
+{"id": "adv-dev-00186", "spans": [[29, 35, "NAME"], [36, 43, "NAME"], [53, 58, "NAME"], [59, 63, "NAME"]], "ms": 12.04}
+{"id": "adv-dev-00187", "spans": [[29, 35, "TERM"], [36, 43, "TERM"], [53, 58, "TERM"], [59, 63, "TERM"]], "ms": 10.83}
+{"id": "adv-dev-00188", "spans": [[29, 35, "NAME"], [36, 43, "NAME"], [53, 58, "NAME"], [59, 63, "NAME"]], "ms": 13.48}
+{"id": "adv-dev-00189", "spans": [[16, 21, "NAME"], [22, 28, "NAME"], [33, 38, "NAME"], [39, 47, "NAME"]], "ms": 8.8}
+{"id": "adv-dev-00190", "spans": [[16, 21, "TERM"], [22, 28, "TERM"], [33, 38, "TERM"], [39, 47, "TERM"]], "ms": 16.15}
+{"id": "adv-dev-00191", "spans": [[0, 7, "NAME"], [16, 21, "NAME"], [22, 28, "NAME"], [33, 38, "NAME"], [39, 47, "NAME"]], "ms": 8.12}
+{"id": "adv-dev-00192", "spans": [[7, 15, "NAME"], [16, 22, "NAME"]], "ms": 10.63}
+{"id": "adv-dev-00193", "spans": [[7, 15, "TERM"], [16, 22, "TERM"]], "ms": 10.76}
+{"id": "adv-dev-00194", "spans": [[3, 6, "NAME"], [7, 15, "NAME"], [16, 22, "NAME"], [50, 56, "NAME"], [57, 61, "NAME"]], "ms": 6.68}
+{"id": "adv-dev-00195", "spans": [[13, 19, "NAME"], [20, 26, "NAME"], [32, 37, "NAME"]], "ms": 9.6}
+{"id": "adv-dev-00196", "spans": [[13, 19, "TERM"], [20, 26, "TERM"], [32, 37, "TERM"]], "ms": 9.53}
+{"id": "adv-dev-00197", "spans": [[13, 19, "NAME"], [20, 26, "NAME"], [32, 37, "NAME"]], "ms": 10.1}
+{"id": "adv-dev-00198", "spans": [[16, 20, "NAME"], [21, 30, "NAME"], [35, 41, "NAME"], [42, 48, "NAME"]], "ms": 8.94}
+{"id": "adv-dev-00199", "spans": [[16, 20, "TERM"], [21, 30, "TERM"], [35, 41, "TERM"], [42, 48, "TERM"]], "ms": 8.18}
+{"id": "adv-dev-00200", "spans": [[0, 7, "NAME"], [16, 20, "NAME"], [21, 30, "NAME"], [35, 41, "NAME"], [42, 48, "NAME"]], "ms": 6.77}
+{"id": "adv-dev-00201", "spans": [[5, 13, "NAME"], [14, 26, "NAME"], [49, 54, "NAME"], [55, 61, "NAME"], [62, 71, "NAME"], [85, 91, "TERM"]], "ms": 10.56}
+{"id": "adv-dev-00202", "spans": [[5, 13, "TERM"], [14, 26, "TERM"], [49, 54, "NAME"], [55, 61, "TERM"], [62, 71, "TERM"], [85, 91, "TERM"]], "ms": 9.79}
+{"id": "adv-dev-00203", "spans": [[5, 13, "NAME"], [14, 26, "NAME"], [49, 54, "NAME"], [55, 61, "NAME"], [62, 71, "NAME"], [85, 91, "NAME"]], "ms": 14.57}
+{"id": "adv-dev-00204", "spans": [[29, 37, "NAME"], [38, 45, "NAME"], [55, 60, "NAME"], [61, 70, "NAME"]], "ms": 9.21}
+{"id": "adv-dev-00205", "spans": [[29, 37, "TERM"], [38, 45, "TERM"], [55, 60, "TERM"], [61, 70, "TERM"]], "ms": 6.55}
+{"id": "adv-dev-00206", "spans": [[29, 37, "NAME"], [38, 45, "NAME"], [55, 60, "NAME"], [61, 70, "NAME"]], "ms": 9.1}
+{"id": "adv-dev-00207", "spans": [[0, 3, "NAME"], [4, 9, "NAME"], [10, 19, "NAME"], [23, 28, "NAME"], [29, 35, "NAME"], [36, 40, "NAME"]], "ms": 7.98}
+{"id": "adv-dev-00208", "spans": [[0, 3, "NAME"], [4, 9, "TERM"], [10, 19, "TERM"], [23, 28, "NAME"], [29, 35, "NAME"], [36, 40, "NAME"]], "ms": 7.82}
+{"id": "adv-dev-00209", "spans": [[0, 3, "NAME"], [4, 9, "NAME"], [10, 19, "NAME"], [23, 28, "NAME"], [29, 35, "NAME"], [36, 40, "NAME"]], "ms": 9.42}
+{"id": "adv-dev-00210", "spans": [[27, 32, "NAME"], [33, 38, "NAME"]], "ms": 6.58}
+{"id": "adv-dev-00211", "spans": [[27, 32, "TERM"], [33, 38, "TERM"]], "ms": 8.41}
+{"id": "adv-dev-00212", "spans": [[27, 32, "NAME"], [33, 38, "NAME"]], "ms": 7.67}
+{"id": "adv-dev-00213", "spans": [[5, 11, "NAME"], [12, 16, "NAME"], [39, 43, "NAME"], [44, 48, "NAME"], [58, 64, "TERM"]], "ms": 9.82}
+{"id": "adv-dev-00214", "spans": [[5, 11, "TERM"], [12, 16, "TERM"], [39, 43, "NAME"], [44, 48, "NAME"], [58, 64, "TERM"]], "ms": 8.92}
+{"id": "adv-dev-00215", "spans": [[5, 11, "NAME"], [12, 16, "NAME"], [39, 43, "NAME"], [44, 48, "NAME"], [49, 54, "NAME"], [58, 64, "NAME"]], "ms": 5.28}
+{"id": "adv-dev-00216", "spans": [[16, 21, "NAME"], [22, 28, "NAME"], [33, 39, "NAME"], [40, 46, "NAME"]], "ms": 7.67}
+{"id": "adv-dev-00217", "spans": [[16, 21, "TERM"], [22, 28, "TERM"], [33, 39, "TERM"], [40, 46, "TERM"]], "ms": 9.79}
+{"id": "adv-dev-00218", "spans": [[0, 7, "NAME"], [16, 21, "NAME"], [22, 28, "NAME"], [33, 39, "NAME"], [40, 46, "NAME"]], "ms": 7.15}
+{"id": "adv-dev-00219", "spans": [[4, 10, "NAME"], [11, 17, "NAME"], [21, 30, "NAME"]], "ms": 6.27}
+{"id": "adv-dev-00220", "spans": [[4, 10, "TERM"], [11, 17, "TERM"], [21, 30, "TERM"]], "ms": 7.08}
+{"id": "adv-dev-00221", "spans": [[4, 10, "NAME"], [11, 17, "NAME"], [21, 30, "NAME"]], "ms": 9.55}
+{"id": "adv-dev-00222", "spans": [[38, 44, "NAME"], [45, 51, "NAME"], [59, 65, "TERM"]], "ms": 9.68}
+{"id": "adv-dev-00223", "spans": [[38, 44, "TERM"], [45, 51, "TERM"], [59, 65, "TERM"]], "ms": 6.4}
+{"id": "adv-dev-00224", "spans": [[27, 37, "NAME"], [38, 44, "NAME"], [45, 51, "NAME"], [59, 65, "NAME"]], "ms": 7.42}
+{"id": "adv-dev-00225", "spans": [[13, 21, "NAME"], [22, 26, "NAME"], [32, 40, "NAME"], [41, 49, "NAME"]], "ms": 11.9}
+{"id": "adv-dev-00226", "spans": [[13, 21, "TERM"], [22, 26, "TERM"], [32, 40, "NAME"], [41, 49, "NAME"]], "ms": 11.42}
+{"id": "adv-dev-00227", "spans": [[13, 21, "NAME"], [22, 26, "NAME"], [32, 40, "NAME"], [41, 49, "NAME"]], "ms": 12.53}
+{"id": "adv-dev-00228", "spans": [[16, 22, "NAME"], [23, 28, "NAME"], [33, 38, "NAME"], [39, 45, "NAME"]], "ms": 9.75}
+{"id": "adv-dev-00229", "spans": [[16, 22, "TERM"], [23, 28, "TERM"], [33, 38, "TERM"], [39, 45, "TERM"]], "ms": 10.28}
+{"id": "adv-dev-00230", "spans": [[0, 7, "NAME"], [16, 22, "NAME"], [23, 28, "NAME"], [33, 38, "NAME"], [39, 45, "NAME"]], "ms": 11.34}
+{"id": "adv-dev-00231", "spans": [[16, 22, "NAME"], [23, 29, "NAME"], [34, 39, "NAME"], [40, 46, "NAME"]], "ms": 6.27}
+{"id": "adv-dev-00232", "spans": [[16, 22, "TERM"], [23, 29, "TERM"], [34, 39, "TERM"], [40, 46, "TERM"]], "ms": 8.8}
+{"id": "adv-dev-00233", "spans": [[0, 7, "NAME"], [16, 22, "NAME"], [23, 29, "NAME"], [34, 39, "NAME"], [40, 46, "NAME"]], "ms": 11.24}
+{"id": "adv-dev-00234", "spans": [[16, 24, "NAME"], [25, 34, "NAME"], [39, 43, "NAME"], [44, 56, "NAME"]], "ms": 9.81}
+{"id": "adv-dev-00235", "spans": [[16, 24, "TERM"], [25, 34, "TERM"], [39, 43, "TERM"], [44, 56, "TERM"]], "ms": 7.4}
+{"id": "adv-dev-00236", "spans": [[0, 7, "NAME"], [16, 24, "NAME"], [25, 34, "NAME"], [39, 43, "NAME"], [44, 56, "NAME"]], "ms": 8.95}
+{"id": "adv-dev-00237", "spans": [[0, 8, "NAME"], [9, 12, "NAME"], [53, 57, "NAME"], [58, 64, "NAME"], [65, 73, "NAME"]], "ms": 9.76}
+{"id": "adv-dev-00238", "spans": [[0, 8, "TERM"], [9, 12, "TERM"], [53, 57, "TERM"], [58, 64, "TERM"], [65, 73, "NAME"], [74, 77, "TERM"]], "ms": 11.02}
+{"id": "adv-dev-00239", "spans": [[0, 8, "NAME"], [9, 12, "NAME"], [53, 57, "NAME"], [58, 64, "NAME"], [65, 73, "NAME"]], "ms": 8.38}
+{"id": "adv-dev-00240", "spans": [[27, 33, "NAME"], [34, 38, "NAME"]], "ms": 8.2}
+{"id": "adv-dev-00241", "spans": [[27, 33, "TERM"], [34, 38, "TERM"]], "ms": 9.19}
+{"id": "adv-dev-00242", "spans": [[27, 33, "NAME"], [34, 38, "NAME"]], "ms": 5.23}
+{"id": "adv-dev-00243", "spans": [[27, 33, "NAME"], [34, 46, "NAME"]], "ms": 12.45}
+{"id": "adv-dev-00244", "spans": [[27, 33, "TERM"], [34, 46, "TERM"]], "ms": 10.72}
+{"id": "adv-dev-00245", "spans": [[27, 33, "NAME"], [34, 46, "NAME"]], "ms": 6.8}
+{"id": "adv-dev-00246", "spans": [[16, 21, "NAME"], [22, 25, "NAME"], [30, 35, "NAME"], [36, 40, "NAME"]], "ms": 6.28}
+{"id": "adv-dev-00247", "spans": [[16, 21, "TERM"], [22, 25, "TERM"], [30, 35, "TERM"], [36, 40, "TERM"]], "ms": 5.39}
+{"id": "adv-dev-00248", "spans": [[0, 7, "NAME"], [16, 21, "NAME"], [22, 25, "NAME"], [30, 35, "NAME"], [36, 40, "NAME"]], "ms": 5.91}
+{"id": "adv-dev-00249", "spans": [[38, 44, "NAME"], [45, 48, "NAME"], [56, 62, "TERM"]], "ms": 10.9}
+{"id": "adv-dev-00250", "spans": [[38, 44, "TERM"], [45, 48, "TERM"], [56, 62, "TERM"]], "ms": 6.29}
+{"id": "adv-dev-00251", "spans": [[27, 37, "NAME"], [38, 44, "NAME"], [45, 48, "NAME"], [56, 62, "NAME"]], "ms": 9.42}
+{"id": "adv-dev-00252", "spans": [[13, 19, "NAME"], [20, 26, "NAME"], [32, 40, "NAME"], [41, 49, "NAME"]], "ms": 9.96}
+{"id": "adv-dev-00253", "spans": [[13, 19, "TERM"], [20, 26, "TERM"], [32, 40, "NAME"], [41, 49, "NAME"]], "ms": 9.83}
+{"id": "adv-dev-00254", "spans": [[13, 19, "NAME"], [20, 26, "NAME"], [32, 40, "NAME"], [41, 49, "NAME"]], "ms": 8.25}
+{"id": "adv-dev-00255", "spans": [[18, 23, "NAME"], [24, 28, "NAME"], [32, 40, "NAME"], [41, 46, "NAME"]], "ms": 12.45}
+{"id": "adv-dev-00256", "spans": [[18, 23, "NAME"], [24, 28, "NAME"], [32, 40, "TERM"], [41, 46, "TERM"]], "ms": 10.58}
+{"id": "adv-dev-00257", "spans": [[18, 23, "NAME"], [24, 28, "NAME"], [32, 40, "NAME"], [41, 46, "NAME"], [62, 67, "NAME"]], "ms": 7.54}
+{"id": "adv-dev-00258", "spans": [[5, 10, "NAME"], [11, 19, "NAME"], [42, 48, "NAME"], [49, 56, "NAME"], [57, 62, "NAME"], [72, 78, "TERM"]], "ms": 9.65}
+{"id": "adv-dev-00259", "spans": [[5, 10, "TERM"], [11, 19, "TERM"], [42, 48, "NAME"], [49, 56, "NAME"], [57, 62, "NAME"], [72, 78, "TERM"]], "ms": 10.8}
+{"id": "adv-dev-00260", "spans": [[5, 10, "NAME"], [11, 19, "NAME"], [42, 48, "NAME"], [49, 56, "NAME"], [57, 62, "NAME"], [63, 68, "NAME"], [72, 78, "NAME"]], "ms": 8.45}
+{"id": "adv-dev-00261", "spans": [[4, 12, "NAME"], [13, 19, "NAME"], [23, 29, "NAME"], [30, 33, "NAME"]], "ms": 6.71}
+{"id": "adv-dev-00262", "spans": [[4, 12, "TERM"], [13, 19, "TERM"], [23, 29, "NAME"], [30, 33, "TERM"]], "ms": 9.44}
+{"id": "adv-dev-00263", "spans": [[4, 12, "NAME"], [13, 19, "NAME"], [23, 29, "NAME"], [30, 33, "NAME"]], "ms": 10.5}
+{"id": "adv-dev-00264", "spans": [[13, 19, "NAME"], [20, 26, "NAME"], [32, 41, "NAME"]], "ms": 7.01}
+{"id": "adv-dev-00265", "spans": [[13, 19, "TERM"], [20, 26, "TERM"], [32, 41, "TERM"]], "ms": 7.92}
+{"id": "adv-dev-00266", "spans": [[13, 19, "NAME"], [20, 26, "NAME"], [32, 41, "NAME"]], "ms": 8.17}
+{"id": "adv-dev-00267", "spans": [[13, 22, "NAME"], [23, 29, "NAME"], [35, 38, "NAME"], [39, 43, "NAME"]], "ms": 7.34}
+{"id": "adv-dev-00268", "spans": [[13, 22, "TERM"], [23, 29, "TERM"], [35, 38, "NAME"], [39, 43, "NAME"]], "ms": 12.03}
+{"id": "adv-dev-00269", "spans": [[13, 22, "NAME"], [23, 29, "NAME"], [35, 38, "NAME"], [39, 43, "NAME"]], "ms": 12.99}
+{"id": "adv-dev-00270", "spans": [[27, 33, "NAME"], [34, 42, "NAME"]], "ms": 8.22}
+{"id": "adv-dev-00271", "spans": [[27, 33, "TERM"], [34, 42, "TERM"]], "ms": 22.71}
+{"id": "adv-dev-00272", "spans": [[27, 33, "NAME"], [34, 42, "NAME"]], "ms": 17.19}
+{"id": "adv-dev-00273", "spans": [[4, 10, "NAME"], [11, 16, "NAME"], [20, 26, "NAME"], [27, 31, "NAME"]], "ms": 8.46}
+{"id": "adv-dev-00274", "spans": [[4, 10, "TERM"], [11, 16, "TERM"], [20, 26, "TERM"], [27, 31, "NAME"]], "ms": 6.49}
+{"id": "adv-dev-00275", "spans": [[4, 10, "NAME"], [11, 16, "NAME"], [20, 26, "NAME"], [27, 31, "NAME"]], "ms": 9.07}
+{"id": "adv-dev-00276", "spans": [[16, 24, "NAME"], [25, 31, "NAME"], [36, 40, "NAME"], [41, 45, "NAME"]], "ms": 8.09}
+{"id": "adv-dev-00277", "spans": [[16, 24, "TERM"], [25, 31, "TERM"], [36, 40, "TERM"], [41, 45, "TERM"]], "ms": 6.6}
+{"id": "adv-dev-00278", "spans": [[0, 7, "NAME"], [16, 24, "NAME"], [25, 31, "NAME"], [36, 40, "NAME"], [41, 45, "NAME"]], "ms": 10.04}
+{"id": "adv-dev-00279", "spans": [[7, 13, "NAME"], [14, 26, "NAME"]], "ms": 8.54}
+{"id": "adv-dev-00280", "spans": [[7, 13, "TERM"], [14, 26, "TERM"]], "ms": 8.56}
+{"id": "adv-dev-00281", "spans": [[3, 6, "NAME"], [7, 13, "NAME"], [14, 26, "NAME"], [54, 60, "NAME"], [61, 65, "NAME"]], "ms": 9.37}
+{"id": "adv-dev-00282", "spans": [[38, 43, "NAME"], [44, 49, "NAME"], [57, 63, "TERM"]], "ms": 5.9}
+{"id": "adv-dev-00283", "spans": [[38, 43, "TERM"], [44, 49, "TERM"], [57, 63, "TERM"]], "ms": 8.53}
+{"id": "adv-dev-00284", "spans": [[27, 37, "NAME"], [38, 43, "NAME"], [44, 49, "NAME"], [57, 63, "NAME"]], "ms": 10.37}
+{"id": "adv-dev-00285", "spans": [[38, 43, "NAME"], [44, 48, "NAME"], [56, 62, "TERM"]], "ms": 6.77}
+{"id": "adv-dev-00286", "spans": [[38, 43, "TERM"], [44, 48, "TERM"], [56, 62, "TERM"]], "ms": 5.91}
+{"id": "adv-dev-00287", "spans": [[27, 37, "NAME"], [38, 43, "NAME"], [44, 48, "NAME"], [56, 62, "NAME"]], "ms": 9.66}
+{"id": "adv-dev-00288", "spans": [[13, 19, "NAME"], [20, 22, "NAME"], [23, 28, "NAME"], [34, 39, "NAME"], [40, 44, "NAME"], [45, 49, "NAME"]], "ms": 9.2}
+{"id": "adv-dev-00289", "spans": [[13, 19, "TERM"], [20, 22, "NAME"], [23, 28, "TERM"], [34, 39, "NAME"], [40, 44, "NAME"], [45, 49, "TERM"]], "ms": 10.78}
+{"id": "adv-dev-00290", "spans": [[13, 19, "NAME"], [20, 22, "NAME"], [23, 28, "NAME"], [34, 39, "NAME"], [40, 44, "NAME"], [45, 49, "NAME"]], "ms": 11.66}
+{"id": "adv-dev-00291", "spans": [[16, 21, "NAME"], [22, 25, "NAME"], [30, 39, "NAME"], [40, 49, "NAME"]], "ms": 7.65}
+{"id": "adv-dev-00292", "spans": [[16, 21, "TERM"], [22, 25, "TERM"], [30, 39, "TERM"], [40, 49, "TERM"]], "ms": 7.71}
+{"id": "adv-dev-00293", "spans": [[0, 7, "NAME"], [16, 21, "NAME"], [22, 25, "NAME"], [30, 39, "NAME"], [40, 49, "NAME"]], "ms": 7.34}
+{"id": "adv-dev-00294", "spans": [[29, 34, "NAME"], [35, 41, "NAME"], [51, 57, "NAME"], [58, 63, "NAME"]], "ms": 5.67}
+{"id": "adv-dev-00295", "spans": [[29, 34, "TERM"], [35, 41, "TERM"], [51, 57, "TERM"], [58, 63, "TERM"]], "ms": 8.27}
+{"id": "adv-dev-00296", "spans": [[29, 34, "NAME"], [35, 41, "NAME"], [51, 57, "NAME"], [58, 63, "NAME"]], "ms": 8.87}
+{"id": "adv-dev-00297", "spans": [[18, 23, "NAME"], [24, 30, "NAME"], [31, 35, "NAME"], [39, 44, "NAME"], [45, 51, "NAME"]], "ms": 8.75}
+{"id": "adv-dev-00298", "spans": [[18, 23, "NAME"], [24, 30, "NAME"], [31, 35, "NAME"], [39, 44, "TERM"], [45, 51, "TERM"]], "ms": 13.15}
+{"id": "adv-dev-00299", "spans": [[18, 23, "NAME"], [24, 30, "NAME"], [31, 35, "NAME"], [39, 44, "NAME"], [45, 51, "NAME"], [67, 72, "NAME"]], "ms": 10.0}
+{"id": "adv-dev-00300", "spans": [[5, 13, "NAME"], [14, 20, "NAME"], [43, 46, "NAME"], [47, 51, "NAME"], [61, 67, "TERM"]], "ms": 7.84}
+{"id": "adv-dev-00301", "spans": [[5, 13, "TERM"], [14, 20, "TERM"], [43, 46, "NAME"], [47, 51, "NAME"], [61, 67, "TERM"]], "ms": 10.67}
+{"id": "adv-dev-00302", "spans": [[5, 13, "NAME"], [14, 20, "NAME"], [43, 46, "NAME"], [47, 51, "NAME"], [52, 57, "NAME"], [61, 67, "NAME"]], "ms": 7.49}
+{"id": "adv-dev-00303", "spans": [[7, 12, "NAME"], [13, 19, "NAME"]], "ms": 13.09}
+{"id": "adv-dev-00304", "spans": [[7, 12, "TERM"], [13, 19, "TERM"]], "ms": 12.6}
+{"id": "adv-dev-00305", "spans": [[3, 6, "NAME"], [7, 12, "NAME"], [13, 19, "NAME"], [47, 53, "NAME"], [54, 58, "NAME"]], "ms": 11.36}
+{"id": "adv-dev-00306", "spans": [[7, 13, "NAME"], [14, 20, "NAME"]], "ms": 9.63}
+{"id": "adv-dev-00307", "spans": [[7, 13, "TERM"], [14, 20, "TERM"]], "ms": 7.98}
+{"id": "adv-dev-00308", "spans": [[3, 6, "NAME"], [7, 13, "NAME"], [14, 20, "NAME"], [48, 54, "NAME"], [55, 59, "NAME"]], "ms": 8.08}
+{"id": "adv-dev-00309", "spans": [[27, 32, "NAME"], [33, 37, "NAME"]], "ms": 7.64}
+{"id": "adv-dev-00310", "spans": [[27, 32, "TERM"], [33, 37, "TERM"]], "ms": 5.04}
+{"id": "adv-dev-00311", "spans": [[27, 32, "NAME"], [33, 37, "NAME"]], "ms": 8.13}
+{"id": "adv-dev-00312", "spans": [[18, 26, "NAME"], [30, 38, "NAME"], [39, 51, "NAME"]], "ms": 11.44}
+{"id": "adv-dev-00313", "spans": [[18, 26, "TERM"], [30, 38, "TERM"], [39, 51, "TERM"]], "ms": 10.83}
+{"id": "adv-dev-00314", "spans": [[18, 26, "NAME"], [30, 38, "NAME"], [39, 51, "NAME"], [67, 72, "NAME"]], "ms": 14.2}
+{"id": "adv-dev-00315", "spans": [[5, 10, "NAME"], [11, 17, "NAME"], [40, 46, "NAME"], [47, 53, "NAME"], [54, 61, "NAME"], [71, 77, "TERM"]], "ms": 8.84}
+{"id": "adv-dev-00316", "spans": [[5, 10, "TERM"], [11, 17, "TERM"], [40, 46, "NAME"], [47, 53, "NAME"], [54, 61, "NAME"], [71, 77, "TERM"]], "ms": 9.83}
+{"id": "adv-dev-00317", "spans": [[5, 10, "NAME"], [11, 17, "NAME"], [40, 46, "NAME"], [47, 53, "NAME"], [54, 61, "NAME"], [62, 67, "NAME"], [71, 77, "NAME"]], "ms": 7.58}
+{"id": "adv-dev-00318", "spans": [[27, 33, "NAME"], [34, 38, "NAME"]], "ms": 9.99}
+{"id": "adv-dev-00319", "spans": [[27, 33, "TERM"], [34, 38, "TERM"]], "ms": 10.51}
+{"id": "adv-dev-00320", "spans": [[27, 33, "NAME"], [34, 38, "NAME"]], "ms": 11.22}
+{"id": "adv-dev-00321", "spans": [[5, 9, "NAME"], [10, 20, "NAME"], [43, 48, "NAME"], [58, 64, "TERM"]], "ms": 8.45}
+{"id": "adv-dev-00322", "spans": [[5, 9, "TERM"], [10, 20, "TERM"], [43, 48, "TERM"], [58, 64, "TERM"]], "ms": 8.38}
+{"id": "adv-dev-00323", "spans": [[5, 9, "NAME"], [10, 20, "NAME"], [43, 48, "NAME"], [49, 54, "NAME"], [58, 64, "NAME"]], "ms": 6.65}
+{"id": "adv-dev-00324", "spans": [[18, 22, "NAME"], [23, 27, "NAME"], [28, 37, "NAME"], [45, 51, "NAME"], [52, 56, "NAME"]], "ms": 6.25}
+{"id": "adv-dev-00325", "spans": [[18, 22, "TERM"], [23, 27, "TERM"], [28, 37, "TERM"], [38, 41, "TERM"], [45, 51, "TERM"], [52, 56, "TERM"]], "ms": 8.26}
+{"id": "adv-dev-00326", "spans": [[18, 22, "NAME"], [23, 27, "NAME"], [28, 37, "NAME"], [45, 51, "NAME"], [52, 56, "NAME"], [72, 77, "NAME"]], "ms": 11.0}
+{"id": "adv-dev-00327", "spans": [[27, 31, "NAME"], [32, 37, "NAME"]], "ms": 9.94}
+{"id": "adv-dev-00328", "spans": [[27, 31, "TERM"], [32, 37, "TERM"]], "ms": 9.2}
+{"id": "adv-dev-00329", "spans": [[27, 31, "NAME"], [32, 37, "NAME"]], "ms": 6.33}
+{"id": "adv-dev-00330", "spans": [[0, 3, "NAME"], [4, 10, "NAME"], [11, 20, "NAME"], [24, 30, "NAME"], [31, 39, "NAME"]], "ms": 5.4}
+{"id": "adv-dev-00331", "spans": [[0, 3, "NAME"], [4, 10, "TERM"], [11, 20, "TERM"], [24, 30, "NAME"], [31, 39, "NAME"]], "ms": 5.38}
+{"id": "adv-dev-00332", "spans": [[0, 3, "NAME"], [4, 10, "NAME"], [11, 20, "NAME"], [24, 30, "NAME"], [31, 39, "NAME"]], "ms": 5.19}
+{"id": "adv-dev-00333", "spans": [[4, 10, "NAME"], [11, 16, "NAME"], [20, 31, "NAME"]], "ms": 4.55}
+{"id": "adv-dev-00334", "spans": [[4, 10, "TERM"], [11, 16, "TERM"], [20, 31, "NAME"]], "ms": 4.15}
+{"id": "adv-dev-00335", "spans": [[4, 10, "NAME"], [11, 16, "NAME"], [20, 31, "NAME"]], "ms": 4.01}
+{"id": "adv-dev-00336", "spans": [[38, 45, "NAME"], [46, 58, "NAME"], [66, 72, "TERM"]], "ms": 9.44}
+{"id": "adv-dev-00337", "spans": [[38, 45, "TERM"], [46, 58, "TERM"], [66, 72, "TERM"]], "ms": 8.58}
+{"id": "adv-dev-00338", "spans": [[27, 37, "NAME"], [38, 45, "NAME"], [46, 58, "NAME"], [66, 72, "NAME"]], "ms": 9.68}
+{"id": "adv-dev-00339", "spans": [[27, 33, "NAME"], [34, 40, "NAME"]], "ms": 8.19}
+{"id": "adv-dev-00340", "spans": [[27, 33, "TERM"], [34, 40, "TERM"]], "ms": 8.64}
+{"id": "adv-dev-00341", "spans": [[27, 33, "NAME"], [34, 40, "NAME"]], "ms": 7.29}
+{"id": "adv-dev-00342", "spans": [[27, 31, "NAME"], [32, 35, "NAME"]], "ms": 7.57}
+{"id": "adv-dev-00343", "spans": [[27, 31, "TERM"], [32, 35, "TERM"]], "ms": 9.96}
+{"id": "adv-dev-00344", "spans": [[27, 31, "NAME"], [32, 35, "NAME"]], "ms": 9.83}
+{"id": "adv-dev-00345", "spans": [[29, 35, "NAME"], [36, 43, "NAME"], [53, 57, "NAME"], [58, 62, "NAME"]], "ms": 9.84}
+{"id": "adv-dev-00346", "spans": [[29, 35, "TERM"], [36, 43, "TERM"], [53, 57, "TERM"], [58, 62, "TERM"]], "ms": 8.88}
+{"id": "adv-dev-00347", "spans": [[29, 35, "NAME"], [36, 43, "NAME"], [53, 57, "NAME"], [58, 62, "NAME"]], "ms": 9.05}
+{"id": "adv-dev-00348", "spans": [[16, 22, "NAME"], [23, 29, "NAME"], [34, 42, "NAME"], [43, 50, "NAME"]], "ms": 9.93}
+{"id": "adv-dev-00349", "spans": [[16, 22, "TERM"], [23, 29, "TERM"], [34, 42, "TERM"], [43, 50, "TERM"]], "ms": 6.37}
+{"id": "adv-dev-00350", "spans": [[0, 7, "NAME"], [16, 22, "NAME"], [23, 29, "NAME"], [34, 42, "NAME"], [43, 50, "NAME"]], "ms": 9.8}
+{"id": "adv-dev-00351", "spans": [[29, 37, "NAME"], [38, 50, "NAME"], [60, 65, "NAME"], [66, 73, "NAME"]], "ms": 9.13}
+{"id": "adv-dev-00352", "spans": [[29, 37, "TERM"], [38, 50, "TERM"], [60, 65, "TERM"], [66, 73, "TERM"]], "ms": 9.86}
+{"id": "adv-dev-00353", "spans": [[29, 37, "NAME"], [38, 50, "NAME"], [60, 65, "NAME"], [66, 73, "NAME"]], "ms": 10.31}
+{"id": "adv-dev-00354", "spans": [[18, 22, "NAME"], [23, 28, "NAME"], [32, 37, "NAME"], [38, 46, "NAME"]], "ms": 8.21}
+{"id": "adv-dev-00355", "spans": [[18, 22, "NAME"], [23, 28, "NAME"], [32, 37, "TERM"], [38, 46, "TERM"]], "ms": 9.38}
+{"id": "adv-dev-00356", "spans": [[18, 22, "NAME"], [23, 28, "NAME"], [32, 37, "NAME"], [38, 46, "NAME"], [62, 67, "NAME"]], "ms": 8.86}
+{"id": "adv-dev-00357", "spans": [[13, 21, "NAME"], [22, 31, "NAME"], [37, 48, "NAME"]], "ms": 10.21}
+{"id": "adv-dev-00358", "spans": [[13, 21, "TERM"], [22, 31, "TERM"], [37, 48, "NAME"]], "ms": 8.82}
+{"id": "adv-dev-00359", "spans": [[13, 21, "NAME"], [22, 31, "NAME"], [37, 48, "NAME"]], "ms": 10.03}
+{"id": "adv-dev-00360", "spans": [[27, 33, "NAME"], [34, 37, "NAME"]], "ms": 7.52}
+{"id": "adv-dev-00361", "spans": [[27, 33, "NAME"], [34, 37, "TERM"]], "ms": 6.18}
+{"id": "adv-dev-00362", "spans": [[27, 33, "NAME"], [34, 37, "NAME"]], "ms": 9.58}
+{"id": "adv-dev-00363", "spans": [[18, 22, "NAME"], [23, 28, "NAME"]], "ms": 5.46}
+{"id": "adv-dev-00364", "spans": [[18, 22, "NAME"], [23, 28, "NAME"]], "ms": 5.35}
+{"id": "adv-dev-00365", "spans": [[18, 22, "NAME"], [23, 28, "NAME"]], "ms": 3.72}
+{"id": "adv-dev-00366", "spans": [[0, 4, "NAME"], [5, 10, "NAME"]], "ms": 4.41}
+{"id": "adv-dev-00367", "spans": [[0, 4, "NAME"], [5, 10, "NAME"]], "ms": 4.38}
+{"id": "adv-dev-00368", "spans": [[0, 4, "NAME"], [5, 10, "NAME"]], "ms": 4.38}
+{"id": "adv-dev-00369", "spans": [[27, 34, "NAME"]], "ms": 3.54}
+{"id": "adv-dev-00370", "spans": [[27, 34, "NAME"]], "ms": 3.35}
+{"id": "adv-dev-00371", "spans": [[27, 34, "NAME"]], "ms": 3.45}
+{"id": "adv-dev-00372", "spans": [[22, 26, "NAME"], [27, 32, "NAME"]], "ms": 4.26}
+{"id": "adv-dev-00373", "spans": [[22, 26, "NAME"], [27, 32, "NAME"]], "ms": 4.21}
+{"id": "adv-dev-00374", "spans": [[22, 26, "NAME"], [27, 32, "NAME"]], "ms": 5.79}
+{"id": "adv-dev-00375", "spans": [[29, 34, "NAME"], [35, 41, "NAME"]], "ms": 8.03}
+{"id": "adv-dev-00376", "spans": [], "ms": 7.49}
+{"id": "adv-dev-00377", "spans": [], "ms": 6.75}
+{"id": "adv-dev-00378", "spans": [[29, 35, "NAME"], [36, 43, "NAME"]], "ms": 5.79}
+{"id": "adv-dev-00379", "spans": [], "ms": 6.45}
+{"id": "adv-dev-00380", "spans": [[29, 35, "NAME"], [36, 43, "NAME"]], "ms": 6.23}
+{"id": "adv-dev-00381", "spans": [[27, 35, "NAME"]], "ms": 4.38}
+{"id": "adv-dev-00382", "spans": [[27, 35, "NAME"]], "ms": 4.88}
+{"id": "adv-dev-00383", "spans": [[27, 35, "NAME"]], "ms": 4.97}
+{"id": "adv-dev-00384", "spans": [[27, 33, "NAME"], [34, 37, "NAME"]], "ms": 5.3}
+{"id": "adv-dev-00385", "spans": [[27, 33, "NAME"], [34, 37, "TERM"]], "ms": 5.53}
+{"id": "adv-dev-00386", "spans": [[27, 33, "NAME"], [34, 37, "NAME"]], "ms": 4.8}
+{"id": "adv-dev-00387", "spans": [[27, 36, "NAME"]], "ms": 4.42}
+{"id": "adv-dev-00388", "spans": [[27, 36, "NAME"]], "ms": 4.24}
+{"id": "adv-dev-00389", "spans": [[27, 36, "NAME"]], "ms": 4.84}
+{"id": "adv-dev-00390", "spans": [[22, 27, "NAME"], [28, 34, "NAME"]], "ms": 5.58}
+{"id": "adv-dev-00391", "spans": [[22, 27, "NAME"], [28, 34, "NAME"]], "ms": 5.8}
+{"id": "adv-dev-00392", "spans": [[22, 27, "NAME"], [28, 34, "NAME"]], "ms": 5.49}
+{"id": "adv-dev-00393", "spans": [[29, 35, "NAME"]], "ms": 6.96}
+{"id": "adv-dev-00394", "spans": [[29, 35, "NAME"]], "ms": 8.42}
+{"id": "adv-dev-00395", "spans": [[29, 35, "NAME"]], "ms": 8.14}
+{"id": "adv-dev-00396", "spans": [[22, 27, "NAME"], [28, 32, "NAME"]], "ms": 5.43}
+{"id": "adv-dev-00397", "spans": [[22, 27, "NAME"], [28, 32, "NAME"]], "ms": 6.69}
+{"id": "adv-dev-00398", "spans": [[22, 27, "NAME"], [28, 32, "NAME"]], "ms": 9.56}
+{"id": "adv-dev-00399", "spans": [[0, 5, "NAME"], [6, 10, "NAME"]], "ms": 9.39}
+{"id": "adv-dev-00400", "spans": [[0, 5, "NAME"], [6, 10, "NAME"]], "ms": 16.72}
+{"id": "adv-dev-00401", "spans": [[0, 5, "NAME"], [6, 10, "NAME"]], "ms": 19.21}
+{"id": "adv-dev-00402", "spans": [[0, 7, "NAME"]], "ms": 16.66}
+{"id": "adv-dev-00403", "spans": [[0, 7, "NAME"]], "ms": 8.77}
+{"id": "adv-dev-00404", "spans": [[0, 7, "NAME"]], "ms": 17.7}
+{"id": "adv-dev-00405", "spans": [[0, 5, "NAME"], [6, 12, "NAME"]], "ms": 12.51}
+{"id": "adv-dev-00406", "spans": [[0, 5, "NAME"], [6, 12, "NAME"]], "ms": 10.27}
+{"id": "adv-dev-00407", "spans": [[0, 5, "NAME"], [6, 12, "NAME"]], "ms": 24.78}
+{"id": "adv-dev-00408", "spans": [[0, 6, "NAME"]], "ms": 9.3}
+{"id": "adv-dev-00409", "spans": [[0, 6, "NAME"]], "ms": 13.92}
+{"id": "adv-dev-00410", "spans": [[0, 6, "NAME"]], "ms": 12.69}
+{"id": "adv-dev-00411", "spans": [[18, 27, "NAME"]], "ms": 5.75}
+{"id": "adv-dev-00412", "spans": [[18, 27, "NAME"]], "ms": 5.85}
+{"id": "adv-dev-00413", "spans": [[18, 27, "NAME"]], "ms": 5.14}
+{"id": "adv-dev-00414", "spans": [[0, 3, "NAME"], [4, 8, "NAME"]], "ms": 7.3}
+{"id": "adv-dev-00415", "spans": [[0, 3, "NAME"], [4, 8, "NAME"]], "ms": 11.24}
+{"id": "adv-dev-00416", "spans": [[0, 3, "NAME"], [4, 8, "NAME"]], "ms": 8.77}
+{"id": "adv-dev-00417", "spans": [[0, 6, "NAME"]], "ms": 16.89}
+{"id": "adv-dev-00418", "spans": [[0, 6, "NAME"]], "ms": 8.8}
+{"id": "adv-dev-00419", "spans": [[0, 6, "NAME"]], "ms": 10.41}
+{"id": "adv-dev-00420", "spans": [[22, 27, "NAME"], [28, 34, "NAME"]], "ms": 9.26}
+{"id": "adv-dev-00421", "spans": [[22, 27, "NAME"], [28, 34, "NAME"]], "ms": 12.41}
+{"id": "adv-dev-00422", "spans": [[22, 27, "NAME"], [28, 34, "NAME"]], "ms": 12.4}
+{"id": "adv-dev-00423", "spans": [[0, 6, "NAME"], [7, 13, "NAME"]], "ms": 14.26}
+{"id": "adv-dev-00424", "spans": [[0, 6, "NAME"], [7, 13, "NAME"]], "ms": 18.19}
+{"id": "adv-dev-00425", "spans": [[0, 6, "NAME"], [7, 13, "NAME"]], "ms": 18.31}
+{"id": "adv-dev-00426", "spans": [[27, 33, "NAME"], [34, 37, "NAME"]], "ms": 7.17}
+{"id": "adv-dev-00427", "spans": [[27, 33, "NAME"], [34, 37, "TERM"]], "ms": 11.18}
+{"id": "adv-dev-00428", "spans": [[27, 33, "NAME"], [34, 37, "NAME"]], "ms": 7.82}
+{"id": "adv-dev-00429", "spans": [[22, 29, "NAME"]], "ms": 7.62}
+{"id": "adv-dev-00430", "spans": [[22, 29, "NAME"]], "ms": 6.89}
+{"id": "adv-dev-00431", "spans": [[22, 29, "NAME"]], "ms": 11.51}
+{"id": "adv-dev-00432", "spans": [[5, 9, "NAME"]], "ms": 10.55}
+{"id": "adv-dev-00433", "spans": [], "ms": 8.81}
+{"id": "adv-dev-00434", "spans": [], "ms": 14.22}
+{"id": "adv-dev-00435", "spans": [[29, 40, "NAME"]], "ms": 9.39}
+{"id": "adv-dev-00436", "spans": [[29, 40, "NAME"]], "ms": 12.23}
+{"id": "adv-dev-00437", "spans": [[29, 40, "NAME"]], "ms": 11.55}
+{"id": "adv-dev-00438", "spans": [[0, 6, "NAME"]], "ms": 5.32}
+{"id": "adv-dev-00439", "spans": [[0, 6, "NAME"]], "ms": 12.3}
+{"id": "adv-dev-00440", "spans": [[0, 6, "NAME"]], "ms": 11.75}
+{"id": "adv-dev-00441", "spans": [[22, 30, "NAME"]], "ms": 8.08}
+{"id": "adv-dev-00442", "spans": [[22, 30, "NAME"]], "ms": 9.1}
+{"id": "adv-dev-00443", "spans": [[22, 30, "NAME"]], "ms": 8.48}
+{"id": "adv-dev-00444", "spans": [[0, 4, "NAME"], [5, 9, "NAME"]], "ms": 8.19}
+{"id": "adv-dev-00445", "spans": [[0, 4, "NAME"], [5, 9, "NAME"]], "ms": 6.01}
+{"id": "adv-dev-00446", "spans": [[0, 4, "NAME"], [5, 9, "NAME"]], "ms": 7.93}
+{"id": "adv-dev-00447", "spans": [[18, 22, "NAME"], [23, 27, "NAME"]], "ms": 6.02}
+{"id": "adv-dev-00448", "spans": [[18, 22, "NAME"], [23, 27, "NAME"]], "ms": 8.38}
+{"id": "adv-dev-00449", "spans": [[18, 22, "NAME"], [23, 27, "NAME"]], "ms": 6.74}
+{"id": "adv-dev-00450", "spans": [[29, 37, "NAME"]], "ms": 13.98}
+{"id": "adv-dev-00451", "spans": [[29, 37, "TERM"]], "ms": 10.62}
+{"id": "adv-dev-00452", "spans": [[29, 37, "NAME"]], "ms": 16.11}
+{"id": "adv-dev-00453", "spans": [[18, 24, "NAME"]], "ms": 11.83}
+{"id": "adv-dev-00454", "spans": [[18, 24, "TERM"]], "ms": 8.83}
+{"id": "adv-dev-00455", "spans": [[18, 24, "NAME"], [25, 29, "NAME"]], "ms": 11.01}
+{"id": "adv-dev-00456", "spans": [[0, 8, "NAME"], [9, 17, "NAME"]], "ms": 9.89}
+{"id": "adv-dev-00457", "spans": [[0, 8, "NAME"], [9, 17, "NAME"]], "ms": 9.3}
+{"id": "adv-dev-00458", "spans": [[0, 8, "NAME"], [9, 17, "NAME"]], "ms": 11.5}
+{"id": "adv-dev-00459", "spans": [[18, 25, "NAME"]], "ms": 6.63}
+{"id": "adv-dev-00460", "spans": [[18, 25, "NAME"]], "ms": 34.42}
+{"id": "adv-dev-00461", "spans": [[18, 25, "NAME"]], "ms": 43.0}
+{"id": "adv-dev-00462", "spans": [[29, 38, "NAME"]], "ms": 7.04}
+{"id": "adv-dev-00463", "spans": [[29, 38, "TERM"]], "ms": 7.56}
+{"id": "adv-dev-00464", "spans": [[29, 38, "NAME"]], "ms": 5.63}
+{"id": "adv-dev-00465", "spans": [[18, 25, "NAME"]], "ms": 5.5}
+{"id": "adv-dev-00466", "spans": [[18, 25, "NAME"]], "ms": 4.77}
+{"id": "adv-dev-00467", "spans": [[18, 25, "NAME"]], "ms": 6.36}
+{"id": "adv-dev-00468", "spans": [[18, 26, "NAME"]], "ms": 7.98}
+{"id": "adv-dev-00469", "spans": [[18, 26, "TERM"]], "ms": 8.27}
+{"id": "adv-dev-00470", "spans": [[18, 26, "NAME"], [27, 31, "NAME"]], "ms": 11.91}
+{"id": "adv-dev-00471", "spans": [[27, 32, "NAME"]], "ms": 6.76}
+{"id": "adv-dev-00472", "spans": [[27, 32, "TERM"]], "ms": 6.8}
+{"id": "adv-dev-00473", "spans": [[27, 32, "NAME"]], "ms": 9.73}
+{"id": "adv-dev-00474", "spans": [[29, 35, "NAME"]], "ms": 8.27}
+{"id": "adv-dev-00475", "spans": [[29, 35, "TERM"]], "ms": 12.95}
+{"id": "adv-dev-00476", "spans": [[29, 35, "NAME"]], "ms": 10.06}
+{"id": "adv-dev-00477", "spans": [[18, 24, "NAME"], [25, 33, "NAME"]], "ms": 6.68}
+{"id": "adv-dev-00478", "spans": [[18, 24, "NAME"], [25, 33, "NAME"]], "ms": 6.62}
+{"id": "adv-dev-00479", "spans": [[18, 24, "NAME"], [25, 33, "NAME"]], "ms": 8.95}
+{"id": "adv-dev-00480", "spans": [[18, 25, "NAME"]], "ms": 36.57}
+{"id": "adv-dev-00481", "spans": [[18, 25, "TERM"]], "ms": 14.23}
+{"id": "adv-dev-00482", "spans": [[18, 25, "NAME"], [26, 30, "NAME"]], "ms": 8.41}
+{"id": "adv-dev-00483", "spans": [[27, 35, "NAME"]], "ms": 8.59}
+{"id": "adv-dev-00484", "spans": [[27, 35, "TERM"]], "ms": 7.22}
+{"id": "adv-dev-00485", "spans": [[27, 35, "NAME"]], "ms": 9.25}
+{"id": "adv-dev-00486", "spans": [[22, 30, "NAME"]], "ms": 10.42}
+{"id": "adv-dev-00487", "spans": [[22, 30, "TERM"]], "ms": 10.75}
+{"id": "adv-dev-00488", "spans": [[22, 30, "NAME"]], "ms": 8.64}
+{"id": "adv-dev-00489", "spans": [[0, 7, "NAME"]], "ms": 7.7}
+{"id": "adv-dev-00490", "spans": [[0, 7, "NAME"]], "ms": 11.34}
+{"id": "adv-dev-00491", "spans": [[0, 7, "NAME"]], "ms": 13.58}
+{"id": "adv-dev-00492", "spans": [[18, 27, "NAME"]], "ms": 7.39}
+{"id": "adv-dev-00493", "spans": [[18, 27, "TERM"]], "ms": 6.77}
+{"id": "adv-dev-00494", "spans": [[18, 27, "NAME"], [28, 32, "NAME"]], "ms": 6.69}
+{"id": "adv-dev-00495", "spans": [[0, 5, "NAME"]], "ms": 5.87}
+{"id": "adv-dev-00496", "spans": [[0, 5, "TERM"]], "ms": 7.9}
+{"id": "adv-dev-00497", "spans": [[0, 5, "NAME"]], "ms": 13.21}
+{"id": "adv-dev-00498", "spans": [[27, 32, "NAME"]], "ms": 13.38}
+{"id": "adv-dev-00499", "spans": [[27, 32, "TERM"]], "ms": 11.67}
+{"id": "adv-dev-00500", "spans": [[27, 32, "NAME"]], "ms": 10.11}
+{"id": "adv-dev-00501", "spans": [[22, 29, "NAME"]], "ms": 12.02}
+{"id": "adv-dev-00502", "spans": [[22, 29, "TERM"]], "ms": 37.46}
+{"id": "adv-dev-00503", "spans": [[22, 29, "NAME"]], "ms": 11.57}
+{"id": "adv-dev-00504", "spans": [[18, 25, "NAME"]], "ms": 12.22}
+{"id": "adv-dev-00505", "spans": [[18, 25, "TERM"]], "ms": 10.34}
+{"id": "adv-dev-00506", "spans": [[18, 25, "NAME"], [26, 30, "NAME"]], "ms": 12.64}
+{"id": "adv-dev-00507", "spans": [[22, 31, "NAME"]], "ms": 25.45}
+{"id": "adv-dev-00508", "spans": [[22, 31, "TERM"]], "ms": 5.86}
+{"id": "adv-dev-00509", "spans": [[22, 31, "NAME"]], "ms": 10.11}
+{"id": "adv-dev-00510", "spans": [[27, 36, "NAME"]], "ms": 8.08}
+{"id": "adv-dev-00511", "spans": [[27, 36, "TERM"]], "ms": 6.34}
+{"id": "adv-dev-00512", "spans": [[27, 36, "NAME"]], "ms": 8.17}
+{"id": "adv-dev-00513", "spans": [[22, 29, "NAME"]], "ms": 13.09}
+{"id": "adv-dev-00514", "spans": [[22, 29, "TERM"]], "ms": 8.64}
+{"id": "adv-dev-00515", "spans": [[22, 29, "NAME"]], "ms": 9.49}
+{"id": "adv-dev-00516", "spans": [[29, 37, "NAME"]], "ms": 7.13}
+{"id": "adv-dev-00517", "spans": [[29, 37, "TERM"]], "ms": 10.74}
+{"id": "adv-dev-00518", "spans": [[29, 37, "NAME"]], "ms": 19.14}
+{"id": "adv-dev-00519", "spans": [[22, 29, "NAME"]], "ms": 13.71}
+{"id": "adv-dev-00520", "spans": [[22, 29, "TERM"]], "ms": 10.88}
+{"id": "adv-dev-00521", "spans": [[22, 29, "NAME"]], "ms": 14.64}
+{"id": "adv-dev-00522", "spans": [[29, 38, "NAME"]], "ms": 19.13}
+{"id": "adv-dev-00523", "spans": [[29, 38, "TERM"]], "ms": 9.3}
+{"id": "adv-dev-00524", "spans": [[29, 38, "NAME"]], "ms": 7.3}
+{"id": "adv-dev-00525", "spans": [[18, 25, "NAME"]], "ms": 11.5}
+{"id": "adv-dev-00526", "spans": [[18, 25, "NAME"]], "ms": 19.92}
+{"id": "adv-dev-00527", "spans": [[18, 25, "NAME"]], "ms": 7.99}
+{"id": "adv-dev-00528", "spans": [[29, 37, "NAME"]], "ms": 12.2}
+{"id": "adv-dev-00529", "spans": [[29, 37, "TERM"]], "ms": 16.81}
+{"id": "adv-dev-00530", "spans": [[29, 37, "NAME"]], "ms": 8.89}
+{"id": "adv-dev-00531", "spans": [[0, 9, "NAME"]], "ms": 7.75}
+{"id": "adv-dev-00532", "spans": [[0, 9, "TERM"]], "ms": 8.64}
+{"id": "adv-dev-00533", "spans": [[0, 9, "NAME"]], "ms": 7.45}
+{"id": "adv-dev-00534", "spans": [[0, 7, "NAME"]], "ms": 16.12}
+{"id": "adv-dev-00535", "spans": [[0, 7, "TERM"]], "ms": 13.82}
+{"id": "adv-dev-00536", "spans": [[0, 7, "NAME"]], "ms": 13.38}
+{"id": "adv-dev-00537", "spans": [[27, 34, "NAME"]], "ms": 9.23}
+{"id": "adv-dev-00538", "spans": [[27, 34, "TERM"]], "ms": 8.95}
+{"id": "adv-dev-00539", "spans": [[27, 34, "NAME"]], "ms": 7.37}
+{"id": "adv-dev-00540", "spans": [[22, 28, "NAME"], [29, 36, "NAME"], [37, 42, "NAME"]], "ms": 11.62}
+{"id": "adv-dev-00541", "spans": [[22, 28, "NAME"], [29, 36, "NAME"], [37, 42, "NAME"]], "ms": 6.96}
+{"id": "adv-dev-00542", "spans": [[22, 28, "NAME"], [29, 36, "NAME"], [37, 42, "NAME"]], "ms": 6.47}
+{"id": "adv-dev-00543", "spans": [[22, 27, "NAME"], [28, 32, "NAME"], [33, 37, "NAME"]], "ms": 8.92}
+{"id": "adv-dev-00544", "spans": [[22, 27, "NAME"], [28, 32, "NAME"], [33, 37, "TERM"]], "ms": 9.18}
+{"id": "adv-dev-00545", "spans": [[22, 27, "NAME"], [28, 32, "NAME"], [33, 37, "NAME"]], "ms": 7.96}
+{"id": "adv-dev-00546", "spans": [[0, 6, "NAME"], [7, 13, "NAME"], [14, 21, "NAME"]], "ms": 9.4}
+{"id": "adv-dev-00547", "spans": [[0, 6, "NAME"], [7, 13, "NAME"], [14, 21, "NAME"]], "ms": 7.52}
+{"id": "adv-dev-00548", "spans": [[0, 6, "NAME"], [7, 13, "NAME"], [14, 21, "NAME"]], "ms": 9.15}
+{"id": "adv-dev-00549", "spans": [[0, 4, "NAME"], [5, 9, "NAME"], [10, 19, "NAME"]], "ms": 9.65}
+{"id": "adv-dev-00550", "spans": [[0, 4, "TERM"], [5, 9, "TERM"], [10, 19, "TERM"], [20, 23, "TERM"]], "ms": 9.56}
+{"id": "adv-dev-00551", "spans": [[0, 4, "NAME"], [5, 9, "NAME"], [10, 19, "NAME"]], "ms": 8.06}
+{"id": "adv-dev-00552", "spans": [[27, 32, "NAME"], [33, 37, "NAME"], [38, 41, "TERM"]], "ms": 6.71}
+{"id": "adv-dev-00553", "spans": [[27, 32, "NAME"], [33, 37, "NAME"], [38, 42, "TERM"]], "ms": 6.02}
+{"id": "adv-dev-00554", "spans": [[27, 32, "NAME"], [33, 37, "NAME"], [38, 42, "NAME"]], "ms": 8.88}
+{"id": "adv-dev-00555", "spans": [[29, 34, "NAME"], [35, 41, "NAME"], [42, 46, "NAME"]], "ms": 7.45}
+{"id": "adv-dev-00556", "spans": [[29, 34, "NAME"], [35, 41, "NAME"], [42, 46, "NAME"]], "ms": 7.85}
+{"id": "adv-dev-00557", "spans": [[29, 34, "NAME"], [35, 41, "NAME"], [42, 46, "NAME"]], "ms": 7.61}
+{"id": "adv-dev-00558", "spans": [[29, 33, "NAME"], [34, 38, "NAME"]], "ms": 11.45}
+{"id": "adv-dev-00559", "spans": [[29, 33, "TERM"], [34, 38, "TERM"]], "ms": 7.92}
+{"id": "adv-dev-00560", "spans": [[29, 33, "NAME"], [34, 38, "NAME"]], "ms": 10.05}
+{"id": "adv-dev-00561", "spans": [[18, 23, "NAME"], [24, 28, "NAME"], [29, 33, "NAME"]], "ms": 6.72}
+{"id": "adv-dev-00562", "spans": [[18, 23, "NAME"], [24, 28, "NAME"], [29, 33, "TERM"]], "ms": 6.72}
+{"id": "adv-dev-00563", "spans": [[18, 23, "NAME"], [24, 28, "NAME"], [29, 33, "NAME"], [34, 38, "NAME"]], "ms": 7.09}
+{"id": "adv-dev-00564", "spans": [[22, 28, "NAME"], [29, 36, "NAME"], [37, 42, "NAME"]], "ms": 8.23}
+{"id": "adv-dev-00565", "spans": [[22, 28, "NAME"], [29, 36, "NAME"], [37, 42, "NAME"]], "ms": 6.87}
+{"id": "adv-dev-00566", "spans": [[22, 28, "NAME"], [29, 36, "NAME"], [37, 42, "NAME"]], "ms": 10.47}
+{"id": "adv-dev-00567", "spans": [[0, 4, "NAME"], [5, 9, "NAME"], [10, 19, "NAME"]], "ms": 7.39}
+{"id": "adv-dev-00568", "spans": [[0, 4, "TERM"], [5, 9, "TERM"], [10, 19, "TERM"], [20, 23, "TERM"]], "ms": 10.3}
+{"id": "adv-dev-00569", "spans": [[0, 4, "NAME"], [5, 9, "NAME"], [10, 19, "NAME"]], "ms": 16.27}
+{"id": "adv-dev-00570", "spans": [[29, 35, "NAME"], [36, 43, "NAME"], [44, 49, "NAME"]], "ms": 8.16}
+{"id": "adv-dev-00571", "spans": [[29, 35, "NAME"], [36, 43, "NAME"], [44, 49, "NAME"]], "ms": 9.74}
+{"id": "adv-dev-00572", "spans": [[29, 35, "NAME"], [36, 43, "NAME"], [44, 49, "NAME"]], "ms": 7.31}
+{"id": "adv-dev-00573", "spans": [[29, 32, "NAME"], [33, 37, "NAME"], [38, 48, "NAME"]], "ms": 7.18}
+{"id": "adv-dev-00574", "spans": [[29, 32, "NAME"], [33, 37, "NAME"], [38, 48, "NAME"]], "ms": 10.56}
+{"id": "adv-dev-00575", "spans": [[29, 32, "NAME"], [33, 37, "NAME"], [38, 48, "NAME"]], "ms": 12.39}
+{"id": "adv-dev-00576", "spans": [[22, 26, "NAME"], [27, 31, "NAME"], [32, 41, "NAME"]], "ms": 9.19}
+{"id": "adv-dev-00577", "spans": [[22, 26, "TERM"], [27, 31, "TERM"], [32, 41, "TERM"], [42, 45, "TERM"]], "ms": 6.4}
+{"id": "adv-dev-00578", "spans": [[22, 26, "NAME"], [27, 31, "NAME"], [32, 41, "NAME"]], "ms": 11.48}
+{"id": "adv-dev-00579", "spans": [[18, 23, "NAME"], [24, 30, "NAME"], [31, 35, "NAME"]], "ms": 5.61}
+{"id": "adv-dev-00580", "spans": [[18, 23, "NAME"], [24, 30, "NAME"], [31, 35, "NAME"]], "ms": 6.16}
+{"id": "adv-dev-00581", "spans": [[18, 23, "NAME"], [24, 30, "NAME"], [31, 35, "NAME"], [36, 40, "NAME"]], "ms": 7.86}
+{"id": "adv-dev-00582", "spans": [[18, 22, "NAME"], [23, 27, "NAME"], [28, 37, "NAME"]], "ms": 12.51}
+{"id": "adv-dev-00583", "spans": [[18, 22, "TERM"], [23, 27, "TERM"], [28, 37, "TERM"], [38, 41, "TERM"]], "ms": 5.99}
+{"id": "adv-dev-00584", "spans": [[18, 22, "NAME"], [23, 27, "NAME"], [28, 37, "NAME"]], "ms": 11.02}
+{"id": "adv-dev-00585", "spans": [[0, 7, "NAME"], [8, 16, "NAME"]], "ms": 7.66}
+{"id": "adv-dev-00586", "spans": [[0, 7, "TERM"], [8, 16, "NAME"]], "ms": 10.41}
+{"id": "adv-dev-00587", "spans": [[0, 7, "NAME"], [8, 16, "NAME"]], "ms": 10.33}
+{"id": "adv-dev-00588", "spans": [[22, 29, "NAME"], [30, 38, "NAME"]], "ms": 6.29}
+{"id": "adv-dev-00589", "spans": [[22, 29, "TERM"], [30, 38, "NAME"]], "ms": 6.54}
+{"id": "adv-dev-00590", "spans": [[22, 29, "NAME"], [30, 38, "NAME"]], "ms": 8.5}
+{"id": "adv-dev-00591", "spans": [[18, 22, "NAME"], [23, 27, "NAME"]], "ms": 7.6}
+{"id": "adv-dev-00592", "spans": [[18, 22, "TERM"], [23, 27, "TERM"]], "ms": 10.42}
+{"id": "adv-dev-00593", "spans": [[18, 22, "NAME"], [23, 27, "NAME"]], "ms": 6.51}
+{"id": "adv-dev-00594", "spans": [[27, 31, "NAME"], [32, 36, "NAME"]], "ms": 8.04}
+{"id": "adv-dev-00595", "spans": [[27, 31, "TERM"], [32, 36, "TERM"]], "ms": 7.25}
+{"id": "adv-dev-00596", "spans": [[27, 31, "NAME"], [32, 36, "NAME"]], "ms": 9.36}
+{"id": "adv-dev-00597", "spans": [[22, 27, "NAME"], [28, 34, "NAME"], [35, 44, "NAME"]], "ms": 9.92}
+{"id": "adv-dev-00598", "spans": [[22, 27, "NAME"], [28, 34, "TERM"], [35, 44, "TERM"]], "ms": 8.95}
+{"id": "adv-dev-00599", "spans": [[22, 27, "NAME"], [28, 34, "NAME"], [35, 44, "NAME"]], "ms": 10.66}
+{"id": "adv-dev-00600", "spans": [[22, 27, "NAME"], [28, 32, "NAME"], [33, 37, "NAME"]], "ms": 24.53}
+{"id": "adv-dev-00601", "spans": [[22, 27, "NAME"], [28, 32, "NAME"], [33, 37, "TERM"]], "ms": 9.12}
+{"id": "adv-dev-00602", "spans": [[22, 27, "NAME"], [28, 32, "NAME"], [33, 37, "NAME"]], "ms": 5.71}
+{"id": "adv-dev-00603", "spans": [[0, 4, "NAME"], [5, 9, "NAME"]], "ms": 8.69}
+{"id": "adv-dev-00604", "spans": [[0, 4, "TERM"], [5, 9, "TERM"]], "ms": 9.71}
+{"id": "adv-dev-00605", "spans": [[0, 4, "NAME"], [5, 9, "NAME"]], "ms": 9.38}
+{"id": "adv-dev-00606", "spans": [[18, 23, "NAME"], [24, 30, "NAME"], [31, 40, "NAME"]], "ms": 9.87}
+{"id": "adv-dev-00607", "spans": [[18, 23, "NAME"], [24, 30, "TERM"], [31, 40, "TERM"]], "ms": 10.85}
+{"id": "adv-dev-00608", "spans": [[18, 23, "NAME"], [24, 30, "NAME"], [31, 40, "NAME"]], "ms": 16.97}
+{"id": "adv-dev-00609", "spans": [[29, 33, "NAME"], [34, 38, "NAME"], [39, 48, "NAME"]], "ms": 15.9}
+{"id": "adv-dev-00610", "spans": [[29, 33, "TERM"], [34, 38, "TERM"], [39, 48, "TERM"], [49, 52, "TERM"]], "ms": 9.64}
+{"id": "adv-dev-00611", "spans": [[29, 33, "NAME"], [34, 38, "NAME"], [39, 48, "NAME"]], "ms": 5.79}
+{"id": "adv-dev-00612", "spans": [[22, 26, "NAME"], [27, 31, "NAME"], [32, 41, "NAME"]], "ms": 7.7}
+{"id": "adv-dev-00613", "spans": [[22, 26, "TERM"], [27, 31, "TERM"], [32, 41, "TERM"], [42, 45, "TERM"]], "ms": 10.14}
+{"id": "adv-dev-00614", "spans": [[22, 26, "NAME"], [27, 31, "NAME"], [32, 41, "NAME"]], "ms": 8.77}
+{"id": "adv-dev-00615", "spans": [[29, 35, "NAME"], [36, 42, "NAME"], [43, 50, "NAME"]], "ms": 11.57}
+{"id": "adv-dev-00616", "spans": [], "ms": 9.09}
+{"id": "adv-dev-00617", "spans": [[29, 35, "NAME"], [36, 42, "NAME"], [43, 50, "NAME"]], "ms": 9.81}
+{"id": "adv-dev-00618", "spans": [[29, 32, "NAME"], [33, 37, "NAME"], [38, 48, "NAME"]], "ms": 7.92}
+{"id": "adv-dev-00619", "spans": [[29, 32, "NAME"], [33, 37, "NAME"], [38, 48, "NAME"]], "ms": 6.61}
+{"id": "adv-dev-00620", "spans": [[29, 32, "NAME"], [33, 37, "NAME"], [38, 48, "NAME"]], "ms": 6.29}
+{"id": "adv-dev-00621", "spans": [[27, 31, "NAME"], [32, 37, "NAME"], [38, 40, "NAME"]], "ms": 8.09}
+{"id": "adv-dev-00622", "spans": [[27, 31, "NAME"], [32, 37, "NAME"], [38, 40, "TERM"]], "ms": 6.5}
+{"id": "adv-dev-00623", "spans": [[27, 31, "NAME"], [32, 37, "NAME"], [38, 40, "NAME"]], "ms": 7.2}
+{"id": "adv-dev-00624", "spans": [[0, 6, "NAME"], [7, 10, "NAME"], [11, 18, "NAME"]], "ms": 7.95}
+{"id": "adv-dev-00625", "spans": [[0, 6, "NAME"], [7, 10, "TERM"], [11, 18, "NAME"]], "ms": 13.02}
+{"id": "adv-dev-00626", "spans": [[0, 6, "NAME"], [7, 10, "NAME"], [11, 18, "NAME"]], "ms": 8.84}
+{"id": "adv-dev-00627", "spans": [[27, 32, "NAME"], [33, 39, "NAME"], [40, 44, "NAME"]], "ms": 8.31}
+{"id": "adv-dev-00628", "spans": [[27, 32, "NAME"], [33, 39, "NAME"], [40, 44, "NAME"]], "ms": 5.97}
+{"id": "adv-dev-00629", "spans": [[27, 32, "NAME"], [33, 39, "NAME"], [40, 44, "NAME"]], "ms": 7.08}
+{"id": "adv-dev-00630", "spans": [[14, 18, "NAME"], [19, 23, "NAME"]], "ms": 5.11}
+{"id": "adv-dev-00631", "spans": [[14, 18, "NAME"], [19, 23, "NAME"]], "ms": 7.64}
+{"id": "adv-dev-00632", "spans": [[4, 10, "NAME"], [14, 18, "NAME"], [19, 23, "NAME"], [35, 39, "NAME"], [40, 48, "NAME"]], "ms": 6.98}
+{"id": "adv-dev-00633", "spans": [[27, 31, "NAME"], [32, 36, "NAME"]], "ms": 9.59}
+{"id": "adv-dev-00634", "spans": [[27, 31, "NAME"], [32, 36, "NAME"]], "ms": 9.46}
+{"id": "adv-dev-00635", "spans": [[27, 31, "NAME"], [32, 36, "NAME"]], "ms": 7.83}
+{"id": "adv-dev-00636", "spans": [[15, 19, "NAME"], [20, 25, "NAME"], [29, 33, "NAME"], [34, 38, "NAME"]], "ms": 5.04}
+{"id": "adv-dev-00637", "spans": [[15, 19, "NAME"], [20, 25, "NAME"], [29, 33, "NAME"], [34, 38, "NAME"]], "ms": 6.21}
+{"id": "adv-dev-00638", "spans": [[15, 19, "NAME"], [20, 25, "NAME"], [29, 33, "NAME"]], "ms": 7.72}
+{"id": "adv-dev-00639", "spans": [[0, 8, "NAME"], [20, 24, "NAME"], [25, 29, "NAME"], [43, 46, "NAME"], [47, 51, "NAME"]], "ms": 9.54}
+{"id": "adv-dev-00640", "spans": [[0, 8, "NAME"], [20, 24, "NAME"], [25, 29, "NAME"], [43, 46, "NAME"], [47, 51, "NAME"]], "ms": 8.93}
+{"id": "adv-dev-00641", "spans": [[0, 8, "NAME"], [20, 24, "NAME"], [43, 46, "NAME"], [47, 51, "NAME"]], "ms": 5.75}
+{"id": "adv-dev-00642", "spans": [[14, 17, "NAME"], [18, 22, "NAME"]], "ms": 3.84}
+{"id": "adv-dev-00643", "spans": [[14, 17, "NAME"], [18, 22, "NAME"]], "ms": 4.47}
+{"id": "adv-dev-00644", "spans": [[4, 10, "NAME"], [14, 17, "NAME"], [18, 22, "NAME"], [23, 31, "NAME"], [34, 38, "NAME"], [39, 47, "NAME"]], "ms": 7.49}
+{"id": "adv-dev-00645", "spans": [[0, 8, "NAME"], [20, 24, "NAME"], [25, 29, "NAME"], [43, 49, "NAME"], [50, 56, "NAME"]], "ms": 11.61}
+{"id": "adv-dev-00646", "spans": [[0, 8, "NAME"], [20, 24, "NAME"], [25, 29, "NAME"], [43, 49, "NAME"], [50, 56, "NAME"]], "ms": 5.15}
+{"id": "adv-dev-00647", "spans": [[0, 8, "NAME"], [20, 24, "NAME"], [25, 29, "NAME"], [43, 49, "NAME"], [50, 56, "NAME"]], "ms": 6.1}
+{"id": "adv-dev-00648", "spans": [[27, 32, "NAME"], [33, 37, "NAME"]], "ms": 8.05}
+{"id": "adv-dev-00649", "spans": [[27, 32, "NAME"], [33, 37, "NAME"]], "ms": 6.14}
+{"id": "adv-dev-00650", "spans": [[27, 32, "NAME"], [33, 37, "NAME"]], "ms": 6.75}
+{"id": "adv-dev-00651", "spans": [[15, 19, "NAME"], [20, 24, "NAME"], [28, 32, "NAME"], [33, 39, "NAME"]], "ms": 7.25}
+{"id": "adv-dev-00652", "spans": [[15, 19, "TERM"], [20, 24, "NAME"], [28, 32, "NAME"], [33, 39, "NAME"]], "ms": 7.56}
+{"id": "adv-dev-00653", "spans": [[15, 19, "NAME"], [20, 24, "NAME"], [28, 32, "NAME"], [33, 39, "NAME"]], "ms": 6.67}
+{"id": "adv-dev-00654", "spans": [[15, 19, "NAME"], [20, 24, "NAME"], [28, 32, "NAME"], [33, 38, "NAME"]], "ms": 7.45}
+{"id": "adv-dev-00655", "spans": [[15, 19, "NAME"], [20, 24, "NAME"], [28, 32, "NAME"], [33, 38, "NAME"]], "ms": 7.77}
+{"id": "adv-dev-00656", "spans": [[15, 19, "NAME"], [20, 24, "NAME"], [28, 32, "NAME"], [33, 38, "NAME"]], "ms": 6.38}
+{"id": "adv-dev-00657", "spans": [[27, 33, "NAME"], [34, 40, "NAME"]], "ms": 5.95}
+{"id": "adv-dev-00658", "spans": [[27, 33, "NAME"], [34, 40, "NAME"]], "ms": 7.02}
+{"id": "adv-dev-00659", "spans": [[27, 33, "NAME"], [34, 40, "NAME"]], "ms": 9.13}
+{"id": "adv-dev-00660", "spans": [[14, 18, "NAME"], [19, 23, "NAME"]], "ms": 7.39}
+{"id": "adv-dev-00661", "spans": [[14, 18, "NAME"], [19, 23, "NAME"]], "ms": 5.97}
+{"id": "adv-dev-00662", "spans": [[4, 10, "NAME"], [14, 18, "NAME"], [19, 23, "NAME"], [35, 39, "NAME"], [40, 48, "NAME"]], "ms": 7.86}
+{"id": "adv-dev-00663", "spans": [[14, 20, "NAME"], [21, 26, "NAME"]], "ms": 5.11}
+{"id": "adv-dev-00664", "spans": [[14, 20, "NAME"], [21, 26, "NAME"]], "ms": 8.08}
+{"id": "adv-dev-00665", "spans": [[4, 10, "NAME"], [14, 20, "NAME"], [21, 26, "NAME"], [27, 35, "NAME"], [38, 42, "NAME"], [43, 51, "NAME"]], "ms": 5.79}
+{"id": "adv-dev-00666", "spans": [[27, 31, "NAME"], [32, 36, "NAME"]], "ms": 6.27}
+{"id": "adv-dev-00667", "spans": [[27, 31, "NAME"], [32, 36, "NAME"]], "ms": 8.9}
+{"id": "adv-dev-00668", "spans": [[27, 31, "NAME"]], "ms": 6.55}
+{"id": "adv-dev-00669", "spans": [[15, 20, "NAME"], [21, 25, "NAME"], [29, 33, "NAME"], [34, 38, "NAME"]], "ms": 9.44}
+{"id": "adv-dev-00670", "spans": [[15, 20, "NAME"], [21, 25, "NAME"], [29, 33, "NAME"], [34, 38, "NAME"]], "ms": 6.68}
+{"id": "adv-dev-00671", "spans": [[15, 20, "NAME"], [21, 25, "NAME"], [29, 33, "NAME"]], "ms": 8.9}
+{"id": "adv-dev-00672", "spans": [[14, 18, "NAME"], [19, 25, "NAME"]], "ms": 7.11}
+{"id": "adv-dev-00673", "spans": [[14, 18, "NAME"], [19, 25, "NAME"]], "ms": 8.85}
+{"id": "adv-dev-00674", "spans": [[4, 10, "NAME"], [14, 18, "NAME"], [19, 25, "NAME"], [37, 41, "NAME"], [42, 50, "NAME"]], "ms": 6.85}
+{"id": "adv-dev-00675", "spans": [[14, 17, "NAME"], [18, 22, "NAME"]], "ms": 7.54}
+{"id": "adv-dev-00676", "spans": [[14, 17, "NAME"], [18, 22, "NAME"]], "ms": 6.24}
+{"id": "adv-dev-00677", "spans": [[4, 10, "NAME"], [14, 17, "NAME"], [18, 22, "NAME"], [23, 31, "NAME"], [34, 38, "NAME"], [39, 47, "NAME"]], "ms": 11.77}
+{"id": "adv-dev-00678", "spans": [[0, 8, "NAME"], [20, 26, "NAME"], [27, 32, "NAME"], [46, 49, "NAME"], [50, 54, "NAME"]], "ms": 7.02}
+{"id": "adv-dev-00679", "spans": [[0, 8, "NAME"], [20, 26, "NAME"], [27, 32, "NAME"], [46, 49, "NAME"], [50, 54, "NAME"]], "ms": 6.84}
+{"id": "adv-dev-00680", "spans": [[0, 8, "NAME"], [15, 19, "NAME"], [20, 26, "NAME"], [27, 32, "NAME"], [46, 49, "NAME"], [50, 54, "NAME"]], "ms": 6.35}
+{"id": "adv-dev-00681", "spans": [[14, 20, "NAME"], [21, 26, "NAME"]], "ms": 7.61}
+{"id": "adv-dev-00682", "spans": [[14, 20, "NAME"], [21, 26, "NAME"]], "ms": 10.54}
+{"id": "adv-dev-00683", "spans": [[4, 10, "NAME"], [14, 20, "NAME"], [21, 26, "NAME"], [27, 35, "NAME"], [38, 42, "NAME"], [43, 51, "NAME"]], "ms": 7.72}
+{"id": "adv-dev-00684", "spans": [[14, 18, "NAME"], [19, 23, "NAME"]], "ms": 5.73}
+{"id": "adv-dev-00685", "spans": [[14, 18, "TERM"], [19, 23, "NAME"]], "ms": 6.88}
+{"id": "adv-dev-00686", "spans": [[4, 10, "NAME"], [14, 18, "NAME"], [19, 23, "NAME"], [24, 32, "NAME"], [35, 39, "NAME"], [40, 48, "NAME"]], "ms": 8.77}
+{"id": "adv-dev-00687", "spans": [[14, 17, "NAME"], [18, 22, "NAME"]], "ms": 5.87}
+{"id": "adv-dev-00688", "spans": [[14, 17, "NAME"], [18, 22, "NAME"]], "ms": 7.15}
+{"id": "adv-dev-00689", "spans": [[4, 10, "NAME"], [14, 17, "NAME"], [18, 22, "NAME"], [23, 31, "NAME"], [34, 38, "NAME"], [39, 47, "NAME"]], "ms": 7.62}
+{"id": "adv-dev-00690", "spans": [[20, 31, "NAME"], [45, 54, "NAME"]], "ms": 9.06}
+{"id": "adv-dev-00691", "spans": [[20, 31, "TERM"], [45, 54, "TERM"]], "ms": 6.03}
+{"id": "adv-dev-00692", "spans": [[15, 19, "NAME"], [20, 31, "NAME"], [45, 54, "NAME"]], "ms": 5.96}
+{"id": "adv-dev-00693", "spans": [[27, 36, "NAME"]], "ms": 7.62}
+{"id": "adv-dev-00694", "spans": [[27, 36, "TERM"]], "ms": 5.88}
+{"id": "adv-dev-00695", "spans": [[27, 36, "NAME"]], "ms": 5.48}
+{"id": "adv-dev-00696", "spans": [[14, 23, "NAME"]], "ms": 6.88}
+{"id": "adv-dev-00697", "spans": [[14, 23, "TERM"]], "ms": 10.21}
+{"id": "adv-dev-00698", "spans": [[4, 10, "NAME"], [14, 23, "NAME"], [24, 32, "NAME"], [35, 39, "NAME"], [40, 48, "NAME"]], "ms": 11.46}
+{"id": "adv-dev-00699", "spans": [[0, 8, "NAME"], [20, 28, "NAME"], [42, 51, "NAME"]], "ms": 9.38}
+{"id": "adv-dev-00700", "spans": [[0, 8, "NAME"], [20, 28, "TERM"], [42, 51, "TERM"]], "ms": 5.6}
+{"id": "adv-dev-00701", "spans": [[0, 8, "NAME"], [15, 19, "NAME"], [20, 28, "NAME"], [42, 51, "NAME"]], "ms": 5.06}
+{"id": "adv-dev-00702", "spans": [[15, 24, "NAME"], [28, 37, "NAME"]], "ms": 7.18}
+{"id": "adv-dev-00703", "spans": [[15, 24, "TERM"], [28, 37, "TERM"]], "ms": 6.61}
+{"id": "adv-dev-00704", "spans": [[15, 24, "NAME"], [28, 37, "NAME"]], "ms": 6.31}
+{"id": "adv-dev-00705", "spans": [[15, 22, "NAME"], [26, 34, "NAME"]], "ms": 5.91}
+{"id": "adv-dev-00706", "spans": [[15, 22, "TERM"], [26, 34, "TERM"]], "ms": 6.02}
+{"id": "adv-dev-00707", "spans": [[15, 22, "NAME"], [26, 34, "NAME"]], "ms": 6.71}
+{"id": "adv-dev-00708", "spans": [[27, 38, "NAME"]], "ms": 5.94}
+{"id": "adv-dev-00709", "spans": [[27, 38, "TERM"]], "ms": 5.69}
+{"id": "adv-dev-00710", "spans": [[27, 38, "NAME"]], "ms": 6.82}
+{"id": "adv-dev-00711", "spans": [[14, 21, "NAME"]], "ms": 8.74}
+{"id": "adv-dev-00712", "spans": [[14, 21, "TERM"]], "ms": 5.38}
+{"id": "adv-dev-00713", "spans": [[4, 10, "NAME"], [14, 21, "NAME"], [22, 30, "NAME"], [33, 37, "NAME"], [38, 46, "NAME"]], "ms": 6.69}
+{"id": "adv-dev-00714", "spans": [[27, 37, "NAME"]], "ms": 10.06}
+{"id": "adv-dev-00715", "spans": [[27, 37, "TERM"]], "ms": 8.36}
+{"id": "adv-dev-00716", "spans": [[27, 37, "NAME"]], "ms": 12.0}
+{"id": "adv-dev-00717", "spans": [[27, 38, "NAME"]], "ms": 6.31}
+{"id": "adv-dev-00718", "spans": [[27, 38, "TERM"]], "ms": 10.52}
+{"id": "adv-dev-00719", "spans": [[27, 38, "NAME"]], "ms": 7.47}
+{"id": "adv-dev-00720", "spans": [[27, 34, "NAME"]], "ms": 6.97}
+{"id": "adv-dev-00721", "spans": [[27, 34, "TERM"]], "ms": 8.43}
+{"id": "adv-dev-00722", "spans": [[27, 34, "NAME"]], "ms": 10.13}
+{"id": "adv-dev-00723", "spans": [[14, 21, "NAME"]], "ms": 6.31}
+{"id": "adv-dev-00724", "spans": [[14, 21, "TERM"]], "ms": 10.4}
+{"id": "adv-dev-00725", "spans": [[4, 10, "NAME"], [14, 21, "NAME"], [22, 30, "NAME"], [33, 37, "NAME"], [38, 46, "NAME"]], "ms": 7.7}
+{"id": "adv-dev-00726", "spans": [[0, 8, "NAME"], [20, 27, "NAME"], [41, 52, "NAME"]], "ms": 8.26}
+{"id": "adv-dev-00727", "spans": [[0, 8, "NAME"], [20, 27, "TERM"], [41, 52, "TERM"]], "ms": 7.77}
+{"id": "adv-dev-00728", "spans": [[0, 8, "NAME"], [15, 19, "NAME"], [20, 27, "NAME"], [41, 52, "NAME"]], "ms": 7.27}
+{"id": "adv-dev-00729", "spans": [[14, 22, "NAME"]], "ms": 6.18}
+{"id": "adv-dev-00730", "spans": [[14, 22, "TERM"]], "ms": 4.59}
+{"id": "adv-dev-00731", "spans": [[4, 10, "NAME"], [14, 22, "NAME"], [23, 31, "NAME"], [34, 38, "NAME"], [39, 47, "NAME"]], "ms": 4.97}
+{"id": "adv-dev-00732", "spans": [[27, 38, "NAME"]], "ms": 6.62}
+{"id": "adv-dev-00733", "spans": [[27, 38, "TERM"]], "ms": 6.7}
+{"id": "adv-dev-00734", "spans": [[27, 38, "NAME"]], "ms": 7.66}
+{"id": "adv-dev-00735", "spans": [[15, 23, "NAME"], [27, 33, "NAME"]], "ms": 5.1}
+{"id": "adv-dev-00736", "spans": [[15, 23, "TERM"], [27, 33, "TERM"]], "ms": 7.53}
+{"id": "adv-dev-00737", "spans": [[15, 23, "NAME"], [27, 33, "NAME"]], "ms": 7.3}
+{"id": "adv-dev-00738", "spans": [[0, 8, "NAME"], [20, 27, "NAME"], [41, 51, "NAME"]], "ms": 9.99}
+{"id": "adv-dev-00739", "spans": [[0, 8, "NAME"], [20, 27, "TERM"], [41, 51, "TERM"]], "ms": 10.31}
+{"id": "adv-dev-00740", "spans": [[0, 8, "NAME"], [15, 19, "NAME"], [20, 27, "NAME"], [41, 51, "NAME"]], "ms": 7.81}
+{"id": "adv-dev-00741", "spans": [[27, 37, "NAME"]], "ms": 9.73}
+{"id": "adv-dev-00742", "spans": [[27, 37, "TERM"]], "ms": 25.95}
+{"id": "adv-dev-00743", "spans": [[27, 37, "NAME"]], "ms": 11.89}
+{"id": "adv-dev-00744", "spans": [[0, 8, "NAME"], [20, 25, "NAME"], [39, 48, "NAME"]], "ms": 8.66}
+{"id": "adv-dev-00745", "spans": [[0, 8, "NAME"], [20, 25, "TERM"], [39, 48, "TERM"]], "ms": 8.71}
+{"id": "adv-dev-00746", "spans": [[0, 8, "NAME"], [15, 19, "NAME"], [20, 25, "NAME"], [39, 48, "NAME"]], "ms": 5.74}
+{"id": "adv-dev-00747", "spans": [[27, 36, "NAME"]], "ms": 5.97}
+{"id": "adv-dev-00748", "spans": [[27, 36, "TERM"]], "ms": 9.42}
+{"id": "adv-dev-00749", "spans": [[27, 36, "NAME"]], "ms": 6.47}
+{"id": "adv-dev-00750", "spans": [[10, 26, "CARD"]], "ms": 14.01}
+{"id": "adv-dev-00751", "spans": [[30, 46, "CARD"]], "ms": 9.95}
+{"id": "adv-dev-00752", "spans": [[14, 31, "CARD"]], "ms": 7.07}
+{"id": "adv-dev-00753", "spans": [[14, 31, "CARD"]], "ms": 8.22}
+{"id": "adv-dev-00754", "spans": [[14, 30, "CARD"]], "ms": 9.36}
+{"id": "adv-dev-00755", "spans": [[32, 51, "CARD"]], "ms": 9.12}
+{"id": "adv-dev-00756", "spans": [[10, 29, "CARD"]], "ms": 13.62}
+{"id": "adv-dev-00757", "spans": [[30, 49, "CARD"]], "ms": 12.62}
+{"id": "adv-dev-00758", "spans": [[14, 42, "ID"]], "ms": 13.11}
+{"id": "adv-dev-00759", "spans": [[25, 52, "ID"]], "ms": 1.45}
+{"id": "adv-dev-00760", "spans": [[14, 43, "ID"]], "ms": 9.22}
+{"id": "adv-dev-00761", "spans": [[25, 59, "ID"]], "ms": 0.47}
+{"id": "adv-dev-00762", "spans": [[14, 43, "ID"]], "ms": 10.57}
+{"id": "adv-dev-00763", "spans": [[6, 35, "ID"]], "ms": 3.06}
+{"id": "adv-dev-00764", "spans": [[10, 26, "ID"]], "ms": 9.85}
+{"id": "adv-dev-00765", "spans": [[14, 38, "ID"]], "ms": 12.6}
+{"id": "adv-dev-00766", "spans": [[31, 42, "ID"]], "ms": 12.9}
+{"id": "adv-dev-00767", "spans": [[31, 39, "ID"]], "ms": 8.75}
+{"id": "adv-dev-00768", "spans": [[12, 20, "ID"]], "ms": 0.17}
+{"id": "adv-dev-00769", "spans": [[29, 40, "ID"]], "ms": 13.37}
+{"id": "adv-dev-00770", "spans": [[31, 42, "ID"]], "ms": 11.0}
+{"id": "adv-dev-00771", "spans": [[10, 21, "ID"]], "ms": 15.56}
+{"id": "adv-dev-00772", "spans": [[12, 20, "ID"]], "ms": 0.41}
+{"id": "adv-dev-00773", "spans": [[14, 25, "ID"]], "ms": 9.21}
+{"id": "adv-dev-00774", "spans": [[10, 19, "ID"]], "ms": 7.07}
+{"id": "adv-dev-00775", "spans": [[16, 25, "ID"]], "ms": 0.17}
+{"id": "adv-dev-00776", "spans": [[33, 42, "ID"]], "ms": 10.08}
+{"id": "adv-dev-00777", "spans": [[10, 19, "ID"]], "ms": 21.5}
+{"id": "adv-dev-00778", "spans": [[35, 44, "ID"]], "ms": 7.48}
+{"id": "adv-dev-00779", "spans": [[16, 25, "ID"]], "ms": 0.19}
+{"id": "adv-dev-00780", "spans": [[16, 25, "ID"]], "ms": 0.12}
+{"id": "adv-dev-00781", "spans": [[16, 25, "ID"]], "ms": 0.11}
+{"id": "adv-dev-00782", "spans": [[11, 19, "ID"]], "ms": 0.11}
+{"id": "adv-dev-00783", "spans": [[30, 38, "ID"]], "ms": 6.09}
+{"id": "adv-dev-00784", "spans": [[14, 22, "DATE"]], "ms": 4.44}
+{"id": "adv-dev-00785", "spans": [[11, 19, "ID"]], "ms": 0.15}
+{"id": "adv-dev-00786", "spans": [[14, 22, "DATE"]], "ms": 5.91}
+{"id": "adv-dev-00787", "spans": [[30, 38, "ID"]], "ms": 7.3}
+{"id": "adv-dev-00788", "spans": [[10, 18, "ID"]], "ms": 8.94}
+{"id": "adv-dev-00789", "spans": [[10, 18, "ID"]], "ms": 10.92}
+{"id": "adv-dev-00790", "spans": [[16, 26, "ID"]], "ms": 0.19}
+{"id": "adv-dev-00791", "spans": [[14, 26, "ID"]], "ms": 9.86}
+{"id": "adv-dev-00792", "spans": [[35, 50, "ID"]], "ms": 11.34}
+{"id": "adv-dev-00793", "spans": [[14, 26, "ID"]], "ms": 10.27}
+{"id": "adv-dev-00794", "spans": [[14, 25, "ID"]], "ms": 8.61}
+{"id": "adv-dev-00795", "spans": [[10, 20, "ID"]], "ms": 12.24}
+{"id": "adv-dev-00796", "spans": [[35, 51, "ID"]], "ms": 9.24}
+{"id": "adv-dev-00797", "spans": [[33, 47, "ID"]], "ms": 11.48}
+{"id": "adv-dev-00798", "spans": [[10, 21, "ID"]], "ms": 12.76}
+{"id": "adv-dev-00799", "spans": [[23, 34, "ID"]], "ms": 13.52}
+{"id": "adv-dev-00800", "spans": [[23, 34, "ID"]], "ms": 17.21}
+{"id": "adv-dev-00801", "spans": [[25, 36, "ID"]], "ms": 8.53}
+{"id": "adv-dev-00802", "spans": [[23, 34, "ID"]], "ms": 16.54}
+{"id": "adv-dev-00803", "spans": [[6, 17, "ID"]], "ms": 0.53}
+{"id": "adv-dev-00804", "spans": [[25, 36, "ID"]], "ms": 9.36}
+{"id": "adv-dev-00805", "spans": [[23, 34, "ID"]], "ms": 10.48}
+{"id": "adv-dev-00806", "spans": [[27, 42, "ID"]], "ms": 10.1}
+{"id": "adv-dev-00807", "spans": [[14, 27, "ID"]], "ms": 7.15}
+{"id": "adv-dev-00808", "spans": [[14, 29, "ID"]], "ms": 6.72}
+{"id": "adv-dev-00809", "spans": [[14, 30, "ID"]], "ms": 13.16}
+{"id": "adv-dev-00810", "spans": [[8, 21, "ID"]], "ms": 0.18}
+{"id": "adv-dev-00811", "spans": [[10, 26, "ID"]], "ms": 19.44}
+{"id": "adv-dev-00812", "spans": [[14, 30, "ID"]], "ms": 22.05}
+{"id": "adv-dev-00813", "spans": [[27, 42, "ID"]], "ms": 13.51}
+{"id": "adv-dev-00814", "spans": [[24, 35, "ID"]], "ms": 0.22}
+{"id": "adv-dev-00815", "spans": [[14, 25, "ID"]], "ms": 14.4}
+{"id": "adv-dev-00816", "spans": [[43, 54, "ID"]], "ms": 30.02}
+{"id": "adv-dev-00817", "spans": [[43, 54, "ID"]], "ms": 16.32}
+{"id": "adv-dev-00818", "spans": [[43, 54, "ID"]], "ms": 13.16}
+{"id": "adv-dev-00819", "spans": [[24, 35, "ID"]], "ms": 0.22}
+{"id": "adv-dev-00820", "spans": [[41, 52, "ID"]], "ms": 8.94}
+{"id": "adv-dev-00821", "spans": [[43, 54, "ID"]], "ms": 9.31}
+{"id": "adv-dev-00822", "spans": [[10, 21, "ID"]], "ms": 11.37}
+{"id": "adv-dev-00823", "spans": [[23, 34, "ID"]], "ms": 15.98}
+{"id": "adv-dev-00824", "spans": [[25, 36, "ID"]], "ms": 11.42}
+{"id": "adv-dev-00825", "spans": [[14, 25, "ID"]], "ms": 9.18}
+{"id": "adv-dev-00826", "spans": [[23, 34, "ID"]], "ms": 10.03}
+{"id": "adv-dev-00827", "spans": [[25, 36, "ID"]], "ms": 11.64}
+{"id": "adv-dev-00828", "spans": [[6, 17, "ID"]], "ms": 0.39}
+{"id": "adv-dev-00829", "spans": [[14, 25, "ID"]], "ms": 8.15}
+{"id": "adv-dev-00830", "spans": [[24, 34, "ID"]], "ms": 8.31}
+{"id": "adv-dev-00831", "spans": [[22, 32, "ID"]], "ms": 11.15}
+{"id": "adv-dev-00832", "spans": [[14, 24, "ID"]], "ms": 8.17}
+{"id": "adv-dev-00833", "spans": [[14, 24, "ID"]], "ms": 9.38}
+{"id": "adv-dev-00834", "spans": [[14, 24, "ID"]], "ms": 6.19}
+{"id": "adv-dev-00835", "spans": [[5, 15, "ID"]], "ms": 0.16}
+{"id": "adv-dev-00836", "spans": [[24, 34, "ID"]], "ms": 9.84}
+{"id": "adv-dev-00837", "spans": [[24, 34, "ID"]], "ms": 8.32}
+{"id": "adv-dev-00838", "spans": [[15, 23, "NAME"], [24, 33, "NAME"], [44, 53, "ID"]], "ms": 13.96}
+{"id": "adv-dev-00839", "spans": [[9, 18, "NAME"], [27, 36, "ID"]], "ms": 0.2}
+{"id": "adv-dev-00840", "spans": [[15, 23, "NAME"], [24, 33, "NAME"], [44, 53, "ID"]], "ms": 12.59}
+{"id": "adv-dev-00841", "spans": [[15, 23, "NAME"], [24, 33, "NAME"], [44, 53, "ID"]], "ms": 14.67}
+{"id": "adv-dev-00842", "spans": [[9, 18, "NAME"], [27, 36, "ID"]], "ms": 0.43}
+{"id": "adv-dev-00843", "spans": [[27, 36, "NAME"], [46, 59, "ID"]], "ms": 10.08}
+{"id": "adv-dev-00844", "spans": [[10, 19, "ID"], [27, 35, "NAME"], [36, 45, "NAME"]], "ms": 9.03}
+{"id": "adv-dev-00845", "spans": [[18, 26, "NAME"], [27, 36, "NAME"], [46, 59, "ID"]], "ms": 10.55}
+{"id": "adv-dev-00846", "spans": [[12, 22, "ID"]], "ms": 0.2}
+{"id": "adv-dev-00847", "spans": [[10, 20, "ID"]], "ms": 9.95}
+{"id": "adv-dev-00848", "spans": [[14, 26, "ID"]], "ms": 5.87}
+{"id": "adv-dev-00849", "spans": [[14, 24, "PHONE"]], "ms": 4.4}
+{"id": "adv-dev-00850", "spans": [[12, 24, "ID"]], "ms": 0.16}
+{"id": "adv-dev-00851", "spans": [[14, 24, "PHONE"]], "ms": 6.46}
+{"id": "adv-dev-00852", "spans": [[29, 39, "ID"]], "ms": 9.6}
+{"id": "adv-dev-00853", "spans": [[10, 20, "ID"]], "ms": 10.4}
+{"id": "adv-dev-00854", "spans": [[5, 16, "ID"]], "ms": 0.35}
+{"id": "adv-dev-00855", "spans": [[5, 16, "ID"]], "ms": 0.22}
+{"id": "adv-dev-00856", "spans": [[22, 33, "ID"]], "ms": 11.87}
+{"id": "adv-dev-00857", "spans": [[5, 16, "ID"]], "ms": 0.19}
+{"id": "adv-dev-00858", "spans": [[22, 33, "ID"]], "ms": 23.86}
+{"id": "adv-dev-00859", "spans": [[10, 21, "ID"]], "ms": 14.39}
+{"id": "adv-dev-00860", "spans": [[5, 16, "ID"]], "ms": 0.36}
+{"id": "adv-dev-00861", "spans": [[24, 35, "ID"]], "ms": 7.48}
+{"id": "adv-dev-00862", "spans": [[36, 47, "ID"]], "ms": 9.56}
+{"id": "adv-dev-00863", "spans": [[10, 19, "ID"]], "ms": 11.27}
+{"id": "adv-dev-00864", "spans": [[36, 45, "ID"]], "ms": 14.67}
+{"id": "adv-dev-00865", "spans": [[17, 26, "ID"]], "ms": 1.02}
+{"id": "adv-dev-00866", "spans": [[34, 45, "ID"]], "ms": 31.16}
+{"id": "adv-dev-00867", "spans": [[36, 47, "ID"]], "ms": 10.86}
+{"id": "adv-dev-00868", "spans": [[17, 26, "ID"]], "ms": 0.4}
+{"id": "adv-dev-00869", "spans": [[14, 23, "ID"]], "ms": 8.51}
+{"id": "adv-dev-00870", "spans": [[24, 38, "ID"]], "ms": 10.76}
+{"id": "adv-dev-00871", "spans": [[22, 36, "ID"]], "ms": 11.77}
+{"id": "adv-dev-00872", "spans": [[22, 36, "ID"]], "ms": 12.49}
+{"id": "adv-dev-00873", "spans": [[5, 19, "ID"]], "ms": 0.38}
+{"id": "adv-dev-00874", "spans": [[5, 19, "ID"]], "ms": 0.25}
+{"id": "adv-dev-00875", "spans": [[24, 38, "ID"]], "ms": 15.07}
+{"id": "adv-dev-00876", "spans": [[10, 24, "ID"]], "ms": 20.03}
+{"id": "adv-dev-00877", "spans": [[5, 19, "ID"]], "ms": 0.21}
+{"id": "adv-dev-00878", "spans": [[10, 22, "ID"], [30, 38, "NAME"]], "ms": 10.75}
+{"id": "adv-dev-00879", "spans": [[14, 26, "ID"]], "ms": 13.15}
+{"id": "adv-dev-00880", "spans": [[18, 26, "NAME"], [36, 48, "ID"]], "ms": 7.38}
+{"id": "adv-dev-00881", "spans": [[36, 48, "ID"]], "ms": 8.41}
+{"id": "adv-dev-00882", "spans": [[18, 26, "NAME"], [36, 48, "ID"]], "ms": 10.42}
+{"id": "adv-dev-00883", "spans": [[36, 48, "ID"]], "ms": 22.04}
+{"id": "adv-dev-00884", "spans": [[17, 29, "ID"]], "ms": 0.43}
+{"id": "adv-dev-00885", "spans": [[18, 26, "NAME"], [36, 48, "ID"]], "ms": 16.85}
+{"id": "adv-dev-00886", "spans": [[9, 21, "ID"]], "ms": 0.19}
+{"id": "adv-dev-00887", "spans": [[10, 24, "ID"]], "ms": 12.65}
+{"id": "adv-dev-00888", "spans": [[10, 24, "ID"]], "ms": 11.45}
+{"id": "adv-dev-00889", "spans": [[28, 42, "ID"]], "ms": 12.28}
+{"id": "adv-dev-00890", "spans": [[10, 24, "ID"]], "ms": 8.15}
+{"id": "adv-dev-00891", "spans": [[26, 38, "ID"]], "ms": 13.69}
+{"id": "adv-dev-00892", "spans": [[28, 40, "ID"]], "ms": 7.57}
+{"id": "adv-dev-00893", "spans": [[26, 40, "ID"]], "ms": 8.37}
+{"id": "adv-dev-00894", "spans": [[14, 24, "ID"]], "ms": 16.86}
+{"id": "adv-dev-00895", "spans": [[5, 15, "ID"]], "ms": 0.31}
+{"id": "adv-dev-00896", "spans": [[24, 34, "ID"]], "ms": 15.41}
+{"id": "adv-dev-00897", "spans": [[5, 15, "ID"]], "ms": 0.18}
+{"id": "adv-dev-00898", "spans": [[14, 24, "ID"]], "ms": 9.41}
+{"id": "adv-dev-00899", "spans": [[14, 24, "ID"]], "ms": 8.03}
+{"id": "adv-dev-00900", "spans": [[10, 20, "ID"]], "ms": 10.9}
+{"id": "adv-dev-00901", "spans": [[24, 34, "ID"]], "ms": 9.54}
+{"id": "adv-dev-00902", "spans": [[26, 41, "ID"]], "ms": 11.23}
+{"id": "adv-dev-00903", "spans": [[10, 25, "ID"]], "ms": 18.41}
+{"id": "adv-dev-00904", "spans": [[14, 29, "ID"]], "ms": 10.86}
+{"id": "adv-dev-00905", "spans": [[7, 22, "ID"]], "ms": 0.17}
+{"id": "adv-dev-00906", "spans": [[24, 39, "ID"]], "ms": 9.62}
+{"id": "adv-dev-00907", "spans": [[24, 39, "ID"]], "ms": 14.79}
+{"id": "adv-dev-00908", "spans": [[26, 41, "ID"]], "ms": 15.81}
+{"id": "adv-dev-00909", "spans": [[7, 22, "ID"]], "ms": 0.2}
+{"id": "adv-dev-00910", "spans": [[14, 28, "ID"]], "ms": 8.64}
+{"id": "adv-dev-00911", "spans": [[12, 23, "ID"]], "ms": 0.17}
+{"id": "adv-dev-00912", "spans": [[29, 41, "ID"]], "ms": 10.16}
+{"id": "adv-dev-00913", "spans": [[14, 27, "ID"]], "ms": 9.82}
+{"id": "adv-dev-00914", "spans": [[14, 28, "ID"]], "ms": 10.27}
+{"id": "adv-dev-00915", "spans": [[14, 26, "ID"]], "ms": 7.59}
+{"id": "adv-dev-00916", "spans": [[31, 43, "ID"]], "ms": 11.79}
+{"id": "adv-dev-00917", "spans": [[14, 25, "ID"]], "ms": 8.99}
+{"id": "adv-dev-00918", "spans": [[14, 25, "ID"]], "ms": 9.07}
+{"id": "adv-dev-00919", "spans": [[15, 21, "NAME"], [28, 39, "ID"]], "ms": 12.53}
+{"id": "adv-dev-00920", "spans": [[18, 24, "NAME"], [30, 41, "ID"]], "ms": 11.21}
+{"id": "adv-dev-00921", "spans": [[10, 21, "ID"], [29, 35, "NAME"]], "ms": 14.15}
+{"id": "adv-dev-00922", "spans": [[0, 6, "NAME"], [11, 22, "ID"]], "ms": 0.22}
+{"id": "adv-dev-00923", "spans": [[18, 24, "NAME"], [30, 41, "ID"]], "ms": 11.46}
+{"id": "adv-dev-00924", "spans": [[10, 21, "ID"], [29, 35, "NAME"]], "ms": 13.79}
+{"id": "adv-dev-00925", "spans": [[0, 6, "NAME"], [11, 22, "ID"]], "ms": 0.19}
+{"id": "adv-dev-00926", "spans": [[0, 6, "TERM"], [10, 18, "TERM"], [19, 26, "TERM"], [28, 49, "ID"]], "ms": 0.2}
+{"id": "adv-dev-00927", "spans": [[10, 25, "ID"], [33, 39, "TERM"], [40, 42, "NAME"], [43, 51, "TERM"], [52, 59, "TERM"]], "ms": 16.27}
+{"id": "adv-dev-00928", "spans": [[14, 29, "ID"]], "ms": 7.78}
+{"id": "adv-dev-00929", "spans": [[18, 24, "TERM"], [25, 27, "NAME"], [28, 36, "TERM"], [37, 44, "TERM"], [47, 62, "ID"]], "ms": 16.16}
+{"id": "adv-dev-00930", "spans": [[0, 6, "TERM"], [10, 18, "TERM"], [19, 26, "TERM"], [28, 49, "ID"]], "ms": 0.26}
+{"id": "adv-dev-00931", "spans": [[14, 35, "ID"]], "ms": 9.32}
+{"id": "adv-dev-00932", "spans": [[15, 21, "TERM"], [22, 24, "NAME"], [25, 33, "TERM"], [34, 41, "TERM"], [45, 60, "ID"]], "ms": 19.88}
+{"id": "adv-dev-00933", "spans": [[10, 31, "ID"], [39, 45, "TERM"], [46, 48, "NAME"], [49, 57, "TERM"], [58, 65, "TERM"]], "ms": 15.39}
+{"id": "adv-dev-00934", "spans": [[15, 18, "NAME"], [22, 31, "ID"]], "ms": 11.17}
+{"id": "adv-dev-00935", "spans": [[18, 21, "NAME"], [24, 33, "ID"]], "ms": 9.29}
+{"id": "adv-dev-00936", "spans": [[14, 23, "ID"]], "ms": 9.8}
+{"id": "adv-dev-00937", "spans": [[14, 23, "ID"]], "ms": 9.73}
+{"id": "adv-dev-00938", "spans": [[0, 3, "NAME"], [5, 14, "ID"]], "ms": 0.16}
+{"id": "adv-dev-00939", "spans": [[10, 19, "ID"], [27, 30, "NAME"]], "ms": 9.09}
+{"id": "adv-dev-00940", "spans": [[18, 21, "NAME"], [24, 33, "ID"]], "ms": 9.35}
+{"id": "adv-dev-00941", "spans": [[10, 19, "ID"], [27, 30, "NAME"]], "ms": 9.66}
+{"id": "adv-dev-00942", "spans": [[10, 19, "ID"], [27, 30, "NAME"]], "ms": 8.47}
+{"id": "adv-dev-00943", "spans": [[10, 19, "ID"], [27, 30, "NAME"]], "ms": 11.37}
+{"id": "adv-dev-00944", "spans": [[10, 19, "ID"], [27, 30, "NAME"]], "ms": 12.19}
+{"id": "adv-dev-00945", "spans": [[14, 23, "ID"]], "ms": 11.7}
+{"id": "adv-dev-00946", "spans": [[15, 18, "NAME"], [22, 31, "ID"]], "ms": 12.93}
+{"id": "adv-dev-00947", "spans": [[18, 21, "NAME"], [24, 33, "ID"]], "ms": 10.15}
+{"id": "adv-dev-00948", "spans": [[10, 19, "ID"], [27, 30, "NAME"]], "ms": 11.2}
+{"id": "adv-dev-00949", "spans": [[14, 23, "ID"]], "ms": 9.6}
+{"id": "adv-dev-00950", "spans": [[10, 26, "ID"], [34, 40, "TERM"], [41, 48, "TERM"]], "ms": 13.68}
+{"id": "adv-dev-00951", "spans": [[14, 30, "ID"]], "ms": 8.61}
+{"id": "adv-dev-00952", "spans": [[0, 6, "TERM"], [7, 14, "TERM"], [16, 32, "ID"]], "ms": 0.15}
+{"id": "adv-dev-00953", "spans": [[14, 30, "ID"]], "ms": 8.57}
+{"id": "adv-dev-00954", "spans": [[15, 21, "TERM"], [22, 29, "TERM"], [33, 49, "ID"]], "ms": 13.47}
+{"id": "adv-dev-00955", "spans": [[18, 24, "TERM"], [25, 32, "TERM"], [35, 51, "ID"]], "ms": 11.49}
+{"id": "adv-dev-00956", "spans": [[18, 24, "TERM"], [25, 32, "TERM"], [35, 51, "ID"]], "ms": 11.66}
+{"id": "adv-dev-00957", "spans": [[14, 30, "ID"]], "ms": 10.49}
+{"id": "adv-dev-00958", "spans": [[22, 36, "ID"]], "ms": 11.1}
+{"id": "adv-dev-00959", "spans": [[10, 24, "ID"]], "ms": 12.05}
+{"id": "adv-dev-00960", "spans": [[24, 35, "ID"]], "ms": 10.1}
+{"id": "adv-dev-00961", "spans": [[22, 36, "ID"]], "ms": 11.7}
+{"id": "adv-dev-00962", "spans": [[22, 36, "ID"]], "ms": 11.26}
+{"id": "adv-dev-00963", "spans": [[10, 21, "ID"]], "ms": 11.37}
+{"id": "adv-dev-00964", "spans": [[10, 24, "ID"]], "ms": 12.38}
+{"id": "adv-dev-00965", "spans": [[5, 19, "ID"]], "ms": 0.21}
+{"id": "adv-dev-00966", "spans": [[14, 32, "ID"]], "ms": 11.59}
+{"id": "adv-dev-00967", "spans": [[14, 32, "ID"]], "ms": 6.89}
+{"id": "adv-dev-00968", "spans": [[10, 28, "ID"]], "ms": 14.45}
+{"id": "adv-dev-00969", "spans": [[10, 28, "ID"]], "ms": 9.69}
+{"id": "adv-dev-00970", "spans": [[14, 32, "ID"]], "ms": 8.67}
+{"id": "adv-dev-00971", "spans": [[14, 32, "ID"]], "ms": 23.21}
+{"id": "adv-dev-00972", "spans": [[25, 43, "ID"]], "ms": 38.01}
+{"id": "adv-dev-00973", "spans": [[23, 41, "ID"]], "ms": 18.31}
+{"id": "adv-dev-00974", "spans": [[14, 23, "ID"]], "ms": 7.23}
+{"id": "adv-dev-00975", "spans": [[14, 23, "ID"]], "ms": 8.85}
+{"id": "adv-dev-00976", "spans": [[14, 23, "ID"]], "ms": 9.33}
+{"id": "adv-dev-00977", "spans": [[10, 19, "ID"]], "ms": 12.5}
+{"id": "adv-dev-00978", "spans": [[14, 23, "ID"]], "ms": 9.91}
+{"id": "adv-dev-00979", "spans": [[10, 19, "ID"]], "ms": 10.21}
+{"id": "adv-dev-00980", "spans": [[10, 19, "ID"]], "ms": 12.04}
+{"id": "adv-dev-00981", "spans": [[23, 32, "ID"]], "ms": 9.4}
+{"id": "adv-dev-00982", "spans": [[10, 19, "ID"]], "ms": 10.99}
+{"id": "adv-dev-00983", "spans": [[10, 19, "ID"]], "ms": 8.5}
+{"id": "adv-dev-00984", "spans": [[36, 45, "ID"]], "ms": 8.5}
+{"id": "adv-dev-00985", "spans": [[10, 19, "ID"]], "ms": 10.66}
+{"id": "adv-dev-00986", "spans": [[34, 43, "ID"]], "ms": 8.2}
+{"id": "adv-dev-00987", "spans": [[36, 44, "ID"]], "ms": 10.38}
+{"id": "adv-dev-00988", "spans": [[10, 19, "ID"]], "ms": 11.58}
+{"id": "adv-dev-00989", "spans": [[17, 26, "ID"]], "ms": 0.21}
+{"id": "adv-dev-00990", "spans": [[42, 55, "ID"]], "ms": 15.53}
+{"id": "adv-dev-00991", "spans": [[25, 41, "ID"]], "ms": 7.89}
+{"id": "adv-dev-00992", "spans": [[14, 22, "ID"]], "ms": 7.38}
+{"id": "adv-dev-00993", "spans": [[25, 33, "ID"]], "ms": 7.12}
+{"id": "adv-dev-00994", "spans": [[10, 26, "ID"]], "ms": 12.03}
+{"id": "adv-dev-00995", "spans": [[25, 38, "ID"]], "ms": 8.02}
+{"id": "adv-dev-00996", "spans": [[42, 50, "ID"]], "ms": 8.81}
+{"id": "adv-dev-00997", "spans": [[42, 50, "ID"]], "ms": 12.95}
+{"id": "adv-dev-00998", "spans": [[33, 48, "PHONE"]], "ms": 12.58}
+{"id": "adv-dev-00999", "spans": [[33, 48, "PHONE"]], "ms": 15.11}
+{"id": "adv-dev-01000", "spans": [[14, 29, "PHONE"]], "ms": 12.9}
+{"id": "adv-dev-01001", "spans": [[14, 31, "PHONE"]], "ms": 0.17}
+{"id": "adv-dev-01002", "spans": [[31, 41, "PHONE"]], "ms": 8.98}
+{"id": "adv-dev-01003", "spans": [[14, 30, "PHONE"]], "ms": 8.66}
+{"id": "adv-dev-01004", "spans": [[33, 50, "PHONE"]], "ms": 9.49}
+{"id": "adv-dev-01005", "spans": [[14, 31, "PHONE"]], "ms": 0.5}
+{"id": "adv-dev-01006", "spans": [[10, 37, "EMAIL"]], "ms": 12.17}
+{"id": "adv-dev-01007", "spans": [[10, 31, "EMAIL"]], "ms": 11.76}
+{"id": "adv-dev-01008", "spans": [[10, 36, "EMAIL"]], "ms": 12.87}
+{"id": "adv-dev-01009", "spans": [[14, 40, "EMAIL"]], "ms": 7.12}
+{"id": "adv-dev-01010", "spans": [[14, 40, "EMAIL"]], "ms": 11.49}
+{"id": "adv-dev-01011", "spans": [[7, 41, "EMAIL"]], "ms": 0.32}
+{"id": "adv-dev-01012", "spans": [[24, 50, "EMAIL"]], "ms": 9.3}
+{"id": "adv-dev-01013", "spans": [[24, 48, "EMAIL"]], "ms": 13.84}
+{"id": "adv-dev-01014", "spans": [[10, 24, "IP"]], "ms": 10.64}
+{"id": "adv-dev-01015", "spans": [[10, 22, "IP"]], "ms": 8.88}
+{"id": "adv-dev-01016", "spans": [[12, 24, "IP"]], "ms": 0.22}
+{"id": "adv-dev-01017", "spans": [[12, 24, "IP"]], "ms": 0.13}
+{"id": "adv-dev-01018", "spans": [[29, 41, "IP"]], "ms": 11.06}
+{"id": "adv-dev-01019", "spans": [[29, 42, "IP"]], "ms": 9.85}
+{"id": "adv-dev-01020", "spans": [[14, 26, "IP"]], "ms": 8.93}
+{"id": "adv-dev-01021", "spans": [[14, 26, "IP"]], "ms": 10.3}
+{"id": "adv-dev-01022", "spans": [[10, 49, "IP"]], "ms": 19.35}
+{"id": "adv-dev-01023", "spans": [[10, 49, "IP"]], "ms": 25.34}
+{"id": "adv-dev-01024", "spans": [[10, 47, "IP"]], "ms": 25.16}
+{"id": "adv-dev-01025", "spans": [[14, 53, "IP"]], "ms": 20.72}
+{"id": "adv-dev-01026", "spans": [[10, 34, "IP"]], "ms": 15.96}
+{"id": "adv-dev-01027", "spans": [[10, 34, "IP"]], "ms": 16.46}
+{"id": "adv-dev-01028", "spans": [[31, 70, "IP"]], "ms": 16.59}
+{"id": "adv-dev-01029", "spans": [[31, 55, "IP"]], "ms": 13.87}
+{"id": "adv-dev-01030", "spans": [[32, 49, "IP"]], "ms": 12.05}
+{"id": "adv-dev-01031", "spans": [[32, 49, "IP"]], "ms": 10.83}
+{"id": "adv-dev-01032", "spans": [[14, 31, "IP"]], "ms": 11.76}
+{"id": "adv-dev-01033", "spans": [[30, 47, "IP"]], "ms": 15.78}
+{"id": "adv-dev-01034", "spans": [[13, 30, "IP"]], "ms": 0.2}
+{"id": "adv-dev-01035", "spans": [[10, 27, "IP"]], "ms": 13.82}
+{"id": "adv-dev-01036", "spans": [[30, 47, "IP"]], "ms": 13.56}
+{"id": "adv-dev-01037", "spans": [[32, 49, "IP"]], "ms": 12.34}
+{"id": "adv-dev-01038", "spans": [[10, 52, "SECRET"]], "ms": 19.55}
+{"id": "adv-dev-01039", "spans": [[16, 58, "SECRET"]], "ms": 0.62}
+{"id": "adv-dev-01040", "spans": [[35, 69, "SECRET"]], "ms": 19.09}
+{"id": "adv-dev-01041", "spans": [[33, 75, "SECRET"]], "ms": 17.39}
+{"id": "adv-dev-01042", "spans": [[35, 77, "SECRET"]], "ms": 20.14}
+{"id": "adv-dev-01043", "spans": [[10, 44, "SECRET"]], "ms": 20.2}
+{"id": "adv-dev-01044", "spans": [[33, 67, "SECRET"]], "ms": 23.06}
+{"id": "adv-dev-01045", "spans": [[35, 69, "SECRET"]], "ms": 15.56}
+{"id": "adv-dev-01046", "spans": [[0, 8, "TERM"], [17, 59, "SECRET"]], "ms": 0.44}
+{"id": "adv-dev-01047", "spans": [[15, 23, "TERM"], [34, 76, "SECRET"]], "ms": 19.58}
+{"id": "adv-dev-01048", "spans": [[10, 52, "SECRET"], [60, 68, "TERM"]], "ms": 22.51}
+{"id": "adv-dev-01049", "spans": [[18, 26, "TERM"], [36, 78, "SECRET"]], "ms": 20.26}
+{"id": "adv-dev-01050", "spans": [[15, 23, "TERM"], [34, 76, "SECRET"]], "ms": 21.14}
+{"id": "adv-dev-01051", "spans": [[10, 52, "SECRET"], [60, 68, "TERM"]], "ms": 21.13}
+{"id": "adv-dev-01052", "spans": [[0, 8, "TERM"], [17, 59, "SECRET"]], "ms": 0.22}
+{"id": "adv-dev-01053", "spans": [[14, 56, "SECRET"]], "ms": 17.58}
+{"id": "adv-dev-01054", "spans": [[14, 53, "ADDR"]], "ms": 11.06}
+{"id": "adv-dev-01055", "spans": [[26, 55, "ADDR"]], "ms": 11.32}
+{"id": "adv-dev-01056", "spans": [[9, 47, "ADDR"]], "ms": 0.86}
+{"id": "adv-dev-01057", "spans": [[28, 69, "ADDR"]], "ms": 20.88}
+{"id": "adv-dev-01058", "spans": [[28, 67, "ADDR"]], "ms": 19.44}
+{"id": "adv-dev-01059", "spans": [[10, 52, "ADDR"]], "ms": 26.39}
+{"id": "adv-dev-01060", "spans": [[28, 55, "ADDR"]], "ms": 6.67}
+{"id": "adv-dev-01061", "spans": [[26, 65, "ADDR"]], "ms": 10.27}
+{"id": "adv-dev-01062", "spans": [[13, 20, "ADDR"]], "ms": 0.17}
+{"id": "adv-dev-01063", "spans": [[32, 40, "ADDR"]], "ms": 7.42}
+{"id": "adv-dev-01064", "spans": [[13, 21, "ADDR"]], "ms": 0.16}
+{"id": "adv-dev-01065", "spans": [[32, 39, "ADDR"]], "ms": 8.92}
+{"id": "adv-dev-01066", "spans": [[10, 17, "ADDR"]], "ms": 11.97}
+{"id": "adv-dev-01067", "spans": [[13, 20, "ADDR"]], "ms": 0.17}
+{"id": "adv-dev-01068", "spans": [[14, 21, "ADDR"]], "ms": 9.18}
+{"id": "adv-dev-01069", "spans": [[30, 38, "ADDR"]], "ms": 12.22}
+{"id": "adv-dev-01070", "spans": [[14, 24, "DATE"]], "ms": 7.46}
+{"id": "adv-dev-01071", "spans": [[14, 24, "DATE"]], "ms": 8.09}
+{"id": "adv-dev-01072", "spans": [[14, 24, "DATE"]], "ms": 6.65}
+{"id": "adv-dev-01073", "spans": [[34, 50, "DATE"]], "ms": 9.0}
+{"id": "adv-dev-01074", "spans": [[32, 42, "DATE"]], "ms": 12.2}
+{"id": "adv-dev-01075", "spans": [[34, 44, "DATE"]], "ms": 15.48}
+{"id": "adv-dev-01076", "spans": [[34, 44, "DATE"]], "ms": 9.16}
+{"id": "adv-dev-01077", "spans": [[10, 24, "DATE"]], "ms": 10.85}
+{"id": "adv-dev-01078", "spans": [[11, 40, "CARD"]], "ms": 0.54}
+{"id": "adv-dev-01079", "spans": [[13, 31, "CARD"]], "ms": 9.8}
+{"id": "adv-dev-01080", "spans": [[5, 20, "CARD"]], "ms": 0.55}
+{"id": "adv-dev-01081", "spans": [[12, 48, "EMAIL"]], "ms": 12.51}
+{"id": "adv-dev-01082", "spans": [[11, 47, "EMAIL"]], "ms": 10.58}
+{"id": "adv-dev-01083", "spans": [[15, 46, "EMAIL"]], "ms": 6.41}
+{"id": "adv-dev-01084", "spans": [[8, 34, "CODE"]], "ms": 0.2}
+{"id": "adv-dev-01085", "spans": [[11, 59, "PHONE"]], "ms": 8.54}
+{"id": "adv-dev-01086", "spans": [[0, 8, "TERM"], [16, 35, "PHONE"]], "ms": 0.39}
+{"id": "adv-dev-01087", "spans": [[12, 24, "PHONE"], [25, 27, "NAME"]], "ms": 9.14}
+{"id": "adv-dev-01088", "spans": [[7, 18, "ID"]], "ms": 0.21}
+{"id": "adv-dev-01089", "spans": [[4, 13, "ID"]], "ms": 0.13}
+{"id": "adv-dev-01090", "spans": [[0, 3, "NAME"], [4, 8, "NAME"], [9, 19, "ID"]], "ms": 10.2}
+{"id": "adv-dev-01091", "spans": [[0, 4, "NAME"], [5, 29, "ID"]], "ms": 14.74}
+{"id": "adv-dev-01092", "spans": [[8, 22, "ID"]], "ms": 0.21}
+{"id": "adv-dev-01093", "spans": [[11, 42, "CARD"]], "ms": 0.23}
+{"id": "adv-dev-01094", "spans": [[13, 32, "CARD"]], "ms": 13.16}
+{"id": "adv-dev-01095", "spans": [[5, 21, "CARD"]], "ms": 0.27}
+{"id": "adv-dev-01096", "spans": [[12, 49, "EMAIL"]], "ms": 10.98}
+{"id": "adv-dev-01097", "spans": [[11, 48, "EMAIL"]], "ms": 12.68}
+{"id": "adv-dev-01098", "spans": [[15, 47, "EMAIL"]], "ms": 15.34}
+{"id": "adv-dev-01099", "spans": [[8, 35, "CODE"]], "ms": 0.23}
+{"id": "adv-dev-01100", "spans": [[11, 62, "PHONE"]], "ms": 8.74}
+{"id": "adv-dev-01101", "spans": [[0, 8, "TERM"], [16, 35, "PHONE"]], "ms": 0.2}
+{"id": "adv-dev-01102", "spans": [[12, 24, "PHONE"], [25, 27, "NAME"]], "ms": 11.81}
+{"id": "adv-dev-01103", "spans": [[7, 18, "ID"]], "ms": 0.39}
+{"id": "adv-dev-01104", "spans": [[4, 13, "ID"]], "ms": 0.27}
+{"id": "adv-dev-01105", "spans": [[0, 3, "NAME"], [4, 8, "NAME"], [9, 19, "ID"]], "ms": 6.44}
+{"id": "adv-dev-01106", "spans": [[0, 4, "NAME"], [5, 27, "ID"]], "ms": 6.24}
+{"id": "adv-dev-01107", "spans": [[8, 22, "ID"]], "ms": 0.19}
+{"id": "adv-dev-01108", "spans": [[11, 42, "CARD"]], "ms": 0.21}
+{"id": "adv-dev-01109", "spans": [[13, 32, "CARD"]], "ms": 9.72}
+{"id": "adv-dev-01110", "spans": [[5, 21, "CARD"]], "ms": 0.38}
+{"id": "adv-dev-01111", "spans": [[0, 5, "NAME"], [6, 8, "NAME"], [12, 51, "EMAIL"]], "ms": 9.67}
+{"id": "adv-dev-01112", "spans": [[11, 50, "EMAIL"]], "ms": 11.03}
+{"id": "adv-dev-01113", "spans": [[15, 49, "EMAIL"]], "ms": 9.2}
+{"id": "adv-dev-01114", "spans": [[8, 37, "CODE"]], "ms": 0.21}
+{"id": "adv-dev-01115", "spans": [[11, 63, "PHONE"]], "ms": 9.16}
+{"id": "adv-dev-01116", "spans": [[0, 8, "TERM"], [16, 35, "PHONE"]], "ms": 0.39}
+{"id": "adv-dev-01117", "spans": [[12, 24, "PHONE"], [25, 27, "NAME"]], "ms": 7.46}
+{"id": "adv-dev-01118", "spans": [[7, 18, "ID"]], "ms": 0.18}
+{"id": "adv-dev-01119", "spans": [[4, 13, "ID"]], "ms": 0.13}
+{"id": "adv-dev-01120", "spans": [[0, 3, "NAME"], [4, 8, "NAME"], [9, 19, "ID"]], "ms": 7.26}
+{"id": "adv-dev-01121", "spans": [[0, 4, "NAME"], [5, 23, "ID"]], "ms": 8.71}
+{"id": "adv-dev-01122", "spans": [[8, 22, "ID"]], "ms": 0.19}
+{"id": "adv-dev-01123", "spans": [[11, 42, "CARD"]], "ms": 0.46}
+{"id": "adv-dev-01124", "spans": [[13, 32, "CARD"]], "ms": 10.77}
+{"id": "adv-dev-01125", "spans": [[5, 21, "CARD"]], "ms": 0.25}
+{"id": "adv-dev-01126", "spans": [[12, 47, "EMAIL"]], "ms": 8.38}
+{"id": "adv-dev-01127", "spans": [[11, 46, "EMAIL"]], "ms": 8.69}
+{"id": "adv-dev-01128", "spans": [[15, 45, "EMAIL"]], "ms": 8.48}
+{"id": "adv-dev-01129", "spans": [[8, 33, "CODE"]], "ms": 0.4}
+{"id": "adv-dev-01130", "spans": [[11, 60, "PHONE"]], "ms": 10.86}
+{"id": "adv-dev-01131", "spans": [[0, 8, "TERM"], [16, 35, "PHONE"]], "ms": 0.21}
+{"id": "adv-dev-01132", "spans": [[12, 24, "PHONE"]], "ms": 8.81}
+{"id": "adv-dev-01133", "spans": [[7, 18, "ID"]], "ms": 0.39}
+{"id": "adv-dev-01134", "spans": [[4, 13, "ID"]], "ms": 0.27}
+{"id": "adv-dev-01135", "spans": [[0, 3, "NAME"], [4, 8, "NAME"], [9, 19, "ID"]], "ms": 10.32}
+{"id": "adv-dev-01136", "spans": [[0, 4, "NAME"], [5, 27, "ID"]], "ms": 11.39}
+{"id": "adv-dev-01137", "spans": [[8, 22, "ID"]], "ms": 0.22}
+{"id": "adv-dev-01138", "spans": [[11, 42, "CARD"]], "ms": 0.23}
+{"id": "adv-dev-01139", "spans": [[13, 32, "CARD"]], "ms": 7.37}
+{"id": "adv-dev-01140", "spans": [[5, 21, "CARD"]], "ms": 0.21}
+{"id": "adv-dev-01141", "spans": [[12, 46, "EMAIL"]], "ms": 7.01}
+{"id": "adv-dev-01142", "spans": [[11, 45, "EMAIL"]], "ms": 10.4}
+{"id": "adv-dev-01143", "spans": [[15, 44, "EMAIL"]], "ms": 8.12}
+{"id": "adv-dev-01144", "spans": [[8, 32, "CODE"]], "ms": 0.2}
+{"id": "adv-dev-01145", "spans": [[11, 59, "PHONE"]], "ms": 8.58}
+{"id": "adv-dev-01146", "spans": [[0, 8, "TERM"], [16, 35, "PHONE"]], "ms": 0.43}
+{"id": "adv-dev-01147", "spans": [[12, 24, "PHONE"], [25, 27, "NAME"]], "ms": 7.52}
+{"id": "adv-dev-01148", "spans": [[7, 18, "ID"]], "ms": 0.21}
+{"id": "adv-dev-01149", "spans": [[4, 13, "ID"]], "ms": 0.14}
+{"id": "adv-dev-01150", "spans": [[9, 19, "ID"]], "ms": 6.66}
+{"id": "adv-dev-01151", "spans": [[0, 4, "NAME"], [5, 28, "ID"]], "ms": 11.5}
+{"id": "adv-dev-01152", "spans": [[8, 22, "ID"]], "ms": 0.18}
+{"id": "adv-dev-01153", "spans": [[11, 42, "CARD"]], "ms": 0.22}
+{"id": "adv-dev-01154", "spans": [[13, 32, "CARD"]], "ms": 8.25}
+{"id": "adv-dev-01155", "spans": [[5, 21, "CARD"]], "ms": 0.2}
+{"id": "adv-dev-01156", "spans": [[12, 50, "EMAIL"]], "ms": 5.32}
+{"id": "adv-dev-01157", "spans": [[11, 49, "EMAIL"]], "ms": 9.09}
+{"id": "adv-dev-01158", "spans": [[15, 48, "EMAIL"]], "ms": 19.57}
+{"id": "adv-dev-01159", "spans": [[8, 36, "CODE"]], "ms": 0.21}
+{"id": "adv-dev-01160", "spans": [[11, 63, "PHONE"]], "ms": 7.13}
+{"id": "adv-dev-01161", "spans": [[0, 8, "TERM"], [16, 35, "PHONE"]], "ms": 0.37}
+{"id": "adv-dev-01162", "spans": [[12, 24, "PHONE"]], "ms": 7.95}
+{"id": "adv-dev-01163", "spans": [[7, 18, "ID"]], "ms": 0.36}
+{"id": "adv-dev-01164", "spans": [[4, 13, "ID"]], "ms": 0.26}
+{"id": "adv-dev-01165", "spans": [[0, 3, "NAME"], [4, 8, "NAME"], [9, 19, "ID"]], "ms": 12.35}
+{"id": "adv-dev-01166", "spans": [[0, 4, "NAME"], [5, 23, "ID"]], "ms": 9.37}
+{"id": "adv-dev-01167", "spans": [[8, 22, "ID"]], "ms": 0.34}
+{"id": "adv-dev-01168", "spans": [[11, 42, "CARD"]], "ms": 0.44}
+{"id": "adv-dev-01169", "spans": [[13, 32, "CARD"]], "ms": 9.18}
+{"id": "adv-dev-01170", "spans": [[5, 21, "CARD"]], "ms": 0.21}
+{"id": "adv-dev-01171", "spans": [[12, 49, "EMAIL"]], "ms": 8.74}
+{"id": "adv-dev-01172", "spans": [[11, 48, "EMAIL"]], "ms": 11.02}
+{"id": "adv-dev-01173", "spans": [[15, 47, "EMAIL"]], "ms": 8.79}
+{"id": "adv-dev-01174", "spans": [[8, 35, "CODE"]], "ms": 0.2}
+{"id": "adv-dev-01175", "spans": [[11, 60, "PHONE"]], "ms": 7.42}
+{"id": "adv-dev-01176", "spans": [[0, 8, "TERM"], [16, 35, "PHONE"]], "ms": 0.17}
+{"id": "adv-dev-01177", "spans": [[12, 24, "PHONE"]], "ms": 8.92}
+{"id": "adv-dev-01178", "spans": [[7, 18, "ID"]], "ms": 0.36}
+{"id": "adv-dev-01179", "spans": [[4, 13, "ID"]], "ms": 0.29}
+{"id": "adv-dev-01180", "spans": [[0, 3, "NAME"], [4, 8, "NAME"], [9, 19, "ID"]], "ms": 9.59}
+{"id": "adv-dev-01181", "spans": [[0, 4, "NAME"], [5, 27, "ID"]], "ms": 9.15}
+{"id": "adv-dev-01182", "spans": [[8, 22, "ID"]], "ms": 0.46}
+{"id": "adv-dev-01183", "spans": [[11, 42, "CARD"]], "ms": 0.48}
+{"id": "adv-dev-01184", "spans": [[13, 32, "CARD"]], "ms": 10.15}
+{"id": "adv-dev-01185", "spans": [[5, 21, "CARD"]], "ms": 0.23}
+{"id": "adv-dev-01186", "spans": [[12, 47, "EMAIL"]], "ms": 16.49}
+{"id": "adv-dev-01187", "spans": [[11, 46, "EMAIL"]], "ms": 9.13}
+{"id": "adv-dev-01188", "spans": [[15, 45, "EMAIL"]], "ms": 7.55}
+{"id": "adv-dev-01189", "spans": [[8, 33, "CODE"]], "ms": 0.41}
+{"id": "adv-dev-01190", "spans": [[11, 61, "PHONE"]], "ms": 12.34}
+{"id": "adv-dev-01191", "spans": [[0, 8, "TERM"], [16, 35, "PHONE"]], "ms": 0.43}
+{"id": "adv-dev-01192", "spans": [[12, 24, "PHONE"]], "ms": 9.46}
+{"id": "adv-dev-01193", "spans": [[7, 18, "ID"]], "ms": 0.2}
+{"id": "adv-dev-01194", "spans": [[4, 13, "ID"]], "ms": 0.13}
+{"id": "adv-dev-01195", "spans": [[0, 3, "NAME"], [4, 8, "NAME"], [9, 19, "ID"]], "ms": 7.32}
+{"id": "adv-dev-01196", "spans": [[0, 4, "NAME"], [5, 27, "ID"]], "ms": 12.41}
+{"id": "adv-dev-01197", "spans": [[8, 22, "ID"]], "ms": 0.21}
+{"id": "adv-dev-01198", "spans": [[11, 38, "CARD"]], "ms": 0.22}
+{"id": "adv-dev-01199", "spans": [[13, 30, "CARD"]], "ms": 5.85}
+{"id": "adv-dev-01200", "spans": [[5, 19, "CARD"]], "ms": 0.21}
+{"id": "adv-dev-01201", "spans": [[12, 48, "EMAIL"]], "ms": 6.97}
+{"id": "adv-dev-01202", "spans": [[11, 47, "EMAIL"]], "ms": 8.25}
+{"id": "adv-dev-01203", "spans": [[15, 46, "EMAIL"]], "ms": 11.71}
+{"id": "adv-dev-01204", "spans": [[8, 34, "CODE"]], "ms": 0.19}
+{"id": "adv-dev-01205", "spans": [[11, 61, "PHONE"]], "ms": 7.79}
+{"id": "adv-dev-01206", "spans": [[0, 8, "TERM"], [16, 35, "PHONE"]], "ms": 0.17}
+{"id": "adv-dev-01207", "spans": [[12, 24, "PHONE"], [25, 27, "NAME"]], "ms": 9.35}
+{"id": "adv-dev-01208", "spans": [[7, 18, "ID"]], "ms": 0.17}
+{"id": "adv-dev-01209", "spans": [[4, 13, "ID"]], "ms": 0.12}
+{"id": "adv-dev-01210", "spans": [[0, 3, "NAME"], [4, 8, "NAME"], [9, 19, "ID"]], "ms": 7.81}
+{"id": "adv-dev-01211", "spans": [[0, 4, "NAME"], [5, 21, "ID"]], "ms": 9.46}
+{"id": "adv-dev-01212", "spans": [[8, 22, "ID"]], "ms": 0.33}
+{"id": "adv-dev-01213", "spans": [[11, 42, "CARD"]], "ms": 0.43}
+{"id": "adv-dev-01214", "spans": [[13, 32, "CARD"]], "ms": 10.87}
+{"id": "adv-dev-01215", "spans": [[5, 21, "CARD"]], "ms": 0.22}
+{"id": "adv-dev-01216", "spans": [[12, 47, "EMAIL"]], "ms": 6.79}
+{"id": "adv-dev-01217", "spans": [[11, 46, "EMAIL"]], "ms": 11.11}
+{"id": "adv-dev-01218", "spans": [[15, 45, "EMAIL"]], "ms": 8.17}
+{"id": "adv-dev-01219", "spans": [[8, 33, "CODE"]], "ms": 0.21}
+{"id": "adv-dev-01220", "spans": [[11, 61, "PHONE"]], "ms": 5.92}
+{"id": "adv-dev-01221", "spans": [[0, 8, "TERM"], [16, 35, "PHONE"]], "ms": 0.44}
+{"id": "adv-dev-01222", "spans": [[12, 24, "PHONE"]], "ms": 9.86}
+{"id": "adv-dev-01223", "spans": [[7, 18, "ID"]], "ms": 0.37}
+{"id": "adv-dev-01224", "spans": [[4, 13, "ID"]], "ms": 0.25}
+{"id": "adv-dev-01225", "spans": [[0, 3, "NAME"], [4, 8, "NAME"], [9, 19, "ID"]], "ms": 8.93}
+{"id": "adv-dev-01226", "spans": [[0, 4, "NAME"], [5, 27, "ID"]], "ms": 10.33}
+{"id": "adv-dev-01227", "spans": [[8, 22, "ID"]], "ms": 0.44}
+{"id": "adv-dev-01228", "spans": [[134, 235, "SECRET"], [276, 281, "CODE"]], "ms": 56.11}
+{"id": "adv-dev-01229", "spans": [[42, 55, "NAME"], [57, 158, "SECRET"], [160, 198, "URL"], [201, 203, "TERM"]], "ms": 78.06}
+{"id": "adv-dev-01230", "spans": [[69, 170, "SECRET"], [193, 196, "NUM"]], "ms": 40.67}
+{"id": "adv-dev-01231", "spans": [[69, 170, "SECRET"], [193, 196, "NUM"]], "ms": 56.07}
+{"id": "adv-dev-01232", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 198, "SECRET"], [210, 214, "NUM"], [220, 223, "NAME"], [289, 293, "NUM"]], "ms": 50.99}
+{"id": "adv-dev-01233", "spans": [[69, 170, "SECRET"], [193, 196, "NUM"]], "ms": 40.34}
+{"id": "adv-dev-01234", "spans": [[134, 154, "SECRET"], [195, 200, "CODE"]], "ms": 31.13}
+{"id": "adv-dev-01235", "spans": [[134, 154, "SECRET"], [195, 200, "CODE"]], "ms": 37.0}
+{"id": "adv-dev-01236", "spans": [[38, 58, "SECRET"], [72, 98, "URL"], [151, 154, "NAME"], [155, 158, "NAME"], [161, 168, "SECRET"]], "ms": 21.48}
+{"id": "adv-dev-01237", "spans": [[69, 89, "SECRET"], [112, 115, "NUM"]], "ms": 21.02}
+{"id": "adv-dev-01238", "spans": [[42, 55, "NAME"], [57, 77, "SECRET"], [79, 117, "URL"], [120, 122, "TERM"]], "ms": 22.33}
+{"id": "adv-dev-01239", "spans": [[42, 55, "NAME"], [57, 77, "SECRET"], [79, 117, "URL"], [120, 122, "TERM"]], "ms": 26.12}
+{"id": "adv-dev-01240", "spans": [[134, 174, "SECRET"], [215, 220, "CODE"]], "ms": 40.62}
+{"id": "adv-dev-01241", "spans": [[42, 46, "NAME"], [47, 51, "NUM"], [80, 120, "SECRET"], [139, 142, "NUM"]], "ms": 6.16}
+{"id": "adv-dev-01242", "spans": [[42, 55, "NAME"], [57, 97, "SECRET"], [99, 137, "URL"], [140, 142, "TERM"]], "ms": 28.8}
+{"id": "adv-dev-01243", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 137, "SECRET"], [149, 153, "NUM"], [228, 232, "NUM"]], "ms": 55.88}
+{"id": "adv-dev-01244", "spans": [[69, 109, "SECRET"], [132, 135, "NUM"]], "ms": 41.3}
+{"id": "adv-dev-01245", "spans": [[42, 46, "NAME"], [47, 51, "NUM"], [80, 120, "SECRET"], [139, 142, "NUM"]], "ms": 6.86}
+{"id": "adv-dev-01246", "spans": [[42, 55, "NAME"], [57, 87, "SECRET"], [88, 99, "NAME"], [100, 112, "CODE"], [113, 123, "NAME"], [124, 212, "SECRET"], [213, 227, "NAME"], [228, 244, "URL"], [246, 284, "URL"], [287, 289, "TERM"]], "ms": 81.2}
+{"id": "adv-dev-01247", "spans": [[134, 158, "NAME"], [165, 176, "NAME"], [177, 189, "CODE"], [190, 200, "NAME"], [201, 289, "SECRET"], [290, 304, "NAME"], [305, 321, "URL"], [362, 367, "CODE"]], "ms": 67.72}
+{"id": "adv-dev-01248", "spans": [[134, 158, "NAME"], [165, 176, "NAME"], [177, 189, "CODE"], [190, 200, "NAME"], [201, 289, "SECRET"], [290, 304, "NAME"], [305, 321, "URL"], [362, 367, "CODE"]], "ms": 74.91}
+{"id": "adv-dev-01249", "spans": [[42, 46, "NAME"], [47, 51, "NUM"], [80, 110, "SECRET"], [111, 122, "NAME"], [123, 135, "CODE"], [136, 146, "NAME"], [147, 235, "SECRET"], [236, 250, "NAME"], [251, 267, "URL"], [286, 289, "NUM"]], "ms": 6.21}
+{"id": "adv-dev-01250", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 121, "NAME"], [128, 139, "NAME"], [140, 152, "CODE"], [153, 163, "NAME"], [164, 252, "SECRET"], [253, 267, "NAME"], [268, 284, "URL"], [296, 300, "NUM"], [375, 379, "NUM"]], "ms": 84.04}
+{"id": "adv-dev-01251", "spans": [[42, 46, "NAME"], [47, 51, "NUM"], [80, 110, "SECRET"], [111, 122, "NAME"], [123, 135, "CODE"], [136, 146, "NAME"], [147, 235, "SECRET"], [236, 250, "NAME"], [251, 267, "URL"], [286, 289, "NUM"]], "ms": 7.05}
+{"id": "adv-dev-01252", "spans": [[42, 46, "NAME"], [47, 51, "NUM"], [80, 86, "SECRET"], [87, 127, "SECRET"], [146, 149, "NUM"]], "ms": 8.55}
+{"id": "adv-dev-01253", "spans": [[38, 44, "NAME"], [45, 85, "SECRET"], [99, 125, "URL"], [178, 181, "NAME"], [182, 185, "NAME"], [188, 195, "SECRET"]], "ms": 38.76}
+{"id": "adv-dev-01254", "spans": [[42, 46, "NAME"], [47, 51, "NUM"], [80, 86, "SECRET"], [87, 127, "SECRET"], [146, 149, "NUM"]], "ms": 7.86}
+{"id": "adv-dev-01255", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [104, 144, "SECRET"], [156, 160, "NUM"], [235, 239, "NUM"]], "ms": 51.53}
+{"id": "adv-dev-01256", "spans": [[42, 55, "NAME"], [64, 104, "SECRET"], [106, 144, "URL"], [147, 149, "TERM"]], "ms": 35.17}
+{"id": "adv-dev-01257", "spans": [[76, 116, "SECRET"], [139, 142, "NUM"]], "ms": 23.91}
+{"id": "adv-dev-01258", "spans": [[134, 227, "SECRET"], [268, 273, "CODE"]], "ms": 51.95}
+{"id": "adv-dev-01259", "spans": [[69, 162, "SECRET"], [185, 188, "NUM"]], "ms": 38.79}
+{"id": "adv-dev-01260", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 190, "SECRET"], [202, 206, "NUM"], [281, 285, "NUM"]], "ms": 51.95}
+{"id": "adv-dev-01261", "spans": [[38, 131, "SECRET"], [145, 171, "URL"], [224, 227, "NAME"], [228, 231, "NAME"], [234, 241, "SECRET"]], "ms": 22.66}
+{"id": "adv-dev-01262", "spans": [[42, 55, "NAME"], [57, 150, "SECRET"], [152, 190, "URL"], [193, 195, "TERM"]], "ms": 35.48}
+{"id": "adv-dev-01263", "spans": [[42, 46, "NAME"], [47, 51, "NUM"], [80, 173, "SECRET"], [192, 195, "NUM"]], "ms": 4.74}
+{"id": "adv-dev-01264", "spans": [[134, 174, "SECRET"], [215, 220, "CODE"]], "ms": 29.49}
+{"id": "adv-dev-01265", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 137, "SECRET"], [149, 153, "NUM"], [228, 232, "NUM"]], "ms": 36.91}
+{"id": "adv-dev-01266", "spans": [[38, 78, "SECRET"], [92, 118, "URL"], [171, 174, "NAME"], [175, 178, "NAME"], [181, 188, "SECRET"]], "ms": 26.71}
+{"id": "adv-dev-01267", "spans": [[38, 78, "SECRET"], [92, 118, "URL"], [171, 174, "NAME"], [175, 178, "NAME"], [181, 188, "SECRET"]], "ms": 23.63}
+{"id": "adv-dev-01268", "spans": [[69, 109, "SECRET"], [132, 135, "NUM"]], "ms": 23.34}
+{"id": "adv-dev-01269", "spans": [[42, 55, "NAME"], [57, 97, "SECRET"], [99, 137, "URL"], [140, 142, "TERM"]], "ms": 28.73}
+{"id": "adv-dev-01270", "spans": [[69, 95, "SECRET"], [118, 121, "NUM"]], "ms": 19.59}
+{"id": "adv-dev-01271", "spans": [[42, 46, "NAME"], [47, 51, "NUM"], [80, 106, "SECRET"], [125, 128, "NUM"]], "ms": 5.53}
+{"id": "adv-dev-01272", "spans": [[69, 95, "SECRET"], [118, 121, "NUM"]], "ms": 19.43}
+{"id": "adv-dev-01273", "spans": [[69, 95, "SECRET"], [118, 121, "NUM"]], "ms": 25.74}
+{"id": "adv-dev-01274", "spans": [[42, 46, "NAME"], [47, 51, "NUM"], [80, 106, "SECRET"], [125, 128, "NUM"]], "ms": 4.75}
+{"id": "adv-dev-01275", "spans": [[38, 64, "SECRET"], [78, 104, "URL"], [157, 160, "NAME"], [161, 164, "NAME"], [167, 174, "SECRET"]], "ms": 21.51}
+{"id": "adv-dev-01276", "spans": [[38, 77, "SECRET"], [91, 117, "URL"], [170, 173, "NAME"], [174, 177, "NAME"], [180, 187, "SECRET"]], "ms": 20.54}
+{"id": "adv-dev-01277", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 136, "SECRET"], [148, 152, "NUM"], [227, 231, "NUM"]], "ms": 49.22}
+{"id": "adv-dev-01278", "spans": [[134, 173, "SECRET"], [214, 219, "CODE"]], "ms": 31.7}
+{"id": "adv-dev-01279", "spans": [[134, 173, "SECRET"], [214, 219, "CODE"]], "ms": 32.47}
+{"id": "adv-dev-01280", "spans": [[42, 55, "NAME"], [57, 96, "SECRET"], [98, 136, "URL"], [139, 141, "TERM"]], "ms": 24.86}
+{"id": "adv-dev-01281", "spans": [[134, 173, "SECRET"], [214, 219, "CODE"]], "ms": 26.69}
+{"id": "adv-dev-01282", "spans": [[42, 55, "NAME"], [57, 97, "SECRET"], [99, 137, "URL"], [140, 142, "TERM"]], "ms": 26.05}
+{"id": "adv-dev-01283", "spans": [[42, 55, "NAME"], [57, 97, "SECRET"], [99, 137, "URL"], [140, 142, "TERM"]], "ms": 23.2}
+{"id": "adv-dev-01284", "spans": [[38, 78, "SECRET"], [92, 118, "URL"], [171, 174, "NAME"], [175, 178, "NAME"], [181, 188, "SECRET"]], "ms": 22.25}
+{"id": "adv-dev-01285", "spans": [[42, 55, "NAME"], [57, 97, "SECRET"], [99, 137, "URL"], [140, 142, "TERM"]], "ms": 30.91}
+{"id": "adv-dev-01286", "spans": [[42, 46, "NAME"], [47, 51, "NUM"], [80, 120, "SECRET"], [139, 142, "NUM"]], "ms": 6.91}
+{"id": "adv-dev-01287", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 137, "SECRET"], [149, 153, "NUM"], [228, 232, "NUM"]], "ms": 36.62}
+{"id": "adv-dev-01288", "spans": [[69, 106, "SECRET"], [129, 132, "NUM"]], "ms": 25.33}
+{"id": "adv-dev-01289", "spans": [[38, 75, "SECRET"], [89, 115, "URL"], [168, 171, "NAME"], [172, 175, "NAME"], [178, 185, "SECRET"]], "ms": 23.94}
+{"id": "adv-dev-01290", "spans": [[134, 171, "SECRET"], [212, 217, "CODE"]], "ms": 38.27}
+{"id": "adv-dev-01291", "spans": [[134, 171, "SECRET"], [212, 217, "CODE"]], "ms": 34.06}
+{"id": "adv-dev-01292", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 134, "SECRET"], [146, 150, "NUM"], [225, 229, "NUM"]], "ms": 33.9}
+{"id": "adv-dev-01293", "spans": [[42, 46, "NAME"], [47, 51, "NUM"], [80, 117, "SECRET"], [136, 139, "NUM"]], "ms": 4.05}
+{"id": "adv-dev-01294", "spans": [[134, 278, "SECRET"], [319, 324, "CODE"]], "ms": 53.36}
+{"id": "adv-dev-01295", "spans": [[134, 278, "SECRET"], [319, 324, "CODE"]], "ms": 88.04}
+{"id": "adv-dev-01296", "spans": [[69, 213, "SECRET"], [236, 239, "NUM"]], "ms": 51.18}
+{"id": "adv-dev-01297", "spans": [[42, 46, "NAME"], [47, 51, "NUM"], [80, 224, "SECRET"], [243, 246, "NUM"]], "ms": 6.28}
+{"id": "adv-dev-01298", "spans": [[42, 55, "NAME"], [57, 201, "SECRET"], [203, 241, "URL"], [244, 246, "TERM"]], "ms": 66.3}
+{"id": "adv-dev-01299", "spans": [[134, 278, "SECRET"], [319, 324, "CODE"]], "ms": 59.23}
+{"id": "adv-dev-01300", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 108, "CODE"], [111, 117, "ID"], [118, 134, "SECRET"], [135, 161, "URL"], [178, 182, "NUM"], [257, 261, "NUM"]], "ms": 40.91}
+{"id": "adv-dev-01301", "spans": [[134, 145, "CODE"], [148, 154, "ID"], [155, 171, "SECRET"], [172, 198, "URL"], [244, 249, "CODE"]], "ms": 33.79}
+{"id": "adv-dev-01302", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 108, "CODE"], [111, 117, "ID"], [118, 134, "SECRET"], [135, 161, "URL"], [178, 182, "NUM"], [257, 261, "NUM"]], "ms": 46.22}
+{"id": "adv-dev-01303", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 108, "CODE"], [111, 117, "ID"], [118, 134, "SECRET"], [135, 161, "URL"], [178, 182, "NUM"], [257, 261, "NUM"]], "ms": 47.81}
+{"id": "adv-dev-01304", "spans": [[69, 80, "CODE"], [83, 89, "ID"], [90, 106, "SECRET"], [107, 133, "URL"], [161, 164, "NUM"]], "ms": 26.88}
+{"id": "adv-dev-01305", "spans": [[42, 46, "NAME"], [47, 51, "NUM"], [80, 91, "CODE"], [94, 100, "ID"], [101, 117, "SECRET"], [118, 144, "URL"], [168, 171, "NUM"]], "ms": 3.5}
+{"id": "adv-dev-01306", "spans": [[69, 109, "SECRET"], [132, 135, "NUM"]], "ms": 20.84}
+{"id": "adv-dev-01307", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 137, "SECRET"], [149, 153, "NUM"], [228, 232, "NUM"]], "ms": 35.47}
+{"id": "adv-dev-01308", "spans": [[38, 78, "SECRET"], [92, 118, "URL"], [171, 174, "NAME"], [175, 178, "NAME"], [181, 188, "SECRET"]], "ms": 22.38}
+{"id": "adv-dev-01309", "spans": [[134, 174, "SECRET"], [215, 220, "CODE"]], "ms": 35.55}
+{"id": "adv-dev-01310", "spans": [[38, 78, "SECRET"], [92, 118, "URL"], [171, 174, "NAME"], [175, 178, "NAME"], [181, 188, "SECRET"]], "ms": 21.62}
+{"id": "adv-dev-01311", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 137, "SECRET"], [149, 153, "NUM"], [228, 232, "NUM"]], "ms": 36.34}
+{"id": "adv-dev-01312", "spans": [[42, 46, "NAME"], [47, 51, "NUM"], [80, 152, "SECRET"], [171, 174, "NUM"]], "ms": 6.64}
+{"id": "adv-dev-01313", "spans": [[134, 206, "SECRET"], [247, 252, "CODE"]], "ms": 55.31}
+{"id": "adv-dev-01314", "spans": [[38, 110, "SECRET"], [124, 150, "URL"], [203, 206, "NAME"], [207, 210, "NAME"], [213, 220, "SECRET"]], "ms": 24.24}
+{"id": "adv-dev-01315", "spans": [[69, 141, "SECRET"], [164, 167, "NUM"]], "ms": 44.73}
+{"id": "adv-dev-01316", "spans": [[134, 206, "SECRET"], [247, 252, "CODE"]], "ms": 42.39}
+{"id": "adv-dev-01317", "spans": [[42, 55, "NAME"], [57, 129, "SECRET"], [131, 169, "URL"], [172, 174, "TERM"]], "ms": 36.26}
+{"id": "adv-dev-01318", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 110, "SECRET"], [122, 126, "NUM"], [201, 205, "NUM"]], "ms": 40.39}
+{"id": "adv-dev-01319", "spans": [[69, 82, "SECRET"], [105, 108, "NUM"]], "ms": 18.02}
+{"id": "adv-dev-01320", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 110, "SECRET"], [122, 126, "NUM"], [201, 205, "NUM"]], "ms": 38.4}
+{"id": "adv-dev-01321", "spans": [[42, 46, "NAME"], [47, 51, "NUM"], [80, 93, "SECRET"], [112, 115, "NUM"]], "ms": 4.8}
+{"id": "adv-dev-01322", "spans": [[69, 82, "SECRET"], [105, 108, "NUM"]], "ms": 17.27}
+{"id": "adv-dev-01323", "spans": [[134, 147, "SECRET"], [188, 193, "CODE"]], "ms": 27.74}
+{"id": "adv-dev-01324", "spans": [[38, 359, "SECRET"], [373, 399, "URL"], [452, 455, "NAME"], [456, 459, "NAME"], [462, 469, "SECRET"]], "ms": 43.39}
+{"id": "adv-dev-01325", "spans": [[38, 359, "SECRET"], [373, 399, "URL"], [452, 455, "NAME"], [456, 459, "NAME"], [462, 469, "SECRET"]], "ms": 77.31}
+{"id": "adv-dev-01326", "spans": [[38, 359, "SECRET"], [373, 399, "URL"], [452, 455, "NAME"], [456, 459, "NAME"], [462, 469, "SECRET"]], "ms": 51.64}
+{"id": "adv-dev-01327", "spans": [[38, 359, "SECRET"], [373, 399, "URL"], [452, 455, "NAME"], [456, 459, "NAME"], [462, 469, "SECRET"]], "ms": 38.05}
+{"id": "adv-dev-01328", "spans": [[38, 359, "SECRET"], [373, 399, "URL"], [452, 455, "NAME"], [456, 459, "NAME"], [462, 469, "SECRET"]], "ms": 32.28}
+{"id": "adv-dev-01329", "spans": [[38, 359, "SECRET"], [373, 399, "URL"], [452, 455, "NAME"], [456, 459, "NAME"], [462, 469, "SECRET"]], "ms": 37.65}
+{"id": "adv-dev-01330", "spans": [[80, 86, "ID"], [87, 101, "SECRET"], [102, 118, "URL"], [119, 130, "CODE"], [153, 156, "NUM"]], "ms": 28.42}
+{"id": "adv-dev-01331", "spans": [[42, 55, "NAME"], [68, 74, "ID"], [75, 89, "SECRET"], [90, 106, "URL"], [107, 118, "CODE"], [120, 158, "URL"], [161, 163, "TERM"]], "ms": 42.72}
+{"id": "adv-dev-01332", "spans": [[42, 55, "NAME"], [68, 74, "ID"], [75, 89, "SECRET"], [90, 106, "URL"], [107, 118, "CODE"], [120, 158, "URL"], [161, 163, "TERM"]], "ms": 27.07}
+{"id": "adv-dev-01333", "spans": [[49, 55, "ID"], [56, 70, "SECRET"], [71, 87, "URL"], [88, 99, "CODE"], [113, 139, "URL"], [192, 195, "NAME"], [196, 199, "NAME"], [202, 209, "SECRET"]], "ms": 18.57}
+{"id": "adv-dev-01334", "spans": [[49, 55, "ID"], [56, 70, "SECRET"], [71, 87, "URL"], [88, 99, "CODE"], [113, 139, "URL"], [192, 195, "NAME"], [196, 199, "NAME"], [202, 209, "SECRET"]], "ms": 25.05}
+{"id": "adv-dev-01335", "spans": [[80, 86, "ID"], [87, 101, "SECRET"], [102, 118, "URL"], [119, 130, "CODE"], [153, 156, "NUM"]], "ms": 26.84}
+{"id": "adv-dev-01336", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 166, "SECRET"], [178, 182, "NUM"], [257, 261, "NUM"]], "ms": 52.25}
+{"id": "adv-dev-01337", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 166, "SECRET"], [178, 182, "NUM"], [257, 261, "NUM"]], "ms": 49.15}
+{"id": "adv-dev-01338", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 166, "SECRET"], [178, 182, "NUM"], [257, 261, "NUM"]], "ms": 47.39}
+{"id": "adv-dev-01339", "spans": [[38, 107, "SECRET"], [121, 147, "URL"], [200, 203, "NAME"], [204, 207, "NAME"], [210, 217, "SECRET"]], "ms": 18.27}
+{"id": "adv-dev-01340", "spans": [[134, 203, "SECRET"], [244, 249, "CODE"]], "ms": 40.08}
+{"id": "adv-dev-01341", "spans": [[42, 55, "NAME"], [57, 126, "SECRET"], [128, 166, "URL"], [169, 171, "TERM"]], "ms": 37.6}
+{"id": "adv-dev-01342", "spans": [[69, 125, "SECRET"], [148, 151, "NUM"]], "ms": 26.75}
+{"id": "adv-dev-01343", "spans": [[69, 125, "SECRET"], [148, 151, "NUM"]], "ms": 27.37}
+{"id": "adv-dev-01344", "spans": [[134, 190, "SECRET"], [231, 236, "CODE"]], "ms": 39.43}
+{"id": "adv-dev-01345", "spans": [[42, 46, "NAME"], [47, 51, "NUM"], [80, 136, "SECRET"], [155, 158, "NUM"]], "ms": 4.24}
+{"id": "adv-dev-01346", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 153, "SECRET"], [165, 169, "NUM"], [244, 248, "NUM"]], "ms": 38.87}
+{"id": "adv-dev-01347", "spans": [[69, 125, "SECRET"], [148, 151, "NUM"]], "ms": 28.94}
+{"id": "adv-dev-01348", "spans": [[134, 153, "URL"], [154, 215, "SECRET"], [256, 261, "CODE"]], "ms": 58.89}
+{"id": "adv-dev-01349", "spans": [[69, 150, "SECRET"], [173, 176, "NUM"]], "ms": 33.76}
+{"id": "adv-dev-01350", "spans": [[38, 119, "SECRET"], [133, 159, "URL"], [212, 215, "NAME"], [216, 219, "NAME"], [222, 229, "SECRET"]], "ms": 21.39}
+{"id": "adv-dev-01351", "spans": [[42, 46, "NAME"], [47, 51, "NUM"], [80, 161, "SECRET"], [180, 183, "NUM"]], "ms": 4.23}
+{"id": "adv-dev-01352", "spans": [[38, 119, "SECRET"], [133, 159, "URL"], [212, 215, "NAME"], [216, 219, "NAME"], [222, 229, "SECRET"]], "ms": 21.79}
+{"id": "adv-dev-01353", "spans": [[134, 153, "URL"], [154, 215, "SECRET"], [256, 261, "CODE"]], "ms": 39.4}
+{"id": "adv-dev-01354", "spans": [[42, 46, "NAME"], [47, 51, "NUM"], [80, 136, "SECRET"], [155, 158, "NUM"]], "ms": 4.3}
+{"id": "adv-dev-01355", "spans": [[42, 55, "NAME"], [57, 113, "SECRET"], [115, 153, "URL"], [156, 158, "TERM"]], "ms": 28.99}
+{"id": "adv-dev-01356", "spans": [[42, 55, "NAME"], [57, 113, "SECRET"], [115, 153, "URL"], [156, 158, "TERM"]], "ms": 27.45}
+{"id": "adv-dev-01357", "spans": [[38, 94, "SECRET"], [108, 134, "URL"], [187, 190, "NAME"], [191, 194, "NAME"], [197, 204, "SECRET"]], "ms": 22.08}
+{"id": "adv-dev-01358", "spans": [[42, 46, "NAME"], [47, 51, "NUM"], [80, 136, "SECRET"], [155, 158, "NUM"]], "ms": 4.65}
+{"id": "adv-dev-01359", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 153, "SECRET"], [165, 169, "NUM"], [244, 248, "NUM"]], "ms": 86.03}
+{"id": "adv-dev-01360", "spans": [[42, 46, "NAME"], [47, 51, "NUM"], [80, 120, "SECRET"], [139, 142, "NUM"]], "ms": 7.33}
+{"id": "adv-dev-01361", "spans": [[69, 109, "SECRET"], [132, 135, "NUM"]], "ms": 20.15}
+{"id": "adv-dev-01362", "spans": [[42, 55, "NAME"], [57, 97, "SECRET"], [99, 137, "URL"], [140, 142, "TERM"]], "ms": 23.74}
+{"id": "adv-dev-01363", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 137, "SECRET"], [149, 153, "NUM"], [228, 232, "NUM"]], "ms": 37.59}
+{"id": "adv-dev-01364", "spans": [[134, 174, "SECRET"], [215, 220, "CODE"]], "ms": 29.31}
+{"id": "adv-dev-01365", "spans": [[134, 174, "SECRET"], [215, 220, "CODE"]], "ms": 46.31}
+{"id": "adv-dev-01366", "spans": [[134, 168, "SECRET"], [209, 214, "CODE"]], "ms": 30.23}
+{"id": "adv-dev-01367", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 131, "SECRET"], [143, 147, "NUM"], [222, 226, "NUM"]], "ms": 33.11}
+{"id": "adv-dev-01368", "spans": [[75, 78, "NAME"], [79, 85, "NAME"], [97, 131, "SECRET"], [143, 147, "NUM"], [222, 226, "NUM"]], "ms": 32.32}
+{"id": "adv-dev-01369", "spans": [[38, 72, "SECRET"], [86, 112, "URL"], [165, 168, "NAME"], [169, 172, "NAME"], [175, 182, "SECRET"]], "ms": 18.47}
+{"id": "adv-dev-01370", "spans": [[38, 72, "SECRET"], [86, 112, "URL"], [165, 168, "NAME"], [169, 172, "NAME"], [175, 182, "SECRET"]], "ms": 18.99}
+{"id": "adv-dev-01371", "spans": [[38, 72, "SECRET"], [86, 112, "URL"], [165, 168, "NAME"], [169, 172, "NAME"], [175, 182, "SECRET"]], "ms": 19.7}
+{"id": "adv-dev-01372", "spans": [[7, 12, "NUM"], [29, 33, "NAME"], [50, 56, "NAME"], [69, 90, "EMAIL"], [103, 113, "PHONE"], [124, 135, "ID"], [150, 178, "ADDR"], [211, 219, "AMT"], [252, 272, "DATE"]], "ms": 55.59}
+{"id": "adv-dev-01373", "spans": [[52, 57, "NUM"], [58, 62, "NAME"], [63, 69, "NAME"], [70, 91, "EMAIL"], [92, 110, "ID"], [111, 120, "NAME"], [121, 131, "DATE"], [139, 144, "NUM"], [145, 152, "NAME"], [153, 159, "NAME"], [160, 185, "EMAIL"], [186, 210, "ID"], [211, 217, "NAME"], [218, 228, "DATE"], [236, 241, "NUM"], [242, 247, "NAME"], [248, 260, "NAME"], [261, 292, "EMAIL"], [293, 321, "ID"], [322, 330, "NAME"], [331, 341, "DATE"]], "ms": 1.25}
+{"id": "adv-dev-01374", "spans": [[0, 19, "DATE"], [20, 23, "NUM"], [47, 70, "EMAIL"], [74, 88, "IP"], [96, 99, "NUM"], [111, 114, "NUM"], [115, 134, "DATE"], [135, 138, "NUM"], [167, 183, "CARD"], [213, 232, "DATE"], [233, 236, "NUM"], [272, 297, "EMAIL"]], "ms": 17.86}
+{"id": "adv-dev-01375", "spans": [[22, 28, "TERM"], [36, 76, "CODE"], [89, 93, "NAME"], [94, 100, "NAME"], [102, 125, "EMAIL"], [127, 137, "NAME"], [159, 163, "NUM"], [165, 169, "NUM"], [219, 226, "NAME"], [257, 266, "TERM"]], "ms": 74.84}
+{"id": "adv-dev-01376", "spans": [[138, 141, "NUM"], [144, 148, "NAME"], [149, 154, "NAME"], [157, 174, "PHONE"], [177, 187, "DATE"], [202, 205, "NAME"], [206, 210, "NAME"], [213, 225, "PHONE"], [228, 238, "DATE"]], "ms": 14.34}
+{"id": "adv-dev-01377", "spans": [[7, 12, "NUM"], [29, 34, "NAME"], [51, 56, "NAME"], [69, 94, "EMAIL"], [107, 123, "PHONE"], [134, 145, "ID"], [160, 190, "ADDR"], [223, 231, "AMT"], [264, 284, "DATE"]], "ms": 63.56}
+{"id": "adv-dev-01378", "spans": [[52, 57, "NUM"], [58, 63, "NAME"], [64, 68, "NAME"], [69, 92, "EMAIL"], [93, 109, "ID"], [110, 115, "NAME"], [116, 126, "DATE"], [134, 139, "NUM"], [140, 149, "NAME"], [150, 152, "NAME"], [153, 158, "NAME"], [159, 189, "EMAIL"], [190, 213, "ID"], [214, 219, "NAME"], [220, 230, "DATE"], [238, 243, "NUM"], [244, 248, "NAME"], [249, 254, "NAME"], [255, 278, "EMAIL"], [279, 297, "ID"], [298, 307, "NAME"], [308, 318, "DATE"]], "ms": 0.96}
+{"id": "adv-dev-01379", "spans": [[0, 19, "DATE"], [20, 23, "NUM"], [47, 69, "EMAIL"], [73, 84, "IP"], [92, 95, "NUM"], [107, 110, "NUM"], [111, 130, "DATE"], [131, 134, "NUM"], [163, 177, "CARD"], [207, 226, "DATE"], [227, 230, "NUM"], [266, 291, "EMAIL"]], "ms": 17.76}
+{"id": "adv-dev-01380", "spans": [[22, 28, "TERM"], [36, 76, "CODE"], [89, 94, "NAME"], [95, 100, "NAME"], [102, 121, "EMAIL"], [123, 133, "NAME"], [155, 159, "NUM"], [161, 165, "NUM"], [215, 221, "NAME"], [252, 261, "TERM"]], "ms": 47.56}
+{"id": "adv-dev-01381", "spans": [[138, 141, "NUM"], [144, 148, "NAME"], [149, 155, "NAME"], [158, 170, "PHONE"], [173, 183, "DATE"], [192, 195, "NUM"], [198, 203, "NAME"], [204, 213, "NAME"], [216, 232, "PHONE"], [235, 245, "DATE"]], "ms": 16.03}
+{"id": "adv-dev-01382", "spans": [[7, 11, "NUM"], [28, 34, "NAME"], [51, 57, "NAME"], [70, 95, "EMAIL"], [108, 125, "PHONE"], [136, 147, "ID"], [162, 198, "ADDR"], [231, 239, "AMT"], [272, 292, "DATE"]], "ms": 69.26}
+{"id": "adv-dev-01383", "spans": [[52, 57, "NUM"], [58, 63, "NAME"], [64, 73, "NAME"], [74, 98, "EMAIL"], [99, 121, "ID"], [122, 130, "NAME"], [131, 141, "DATE"], [149, 154, "NUM"], [155, 158, "NAME"], [159, 164, "NAME"], [165, 185, "EMAIL"], [186, 202, "ID"], [203, 212, "NAME"], [213, 223, "DATE"], [231, 236, "NUM"], [237, 242, "NAME"], [243, 248, "NAME"], [249, 271, "EMAIL"], [272, 294, "ID"], [295, 306, "NAME"], [307, 317, "DATE"]], "ms": 1.74}
+{"id": "adv-dev-01384", "spans": [[0, 19, "DATE"], [20, 23, "NUM"], [47, 68, "EMAIL"], [72, 86, "IP"], [94, 97, "NUM"], [109, 112, "NUM"], [113, 132, "DATE"], [133, 136, "NUM"], [165, 181, "CARD"], [211, 230, "DATE"], [231, 234, "NUM"], [270, 292, "EMAIL"]], "ms": 18.82}
+{"id": "adv-dev-01385", "spans": [[22, 28, "TERM"], [36, 76, "CODE"], [89, 94, "NAME"], [95, 99, "NAME"], [101, 131, "EMAIL"], [133, 143, "NAME"], [165, 169, "NUM"], [171, 175, "NUM"], [225, 230, "NAME"], [261, 270, "TERM"]], "ms": 47.54}
+{"id": "adv-dev-01386", "spans": [[138, 141, "NUM"], [144, 149, "NAME"], [150, 154, "NAME"], [157, 172, "PHONE"], [175, 185, "DATE"], [194, 197, "NUM"], [200, 205, "NAME"], [206, 212, "NAME"], [215, 231, "PHONE"], [234, 244, "DATE"]], "ms": 12.54}
+{"id": "adv-dev-01387", "spans": [[7, 12, "NUM"], [29, 33, "NAME"], [50, 55, "NAME"], [68, 87, "EMAIL"], [100, 116, "PHONE"], [127, 138, "ID"], [153, 191, "ADDR"], [224, 232, "AMT"], [265, 285, "DATE"]], "ms": 62.69}
+{"id": "adv-dev-01388", "spans": [[52, 57, "NUM"], [58, 63, "NAME"], [64, 70, "NAME"], [71, 95, "EMAIL"], [96, 123, "ID"], [124, 135, "NAME"], [136, 146, "DATE"], [154, 159, "NUM"], [160, 166, "NAME"], [167, 172, "NAME"], [173, 195, "EMAIL"], [196, 219, "ID"], [220, 227, "NAME"], [228, 238, "DATE"], [246, 251, "NUM"], [252, 257, "NAME"], [258, 263, "NAME"], [264, 285, "EMAIL"], [286, 304, "ID"], [305, 310, "NAME"], [311, 321, "DATE"]], "ms": 1.85}
+{"id": "adv-dev-01389", "spans": [[0, 19, "DATE"], [20, 23, "NUM"], [47, 68, "EMAIL"], [72, 85, "IP"], [93, 96, "NUM"], [108, 111, "NUM"], [112, 131, "DATE"], [132, 135, "NUM"], [164, 179, "CARD"], [209, 228, "DATE"], [229, 232, "NUM"], [268, 290, "EMAIL"]], "ms": 18.67}
+{"id": "adv-dev-01390", "spans": [[22, 28, "TERM"], [36, 76, "CODE"], [89, 92, "NAME"], [93, 97, "NAME"], [99, 118, "EMAIL"], [120, 130, "NAME"], [152, 156, "NUM"], [158, 162, "NUM"], [212, 217, "NAME"], [248, 257, "TERM"]], "ms": 51.92}
+{"id": "adv-dev-01391", "spans": [[144, 151, "NAME"], [152, 164, "NAME"], [167, 182, "PHONE"], [185, 195, "DATE"], [204, 207, "NUM"], [210, 218, "NAME"], [219, 225, "NAME"], [228, 244, "PHONE"], [247, 257, "DATE"]], "ms": 13.97}
+{"id": "adv-dev-01392", "spans": [[7, 12, "NUM"], [29, 33, "NAME"], [50, 55, "NAME"], [68, 91, "EMAIL"], [104, 119, "PHONE"], [130, 141, "ID"], [156, 188, "ADDR"], [221, 228, "AMT"], [261, 281, "DATE"]], "ms": 55.64}
+{"id": "adv-dev-01393", "spans": [[52, 57, "NUM"], [58, 65, "NAME"], [66, 72, "NAME"], [73, 98, "EMAIL"], [99, 126, "ID"], [127, 134, "NAME"], [135, 145, "DATE"], [153, 158, "NUM"], [159, 164, "NAME"], [165, 170, "NAME"], [171, 194, "EMAIL"], [195, 222, "ID"], [223, 230, "NAME"], [231, 241, "DATE"], [249, 254, "NUM"], [255, 261, "NAME"], [262, 267, "NAME"], [268, 293, "EMAIL"], [294, 315, "ID"], [316, 325, "NAME"], [326, 336, "DATE"]], "ms": 1.99}
+{"id": "adv-dev-01394", "spans": [[0, 19, "DATE"], [20, 23, "NUM"], [47, 79, "EMAIL"], [83, 95, "IP"], [103, 106, "NUM"], [118, 121, "NUM"], [122, 141, "DATE"], [142, 145, "NUM"], [174, 190, "CARD"], [220, 239, "DATE"], [240, 243, "NUM"], [279, 304, "EMAIL"]], "ms": 25.21}
+{"id": "adv-dev-01395", "spans": [[22, 28, "TERM"], [36, 76, "CODE"], [89, 92, "NAME"], [93, 98, "NAME"], [100, 120, "EMAIL"], [122, 132, "NAME"], [154, 158, "NUM"], [160, 164, "NUM"], [214, 220, "NAME"], [251, 260, "TERM"]], "ms": 59.67}
+{"id": "adv-dev-01396", "spans": [[138, 141, "NUM"], [144, 150, "NAME"], [151, 155, "NAME"], [158, 175, "PHONE"], [178, 188, "DATE"], [197, 200, "NUM"], [203, 209, "NAME"], [210, 216, "NAME"], [219, 235, "PHONE"], [238, 248, "DATE"]], "ms": 10.77}
+{"id": "adv-dev-01397", "spans": [[7, 12, "NUM"], [29, 33, "NAME"], [50, 55, "NAME"], [68, 91, "EMAIL"], [104, 119, "PHONE"], [130, 141, "ID"], [156, 186, "ADDR"], [219, 227, "AMT"], [260, 280, "DATE"]], "ms": 85.08}
+{"id": "adv-dev-01398", "spans": [[52, 57, "NUM"], [58, 65, "NAME"], [66, 73, "NAME"], [74, 101, "EMAIL"], [102, 124, "ID"], [125, 135, "NAME"], [136, 146, "DATE"], [154, 159, "NUM"], [160, 165, "NAME"], [166, 173, "NAME"], [174, 199, "EMAIL"], [200, 224, "ID"], [225, 233, "NAME"], [234, 244, "DATE"], [252, 257, "NUM"], [258, 262, "NAME"], [263, 268, "NAME"], [269, 291, "EMAIL"], [292, 316, "ID"], [317, 323, "NAME"], [324, 334, "DATE"]], "ms": 1.05}
+{"id": "adv-dev-01399", "spans": [[0, 19, "DATE"], [20, 23, "NUM"], [47, 73, "EMAIL"], [77, 90, "IP"], [98, 101, "NUM"], [113, 116, "NUM"], [117, 136, "DATE"], [137, 140, "NUM"], [169, 185, "CARD"], [215, 234, "DATE"], [235, 238, "NUM"], [274, 299, "EMAIL"]], "ms": 18.38}
+{"id": "adv-dev-01400", "spans": [[22, 28, "TERM"], [36, 76, "CODE"], [89, 94, "NAME"], [95, 100, "NAME"], [102, 124, "EMAIL"], [126, 136, "NAME"], [158, 162, "NUM"], [164, 168, "NUM"], [218, 224, "NAME"], [255, 264, "TERM"]], "ms": 53.0}
+{"id": "adv-dev-01401", "spans": [[138, 141, "NUM"], [144, 148, "NAME"], [149, 154, "NAME"], [157, 173, "PHONE"], [176, 186, "DATE"], [195, 198, "NUM"], [201, 204, "NAME"], [205, 209, "NAME"], [212, 229, "PHONE"], [232, 242, "DATE"]], "ms": 13.75}
+{"id": "adv-dev-01402", "spans": [[7, 12, "NUM"], [29, 33, "NAME"], [50, 56, "NAME"], [69, 90, "EMAIL"], [103, 116, "PHONE"], [127, 138, "ID"], [153, 182, "ADDR"], [215, 223, "AMT"], [256, 276, "DATE"]], "ms": 70.34}
+{"id": "adv-dev-01403", "spans": [[52, 57, "NUM"], [58, 63, "NAME"], [64, 72, "NAME"], [73, 98, "EMAIL"], [99, 123, "ID"], [124, 135, "NAME"], [136, 146, "DATE"], [154, 159, "NUM"], [160, 165, "NAME"], [166, 178, "NAME"], [179, 206, "EMAIL"], [207, 223, "ID"], [224, 235, "NAME"], [236, 246, "DATE"], [254, 259, "NUM"], [260, 266, "NAME"], [267, 272, "NAME"], [273, 295, "EMAIL"], [296, 320, "ID"], [321, 329, "NAME"], [330, 340, "DATE"]], "ms": 0.99}
+{"id": "adv-dev-01404", "spans": [[0, 19, "DATE"], [20, 23, "NUM"], [47, 83, "EMAIL"], [87, 101, "IP"], [109, 112, "NUM"], [127, 146, "DATE"], [147, 150, "NUM"], [179, 195, "CARD"], [225, 244, "DATE"], [245, 248, "NUM"], [284, 312, "EMAIL"]], "ms": 14.94}
+{"id": "adv-dev-01405", "spans": [[22, 28, "TERM"], [36, 76, "CODE"], [89, 95, "NAME"], [96, 106, "NAME"], [108, 138, "EMAIL"], [140, 150, "NAME"], [172, 176, "NUM"], [178, 182, "NUM"], [232, 243, "NAME"], [274, 283, "TERM"]], "ms": 50.11}
+{"id": "adv-dev-01406", "spans": [[138, 141, "NUM"], [144, 148, "NAME"], [149, 155, "NAME"], [158, 174, "PHONE"], [177, 187, "DATE"], [196, 199, "NUM"], [202, 206, "NAME"], [207, 211, "NAME"], [214, 228, "PHONE"], [231, 241, "DATE"]], "ms": 10.92}
+{"id": "adv-dev-01407", "spans": [[7, 12, "NUM"], [29, 35, "NAME"], [52, 58, "NAME"], [71, 94, "EMAIL"], [107, 123, "PHONE"], [134, 145, "ID"], [160, 200, "ADDR"], [233, 241, "AMT"], [274, 294, "DATE"]], "ms": 59.93}
+{"id": "adv-dev-01408", "spans": [[52, 57, "NUM"], [58, 65, "NAME"], [66, 70, "NAME"], [71, 95, "EMAIL"], [96, 120, "ID"], [121, 130, "NAME"], [131, 141, "DATE"], [149, 154, "NUM"], [155, 159, "NAME"], [160, 165, "NAME"], [166, 184, "EMAIL"], [185, 206, "ID"], [207, 214, "NAME"], [215, 225, "DATE"], [233, 238, "NUM"], [239, 242, "NAME"], [243, 246, "NAME"], [247, 267, "EMAIL"], [268, 290, "ID"], [291, 297, "NAME"], [298, 308, "DATE"]], "ms": 0.95}
+{"id": "adv-dev-01409", "spans": [[0, 19, "DATE"], [20, 23, "NUM"], [47, 69, "EMAIL"], [73, 88, "IP"], [96, 99, "NUM"], [111, 114, "NUM"], [115, 134, "DATE"], [135, 138, "NUM"], [167, 182, "CARD"], [212, 231, "DATE"], [232, 235, "NUM"], [271, 296, "EMAIL"]], "ms": 14.93}
+{"id": "adv-dev-01410", "spans": [[22, 28, "TERM"], [36, 76, "CODE"], [89, 94, "NAME"], [95, 100, "NAME"], [102, 122, "EMAIL"], [124, 134, "NAME"], [156, 160, "NUM"], [162, 166, "NUM"], [216, 222, "NAME"], [253, 262, "TERM"]], "ms": 68.08}
+{"id": "adv-dev-01411", "spans": [[138, 141, "NUM"], [144, 149, "NAME"], [150, 156, "NAME"], [159, 176, "PHONE"], [179, 189, "DATE"], [198, 201, "NUM"], [204, 209, "NAME"], [210, 222, "NAME"], [225, 242, "PHONE"], [245, 255, "DATE"]], "ms": 13.67}
+{"id": "adv-dev-01412", "spans": [[7, 12, "NUM"], [29, 33, "NAME"], [50, 55, "NAME"], [68, 99, "EMAIL"], [112, 125, "PHONE"], [136, 147, "ID"], [162, 189, "ADDR"], [222, 230, "AMT"], [263, 283, "DATE"]], "ms": 62.05}
+{"id": "adv-dev-01413", "spans": [[52, 57, "NUM"], [58, 63, "NAME"], [64, 66, "NAME"], [67, 72, "NAME"], [73, 97, "EMAIL"], [98, 125, "ID"], [126, 133, "NAME"], [134, 144, "DATE"], [152, 157, "NUM"], [158, 165, "NAME"], [166, 178, "NAME"], [179, 205, "EMAIL"], [206, 224, "ID"], [225, 233, "NAME"], [234, 244, "DATE"], [252, 257, "NUM"], [258, 261, "NAME"], [262, 266, "NAME"], [267, 296, "EMAIL"], [297, 321, "ID"], [322, 332, "NAME"], [333, 343, "DATE"]], "ms": 1.05}
+{"id": "adv-dev-01414", "spans": [[0, 19, "DATE"], [20, 23, "NUM"], [47, 67, "EMAIL"], [71, 84, "IP"], [92, 95, "NUM"], [107, 110, "NUM"], [111, 130, "DATE"], [131, 134, "NUM"], [163, 179, "CARD"], [209, 228, "DATE"], [229, 232, "NUM"], [268, 291, "EMAIL"]], "ms": 27.87}
+{"id": "adv-dev-01415", "spans": [[22, 28, "TERM"], [36, 76, "CODE"], [89, 95, "NAME"], [96, 104, "NAME"], [106, 128, "EMAIL"], [130, 140, "NAME"], [162, 166, "NUM"], [168, 172, "NUM"], [222, 231, "NAME"], [262, 271, "TERM"]], "ms": 59.16}
+{"id": "adv-dev-01416", "spans": [[144, 148, "NAME"], [149, 153, "NAME"], [156, 172, "PHONE"], [175, 185, "DATE"], [194, 197, "NUM"], [200, 206, "NAME"], [207, 211, "NAME"], [214, 224, "PHONE"], [227, 237, "DATE"]], "ms": 12.86}
+{"id": "adv-dev-01417", "spans": [[7, 12, "NUM"], [29, 35, "NAME"], [52, 58, "NAME"], [71, 91, "EMAIL"], [104, 119, "PHONE"], [130, 141, "ID"], [156, 196, "ADDR"], [229, 237, "AMT"], [270, 290, "DATE"]], "ms": 59.15}
+{"id": "adv-dev-01418", "spans": [[52, 57, "NUM"], [58, 63, "NAME"], [64, 71, "NAME"], [72, 95, "EMAIL"], [96, 123, "ID"], [124, 131, "NAME"], [132, 142, "DATE"], [150, 155, "NUM"], [156, 161, "NAME"], [162, 168, "NAME"], [169, 200, "EMAIL"], [201, 224, "ID"], [225, 234, "NAME"], [235, 245, "DATE"], [253, 258, "NUM"], [259, 263, "NAME"], [264, 269, "NAME"], [270, 292, "EMAIL"], [293, 314, "ID"], [315, 326, "NAME"], [327, 337, "DATE"]], "ms": 1.02}
+{"id": "adv-dev-01419", "spans": [[0, 19, "DATE"], [20, 23, "NUM"], [47, 73, "EMAIL"], [77, 90, "IP"], [98, 101, "NUM"], [113, 116, "NUM"], [117, 136, "DATE"], [137, 140, "NUM"], [169, 184, "CARD"], [214, 233, "DATE"], [234, 237, "NUM"], [273, 297, "EMAIL"]], "ms": 18.84}
+{"id": "adv-dev-01420", "spans": [[22, 28, "TERM"], [36, 76, "CODE"], [89, 98, "NAME"], [99, 101, "NAME"], [102, 107, "NAME"], [109, 127, "EMAIL"], [129, 139, "NAME"], [161, 165, "NUM"], [167, 171, "NUM"], [221, 229, "NAME"], [260, 269, "TERM"]], "ms": 52.74}
+{"id": "adv-dev-01421", "spans": [[138, 141, "NUM"], [144, 148, "NAME"], [149, 158, "NAME"], [161, 178, "PHONE"], [181, 191, "DATE"], [200, 203, "NUM"], [206, 214, "NAME"], [215, 220, "NAME"], [223, 239, "PHONE"], [242, 252, "DATE"]], "ms": 13.82}
+{"id": "adv-dev-01422", "spans": [[7, 11, "NUM"], [28, 32, "NAME"], [49, 55, "NAME"], [68, 93, "EMAIL"], [106, 121, "PHONE"], [132, 143, "ID"], [158, 199, "ADDR"], [232, 240, "AMT"], [273, 293, "DATE"]], "ms": 53.27}
+{"id": "adv-dev-01423", "spans": [[52, 57, "NUM"], [58, 64, "NAME"], [65, 73, "NAME"], [74, 101, "EMAIL"], [102, 126, "ID"], [127, 132, "NAME"], [133, 143, "DATE"], [151, 156, "NUM"], [157, 161, "NAME"], [162, 168, "NAME"], [169, 194, "EMAIL"], [195, 222, "ID"], [223, 228, "NAME"], [229, 239, "DATE"], [247, 252, "NUM"], [253, 259, "NAME"], [260, 266, "NAME"], [267, 293, "EMAIL"], [294, 318, "ID"], [319, 326, "NAME"], [327, 337, "DATE"]], "ms": 1.65}
+{"id": "adv-dev-01424", "spans": [[0, 19, "DATE"], [20, 23, "NUM"], [47, 73, "EMAIL"], [77, 89, "IP"], [97, 100, "NUM"], [115, 134, "DATE"], [135, 138, "NUM"], [167, 182, "CARD"], [212, 231, "DATE"], [232, 235, "NUM"], [271, 298, "EMAIL"]], "ms": 30.56}
+{"id": "adv-dev-01425", "spans": [[22, 28, "TERM"], [36, 76, "CODE"], [89, 93, "NAME"], [94, 100, "NAME"], [102, 128, "EMAIL"], [130, 140, "NAME"], [162, 166, "NUM"], [168, 172, "NUM"], [222, 229, "NAME"], [260, 269, "TERM"]], "ms": 57.67}
+{"id": "adv-dev-01426", "spans": [[138, 141, "NUM"], [144, 148, "NAME"], [149, 153, "NAME"], [156, 170, "PHONE"], [173, 183, "DATE"], [192, 195, "NUM"], [198, 201, "NAME"], [202, 204, "NAME"], [205, 210, "NAME"], [213, 229, "PHONE"], [232, 242, "DATE"]], "ms": 13.67}
+{"id": "adv-dev-01427", "spans": [[7, 12, "NUM"], [29, 35, "NAME"], [52, 58, "NAME"], [71, 95, "EMAIL"], [108, 124, "PHONE"], [135, 146, "ID"], [161, 190, "ADDR"], [223, 231, "AMT"], [264, 284, "DATE"]], "ms": 55.95}
+{"id": "adv-dev-01428", "spans": [[52, 57, "NUM"], [58, 65, "NAME"], [66, 73, "NAME"], [74, 110, "EMAIL"], [111, 133, "ID"], [134, 145, "NAME"], [146, 156, "DATE"], [164, 169, "NUM"], [170, 178, "NAME"], [179, 182, "NAME"], [183, 205, "EMAIL"], [206, 233, "ID"], [234, 241, "NAME"], [242, 252, "DATE"], [260, 265, "NUM"], [266, 269, "NAME"], [270, 274, "NAME"], [275, 295, "EMAIL"], [296, 320, "ID"], [321, 328, "NAME"], [329, 339, "DATE"]], "ms": 1.02}
+{"id": "adv-dev-01429", "spans": [[0, 19, "DATE"], [20, 23, "NUM"], [47, 65, "EMAIL"], [69, 82, "IP"], [90, 93, "NUM"], [105, 108, "NUM"], [109, 128, "DATE"], [129, 132, "NUM"], [161, 176, "CARD"], [206, 225, "DATE"], [226, 229, "NUM"], [265, 290, "EMAIL"]], "ms": 18.85}
+{"id": "adv-dev-01430", "spans": [[22, 28, "TERM"], [36, 76, "CODE"], [89, 95, "NAME"], [96, 106, "NAME"], [108, 130, "EMAIL"], [132, 142, "NAME"], [164, 168, "NUM"], [170, 174, "NUM"], [224, 235, "NAME"], [266, 275, "TERM"]], "ms": 80.38}
+{"id": "adv-dev-01431", "spans": [[138, 141, "NUM"], [144, 152, "NAME"], [153, 158, "NAME"], [161, 177, "PHONE"], [180, 190, "DATE"], [199, 202, "NUM"], [205, 209, "NAME"], [210, 217, "NAME"], [220, 235, "PHONE"], [238, 248, "DATE"]], "ms": 15.49}
+{"id": "adv-dev-01432", "spans": [[7, 12, "NUM"], [29, 32, "NAME"], [49, 55, "NAME"], [68, 88, "EMAIL"], [101, 113, "PHONE"], [124, 135, "ID"], [150, 189, "ADDR"], [222, 230, "AMT"], [263, 283, "DATE"]], "ms": 63.45}
+{"id": "adv-dev-01433", "spans": [[52, 57, "NUM"], [58, 64, "NAME"], [65, 69, "NAME"], [70, 101, "EMAIL"], [102, 126, "ID"], [127, 135, "NAME"], [136, 146, "DATE"], [154, 159, "NUM"], [160, 165, "NAME"], [166, 171, "NAME"], [172, 189, "EMAIL"], [190, 212, "ID"], [213, 222, "NAME"], [223, 233, "DATE"], [241, 246, "NUM"], [247, 254, "NAME"], [255, 264, "NAME"], [265, 291, "EMAIL"], [292, 315, "ID"], [316, 323, "NAME"], [324, 334, "DATE"]], "ms": 1.92}
+{"id": "adv-dev-01434", "spans": [[0, 19, "DATE"], [20, 23, "NUM"], [47, 69, "EMAIL"], [73, 86, "IP"], [94, 97, "NUM"], [109, 112, "NUM"], [113, 132, "DATE"], [133, 136, "NUM"], [165, 180, "CARD"], [210, 229, "DATE"], [230, 233, "NUM"], [269, 292, "EMAIL"]], "ms": 17.23}
+{"id": "adv-dev-01435", "spans": [[22, 28, "TERM"], [36, 76, "CODE"], [89, 94, "NAME"], [95, 104, "NAME"], [106, 133, "EMAIL"], [135, 145, "NAME"], [167, 171, "NUM"], [173, 177, "NUM"], [227, 237, "NAME"], [268, 277, "TERM"]], "ms": 60.29}
+{"id": "adv-dev-01436", "spans": [[144, 152, "NAME"], [153, 158, "NAME"], [161, 171, "PHONE"], [174, 184, "DATE"], [199, 205, "NAME"], [206, 210, "NAME"], [213, 229, "PHONE"], [232, 242, "DATE"]], "ms": 16.83}
+{"id": "adv-dev-01437", "spans": [[7, 12, "NUM"], [29, 32, "NAME"], [49, 53, "NAME"], [66, 84, "EMAIL"], [97, 111, "PHONE"], [122, 133, "ID"], [148, 178, "ADDR"], [211, 219, "AMT"], [252, 272, "DATE"]], "ms": 74.65}
+{"id": "adv-dev-01438", "spans": [[52, 57, "NUM"], [58, 63, "NAME"], [64, 68, "NAME"], [69, 89, "EMAIL"], [90, 117, "ID"], [118, 125, "NAME"], [126, 136, "DATE"], [144, 149, "NUM"], [150, 154, "NAME"], [155, 161, "NAME"], [162, 185, "EMAIL"], [186, 213, "ID"], [214, 223, "NAME"], [224, 234, "DATE"], [242, 247, "NUM"], [248, 255, "NAME"], [256, 261, "NAME"], [262, 284, "EMAIL"], [285, 307, "ID"], [308, 313, "NAME"], [314, 324, "DATE"]], "ms": 1.83}
+{"id": "adv-dev-01439", "spans": [[0, 19, "DATE"], [20, 23, "NUM"], [47, 68, "EMAIL"], [72, 85, "IP"], [93, 96, "NUM"], [108, 111, "NUM"], [112, 131, "DATE"], [132, 135, "NUM"], [164, 180, "CARD"], [210, 229, "DATE"], [230, 233, "NUM"], [269, 293, "EMAIL"]], "ms": 23.83}
+{"id": "adv-dev-01440", "spans": [[22, 28, "TERM"], [36, 76, "CODE"], [89, 96, "NAME"], [97, 106, "NAME"], [108, 131, "EMAIL"], [133, 143, "NAME"], [165, 169, "NUM"], [171, 175, "NUM"], [225, 235, "NAME"], [266, 275, "TERM"]], "ms": 59.51}
+{"id": "adv-dev-01441", "spans": [[138, 141, "NUM"], [144, 147, "NAME"], [148, 153, "NAME"], [156, 173, "PHONE"], [176, 186, "DATE"], [195, 198, "NUM"], [201, 206, "NAME"], [207, 213, "NAME"], [216, 233, "PHONE"], [236, 246, "DATE"]], "ms": 13.19}
+{"id": "adv-dev-01442", "spans": [[7, 12, "NUM"], [29, 34, "NAME"], [51, 57, "NAME"], [70, 92, "EMAIL"], [105, 122, "PHONE"], [133, 144, "ID"], [159, 189, "ADDR"], [222, 230, "AMT"], [263, 283, "DATE"]], "ms": 57.6}
+{"id": "adv-dev-01443", "spans": [[52, 57, "NUM"], [58, 64, "NAME"], [65, 73, "NAME"], [74, 110, "EMAIL"], [111, 138, "ID"], [139, 145, "NAME"], [146, 156, "DATE"], [164, 169, "NUM"], [170, 174, "NAME"], [175, 180, "NAME"], [181, 204, "EMAIL"], [205, 227, "ID"], [228, 239, "NAME"], [240, 250, "DATE"], [258, 263, "NUM"], [264, 272, "NAME"], [273, 279, "NAME"], [280, 305, "EMAIL"], [306, 330, "ID"], [331, 342, "NAME"], [343, 353, "DATE"]], "ms": 1.95}
+{"id": "adv-dev-01444", "spans": [[0, 19, "DATE"], [20, 23, "NUM"], [47, 67, "EMAIL"], [71, 84, "IP"], [92, 95, "NUM"], [107, 110, "NUM"], [111, 130, "DATE"], [131, 134, "NUM"], [163, 179, "CARD"], [209, 228, "DATE"], [229, 232, "NUM"], [268, 291, "EMAIL"]], "ms": 17.2}
+{"id": "adv-dev-01445", "spans": [[22, 28, "TERM"], [36, 76, "CODE"], [89, 95, "NAME"], [96, 105, "NAME"], [107, 132, "EMAIL"], [134, 144, "NAME"], [166, 170, "NUM"], [172, 176, "NUM"], [226, 235, "NAME"], [266, 275, "TERM"]], "ms": 49.16}
+{"id": "adv-dev-01446", "spans": [[144, 148, "NAME"], [149, 155, "NAME"], [158, 168, "PHONE"], [171, 181, "DATE"], [190, 193, "NUM"], [196, 200, "NAME"], [201, 205, "NAME"], [208, 224, "PHONE"], [227, 237, "DATE"]], "ms": 10.76}
+{"id": "adv-dev-01447", "spans": [[7, 12, "NUM"], [29, 32, "NAME"], [49, 55, "NAME"], [68, 88, "EMAIL"], [101, 117, "PHONE"], [128, 139, "ID"], [154, 194, "ADDR"], [227, 235, "AMT"], [268, 288, "DATE"]], "ms": 98.17}
+{"id": "adv-dev-01448", "spans": [[52, 57, "NUM"], [58, 62, "NAME"], [63, 67, "NAME"], [68, 86, "EMAIL"], [87, 111, "ID"], [112, 123, "NAME"], [124, 134, "DATE"], [142, 147, "NUM"], [148, 154, "NAME"], [155, 159, "NAME"], [160, 192, "EMAIL"], [193, 215, "ID"], [216, 224, "NAME"], [225, 235, "DATE"], [243, 248, "NUM"], [249, 254, "NAME"], [255, 258, "NAME"], [259, 289, "EMAIL"], [290, 312, "ID"], [313, 320, "NAME"], [321, 331, "DATE"]], "ms": 0.99}
+{"id": "adv-dev-01449", "spans": [[0, 19, "DATE"], [20, 23, "NUM"], [47, 72, "EMAIL"], [76, 90, "IP"], [98, 101, "NUM"], [113, 116, "NUM"], [117, 136, "DATE"], [137, 140, "NUM"], [169, 183, "CARD"], [213, 232, "DATE"], [233, 236, "NUM"], [272, 297, "EMAIL"]], "ms": 17.22}
+{"id": "adv-dev-01450", "spans": [[22, 28, "TERM"], [36, 76, "CODE"], [89, 97, "NAME"], [98, 101, "NAME"], [103, 131, "EMAIL"], [133, 143, "NAME"], [165, 169, "NUM"], [171, 175, "NUM"], [225, 229, "NAME"], [260, 269, "TERM"]], "ms": 46.75}
+{"id": "adv-dev-01451", "spans": [[144, 149, "NAME"], [150, 155, "NAME"], [158, 171, "PHONE"], [174, 184, "DATE"], [193, 196, "NUM"], [199, 207, "NAME"], [208, 215, "NAME"], [218, 230, "PHONE"], [233, 243, "DATE"]], "ms": 11.01}
+{"id": "adv-dev-01452", "spans": [[7, 12, "NUM"], [29, 34, "NAME"], [51, 57, "NAME"], [70, 91, "EMAIL"], [104, 120, "PHONE"], [131, 142, "ID"], [157, 195, "ADDR"], [228, 236, "AMT"], [269, 289, "DATE"]], "ms": 53.49}
+{"id": "adv-dev-01453", "spans": [[52, 57, "NUM"], [58, 64, "NAME"], [65, 71, "NAME"], [72, 95, "EMAIL"], [96, 117, "ID"], [118, 129, "NAME"], [130, 140, "DATE"], [148, 153, "NUM"], [154, 160, "NAME"], [161, 166, "NAME"], [167, 190, "EMAIL"], [191, 215, "ID"], [216, 225, "NAME"], [226, 236, "DATE"], [244, 249, "NUM"], [250, 253, "NAME"], [254, 260, "NAME"], [261, 286, "EMAIL"], [287, 314, "ID"], [315, 322, "NAME"], [323, 333, "DATE"]], "ms": 1.0}
+{"id": "adv-dev-01454", "spans": [[0, 19, "DATE"], [20, 23, "NUM"], [47, 69, "EMAIL"], [73, 87, "IP"], [95, 98, "NUM"], [110, 113, "NUM"], [114, 133, "DATE"], [134, 137, "NUM"], [166, 180, "CARD"], [210, 229, "DATE"], [230, 233, "NUM"], [269, 293, "EMAIL"]], "ms": 14.19}
+{"id": "adv-dev-01455", "spans": [[22, 28, "TERM"], [36, 76, "CODE"], [89, 94, "NAME"], [95, 99, "NAME"], [101, 120, "EMAIL"], [122, 132, "NAME"], [154, 158, "NUM"], [160, 164, "NUM"], [214, 219, "NAME"], [250, 259, "TERM"]], "ms": 67.27}
+{"id": "adv-dev-01456", "spans": [[138, 141, "NUM"], [144, 149, "NAME"], [150, 154, "NAME"], [157, 173, "PHONE"], [176, 186, "DATE"], [195, 198, "NUM"], [201, 204, "NAME"], [205, 210, "NAME"], [213, 229, "PHONE"], [232, 242, "DATE"]], "ms": 14.3}
+{"id": "adv-dev-01457", "spans": [[7, 12, "NUM"], [29, 34, "NAME"], [51, 55, "NAME"], [68, 91, "EMAIL"], [104, 119, "PHONE"], [130, 141, "ID"], [156, 184, "ADDR"], [217, 225, "AMT"], [258, 278, "DATE"]], "ms": 54.77}
+{"id": "adv-dev-01458", "spans": [[52, 57, "NUM"], [58, 63, "NAME"], [64, 67, "NAME"], [68, 84, "EMAIL"], [85, 108, "ID"], [109, 120, "NAME"], [121, 131, "DATE"], [139, 144, "NUM"], [145, 150, "NAME"], [151, 154, "NAME"], [155, 175, "EMAIL"], [176, 198, "ID"], [199, 210, "NAME"], [211, 221, "DATE"], [229, 234, "NUM"], [235, 244, "NAME"], [245, 253, "NAME"], [254, 284, "EMAIL"], [285, 309, "ID"], [310, 321, "NAME"], [322, 332, "DATE"]], "ms": 1.9}
+{"id": "adv-dev-01459", "spans": [[0, 19, "DATE"], [20, 23, "NUM"], [47, 69, "EMAIL"], [73, 85, "IP"], [93, 96, "NUM"], [108, 111, "NUM"], [112, 131, "DATE"], [132, 135, "NUM"], [164, 180, "CARD"], [210, 229, "DATE"], [230, 233, "NUM"], [269, 291, "EMAIL"]], "ms": 16.16}
+{"id": "adv-dev-01460", "spans": [[22, 28, "TERM"], [36, 76, "CODE"], [89, 95, "NAME"], [96, 102, "NAME"], [104, 128, "EMAIL"], [130, 140, "NAME"], [162, 166, "NUM"], [168, 172, "NUM"], [222, 229, "NAME"], [260, 269, "TERM"]], "ms": 171.0}
+{"id": "adv-dev-01461", "spans": [[138, 141, "NUM"], [144, 152, "NAME"], [153, 158, "NAME"], [161, 176, "PHONE"], [179, 189, "DATE"], [198, 201, "NUM"], [204, 209, "NAME"], [210, 216, "NAME"], [219, 236, "PHONE"], [239, 249, "DATE"]], "ms": 23.79}
+{"id": "adv-dev-01462", "spans": [[7, 12, "NUM"], [29, 34, "NAME"], [51, 56, "NAME"], [69, 90, "EMAIL"], [103, 120, "PHONE"], [131, 142, "ID"], [157, 199, "ADDR"], [232, 239, "AMT"], [272, 292, "DATE"]], "ms": 62.91}
+{"id": "adv-dev-01463", "spans": [[52, 57, "NUM"], [58, 64, "NAME"], [65, 73, "NAME"], [74, 110, "EMAIL"], [111, 135, "ID"], [136, 142, "NAME"], [143, 153, "DATE"], [161, 166, "NUM"], [167, 172, "NAME"], [173, 177, "NAME"], [178, 208, "EMAIL"], [209, 236, "ID"], [237, 244, "NAME"], [245, 255, "DATE"], [263, 268, "NUM"], [269, 272, "NAME"], [273, 279, "NAME"], [280, 300, "EMAIL"], [301, 323, "ID"], [324, 332, "NAME"], [333, 343, "DATE"]], "ms": 1.93}
+{"id": "adv-dev-01464", "spans": [[0, 19, "DATE"], [20, 23, "NUM"], [47, 72, "EMAIL"], [76, 89, "IP"], [97, 100, "NUM"], [112, 115, "NUM"], [116, 135, "DATE"], [136, 139, "NUM"], [168, 183, "CARD"], [213, 232, "DATE"], [233, 236, "NUM"], [272, 300, "EMAIL"]], "ms": 19.27}
+{"id": "adv-dev-01465", "spans": [[22, 28, "TERM"], [36, 76, "CODE"], [89, 95, "NAME"], [96, 100, "NAME"], [102, 121, "EMAIL"], [123, 133, "NAME"], [155, 159, "NUM"], [161, 165, "NUM"], [215, 220, "NAME"], [251, 260, "TERM"]], "ms": 45.77}
+{"id": "adv-dev-01466", "spans": [[138, 141, "NUM"], [144, 147, "NAME"], [148, 152, "NAME"], [155, 169, "PHONE"], [172, 182, "DATE"], [191, 194, "NUM"], [197, 203, "NAME"], [204, 210, "NAME"], [213, 228, "PHONE"], [231, 241, "DATE"]], "ms": 15.0}
+{"id": "adv-dev-01467", "spans": [[7, 12, "NUM"], [29, 35, "NAME"], [52, 64, "NAME"], [77, 105, "EMAIL"], [118, 133, "PHONE"], [144, 155, "ID"], [170, 210, "ADDR"], [243, 251, "AMT"], [284, 304, "DATE"]], "ms": 60.29}
+{"id": "adv-dev-01468", "spans": [[52, 57, "NUM"], [58, 63, "NAME"], [64, 73, "NAME"], [74, 101, "EMAIL"], [102, 124, "ID"], [125, 131, "NAME"], [132, 142, "DATE"], [150, 155, "NUM"], [156, 162, "NAME"], [163, 169, "NAME"], [170, 203, "EMAIL"], [204, 220, "ID"], [221, 227, "NAME"], [228, 238, "DATE"], [246, 251, "NUM"], [252, 255, "NAME"], [256, 261, "NAME"], [262, 281, "EMAIL"], [282, 305, "ID"], [306, 315, "NAME"], [316, 326, "DATE"]], "ms": 0.95}
+{"id": "adv-dev-01469", "spans": [[0, 19, "DATE"], [20, 23, "NUM"], [47, 77, "EMAIL"], [81, 93, "IP"], [101, 104, "NUM"], [116, 119, "NUM"], [120, 139, "DATE"], [140, 143, "NUM"], [172, 188, "CARD"], [218, 237, "DATE"], [238, 241, "NUM"], [277, 299, "EMAIL"]], "ms": 18.87}
+{"id": "adv-dev-01470", "spans": [[22, 28, "TERM"], [36, 76, "CODE"], [89, 97, "NAME"], [98, 104, "NAME"], [106, 124, "EMAIL"], [126, 136, "NAME"], [158, 162, "NUM"], [164, 168, "NUM"], [218, 225, "NAME"], [256, 265, "TERM"]], "ms": 55.47}
+{"id": "adv-dev-01471", "spans": [[138, 141, "NUM"], [144, 148, "NAME"], [149, 155, "NAME"], [158, 175, "PHONE"], [178, 188, "DATE"], [197, 200, "NUM"], [203, 209, "NAME"], [210, 213, "NAME"], [216, 231, "PHONE"], [234, 244, "DATE"]], "ms": 14.78}
+{"id": "adv-dev-01472", "spans": [], "ms": 35.08}
+{"id": "adv-dev-01473", "spans": [[99, 105, "NAME"], [106, 110, "NUM"], [128, 140, "CODE"], [392, 395, "NUM"], [609, 623, "NAME"], [673, 678, "CODE"]], "ms": 63.9}
+{"id": "adv-dev-01474", "spans": [[281, 285, "NUM"]], "ms": 37.48}
+{"id": "adv-dev-01475", "spans": [[5, 11, "NAME"], [12, 21, "CODE"], [40, 49, "TERM"], [55, 57, "TERM"], [97, 99, "TERM"], [103, 105, "TERM"], [142, 146, "NUM"], [153, 160, "TERM"], [211, 215, "NUM"]], "ms": 41.27}
+{"id": "adv-dev-01476", "spans": [[16, 24, "NAME"], [81, 84, "NUM"]], "ms": 45.08}
+{"id": "adv-dev-01477", "spans": [[115, 132, "ID"], [167, 170, "NUM"]], "ms": 37.28}
+{"id": "adv-dev-01478", "spans": [[68, 72, "NUM"], [73, 78, "NAME"], [79, 91, "NAME"], [92, 119, "EMAIL"], [120, 136, "PHONE"], [137, 148, "ID"], [149, 166, "CARD"], [167, 175, "AMT"], [192, 196, "NUM"], [197, 202, "NAME"], [203, 209, "NAME"], [210, 232, "EMAIL"], [233, 245, "PHONE"], [246, 257, "ID"], [258, 276, "CARD"], [277, 285, "AMT"], [302, 306, "NUM"], [307, 313, "NAME"], [314, 326, "NAME"], [327, 365, "EMAIL"], [366, 381, "PHONE"], [382, 393, "ID"], [394, 413, "CARD"], [414, 422, "AMT"], [423, 426, "TERM"]], "ms": 1.44}
+{"id": "adv-dev-01479", "spans": [[39, 71, "SECRET"], [100, 113, "ID"], [114, 124, "SECRET"], [125, 153, "URL"], [154, 166, "CODE"], [185, 197, "SECRET"]], "ms": 18.46}
+{"id": "adv-dev-01480", "spans": [[16, 19, "NAME"], [97, 100, "NAME"], [170, 189, "NAME"]], "ms": 23.28}
+{"id": "adv-dev-01481", "spans": [[68, 72, "NUM"], [73, 78, "NAME"], [79, 88, "NAME"], [89, 118, "EMAIL"], [119, 134, "PHONE"], [135, 146, "ID"], [147, 164, "CARD"], [165, 173, "AMT"], [174, 177, "TERM"], [178, 182, "NUM"], [183, 187, "NAME"], [188, 194, "NAME"], [195, 218, "EMAIL"], [219, 234, "PHONE"], [235, 246, "ID"], [247, 265, "CARD"], [266, 274, "AMT"], [280, 284, "NUM"], [285, 291, "NAME"], [292, 296, "NAME"], [297, 320, "EMAIL"], [321, 335, "PHONE"], [336, 347, "ID"], [348, 365, "CARD"], [366, 374, "AMT"], [375, 378, "TERM"]], "ms": 2.77}
+{"id": "adv-dev-01482", "spans": [[39, 71, "SECRET"], [100, 109, "ID"], [110, 120, "SECRET"], [121, 150, "URL"], [151, 163, "CODE"], [182, 194, "SECRET"]], "ms": 17.76}
+{"id": "adv-dev-01483", "spans": [[6, 8, "TERM"], [26, 31, "NAME"], [65, 70, "NAME"]], "ms": 9.78}
+{"id": "adv-dev-01484", "spans": [[68, 72, "NUM"], [73, 78, "NAME"], [79, 84, "NAME"], [85, 107, "EMAIL"], [108, 122, "PHONE"], [123, 134, "ID"], [135, 152, "CARD"], [153, 161, "AMT"], [176, 180, "NUM"], [181, 185, "NAME"], [186, 193, "NAME"], [194, 213, "EMAIL"], [214, 230, "PHONE"], [231, 242, "ID"], [243, 262, "CARD"], [263, 271, "AMT"], [283, 287, "NUM"], [288, 297, "NAME"], [298, 307, "NAME"], [308, 347, "EMAIL"], [348, 365, "PHONE"], [366, 377, "ID"], [378, 396, "CARD"], [397, 405, "AMT"]], "ms": 1.46}
+{"id": "adv-dev-01485", "spans": [[39, 71, "SECRET"], [100, 113, "ID"], [114, 124, "SECRET"], [125, 155, "URL"], [156, 168, "CODE"], [187, 199, "SECRET"]], "ms": 14.86}
+{"id": "adv-dev-01486", "spans": [[23, 27, "NAME"]], "ms": 9.74}
+{"id": "adv-dev-01487", "spans": [[68, 72, "NUM"], [73, 79, "NAME"], [80, 92, "NAME"], [93, 123, "EMAIL"], [124, 139, "PHONE"], [140, 151, "ID"], [152, 169, "CARD"], [170, 178, "AMT"], [184, 188, "NUM"], [189, 195, "NAME"], [196, 202, "NAME"], [203, 228, "EMAIL"], [229, 244, "PHONE"], [245, 256, "ID"], [257, 275, "CARD"], [276, 284, "AMT"], [299, 303, "NUM"], [304, 308, "NAME"], [309, 315, "NAME"], [316, 336, "EMAIL"], [337, 350, "PHONE"], [351, 362, "ID"], [363, 382, "CARD"], [383, 391, "AMT"]], "ms": 1.41}
+{"id": "adv-dev-01488", "spans": [[39, 71, "SECRET"], [100, 109, "ID"], [110, 120, "SECRET"], [121, 147, "URL"], [148, 160, "CODE"], [179, 191, "SECRET"]], "ms": 15.09}
+{"id": "adv-dev-01489", "spans": [[6, 8, "TERM"], [26, 30, "NAME"], [64, 68, "NAME"]], "ms": 11.48}
+{"id": "adv-dev-01490", "spans": [[68, 72, "NUM"], [73, 78, "NAME"], [79, 91, "NAME"], [92, 121, "EMAIL"], [122, 137, "PHONE"], [138, 149, "ID"], [150, 167, "CARD"], [168, 176, "AMT"], [182, 186, "NUM"], [187, 192, "NAME"], [193, 197, "NAME"], [198, 218, "EMAIL"], [219, 231, "PHONE"], [232, 243, "ID"], [244, 263, "CARD"], [264, 272, "AMT"], [284, 288, "NUM"], [289, 295, "NAME"], [296, 301, "NAME"], [302, 325, "EMAIL"], [326, 342, "PHONE"], [343, 354, "ID"], [355, 374, "CARD"], [375, 383, "AMT"], [384, 387, "TERM"]], "ms": 2.57}
+{"id": "adv-dev-01491", "spans": [[39, 71, "SECRET"], [100, 110, "ID"], [111, 121, "SECRET"], [122, 154, "URL"], [155, 167, "CODE"], [186, 198, "SECRET"]], "ms": 16.09}
+{"id": "adv-dev-01492", "spans": [[16, 22, "NAME"], [100, 106, "NAME"], [176, 195, "NAME"]], "ms": 28.28}
+{"id": "adv-dev-01493", "spans": [[68, 72, "NUM"], [73, 82, "NAME"], [83, 92, "NAME"], [93, 122, "EMAIL"], [123, 138, "PHONE"], [139, 150, "ID"], [151, 168, "CARD"], [169, 177, "AMT"], [183, 187, "NUM"], [188, 193, "NAME"], [194, 198, "NAME"], [199, 221, "EMAIL"], [222, 235, "PHONE"], [236, 247, "ID"], [248, 266, "CARD"], [267, 275, "AMT"], [287, 291, "NUM"], [292, 295, "NAME"], [296, 303, "NAME"], [304, 327, "EMAIL"], [328, 343, "PHONE"], [344, 355, "ID"], [356, 374, "CARD"], [375, 383, "AMT"], [384, 387, "TERM"]], "ms": 2.91}
+{"id": "adv-dev-01494", "spans": [[39, 71, "SECRET"], [100, 113, "ID"], [114, 124, "SECRET"], [125, 154, "URL"], [155, 167, "CODE"], [186, 198, "SECRET"]], "ms": 17.75}
+{"id": "adv-dev-01495", "spans": [[23, 30, "NAME"]], "ms": 12.86}
+{"id": "adv-dev-01496", "spans": [[68, 72, "NUM"], [73, 80, "NAME"], [81, 87, "NAME"], [88, 109, "EMAIL"], [110, 122, "PHONE"], [123, 134, "ID"], [135, 152, "CARD"], [153, 161, "AMT"], [162, 165, "TERM"], [166, 170, "NUM"], [171, 175, "NAME"], [176, 181, "NAME"], [182, 203, "EMAIL"], [204, 220, "PHONE"], [221, 232, "ID"], [233, 252, "CARD"], [253, 261, "AMT"], [273, 277, "NUM"], [278, 282, "NAME"], [283, 287, "NAME"], [288, 309, "EMAIL"], [310, 326, "PHONE"], [327, 338, "ID"], [339, 358, "CARD"], [359, 367, "AMT"]], "ms": 1.37}
+{"id": "adv-dev-01497", "spans": [[39, 71, "SECRET"], [100, 110, "ID"], [111, 121, "SECRET"], [122, 149, "URL"], [150, 162, "CODE"], [181, 193, "SECRET"]], "ms": 19.9}
+{"id": "adv-dev-01498", "spans": [[23, 38, "NAME"]], "ms": 16.83}
+{"id": "adv-dev-01499", "spans": [[68, 72, "NUM"], [73, 78, "NAME"], [79, 85, "NAME"], [86, 106, "EMAIL"], [107, 122, "PHONE"], [123, 134, "ID"], [135, 152, "CARD"], [153, 161, "AMT"], [176, 180, "NUM"], [181, 185, "NAME"], [186, 192, "NAME"], [193, 216, "EMAIL"], [217, 234, "PHONE"], [235, 246, "ID"], [247, 266, "CARD"], [267, 275, "AMT"], [287, 291, "NUM"], [292, 296, "NAME"], [297, 301, "NAME"], [302, 322, "EMAIL"], [323, 340, "PHONE"], [341, 352, "ID"], [353, 370, "CARD"], [371, 379, "AMT"]], "ms": 2.02}
+{"id": "adv-dev-01500", "spans": [[39, 71, "SECRET"], [100, 110, "ID"], [111, 121, "SECRET"], [122, 154, "URL"], [155, 167, "CODE"], [186, 198, "SECRET"]], "ms": 19.38}
+{"id": "adv-dev-01501", "spans": [[6, 8, "TERM"], [26, 38, "NAME"], [72, 84, "NAME"]], "ms": 15.37}
+{"id": "adv-dev-01502", "spans": [[68, 72, "NUM"], [73, 77, "NAME"], [78, 87, "NAME"], [88, 111, "EMAIL"], [112, 125, "PHONE"], [126, 137, "ID"], [138, 155, "CARD"], [156, 164, "AMT"], [181, 185, "NUM"], [186, 194, "NAME"], [195, 200, "NAME"], [201, 225, "EMAIL"], [226, 242, "PHONE"], [243, 254, "ID"], [255, 272, "CARD"], [273, 281, "AMT"], [298, 302, "NUM"], [303, 308, "NAME"], [309, 314, "NAME"], [315, 336, "EMAIL"], [337, 353, "PHONE"], [354, 365, "ID"], [366, 385, "CARD"], [386, 394, "AMT"]], "ms": 2.76}
+{"id": "adv-dev-01503", "spans": [[39, 71, "SECRET"], [100, 110, "ID"], [111, 121, "SECRET"], [122, 155, "URL"], [156, 168, "CODE"], [187, 198, "SECRET"]], "ms": 19.94}
+{"id": "adv-dev-01504", "spans": [[23, 37, "NAME"]], "ms": 12.23}
+{"id": "adv-dev-01505", "spans": [[68, 72, "NUM"], [73, 79, "NAME"], [80, 89, "NAME"], [90, 119, "EMAIL"], [120, 136, "PHONE"], [137, 148, "ID"], [149, 166, "CARD"], [167, 174, "AMT"], [186, 190, "NUM"], [191, 195, "NAME"], [196, 202, "NAME"], [203, 224, "EMAIL"], [225, 240, "PHONE"], [241, 252, "ID"], [253, 272, "CARD"], [273, 281, "AMT"], [296, 300, "NUM"], [301, 306, "NAME"], [307, 314, "NAME"], [315, 334, "EMAIL"], [335, 350, "PHONE"], [351, 362, "ID"], [363, 382, "CARD"], [383, 391, "AMT"]], "ms": 1.44}
+{"id": "adv-dev-01506", "spans": [[39, 71, "SECRET"], [100, 109, "ID"], [110, 120, "SECRET"], [121, 147, "URL"], [148, 160, "CODE"], [179, 190, "SECRET"]], "ms": 17.94}
+{"id": "adv-dev-01507", "spans": [[23, 29, "NAME"]], "ms": 11.79}
+{"id": "adv-dev-01508", "spans": [[68, 72, "NUM"], [73, 81, "NAME"], [82, 87, "NAME"], [88, 112, "EMAIL"], [113, 129, "PHONE"], [130, 141, "ID"], [142, 159, "CARD"], [160, 168, "AMT"], [183, 187, "NUM"], [188, 192, "NAME"], [193, 197, "NAME"], [198, 222, "EMAIL"], [223, 235, "PHONE"], [236, 247, "ID"], [248, 266, "CARD"], [267, 275, "AMT"], [281, 285, "NUM"], [286, 291, "NAME"], [292, 298, "NAME"], [299, 321, "EMAIL"], [322, 337, "PHONE"], [338, 349, "ID"], [350, 369, "CARD"], [370, 378, "AMT"], [379, 382, "TERM"]], "ms": 1.41}
+{"id": "adv-dev-01509", "spans": [[39, 71, "SECRET"], [100, 109, "ID"], [110, 120, "SECRET"], [121, 146, "URL"], [147, 159, "CODE"], [178, 190, "SECRET"]], "ms": 18.28}
+{"id": "adv-dev-01510", "spans": [[6, 8, "TERM"], [26, 45, "NAME"], [79, 98, "NAME"]], "ms": 38.13}
+{"id": "adv-dev-01511", "spans": [[68, 72, "NUM"], [73, 81, "NAME"], [82, 91, "NAME"], [92, 122, "EMAIL"], [123, 137, "PHONE"], [138, 149, "ID"], [150, 167, "CARD"], [168, 176, "AMT"], [191, 195, "NUM"], [196, 202, "NAME"], [203, 208, "NAME"], [209, 234, "EMAIL"], [235, 252, "PHONE"], [253, 264, "ID"], [265, 284, "CARD"], [285, 293, "AMT"], [308, 312, "NUM"], [313, 319, "NAME"], [320, 324, "NAME"], [325, 347, "EMAIL"], [348, 364, "PHONE"], [365, 376, "ID"], [377, 396, "CARD"], [397, 405, "AMT"]], "ms": 2.54}
+{"id": "adv-dev-01512", "spans": [[39, 71, "SECRET"], [100, 113, "ID"], [114, 124, "SECRET"], [125, 157, "URL"], [158, 170, "CODE"], [189, 201, "SECRET"]], "ms": 21.42}
+{"id": "adv-dev-01513", "spans": [[6, 8, "TERM"], [26, 33, "NAME"], [67, 74, "NAME"]], "ms": 16.97}
+{"id": "adv-dev-01514", "spans": [[68, 72, "NUM"], [73, 78, "NAME"], [79, 88, "NAME"], [89, 114, "EMAIL"], [115, 132, "PHONE"], [133, 144, "ID"], [145, 162, "CARD"], [163, 170, "AMT"], [185, 189, "NUM"], [190, 194, "NAME"], [195, 199, "NAME"], [200, 229, "EMAIL"], [230, 247, "PHONE"], [248, 259, "ID"], [260, 278, "CARD"], [279, 287, "AMT"], [299, 303, "NUM"], [304, 310, "NAME"], [311, 318, "NAME"], [319, 344, "EMAIL"], [345, 362, "PHONE"], [363, 374, "ID"], [375, 394, "CARD"], [395, 403, "AMT"]], "ms": 3.13}
+{"id": "adv-dev-01515", "spans": [[39, 71, "SECRET"], [100, 110, "ID"], [111, 121, "SECRET"], [122, 153, "URL"], [154, 166, "CODE"], [185, 197, "SECRET"]], "ms": 39.2}
+{"id": "adv-dev-01516", "spans": [[23, 39, "NAME"]], "ms": 17.8}
+{"id": "adv-dev-01517", "spans": [[68, 72, "NUM"], [73, 78, "NAME"], [79, 84, "NAME"], [85, 111, "EMAIL"], [112, 127, "PHONE"], [128, 139, "ID"], [140, 157, "CARD"], [158, 166, "AMT"], [181, 185, "NUM"], [186, 192, "NAME"], [193, 198, "NAME"], [199, 217, "EMAIL"], [218, 233, "PHONE"], [234, 245, "ID"], [246, 265, "CARD"], [266, 273, "AMT"], [279, 283, "NUM"], [284, 292, "NAME"], [293, 297, "NAME"], [298, 321, "EMAIL"], [322, 336, "PHONE"], [337, 348, "ID"], [349, 368, "CARD"], [369, 377, "AMT"]], "ms": 1.51}
+{"id": "adv-dev-01518", "spans": [[39, 71, "SECRET"], [100, 110, "ID"], [111, 121, "SECRET"], [122, 154, "URL"], [155, 167, "CODE"], [186, 198, "SECRET"]], "ms": 22.26}
+{"id": "adv-dev-01519", "spans": [[6, 8, "TERM"], [26, 36, "NAME"], [70, 80, "NAME"]], "ms": 15.5}
+{"id": "adv-dev-01520", "spans": [[68, 72, "NUM"], [73, 79, "NAME"], [80, 84, "NAME"], [85, 108, "EMAIL"], [109, 125, "PHONE"], [126, 137, "ID"], [138, 155, "CARD"], [156, 164, "AMT"], [176, 180, "NUM"], [181, 184, "NAME"], [185, 190, "NAME"], [191, 207, "EMAIL"], [208, 225, "PHONE"], [226, 237, "ID"], [238, 256, "CARD"], [257, 265, "AMT"], [282, 286, "NUM"], [287, 295, "NAME"], [296, 301, "NAME"], [302, 326, "EMAIL"], [327, 342, "PHONE"], [343, 354, "ID"], [355, 372, "CARD"], [373, 381, "AMT"], [382, 385, "TERM"]], "ms": 1.56}
+{"id": "adv-dev-01521", "spans": [[39, 71, "SECRET"], [100, 113, "ID"], [114, 124, "SECRET"], [125, 153, "URL"], [154, 166, "CODE"], [185, 197, "SECRET"]], "ms": 19.91}
+{"id": "adv-dev-01522", "spans": [[16, 26, "NAME"], [104, 114, "NAME"], [184, 203, "NAME"]], "ms": 22.47}
+{"id": "adv-dev-01523", "spans": [[68, 72, "NUM"], [73, 81, "NAME"], [82, 90, "NAME"], [91, 120, "EMAIL"], [121, 136, "PHONE"], [137, 148, "ID"], [149, 166, "CARD"], [167, 175, "AMT"], [179, 183, "NUM"], [184, 190, "NAME"], [191, 200, "NAME"], [201, 229, "EMAIL"], [230, 246, "PHONE"], [247, 258, "ID"], [259, 278, "CARD"], [279, 287, "AMT"], [291, 295, "NUM"], [296, 300, "NAME"], [301, 309, "NAME"], [310, 335, "EMAIL"], [336, 352, "PHONE"], [353, 364, "ID"], [365, 384, "CARD"], [385, 391, "AMT"]], "ms": 1.34}
+{"id": "adv-dev-01524", "spans": [[14, 46, "SECRET"], [69, 82, "ID"], [83, 93, "SECRET"], [94, 128, "URL"], [129, 141, "CODE"], [160, 171, "SECRET"]], "ms": 12.44}
+{"id": "adv-dev-01525", "spans": [[18, 29, "ID"], [51, 60, "NAME"], [86, 96, "NAME"], [120, 124, "NAME"]], "ms": 23.06}

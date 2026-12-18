@@ -1,0 +1,50 @@
+{
+ "strict/adversarial": {
+  "documents": 1525,
+  "blocked_by_checker": 0
+ },
+ "strict/gretel_finance": {
+  "documents": 1000,
+  "blocked_by_checker": 0
+ },
+ "strict/nemotron_pii": {
+  "documents": 1000,
+  "blocked_by_checker": 0
+ },
+ "strict/ai4privacy_500k": {
+  "documents": 939,
+  "blocked_by_checker": 0
+ },
+ "strict/gretel_finance_multilingual": {
+  "documents": 720,
+  "blocked_by_checker": 0
+ },
+ "strict/ai4privacy_500k_multilingual": {
+  "documents": 700,
+  "blocked_by_checker": 0
+ },
+ "smart/adversarial": {
+  "documents": 1525,
+  "blocked_by_checker": 0
+ },
+ "smart/gretel_finance": {
+  "documents": 1000,
+  "blocked_by_checker": 0
+ },
+ "smart/nemotron_pii": {
+  "documents": 1000,
+  "blocked_by_checker": 0
+ },
+ "smart/ai4privacy_500k": {
+  "documents": 939,
+  "blocked_by_checker": 0
+ },
+ "smart/gretel_finance_multilingual": {
+  "documents": 720,
+  "blocked_by_checker": 0
+ },
+ "smart/ai4privacy_500k_multilingual": {
+  "documents": 700,
+  "blocked_by_checker": 0
+ }
+}
