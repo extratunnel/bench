@@ -1,9 +1,21 @@
 <!-- readme:hero -->
 <div align="center">
 
-# ExtraTunnel PII benchmark
+<!-- art:start -->
+<p align="center">
+<a href="https://extratunnel.ai/?utm_source=github&utm_medium=readme&utm_campaign=bench"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/hero.svg"><img alt="ExtraTunnel bench: How much private data gets through? Same documents for every tool, scored the same way. Including where we lose." src=".github/readme/light/hero.svg" width="100%"></picture></a>
+</p>
+<!-- art:end -->
 
 **How much private data gets past a PII detector, and how much harmless text it hides: the harness, the held-out data and the raw predictions behind ExtraTunnel's detection numbers, so you can check them or run your own tool.**
+
+<!-- art:start -->
+<p align="center">
+<a href="https://extratunnel.ai/benchmarks?utm_source=github&utm_medium=readme&utm_campaign=bench"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/btn-results.svg"><img alt="See the results" src=".github/readme/light/btn-results.svg" height="44"></picture></a>
+<a href="#build-from-source"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/btn-run.svg"><img alt="Run it yourself" src=".github/readme/light/btn-run.svg" height="44"></picture></a>
+<a href="https://extratunnel.ai/get-demo?utm_source=github&utm_medium=readme&utm_campaign=bench"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/btn-backtest.svg"><img alt="Back-test your files" src=".github/readme/light/btn-backtest.svg" height="44"></picture></a>
+</p>
+<!-- art:end -->
 
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-0c0c0d.svg)](LICENSE)
 [![CI](https://github.com/extratunnel/bench/actions/workflows/ci.yml/badge.svg)](https://github.com/extratunnel/bench/actions/workflows/ci.yml)
@@ -12,14 +24,15 @@
 
 [Results](bench/RESULTS.md) · [Run the check](#build-from-source) · [Score your tool](#score-your-own-tool) · [How it works](#how-it-works) · [Contributing](CONTRIBUTING.md)
 
-<br>
-
-<img src="docs/images/benchmark-heldout-leak.png" width="820" alt="Bar chart of direct identifiers that leaked on the shared held-out sample: ExtraTunnel Cloud strict 8.7%, ExtraTunnel app engine strict 9.6%, GLiNER PII edge 12.9%, ExtraTunnel Cloud smart 33.7%, Microsoft Presidio 34.6%, regex baseline 75.3%">
-
 </div>
 
 <!-- readme:h:what-it-does -->
-## What it does
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-what-it-does.svg"><img alt="What it does: One harness, nine tools, the same documents." src=".github/readme/light/h-what-it-does.svg" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/stats.svg"><img alt="715 held-out documents. 450 public, 265 hard cases we wrote. Not tuned on.; 2,430 direct identifiers. Names, emails, phones, IDs, credentials, addresses.; 9.8% leaked, Cloud strict. Public documents. Lowest of the tools we ran.; 37.9% leaked, Cloud smart. Public documents. Our weak spot: rare or non-English first names. Source: RESULTS.md. Internal test, not an independent audit." src=".github/readme/light/stats.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="what-it-does"></a><!-- art:heading ## What it does -->
 
 | | |
 | --- | --- |
@@ -33,14 +46,26 @@
 The full results, with the tables per dataset, per kind of value and per industry: [bench/RESULTS.md](bench/RESULTS.md). Read its section **Where ExtraTunnel loses** before quoting a number.
 
 <!-- readme:h:install -->
-## Install
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-install.svg"><img alt="Install: Get the data and the harness." src=".github/readme/light/h-install.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="install"></a><!-- art:heading ## Install -->
 
 Nothing to install for the check and the scores: Python 3.10 or later and this repository. To try the product the numbers come from, the ExtraTunnel apps are at [extratunnel.ai/download](https://extratunnel.ai/download?utm_source=github&utm_medium=readme&utm_campaign=bench).
 
 <!-- readme:cta -->
+<!-- art:start -->
+<p>
+<a href="https://extratunnel.ai/contact-sales?utm_source=github&utm_medium=readme&utm_campaign=bench"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/btn-talk.svg"><img alt="Talk to us" src=".github/readme/light/btn-talk.svg" height="44"></picture></a>
+<a href="https://extratunnel.ai/get-demo?utm_source=github&utm_medium=readme&utm_campaign=bench"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/btn-backtest.svg"><img alt="Back-test your files" src=".github/readme/light/btn-backtest.svg" height="44"></picture></a>
+</p>
+<!-- art:end -->
 
 <!-- readme:h:build-from-source -->
-## Build from source
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-build-from-source.svg"><img alt="Build from source: Read it, build it, run it." src=".github/readme/light/h-build-from-source.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="build-from-source"></a><!-- art:heading ## Build from source -->
 
 ```sh
 git clone https://github.com/extratunnel/bench.git
@@ -74,7 +99,10 @@ python3 bench/score_external.py --tool "My tool 1.0" --pred my_tool.jsonl --vers
 It is scored with the same rules, added to `summary.json` and shown in the held-out sample table of `RESULTS.md`. Pull requests with results for other tools are welcome; include the version and settings.
 
 <!-- readme:h:how-it-works -->
-## How it works
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-how-it-works.svg"><img alt="How it works: Same documents, same scoring, every tool." src=".github/readme/light/h-how-it-works.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="how-it-works"></a><!-- art:heading ## How it works -->
 
 ```
  fetch_data.py ─► data/raw/ ─► prepare.py ─┐
@@ -96,7 +124,10 @@ It is scored with the same rules, added to `summary.json` and shown in the held-
 More in [docs/architecture.md](docs/architecture.md).
 
 <!-- readme:h:what-leaves-your-device -->
-## What leaves your device
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-what-leaves-your-device.svg"><img alt="What leaves your device: Short, specific, and written down." src=".github/readme/light/h-what-leaves-your-device.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="what-leaves-your-device"></a><!-- art:heading ## What leaves your device -->
 
 The check and the scorer make no network calls. Other scripts do, only when you run them:
 
@@ -110,7 +141,10 @@ The check and the scorer make no network calls. Other scripts do, only when you 
 No real personal data is in this repository: everything is synthetic. Details: [docs/privacy.md](docs/privacy.md).
 
 <!-- readme:h:status-and-roadmap -->
-## Status and roadmap
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-status-and-roadmap.svg"><img alt="Status and roadmap: What works today, and what is next." src=".github/readme/light/h-status-and-roadmap.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="status-and-roadmap"></a><!-- art:heading ## Status and roadmap -->
 
 - **Public datasets and the app engine:** run on 24 November 2026. **ExtraTunnel Cloud, the regex baseline, Presidio with its large spaCy model and the industry set:** 15 December 2026. One laptop (Apple M2, 16 GB).
 - **Limits:** these are tests by the team that makes ExtraTunnel, not an independent audit. The industry set was written by the same team, and the Cloud detector's context rules were tuned on it, so for Cloud it is no longer an untouched test; the held-out sample is. LLM Guard was not run (its install did not fit the test machine).
@@ -119,7 +153,10 @@ No real personal data is in this repository: everything is synthetic. Details: [
 See [CHANGELOG.md](CHANGELOG.md).
 
 <!-- readme:h:what-are-we-selling -->
-## What are we selling?
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-what-are-we-selling.svg"><img alt="What are we selling?: Free apps. Paid help for companies." src=".github/readme/light/h-what-are-we-selling.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="what-are-we-selling"></a><!-- art:heading ## What are we selling? -->
 
 ExtraTunnel is **open core**, and we'd rather say so plainly:
 
@@ -129,7 +166,10 @@ ExtraTunnel is **open core**, and we'd rather say so plainly:
 We publish the harness, the data and every tool's raw predictions so the numbers can be checked, including the ones where ExtraTunnel loses.
 
 <!-- readme:h:extratunnel-repositories -->
-## ExtraTunnel repositories
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-extratunnel-repositories.svg"><img alt="ExtraTunnel repositories: Five repos, one idea." src=".github/readme/light/h-extratunnel-repositories.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="extratunnel-repositories"></a><!-- art:heading ## ExtraTunnel repositories -->
 
 | Repository | What it is |
 | --- | --- |
@@ -140,17 +180,26 @@ We publish the harness, the data and every tool's raw predictions so the numbers
 | **[bench](https://github.com/extratunnel/bench)** | This repository |
 
 <!-- readme:h:contributing -->
-## Contributing
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-contributing.svg"><img alt="Contributing: Help us catch more." src=".github/readme/light/h-contributing.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="contributing"></a><!-- art:heading ## Contributing -->
 
 Results for other tools, new adversarial cases, non-English documents and fixes to the scoring are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md); AI coding agents read [AGENTS.md](AGENTS.md). Before your first pull request is merged you sign the [Contributor Licence Agreement](CLA.md) by replying to the CLA bot: you keep your copyright, and ExtraTunnel may offer your contribution under the AGPL-3.0 and under its commercial licence. Everyone follows the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 <!-- readme:h:security -->
-## Security
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-security.svg"><img alt="Security: Found a hole? Tell us privately." src=".github/readme/light/h-security.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="security"></a><!-- art:heading ## Security -->
 
 Found real personal data in a data file, or a security problem in a script? Please don't open a public issue. Report it privately through [GitHub](https://github.com/extratunnel/bench/security/advisories/new) or email **someet@extratunnel.ai**. We confirm within 3 working days. See [SECURITY.md](SECURITY.md).
 
 <!-- readme:h:license -->
-## License
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-license.svg"><img alt="License: AGPL-3.0, or a commercial licence." src=".github/readme/light/h-license.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="license"></a><!-- art:heading ## License -->
 
 - **Code:** [GNU Affero General Public License v3.0 only](LICENSE).
 - **Commercial licence:** see [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md) or email someet@extratunnel.ai.
@@ -158,8 +207,14 @@ Found real personal data in a data file, or a security problem in a script? Plea
 - **Data from public datasets** keeps its own licence (Apache-2.0 or CC BY 4.0): see [bench/data/LICENSES.md](bench/data/LICENSES.md) and [NOTICE](NOTICE).
 
 <!-- readme:h:trademarks-and-forks -->
-## Trademarks and forks
+<!-- art:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/h-trademarks-and-forks.svg"><img alt="Trademarks and forks: Fork the code, not the name." src=".github/readme/light/h-trademarks-and-forks.svg" width="100%"></picture>
+<!-- art:end -->
+<a id="trademarks-and-forks"></a><!-- art:heading ## Trademarks and forks -->
 
 Forks are welcome. "ExtraTunnel" and the logo are trademarks and aren't covered by the licences above, so a fork you publish needs its own name, and results you publish from changed code or data should say what changed. [TRADEMARKS.md](TRADEMARKS.md) has the full policy. "Based on the ExtraTunnel PII benchmark" is fine.
 
 <!-- readme:footer -->
+<!-- art:start -->
+<a href="https://extratunnel.ai/?utm_source=github&utm_medium=readme&utm_campaign=bench"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/dark/footer.svg"><img alt="ExtraTunnel. An open benchmark of PII sealing. extratunnel.ai" src=".github/readme/light/footer.svg" width="100%"></picture></a>
+<!-- art:end -->
